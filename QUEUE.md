@@ -44,7 +44,7 @@ _image_
 > 
 > #moisturiser #hydration #dryskin #skincaretips #skincareroutine #healthyskin #odia
 
-### Sun 29 Nov 2026, 19:00 — auto-20261127-05-darker-skin-sunscreen.jpg
+### Sun 29 Nov 2026, 14:30 — auto-20261127-05-darker-skin-sunscreen.jpg
 
 _image_
 
@@ -56,7 +56,7 @@ _image_
 
 - Alt text: Card reading: Myth: Darker skin does not need sunscreen. Fact: Every skin tone needs sun protection. Sun exposure also worsens dark patches and uneven tone.
 
-### Sun 29 Nov 2026, 19:00 — auto-20261127-05-darker-skin-sunscreen+odia.jpg
+### Sun 29 Nov 2026, 14:30 — auto-20261127-05-darker-skin-sunscreen+odia.jpg
 
 _image_
 
@@ -68,7 +68,7 @@ _image_
 > 
 > #sunscreen #melanin #pigmentation #skincaremyths #mythvsfact #indianskin #dermatology #odia
 
-### Mon 30 Nov 2026, 10:30 — auto-20261127-06-patch-test.jpg
+### Sun 29 Nov 2026, 19:00 — auto-20261127-06-patch-test.jpg
 
 _image_
 
@@ -80,7 +80,7 @@ _image_
 
 - Alt text: Skincare tip card reading: Patch test before you commit. Try a new product on a small area, such as behind the ear or the inner forearm, for a few days before using it on your whole face.
 
-### Mon 30 Nov 2026, 10:30 — auto-20261127-06-patch-test+odia.jpg
+### Sun 29 Nov 2026, 19:00 — auto-20261127-06-patch-test+odia.jpg
 
 _image_
 
@@ -92,7 +92,7 @@ _image_
 > 
 > #patchtest #sensitiveskin #newskincare #skincaretips #healthyskin #dermatology #odia
 
-### Mon 30 Nov 2026, 19:00 — auto-20261127-07-lukewarm-water.jpg
+### Mon 30 Nov 2026, 10:30 — auto-20261127-07-lukewarm-water.jpg
 
 _image_
 
@@ -104,7 +104,7 @@ _image_
 
 - Alt text: Skincare tip card reading: Wash with lukewarm water, not hot. Above the text is a still-life photograph of skincare items.
 
-### Mon 30 Nov 2026, 19:00 — auto-20261127-07-lukewarm-water+odia.jpg
+### Mon 30 Nov 2026, 10:30 — auto-20261127-07-lukewarm-water+odia.jpg
 
 _image_
 
@@ -116,7 +116,7 @@ _image_
 > 
 > #gentleskincare #dryskin #cleansing #winterskincare #skincaretips #healthyskin #odia
 
-### Tue 01 Dec 2026, 10:30 — auto-20261127-08-lemon-toothpaste.jpg
+### Mon 30 Nov 2026, 14:30 — auto-20261127-08-lemon-toothpaste.jpg
 
 _image_
 
@@ -128,7 +128,7 @@ _image_
 
 - Alt text: Card reading: Myth: Lemon juice or toothpaste will clear a pimple. Fact: Both can irritate and burn the skin, and may leave a dark mark behind.
 
-### Tue 01 Dec 2026, 10:30 — auto-20261127-08-lemon-toothpaste+odia.jpg
+### Mon 30 Nov 2026, 14:30 — auto-20261127-08-lemon-toothpaste+odia.jpg
 
 _image_
 
@@ -140,7 +140,7 @@ _image_
 > 
 > #acne #pimples #homeremedies #skincaremyths #mythvsfact #dermatology #odia
 
-### Tue 01 Dec 2026, 19:00 — auto-20261127-09-neck-and-hands.jpg
+### Mon 30 Nov 2026, 19:00 — auto-20261127-09-neck-and-hands.jpg
 
 _image_
 
@@ -152,7 +152,7 @@ _image_
 
 - Alt text: Skincare tip card reading: Your neck and hands need sunscreen too. Above the text is a still-life photograph of skincare items.
 
-### Tue 01 Dec 2026, 19:00 — auto-20261127-09-neck-and-hands+odia.jpg
+### Mon 30 Nov 2026, 19:00 — auto-20261127-09-neck-and-hands+odia.jpg
 
 _image_
 
@@ -164,7 +164,7 @@ _image_
 > 
 > #sunscreen #sunprotection #spf #skincaretips #healthyskin #dermatology #odia
 
-### Wed 02 Dec 2026, 10:30 — auto-20261127-10-dont-pick.jpg
+### Tue 01 Dec 2026, 10:30 — auto-20261127-10-dont-pick.jpg
 
 _image_
 
@@ -176,7 +176,7 @@ _image_
 
 - Alt text: Skincare tip card reading: Hands off that pimple. Squeezing pushes inflammation deeper and raises the chance of a scar or a dark mark.
 
-### Wed 02 Dec 2026, 10:30 — auto-20261127-10-dont-pick+odia.jpg
+### Tue 01 Dec 2026, 10:30 — auto-20261127-10-dont-pick+odia.jpg
 
 _image_
 
@@ -188,7 +188,7 @@ _image_
 > 
 > #acne #pimples #acnescars #skincaretips #healthyskin #dermatology #odia
 
-### Wed 02 Dec 2026, 19:00 — auto-20261127-11-scrubbing.jpg
+### Tue 01 Dec 2026, 14:30 — auto-20261127-11-scrubbing.jpg
 
 _image_
 
@@ -200,7 +200,7 @@ _image_
 
 - Alt text: Card reading: Myth: The harder you scrub, the cleaner your skin. Fact: Harsh scrubbing damages the skin barrier and can cause redness and more breakouts.
 
-### Wed 02 Dec 2026, 19:00 — auto-20261127-11-scrubbing+odia.jpg
+### Tue 01 Dec 2026, 14:30 — auto-20261127-11-scrubbing+odia.jpg
 
 _image_
 
@@ -212,7 +212,7 @@ _image_
 > 
 > #exfoliation #skinbarrier #gentleskincare #skincaremyths #mythvsfact #dermatology #odia
 
-### Thu 03 Dec 2026, 10:30 — auto-20261127-12-fresh-pillowcase.jpg
+### Tue 01 Dec 2026, 19:00 — auto-20261127-12-fresh-pillowcase.jpg
 
 _image_
 
@@ -224,7 +224,7 @@ _image_
 
 - Alt text: Skincare tip card reading: Change your pillowcase every week. Above the text is a still-life photograph of skincare items.
 
-### Thu 03 Dec 2026, 10:30 — auto-20261127-12-fresh-pillowcase+odia.jpg
+### Tue 01 Dec 2026, 19:00 — auto-20261127-12-fresh-pillowcase+odia.jpg
 
 _image_
 
@@ -236,7 +236,7 @@ _image_
 > 
 > #skincarehabits #cleanskin #acnecare #skincaretips #healthyskin #dermatology #odia
 
-### Thu 03 Dec 2026, 19:00 — auto-20261127-13-one-product-at-a-time.jpg
+### Wed 02 Dec 2026, 10:30 — auto-20261127-13-one-product-at-a-time.jpg
 
 _image_
 
@@ -248,7 +248,7 @@ _image_
 
 - Alt text: Skincare tip card reading: Add one new product at a time. Give each new product two to three weeks before adding another, so you know what is helping and what is not.
 
-### Thu 03 Dec 2026, 19:00 — auto-20261127-13-one-product-at-a-time+odia.jpg
+### Wed 02 Dec 2026, 10:30 — auto-20261127-13-one-product-at-a-time+odia.jpg
 
 _image_
 
@@ -260,7 +260,7 @@ _image_
 > 
 > #skincareroutine #newskincare #sensitiveskin #skincaretips #healthyskin #dermatology #odia
 
-### Fri 04 Dec 2026, 10:30 — auto-20261127-14-acne-dirty-skin.jpg
+### Wed 02 Dec 2026, 14:30 — auto-20261127-14-acne-dirty-skin.jpg
 
 _image_
 
@@ -272,7 +272,7 @@ _image_
 
 - Alt text: Card reading: Myth: Acne means your skin is dirty. Fact: Acne is driven by oil, hormones and blocked pores, not by poor hygiene.
 
-### Fri 04 Dec 2026, 10:30 — auto-20261127-14-acne-dirty-skin+odia.jpg
+### Wed 02 Dec 2026, 14:30 — auto-20261127-14-acne-dirty-skin+odia.jpg
 
 _image_
 
@@ -284,7 +284,7 @@ _image_
 > 
 > #acne #acnemyths #skincaremyths #mythvsfact #acnecare #dermatology #odia
 
-### Fri 04 Dec 2026, 19:00 — auto-20261128-01-chemical-peels
+### Wed 02 Dec 2026, 19:00 — auto-20261128-01-chemical-peels
 
 _carousel × 5_
 
@@ -298,7 +298,7 @@ _carousel × 5_
 
 - Alt text: Treatment explained card reading: Chemical peels: what they are and what to expect. Above the text is a still-life photograph of a small glass bowl, a brush and a dropper bottle.
 
-### Fri 04 Dec 2026, 19:00 — auto-20261128-01-chemical-peels+odia
+### Wed 02 Dec 2026, 19:00 — auto-20261128-01-chemical-peels+odia
 
 _carousel × 5_
 
@@ -312,7 +312,7 @@ _carousel × 5_
 > 
 > #chemicalpeel #skintreatment #pigmentation #acnecare #skinclinic #dermatology #odia
 
-### Sat 05 Dec 2026, 10:30 — auto-20261128-02-laser-hair-reduction
+### Thu 03 Dec 2026, 10:30 — auto-20261128-02-laser-hair-reduction
 
 _carousel × 5_
 
@@ -326,7 +326,7 @@ _carousel × 5_
 
 - Alt text: Treatment explained card reading: Laser hair reduction: how it works. Above the text is a picture of a dermatologist in gloves and safety goggles holding a laser handpiece against a patient's lower leg, with the laser machine beside the bed.
 
-### Sat 05 Dec 2026, 10:30 — auto-20261128-02-laser-hair-reduction+odia
+### Thu 03 Dec 2026, 10:30 — auto-20261128-02-laser-hair-reduction+odia
 
 _carousel × 5_
 
