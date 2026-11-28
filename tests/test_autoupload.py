@@ -468,8 +468,11 @@ class CardTests(TempRoot):
                     fact="A fact " * 12)
         card.render(self.queue / "c.jpg", brand, label="Treatment explained",
                     title="Peels: what to expect", image=src)
+        card.render(self.queue / "d.jpg", brand, label="Skin tip #1", title="*Patch test* first",
+                    body="Body text.", icon="check", page="2 / 5", cue="Swipe")
+        card.render(self.queue / "e.jpg", brand, label="ଚର୍ମ ଯତ୍ନ", title="ପ୍ରତିଦିନ *ସନସ୍କ୍ରିନ୍* ଲଗାନ୍ତୁ SPF 30")
         items = load_queue(self.queue, self.config)
-        self.assertEqual(len(items), 3)
+        self.assertEqual(len(items), 5)
         for item in items:
             self.assertEqual(jpeg_size(item.media[0]), (1080, 1350))
             self.assertFalse(item.problems or item.fixes)
@@ -630,6 +633,31 @@ class PostCommandTests(TempRoot):
         self.assertEqual(shared["media_id"], "m1")
         self.assertEqual(shared["accounts"]["doctor"]["media_id"], "m2")
         self.assertEqual(sum(p.endswith("/comments") for p in web.paths("POST")), 2)
+
+    def test_account_versions_and_story_repost(self):
+        self.toml(
+            "[accounts.clinic]\n[accounts.doctor]\nuser_id='43'\n"
+            "[stories]\nrepost=true\n[notify]\nlow_queue=0\n"
+        )
+        write_jpeg(self.queue / "01 first@doctor.jpg")
+        (self.queue / "01 first@doctor.txt").write_text("for the doctor\n@alt: ignored")
+        items = load_queue(self.queue, self.config)
+        self.assertEqual([i.name for i in items], ["01 first.jpg", "02-second.jpg", "03-third.jpg"])
+        web = FakeWeb()
+        self.run_post(web)
+        creates = [(path, p) for m, path, p in web.calls if path.endswith("/media")]
+        feed = [(path, p) for path, p in creates if p.get("media_type") != "STORIES"]
+        stories = [(path, p) for path, p in creates if p.get("media_type") == "STORIES"]
+        self.assertTrue(feed[0][1]["image_url"].endswith("/queue/01%20first.jpg"))
+        self.assertEqual(feed[0][1]["caption"], "cap")
+        self.assertTrue(feed[1][1]["image_url"].endswith("/queue/01%20first%40doctor.jpg"))
+        self.assertEqual(feed[1][1]["caption"], "for the doctor")
+        self.assertEqual([path for path, _ in stories], ["42/media", "43/media"])
+        self.assertTrue(stories[1][1]["image_url"].endswith("first%40doctor.jpg"))
+        # the versions are archived together with the post
+        self.assertTrue((self.root / "posted" / "01 first@doctor.jpg").is_file())
+        self.assertTrue((self.root / "posted" / "01 first@doctor.txt").is_file())
+        self.assertEqual(list(self.queue.glob("01*")), [])
 
     def test_second_account_failure_does_not_requeue(self):
         self.toml("[accounts.clinic]\n[accounts.doctor]\nuser_id='43'\n[notify]\nlow_queue=0\n")

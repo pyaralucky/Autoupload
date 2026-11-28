@@ -38,13 +38,18 @@ DEFAULTS: dict = {
     "accounts": {},
     "brand": {
         "name": "",
+        "tagline": "",  # smaller second footer line
         "handle": "",
-        "tagline": "",  # optional smaller second footer line
-        "background": "#f7f1ea",
-        "text": "#1f3a3a",
-        "muted": "#8a9a98",
-        "accent": "#b9785f",
+        "monogram": "",  # one to three letters in a badge beside the name
+        "cue": "",  # small prompt above the footer, e.g. "Save for later"
+        "disclaimer": "",  # small print at the very bottom
+        "background": "#f6f3ec",
+        "text": "#0f2a4a",
+        "muted": "#5d6b7c",
+        "accent": "#c9a24b",
+        "highlight": "#a67c1a",  # colour of *highlighted* words
     },
+    "stories": {"repost": False},  # also share each feed image to Stories
     "notify": {"low_queue": 3, "repeat_hours": 24},
     "insights": {"days": 30},
 }

@@ -35,19 +35,32 @@ facebook = false            # also publish to a Facebook Page
 threads = false             # also publish to Threads
 
 # Instagram accounts. Posts in queue/ go to every account listed; posts in
-# queue/@NAME/ go to that account only.
+# queue/@NAME/ go to that account only. A file named like a post plus
+# "@NAME" (photo@NAME.jpg, photo@NAME.txt) replaces that post's image or
+# caption on that one account.
 [accounts.revivalskinclinic]          # uses the IG_USER_ID secret
+
 [accounts.baripada_skinclinic]
 user_id = "17841431706871434"         # Instagram user id (not secret)
+
+[accounts.baripada_skinclinic.brand]  # footer on this account's own versions
+tagline = "Roma Medical, Hospital Rd, Baripada"
 
 [brand]                     # used on the graphic cards (`python -m autoupload card`)
 name = "Dr. Laxman Besra | Dermatologist"   # first footer line
 tagline = "Bhubaneswar | Baripada"          # smaller second footer line
 handle = ""                                 # e.g. "@handle", shown at the right
-background = "#f7f1ea"
-text = "#1f3a3a"
-muted = "#8a9a98"
-accent = "#b9785f"
+monogram = "LB"                             # badge beside the name; "" for none
+cue = "Save for later  ·  Share with someone who needs it"
+disclaimer = "For general awareness. Consult a dermatologist for personal advice."
+background = "#f6f3ec"
+text = "#0f2a4a"
+muted = "#5d6b7c"
+accent = "#c9a24b"
+highlight = "#a67c1a"       # colour of *highlighted* words
+
+[stories]
+repost = true               # also share each feed image to the account's Story
 
 [notify]
 low_queue = 3               # alert when fewer than this many posts remain

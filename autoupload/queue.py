@@ -34,6 +34,7 @@ import shutil
 import struct
 from dataclasses import dataclass, field
 from datetime import datetime, timezone
+from glob import escape as glob_escape
 from pathlib import Path
 
 JPEG_SUFFIXES = {".jpg", ".jpeg"}
@@ -76,6 +77,28 @@ class Item:
     def caption_path(self) -> Path:
         first = self.paths[0]
         return first / "caption.txt" if first.is_dir() else first.with_suffix(".txt")
+
+
+def variant(path: Path, account: str) -> Path | None:
+    """The account's own version of a file (photo@NAME.jpg), if there is one."""
+    candidate = path.with_name(f"{path.stem}{ACCOUNT_PREFIX}{account}{path.suffix}")
+    return candidate if candidate.is_file() else None
+
+
+def is_variant(path: Path) -> bool:
+    return ACCOUNT_PREFIX in path.stem
+
+
+def variant_caption(item: "Item", account: str) -> str | None:
+    """The account's own caption text (directive lines removed), if any."""
+    path = variant(item.caption_path, account)
+    if path is None:
+        return None
+    lines = [
+        line for line in path.read_text(encoding="utf-8").splitlines()
+        if not _DIRECTIVE.match(line.strip())
+    ]
+    return "\n".join(lines).strip()
 
 
 def is_video(path: Path) -> bool:
@@ -200,11 +223,12 @@ def _visible_files(folder: Path) -> list[Path]:
 
 def _single(entry: Path, kind: str, name: str) -> Item:
     sidecar = entry.with_suffix(".txt")
+    versions = sorted(entry.parent.glob(f"{glob_escape(entry.stem)}{ACCOUNT_PREFIX}*"))
     return Item(
         name=name,
         kind=kind,
         media=[entry],
-        paths=[entry] + ([sidecar] if sidecar.is_file() else []),
+        paths=[entry] + ([sidecar] if sidecar.is_file() else []) + versions,
     )
 
 
@@ -244,8 +268,8 @@ def _scan(folder: Path, prefix: str, only: list[str] | None) -> list[Item]:
     """Items directly inside ``folder`` (and its stories/ subfolder)."""
     items: list[Item] = []
     for entry in sorted(folder.iterdir(), key=lambda p: p.name.lower()):
-        if _is_hidden(entry):
-            continue
+        if _is_hidden(entry) or (entry.is_file() and is_variant(entry)):
+            continue  # per-account versions belong to their base post
         suffix = entry.suffix.lower()
         name = f"{prefix}{entry.name}"
         if entry.is_dir() and entry.name.startswith(ACCOUNT_PREFIX) and not prefix:
@@ -256,10 +280,13 @@ def _scan(folder: Path, prefix: str, only: list[str] | None) -> list[Item]:
             found = [
                 _single(file, "story", f"{name}/{file.name}")
                 for file in _visible_files(entry)
-                if file.suffix.lower() in MEDIA_SUFFIXES
+                if file.suffix.lower() in MEDIA_SUFFIXES and not is_variant(file)
             ]
         elif entry.is_dir():
-            media = [p for p in _visible_files(entry) if p.suffix.lower() in MEDIA_SUFFIXES]
+            media = [
+                p for p in _visible_files(entry)
+                if p.suffix.lower() in MEDIA_SUFFIXES and not is_variant(p)
+            ]
             if len(media) == 1:
                 kind = "reel" if is_video(media[0]) else "image"
             else:

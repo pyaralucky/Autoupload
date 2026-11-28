@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 import argparse
+from dataclasses import replace
 import os
 import random
 import sys
@@ -32,6 +33,8 @@ from .queue import (
     is_video,
     load_queue,
     posted_count,
+    variant,
+    variant_caption,
 )
 
 _sleep = time.sleep
@@ -363,6 +366,17 @@ def cmd_prepare(args, env, session) -> int:
     return 0
 
 
+def brand_for(config: dict, account: str = "") -> dict:
+    """The card branding, with one account's overrides applied."""
+    brand = dict(config["brand"])
+    if account:
+        spec = (config.get("accounts") or {}).get(account)
+        if spec is None:
+            raise ConfigError(f"account '{account}' is not defined in autoupload.toml")
+        brand.update(spec.get("brand") or {})
+    return brand
+
+
 def cmd_card(args, env, session) -> int:
     from . import card
 
@@ -371,9 +385,12 @@ def cmd_card(args, env, session) -> int:
         raise ConfigError("card needs --title, or both --myth and --fact")
     if args.image and not args.image.is_file():
         raise ConfigError(f"card: image not found: {args.image}")
+    if args.icon and args.icon not in card.ICONS:
+        raise ConfigError(f"card: --icon must be one of {', '.join(card.ICONS)}")
     path = card.render(
-        args.out, config["brand"], label=args.label, title=args.title, body=args.body,
-        myth=args.myth, fact=args.fact, image=args.image,
+        args.out, brand_for(config, args.account), label=args.label, title=args.title,
+        body=args.body, myth=args.myth, fact=args.fact, image=args.image, icon=args.icon,
+        page=args.page, cue=args.cue, myth_word=args.myth_word, fact_word=args.fact_word,
     )
     print(f"Wrote {path}")
     return 0
@@ -414,21 +431,33 @@ def cmd_refresh_token(args, env, session) -> int:
     return 0
 
 
+def _post_for(item, account, config, root, base, index, session) -> tuple[Post, str]:
+    """The post as one account should see it, using its own versions if any."""
+    own_caption = variant_caption(item, account)
+    source = item if own_caption is None else replace(item, caption=own_caption)
+    caption, comment = compose_caption(source, config, index)
+    media = []
+    for path in item.media:
+        chosen = variant(path, account) or path
+        url = media_url(base, root, chosen)
+        check_reachable(url, session)
+        media.append((url, is_video(chosen)))
+    return Post(item.kind, media, caption, item.alt, item.location), comment
+
+
 def _publish_item(item, clients, extra, config, env, session, root, base, index) -> dict:
     """Publish one item everywhere. Returns the log record."""
-    caption, comment = compose_caption(item, config, index)
-    media = [(media_url(base, root, p), is_video(p)) for p in item.media]
-    for url, _ in media:
-        check_reachable(url, session)
-    post = Post(item.kind, media, caption, item.alt, item.location)
     targets = [n for n in clients if item.accounts is None or n in item.accounts]
     if not targets:
         raise MediaRejected(f"no configured account matches {item.accounts}")
+    # Build (and check the links of) every version before anything goes live.
+    posts = {n: _post_for(item, n, config, root, base, index, session) for n in targets}
 
     warnings = []
     record: dict = {"accounts": {}}
     for position, name in enumerate(targets):
         client = clients[name]
+        post, comment = posts[name]
         try:
             media_id = client.publish(post)
         except InstagramError as exc:
@@ -451,12 +480,20 @@ def _publish_item(item, clients, extra, config, env, session, root, base, index)
                 client.comment(media_id, comment)
             except InstagramError as exc:
                 warnings.append(f"first comment ({name}): {exc}")
+        first_url, first_is_video = post.media[0]
+        if config["stories"]["repost"] and item.kind in ("image", "carousel") and not first_is_video:
+            try:
+                client.publish(Post("story", [(first_url, False)]))
+                record["accounts"][name]["story"] = True
+            except InstagramError as exc:
+                warnings.append(f"story ({name}): {exc}")
+    main_post = posts[targets[0]][0]
     if len(clients) == 1:
         del record["accounts"]
     if item.crosspost and item.kind != "story":
         for name, target in extra.items():
             try:
-                record[name] = target.publish(post)
+                record[name] = target.publish(main_post)
                 print(f"  also on {name}: {record[name]}")
             except InstagramError as exc:
                 warnings.append(f"{name}: {exc}")
@@ -617,6 +654,12 @@ def main(argv: list[str] | None = None) -> int:
     card.add_argument("--myth", default="", help="myth text (with --fact)")
     card.add_argument("--fact", default="", help="fact text (with --myth)")
     card.add_argument("--image", type=Path, help="picture for the top of the card")
+    card.add_argument("--icon", default="", help="faint corner icon on text cards: sun, drop, shield, moon, check, spark")
+    card.add_argument("--page", default="", help="slide counter for carousels, e.g. '2 / 5'")
+    card.add_argument("--cue", default=None, help="replace the prompt above the footer (e.g. 'Swipe')")
+    card.add_argument("--account", default="", help="use this account's footer overrides")
+    card.add_argument("--myth-word", default="MYTH", help="word above the myth (for other languages)")
+    card.add_argument("--fact-word", default="FACT", help="word above the fact (for other languages)")
     card.set_defaults(func=cmd_card)
 
     sub.add_parser("list", help="show the queue and validate it").set_defaults(func=cmd_list)

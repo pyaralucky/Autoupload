@@ -67,32 +67,75 @@ These are firm; a post that cannot meet them is dropped, not bent.
 
 Every image is a branded card drawn by the repository's own tool, so the
 look stays consistent. Install its dependencies first
-(`pip install -r requirements.txt`).
+(`pip install -r requirements.txt`). The footer, colours, save prompt and
+small print come from `autoupload.toml`; do not repeat them in the text.
 
-Text card (tips):
+Text card (tips), with a faint corner icon chosen to suit the topic from
+`sun`, `drop`, `shield`, `moon`, `check`, `spark`:
 
-    python -m autoupload card --out queue/NAME.jpg --label "Skincare tip" \
-        --title "Short headline" --body "One or two supporting sentences."
+    python -m autoupload card --out queue/NAME.jpg --label "Skin tip #12" \
+        --title "*Patch test* before you commit" \
+        --body "One or two supporting sentences." --icon check
 
 Myth/fact card:
 
-    python -m autoupload card --out queue/NAME.jpg --label "Myth vs fact" \
-        --myth "The misconception" --fact "The correction"
+    python -m autoupload card --out queue/NAME.jpg --label "Myth vs fact #6" \
+        --myth "The misconception" --fact "*The key words* of the correction"
 
 Image card (a picture above the headline):
 
-    python -m autoupload card --out queue/NAME.jpg --label "Treatment explained" \
-        --title "Short headline" --image /path/to/picture.jpg
+    python -m autoupload card --out queue/NAME.jpg --label "Skin tip #13" \
+        --title "Short *headline*" --image /path/to/picture.jpg
 
-Keep headlines under about 60 characters and body text under about 220, and
-look at each finished card to check nothing is cut off or awkwardly wrapped.
+- **Highlight** the one to three words that carry the point by wrapping
+  them in asterisks. One highlight per headline or fact.
+- **Number each series.** Tips are "Skin tip #N" and myths "Myth vs fact
+  #N", continuing from the highest number in `content/history.md` (record
+  the number there).
+- Keep headlines under about 60 characters and body text under about 220,
+  and look at each finished card to check nothing is cut off, overlapping
+  or awkwardly wrapped.
+
+### Treatment explainers are carousels
+
+A treatment explainer is a folder of five slides, `queue/NAME/1.jpg` to
+`5.jpg`, with the caption in `queue/NAME/caption.txt`:
+
+1. an image card with the title, `--page "1 / 5" --cue "Swipe to learn more"`
+2. to 4. text cards, each answering one question (what it is, what it is
+   used for, what to expect), with `--page "N / 5" --cue "Swipe"` and the
+   label "Treatment explained"
+5. a text card on suitability and seeing the dermatologist, `--page "5 / 5"`
+   and the normal save prompt (no `--cue`).
+
+### Each account's own version
+
+Cards in `queue/` go to every account. For every card, also make the
+Baripada account's version, saved beside it with `@baripada_skinclinic`
+before the extension (`NAME@baripada_skinclinic.jpg`), using
+`--account baripada_skinclinic` so it carries that clinic's footer line.
+
+- Tips and myth cards: the Baripada version is in **Odia** (label, headline,
+  body, myth and fact; `--myth-word "ଭ୍ରମ" --fact-word "ସତ୍ୟ"`, cue
+  `"ସେଭ୍ କରନ୍ତୁ  ·  ଶେୟାର କରନ୍ତୁ"`, labels "ଚର୍ମ ଯତ୍ନ ଟିପ୍ସ #N" and
+  "ଭ୍ରମ ଓ ସତ୍ୟ #N"). Write natural, simple Odia rather than a word-for-word
+  translation, and keep product words people actually use (ସନସ୍କ୍ରିନ୍,
+  ମଏଶ୍ଚରାଇଜର). Its caption, `NAME@baripada_skinclinic.txt`, is the Odia
+  headline as a sentence, a blank line, then the English caption and
+  hashtags. Say in the pull request that the Odia needs the owner's
+  proofreading.
+- Carousel slides: the Baripada version is in English with that account's
+  footer (`1@baripada_skinclinic.jpg` and so on inside the folder).
 
 ### Pictures for image cards
 
 About a third of the batch should be image cards (treatment posts first,
 then some tips); the rest are text and myth/fact cards.
 
-Generate the picture with the Higgsfield image tool, portrait or square.
+First look in `content/photos/` for one of the owner's own photos that
+suits the post; a real photo is always preferred. Move a photo you use to
+`content/photos/used/`. Otherwise generate the picture with the Higgsfield
+image tool, landscape (3:2).
 Each one spends the owner's credits, so:
 
 - check the credit balance first; if it cannot cover the pictures planned,
