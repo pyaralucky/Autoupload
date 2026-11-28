@@ -39,6 +39,7 @@ DEFAULTS: dict = {
     "brand": {
         "name": "",
         "handle": "",
+        "tagline": "",  # optional smaller second footer line
         "background": "#f7f1ea",
         "text": "#1f3a3a",
         "muted": "#8a9a98",

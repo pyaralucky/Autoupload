@@ -85,15 +85,25 @@ def _pill(draw, xy, text: str, brand: dict) -> int:
     return y + 60
 
 
-def _footer(draw, brand: dict) -> None:
+def _footer(draw, brand: dict) -> int:
+    """Draw the footer and return the y above which content must stay."""
     y = HEIGHT - MARGIN
-    draw.line((MARGIN, y - 52, WIDTH - MARGIN, y - 52), fill=brand["accent"], width=3)
-    draw.text((MARGIN, y), brand["name"], font=_font("bold", 32), fill=brand["text"], anchor="ls")
+    if brand.get("tagline"):
+        # Two left-aligned lines: the name, then a smaller second line.
+        rule = y - 112
+        draw.line((MARGIN, rule, WIDTH - MARGIN, rule), fill=brand["accent"], width=3)
+        draw.text((MARGIN, y - 44), brand["name"], font=_font("bold", 38), fill=brand["text"], anchor="ls")
+        draw.text((MARGIN, y), brand["tagline"], font=_font("regular", 28), fill=brand["muted"], anchor="ls")
+    else:
+        rule = y - 52
+        draw.line((MARGIN, rule, WIDTH - MARGIN, rule), fill=brand["accent"], width=3)
+        draw.text((MARGIN, y), brand["name"], font=_font("bold", 32), fill=brand["text"], anchor="ls")
     if brand["handle"]:
         draw.text(
             (WIDTH - MARGIN, y), brand["handle"], font=_font("regular", 30),
             fill=brand["muted"], anchor="rs",
         )
+    return rule - 48
 
 
 def render(
@@ -112,7 +122,7 @@ def render(
     card = Image.new("RGB", (WIDTH, HEIGHT), brand["background"])
     draw = ImageDraw.Draw(card)
     inner = WIDTH - 2 * MARGIN
-    bottom = HEIGHT - MARGIN - 100  # keep clear of the footer
+    bottom = _footer(draw, brand)  # content stays above the footer
 
     if image is not None:
         photo_h = 760
@@ -150,7 +160,6 @@ def render(
             )
             _block(draw, (MARGIN, y), lines, font, lh, brand["text"])
 
-    _footer(draw, brand)
     out.parent.mkdir(parents=True, exist_ok=True)
     card.save(out, "JPEG", quality=92, optimize=True)
     return out

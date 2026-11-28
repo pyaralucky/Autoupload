@@ -41,8 +41,9 @@ threads = false             # also publish to Threads
 user_id = "17841431706871434"         # Instagram user id (not secret)
 
 [brand]                     # used on the graphic cards (`python -m autoupload card`)
-name = "Revival Skin Clinic"          # default ""
-handle = "@revivalskinclinic"         # default ""
+name = "Dr. Laxman Besra | Dermatologist"   # first footer line
+tagline = "Bhubaneswar | Baripada"          # smaller second footer line
+handle = ""                                 # e.g. "@handle", shown at the right
 background = "#f7f1ea"
 text = "#1f3a3a"
 muted = "#8a9a98"
