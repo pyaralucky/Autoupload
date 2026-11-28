@@ -1,29 +1,83 @@
-# Posts for review
+# Posts for review: redesign
 
-Batch of 2026-11-28: 2 treatment explainers, topping the queue back up to 14.
+Batch of 2026-11-28: the 13 queued posts redrawn in the new design. Merge the pull request to apply it; until then the queue keeps the previous design.
 
-Merge the pull request to queue these posts. To drop one, delete its two files in `queue/` on this branch. To change a caption, edit its .txt file.
+Each post is shown as it will appear on **@revivalskinclinic** (left) and on **@baripada_skinclinic** (right). The Baripada versions of tips and myths are in **Odia and need your proofreading**; to correct one, tell Claude the wording you want.
 
-## 1. Chemical peels
+## 1. Moisturise damp skin
 
-<img src="../queue/auto-20261128-01-chemical-peels.jpg" width="360">
+<img src="../queue/auto-20261127-04-moisturise-damp-skin.jpg" width="340"> <img src="../queue/auto-20261127-04-moisturise-damp-skin%40baripada_skinclinic.jpg" width="340">
 
-> A chemical peel uses a carefully chosen solution to remove the outer layers of skin, so that fresher skin can come through. Peels are used for concerns such as dullness, uneven tone, some kinds of pigmentation and acne.
-> 
-> A session is usually short. Some redness, dryness or flaking in the days after is common, and sun protection afterwards is essential. Peels vary in strength, and not every peel suits every skin, so a dermatologist should assess your skin first and choose the right one.
-> 
-> #chemicalpeel #skintreatment #pigmentation #acnecare #skinclinic #dermatology
+Odia caption line: ଚର୍ମ ଓଦା ଥିବା ବେଳେ ମଏଶ୍ଚରାଇଜର ଲଗାନ୍ତୁ
 
-Files: `queue/auto-20261128-01-chemical-peels.jpg`, `queue/auto-20261128-01-chemical-peels.txt`
+## 2. Darker skin sunscreen
 
-## 2. Laser hair reduction
+<img src="../queue/auto-20261127-05-darker-skin-sunscreen.jpg" width="340"> <img src="../queue/auto-20261127-05-darker-skin-sunscreen%40baripada_skinclinic.jpg" width="340">
 
-<img src="../queue/auto-20261128-02-laser-hair-reduction.jpg" width="360">
+Odia caption line: ସବୁ ରଙ୍ଗର ଚର୍ମକୁ ଖରାରୁ ସୁରକ୍ଷା ଦରକାର। ଖରା ଯୋଗୁଁ କଳା ଦାଗ ମଧ୍ୟ ବଢ଼େ।
 
-> Laser hair reduction uses light that is absorbed by the pigment in the hair. The heat it produces damages the hair follicle, so hair grows back finer and more slowly.
-> 
-> Because hair grows in cycles, treatment is done over several sessions spaced weeks apart, and occasional maintenance sessions may be needed. Results vary with hair colour, skin tone and hormones. A dermatologist should assess your skin and hair first to plan safe settings for you.
-> 
-> #laserhairreduction #laserhairremoval #unwantedhair #skinclinic #dermatology #skincare
+## 3. Patch test
 
-Files: `queue/auto-20261128-02-laser-hair-reduction.jpg`, `queue/auto-20261128-02-laser-hair-reduction.txt`
+<img src="../queue/auto-20261127-06-patch-test.jpg" width="340"> <img src="../queue/auto-20261127-06-patch-test%40baripada_skinclinic.jpg" width="340">
+
+Odia caption line: ନୂଆ ପ୍ରଡକ୍ଟ ଆଗରୁ ପ୍ୟାଚ୍ ଟେଷ୍ଟ କରନ୍ତୁ
+
+## 4. Lukewarm water
+
+<img src="../queue/auto-20261127-07-lukewarm-water.jpg" width="340"> <img src="../queue/auto-20261127-07-lukewarm-water%40baripada_skinclinic.jpg" width="340">
+
+Odia caption line: ଗରମ ନୁହେଁ, ଉଷୁମ ପାଣିରେ ମୁହଁ ଧୁଅନ୍ତୁ
+
+## 5. Lemon toothpaste
+
+<img src="../queue/auto-20261127-08-lemon-toothpaste.jpg" width="340"> <img src="../queue/auto-20261127-08-lemon-toothpaste%40baripada_skinclinic.jpg" width="340">
+
+Odia caption line: ଦୁହେଁ ଚର୍ମକୁ ପୋଡ଼ି ଦେଇପାରେ ଓ କଳା ଦାଗ ଛାଡ଼ିପାରେ।
+
+## 6. Neck and hands
+
+<img src="../queue/auto-20261127-09-neck-and-hands.jpg" width="340"> <img src="../queue/auto-20261127-09-neck-and-hands%40baripada_skinclinic.jpg" width="340">
+
+Odia caption line: ବେକ ଓ ହାତରେ ମଧ୍ୟ ସନସ୍କ୍ରିନ୍ ଲଗାନ୍ତୁ
+
+## 7. Dont pick
+
+<img src="../queue/auto-20261127-10-dont-pick.jpg" width="340"> <img src="../queue/auto-20261127-10-dont-pick%40baripada_skinclinic.jpg" width="340">
+
+Odia caption line: ବ୍ରଣକୁ ଚିପନ୍ତୁ ନାହିଁ
+
+## 8. Scrubbing
+
+<img src="../queue/auto-20261127-11-scrubbing.jpg" width="340"> <img src="../queue/auto-20261127-11-scrubbing%40baripada_skinclinic.jpg" width="340">
+
+Odia caption line: ଜୋରରେ ଘଷିଲେ ଚର୍ମର ସୁରକ୍ଷା ସ୍ତର ନଷ୍ଟ ହୁଏ; ଲାଲ ପଡ଼େ ଓ ବ୍ରଣ ବଢ଼ିପାରେ।
+
+## 9. Fresh pillowcase
+
+<img src="../queue/auto-20261127-12-fresh-pillowcase.jpg" width="340"> <img src="../queue/auto-20261127-12-fresh-pillowcase%40baripada_skinclinic.jpg" width="340">
+
+Odia caption line: ପ୍ରତି ସପ୍ତାହରେ ତକିଆ ଖୋଳ ବଦଳାନ୍ତୁ
+
+## 10. One product at a time
+
+<img src="../queue/auto-20261127-13-one-product-at-a-time.jpg" width="340"> <img src="../queue/auto-20261127-13-one-product-at-a-time%40baripada_skinclinic.jpg" width="340">
+
+Odia caption line: ଥରକେ ଗୋଟିଏ ନୂଆ ପ୍ରଡକ୍ଟ ଆରମ୍ଭ କରନ୍ତୁ
+
+## 11. Acne dirty skin
+
+<img src="../queue/auto-20261127-14-acne-dirty-skin.jpg" width="340"> <img src="../queue/auto-20261127-14-acne-dirty-skin%40baripada_skinclinic.jpg" width="340">
+
+Odia caption line: ବ୍ରଣ ତେଲ, ହରମୋନ୍ ଓ ବନ୍ଦ ରୋମକୂପ ଯୋଗୁଁ ହୁଏ, ଅପରିଷ୍କାର ଯୋଗୁଁ ନୁହେଁ।
+
+## 12. Chemical peels (carousel, 5 slides)
+
+<img src="../queue/auto-20261128-01-chemical-peels/1.jpg" width="200"> <img src="../queue/auto-20261128-01-chemical-peels/2.jpg" width="200"> <img src="../queue/auto-20261128-01-chemical-peels/3.jpg" width="200"> <img src="../queue/auto-20261128-01-chemical-peels/4.jpg" width="200"> <img src="../queue/auto-20261128-01-chemical-peels/5.jpg" width="200">
+
+The Baripada account gets the same slides with its own footer line.
+
+## 13. Laser hair reduction (carousel, 5 slides)
+
+<img src="../queue/auto-20261128-02-laser-hair-reduction/1.jpg" width="200"> <img src="../queue/auto-20261128-02-laser-hair-reduction/2.jpg" width="200"> <img src="../queue/auto-20261128-02-laser-hair-reduction/3.jpg" width="200"> <img src="../queue/auto-20261128-02-laser-hair-reduction/4.jpg" width="200"> <img src="../queue/auto-20261128-02-laser-hair-reduction/5.jpg" width="200">
+
+The Baripada account gets the same slides with its own footer line.
