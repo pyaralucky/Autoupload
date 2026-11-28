@@ -1,6 +1,6 @@
 # Upcoming posts
 
-14 queued. Times are estimates in Asia/Kolkata.
+13 queued. Times are estimates in Asia/Kolkata.
 
 ## Grid
 
@@ -11,28 +11,12 @@ Newest at the top left, as the profile grid will look once everything is posted.
 <tr><td><img src="queue/auto-20261127-13-one-product-at-a-time.jpg" width="220" alt="auto-20261127-13-one-product-at-a-time.jpg"></td><td><img src="queue/auto-20261127-12-fresh-pillowcase.jpg" width="220" alt="auto-20261127-12-fresh-pillowcase.jpg"></td><td><img src="queue/auto-20261127-11-scrubbing.jpg" width="220" alt="auto-20261127-11-scrubbing.jpg"></td></tr>
 <tr><td><img src="queue/auto-20261127-10-dont-pick.jpg" width="220" alt="auto-20261127-10-dont-pick.jpg"></td><td><img src="queue/auto-20261127-09-neck-and-hands.jpg" width="220" alt="auto-20261127-09-neck-and-hands.jpg"></td><td><img src="queue/auto-20261127-08-lemon-toothpaste.jpg" width="220" alt="auto-20261127-08-lemon-toothpaste.jpg"></td></tr>
 <tr><td><img src="queue/auto-20261127-07-lukewarm-water.jpg" width="220" alt="auto-20261127-07-lukewarm-water.jpg"></td><td><img src="queue/auto-20261127-06-patch-test.jpg" width="220" alt="auto-20261127-06-patch-test.jpg"></td><td><img src="queue/auto-20261127-05-darker-skin-sunscreen.jpg" width="220" alt="auto-20261127-05-darker-skin-sunscreen.jpg"></td></tr>
-<tr><td><img src="queue/auto-20261127-04-moisturise-damp-skin.jpg" width="220" alt="auto-20261127-04-moisturise-damp-skin.jpg"></td><td><img src="queue/%40baripada_skinclinic/000-roma-medical-location.jpg" width="220" alt="@baripada_skinclinic/000-roma-medical-location.jpg"></td></tr>
+<tr><td><img src="queue/auto-20261127-04-moisturise-damp-skin.jpg" width="220" alt="auto-20261127-04-moisturise-damp-skin.jpg"></td></tr>
 </table>
 
 ## Schedule
 
-### Sun 29 Nov 2026, 10:30 — @baripada_skinclinic/000-roma-medical-location.jpg
-
-_image · only @baripada_skinclinic_
-
-<img src="queue/%40baripada_skinclinic/000-roma-medical-location.jpg" width="320" alt="@baripada_skinclinic/000-roma-medical-location.jpg">
-
-> Find us at Roma Medical, Baripada.
-> 
-> 📍 Hospital Rd, behind Bharat Medical Hall, Baripada, Odisha 757001
-> 
-> Search "Roma Medical" on Google Maps for directions, or scan the code on the poster.
-> 
-> #baripada #mayurbhanj #odisha #skinclinic #dermatologist #skincare
-
-- Alt text: Location poster for Roma Medical. A street map of Baripada with a pin marking the clinic, near Jaya Hospital and Sai X-Ray Pathology and Nursing Home. Address: Hospital Rd, behind Bharat Medical Hall, Baripada, Odisha 757001. A QR code for directions is shown.
-
-### Sun 29 Nov 2026, 19:00 — auto-20261127-04-moisturise-damp-skin.jpg
+### Sun 29 Nov 2026, 10:30 — auto-20261127-04-moisturise-damp-skin.jpg
 
 _image_
 
@@ -44,7 +28,7 @@ _image_
 
 - Alt text: Skincare tip card reading: Moisturise while your skin is still damp. Above the text is a still-life photograph of skincare items.
 
-### Mon 30 Nov 2026, 10:30 — auto-20261127-05-darker-skin-sunscreen.jpg
+### Sun 29 Nov 2026, 19:00 — auto-20261127-05-darker-skin-sunscreen.jpg
 
 _image_
 
@@ -56,7 +40,7 @@ _image_
 
 - Alt text: Card reading: Myth: Darker skin does not need sunscreen. Fact: Every skin tone needs sun protection. Sun exposure also worsens dark patches and uneven tone.
 
-### Mon 30 Nov 2026, 19:00 — auto-20261127-06-patch-test.jpg
+### Mon 30 Nov 2026, 10:30 — auto-20261127-06-patch-test.jpg
 
 _image_
 
@@ -68,7 +52,7 @@ _image_
 
 - Alt text: Skincare tip card reading: Patch test before you commit. Try a new product on a small area, such as behind the ear or the inner forearm, for a few days before using it on your whole face.
 
-### Tue 01 Dec 2026, 10:30 — auto-20261127-07-lukewarm-water.jpg
+### Mon 30 Nov 2026, 19:00 — auto-20261127-07-lukewarm-water.jpg
 
 _image_
 
@@ -80,7 +64,7 @@ _image_
 
 - Alt text: Skincare tip card reading: Wash with lukewarm water, not hot. Above the text is a still-life photograph of skincare items.
 
-### Tue 01 Dec 2026, 19:00 — auto-20261127-08-lemon-toothpaste.jpg
+### Tue 01 Dec 2026, 10:30 — auto-20261127-08-lemon-toothpaste.jpg
 
 _image_
 
@@ -92,7 +76,7 @@ _image_
 
 - Alt text: Card reading: Myth: Lemon juice or toothpaste will clear a pimple. Fact: Both can irritate and burn the skin, and may leave a dark mark behind.
 
-### Wed 02 Dec 2026, 10:30 — auto-20261127-09-neck-and-hands.jpg
+### Tue 01 Dec 2026, 19:00 — auto-20261127-09-neck-and-hands.jpg
 
 _image_
 
@@ -104,7 +88,7 @@ _image_
 
 - Alt text: Skincare tip card reading: Your neck and hands need sunscreen too. Above the text is a still-life photograph of skincare items.
 
-### Wed 02 Dec 2026, 19:00 — auto-20261127-10-dont-pick.jpg
+### Wed 02 Dec 2026, 10:30 — auto-20261127-10-dont-pick.jpg
 
 _image_
 
@@ -116,7 +100,7 @@ _image_
 
 - Alt text: Skincare tip card reading: Hands off that pimple. Squeezing pushes inflammation deeper and raises the chance of a scar or a dark mark.
 
-### Thu 03 Dec 2026, 10:30 — auto-20261127-11-scrubbing.jpg
+### Wed 02 Dec 2026, 19:00 — auto-20261127-11-scrubbing.jpg
 
 _image_
 
@@ -128,7 +112,7 @@ _image_
 
 - Alt text: Card reading: Myth: The harder you scrub, the cleaner your skin. Fact: Harsh scrubbing damages the skin barrier and can cause redness and more breakouts.
 
-### Thu 03 Dec 2026, 19:00 — auto-20261127-12-fresh-pillowcase.jpg
+### Thu 03 Dec 2026, 10:30 — auto-20261127-12-fresh-pillowcase.jpg
 
 _image_
 
@@ -140,7 +124,7 @@ _image_
 
 - Alt text: Skincare tip card reading: Change your pillowcase every week. Above the text is a still-life photograph of skincare items.
 
-### Fri 04 Dec 2026, 10:30 — auto-20261127-13-one-product-at-a-time.jpg
+### Thu 03 Dec 2026, 19:00 — auto-20261127-13-one-product-at-a-time.jpg
 
 _image_
 
@@ -152,7 +136,7 @@ _image_
 
 - Alt text: Skincare tip card reading: Add one new product at a time. Give each new product two to three weeks before adding another, so you know what is helping and what is not.
 
-### Fri 04 Dec 2026, 19:00 — auto-20261127-14-acne-dirty-skin.jpg
+### Fri 04 Dec 2026, 10:30 — auto-20261127-14-acne-dirty-skin.jpg
 
 _image_
 
@@ -164,7 +148,7 @@ _image_
 
 - Alt text: Card reading: Myth: Acne means your skin is dirty. Fact: Acne is driven by oil, hormones and blocked pores, not by poor hygiene.
 
-### Sat 05 Dec 2026, 10:30 — auto-20261128-01-chemical-peels.jpg
+### Fri 04 Dec 2026, 19:00 — auto-20261128-01-chemical-peels.jpg
 
 _image_
 
@@ -178,7 +162,7 @@ _image_
 
 - Alt text: Treatment explained card reading: Chemical peels: what they are and what to expect. Above the text is a still-life photograph of a small glass bowl, a brush and a dropper bottle.
 
-### Sat 05 Dec 2026, 19:00 — auto-20261128-02-laser-hair-reduction.jpg
+### Sat 05 Dec 2026, 10:30 — auto-20261128-02-laser-hair-reduction.jpg
 
 _image_
 
