@@ -13,6 +13,7 @@ DEFAULTS: dict = {
         "slots": ["13:17"],  # posting times, every day
         "days": {},  # per-weekday override, e.g. {"sat": ["10:00", "18:00"], "sun": []}
         "jitter_minutes": 0,
+        "followup_minutes": 15,  # gap before a NAME+xxx follow-up post
     },
     "caption": {
         "default": "",

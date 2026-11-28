@@ -51,6 +51,7 @@ MAX_HASHTAGS = 30
 MAX_CAROUSEL = 10
 STORIES_DIR = "stories"
 ACCOUNT_PREFIX = "@"
+FOLLOW_MARK = "+"  # NAME+odia.jpg is published shortly after NAME.jpg
 
 _DIRECTIVE = re.compile(r"^@(alt|location|comment|crosspost|account):\s*(.*)$", re.IGNORECASE)
 _DATE = re.compile(r"^(\d{4})-(\d{2})-(\d{2})(?:[-_T](\d{2})(\d{2}))?(?=[-_ .]|$)")
@@ -68,10 +69,17 @@ class Item:
     comment: str = ""
     crosspost: bool = True
     accounts: list[str] | None = None  # None: every account
+    follows: str | None = None  # key of the post this one is published after
     has_caption_file: bool = False
     not_before: datetime | None = None  # naive, in the schedule's timezone
     problems: list[str] = field(default_factory=list)  # can never be posted as is
     fixes: list[str] = field(default_factory=list)  # `prepare` will resolve these
+
+    @property
+    def key(self) -> str:
+        """Name without folder or extension, e.g. '001-sunrise'."""
+        first = self.paths[0]
+        return first.name if first.is_dir() else first.stem
 
     @property
     def caption_path(self) -> Path:
@@ -327,6 +335,8 @@ def load_queue(queue_dir: Path, config: dict) -> list[Item]:
         for path in item.media[:MAX_CAROUSEL]:
             _check_media(item, path)
         _check_caption(item, config)
+        if FOLLOW_MARK in item.key:
+            item.follows = item.key.split(FOLLOW_MARK, 1)[0]
         unknown = [a for a in item.accounts or [] if a not in known]
         if unknown:
             item.problems.append(
@@ -335,8 +345,19 @@ def load_queue(queue_dir: Path, config: dict) -> list[Item]:
     return items
 
 
+def follow_ups(items: list[Item], item: Item) -> list[Item]:
+    """Posts published shortly after ``item`` (NAME+odia after NAME), in name order."""
+    return [i for i in items if i.follows == item.key and not i.problems]
+
+
 def in_posting_order(items: list[Item], now_local: datetime) -> list[Item]:
-    """Items that may go out now: due dated items first, then the rest by name."""
+    """Items that may go out now: due dated items first, then the rest by name.
+
+    A follow-up waits for the post it follows; if that post is no longer in
+    the queue, the follow-up is treated as an ordinary post.
+    """
+    present = {i.key for i in items}
+    items = [i for i in items if not (i.follows and i.follows in present)]
     now = now_local.replace(tzinfo=None)
     dated = sorted(
         (i for i in items if i.not_before and i.not_before <= now),

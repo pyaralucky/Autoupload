@@ -5,6 +5,7 @@
 timezone = "Asia/Kolkata"   # default is "UTC"
 slots = ["10:30", "19:00"]  # posting times, every day; one post per slot (default ["13:17"])
 jitter_minutes = 0          # wait a random 0..N minutes so posts don't land on the same minute
+followup_minutes = 15       # a post named NAME+odia goes out this long after NAME
 
 # Different times on particular weekdays (mon tue wed thu fri sat sun).
 # An empty list means no posts that day.
@@ -42,9 +43,6 @@ threads = false             # also publish to Threads
 
 [accounts.baripada_skinclinic]
 user_id = "17841431706871434"         # Instagram user id (not secret)
-
-[accounts.baripada_skinclinic.brand]  # footer on this account's own versions
-tagline = "Roma Medical, Hospital Rd, Baripada"
 
 [brand]                     # used on the graphic cards (`python -m autoupload card`)
 name = "Dr. Laxman Besra | Dermatologist"   # first footer line

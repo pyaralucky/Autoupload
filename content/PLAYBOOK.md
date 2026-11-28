@@ -16,8 +16,9 @@ twice a day, so a full week is 14 posts.
 2. If a pull request whose branch starts with `content/` is already open,
    stop: the owner has not reviewed the last batch yet. Say so in your final
    message and create nothing.
-3. Count the files in `queue/` on the default branch whose names start with
-   `auto-` and end in `.jpg`. Create `14 - that count` posts (none if the
+3. Count the posts in `queue/` on the default branch whose names start with
+   `auto-` (single `.jpg` files and carousel folders), leaving out the
+   `+odia` versions. Create `14 - that count` posts (none if the
    count is 14 or more).
 4. Plan the posts as a balanced mix of the three kinds below, on topics not
    in the history file and not repeating each other.
@@ -108,24 +109,28 @@ A treatment explainer is a folder of five slides, `queue/NAME/1.jpg` to
 5. a text card on suitability and seeing the dermatologist, `--page "5 / 5"`
    and the normal save prompt (no `--cue`).
 
-### Each account's own version
+### Every post has an English and an Odia version
 
-Cards in `queue/` go to every account. For every card, also make the
-Baripada account's version, saved beside it with `@baripada_skinclinic`
-before the extension (`NAME@baripada_skinclinic.jpg`), using
-`--account baripada_skinclinic` so it carries that clinic's footer line.
+Both versions go to both accounts: the English one at the slot, the Odia
+one 15 minutes later. The Odia version is a second post saved beside the
+first with `+odia` added to the name: `NAME.jpg` and `NAME+odia.jpg` (with
+captions `NAME.txt` and `NAME+odia.txt`), or folders `NAME/` and
+`NAME+odia/` for a carousel. The tool publishes a `+odia` post
+automatically after its English post; never give it a name of its own.
 
-- Tips and myth cards: the Baripada version is in **Odia** (label, headline,
-  body, myth and fact; `--myth-word "ଭ୍ରମ" --fact-word "ସତ୍ୟ"`, cue
-  `"ସେଭ୍ କରନ୍ତୁ  ·  ଶେୟାର କରନ୍ତୁ"`, labels "ଚର୍ମ ଯତ୍ନ ଟିପ୍ସ #N" and
-  "ଭ୍ରମ ଓ ସତ୍ୟ #N"). Write natural, simple Odia rather than a word-for-word
-  translation, and keep product words people actually use (ସନସ୍କ୍ରିନ୍,
-  ମଏଶ୍ଚରାଇଜର). Its caption, `NAME@baripada_skinclinic.txt`, is the Odia
-  headline as a sentence, a blank line, then the English caption and
-  hashtags. Say in the pull request that the Odia needs the owner's
-  proofreading.
-- Carousel slides: the Baripada version is in English with that account's
-  footer (`1@baripada_skinclinic.jpg` and so on inside the folder).
+- Translate the label, headline, body, myth and fact. Odia labels: tips
+  "ଚର୍ମ ଯତ୍ନ ଟିପ୍ସ #N", myths "ଭ୍ରମ ଓ ସତ୍ୟ #N", explainers "ଚିକିତ୍ସା ପରିଚୟ".
+  Use `--myth-word "ଭ୍ରମ" --fact-word "ସତ୍ୟ"`, the cue
+  `"ସେଭ୍ କରନ୍ତୁ  ·  ଶେୟାର କରନ୍ତୁ"`, and on carousel slides
+  `"ସ୍ୱାଇପ୍ କରନ୍ତୁ"`.
+- Write natural, simple Odia rather than a word-for-word translation, and
+  keep product words people actually use (ସନସ୍କ୍ରିନ୍, ମଏଶ୍ଚରାଇଜର).
+- The Odia caption is the Odia headline as a sentence, a blank line, then
+  the English caption and hashtags plus `#odia`.
+- Say in the pull request that the Odia needs the owner's proofreading.
+
+When counting how many posts are waiting (step 3), count topics, not files:
+an English post and its `+odia` version are one.
 
 ### Pictures for image cards
 
