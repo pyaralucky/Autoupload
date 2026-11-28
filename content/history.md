@@ -18,3 +18,11 @@ Claude adds a line here for every post it creates, so topics are not repeated.
 - 2026-11-27 | Myth vs fact | Acne means your skin is dirty
 - 2026-11-28 | Treatment explained | Chemical peels
 - 2026-11-28 | Treatment explained | Laser hair reduction
+- 2026-11-29 | Skin tip #10 | Use a gentle face wash, not soap, on your face
+- 2026-11-29 | Treatment explained | Acne treatment: what a dermatologist can do
+- 2026-11-29 | Myth vs fact #6 | You don't need sunscreen in winter or indoors
+- 2026-11-29 | Skin tip #11 | Outdoors? Reapply sunscreen every 2 to 3 hours
+- 2026-11-29 | Treatment explained | Pigmentation treatment: dark patches explained
+- 2026-11-29 | Myth vs fact #7 | Fairness creams from the shop are safe to use every day
+- 2026-11-29 | Skin tip #12 | In winter, moisturise right after your bath
+- 2026-11-29 | Treatment explained | Hair fall: when to get it checked
