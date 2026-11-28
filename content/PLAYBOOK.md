@@ -119,12 +119,19 @@ captions `NAME.txt` and `NAME+odia.txt`), or folders `NAME/` and
 automatically after its English post; never give it a name of its own.
 
 - Translate the label, headline, body, myth and fact. Odia labels: tips
-  "ଚର୍ମ ଯତ୍ନ ଟିପ୍ସ #N", myths "ଭ୍ରମ ଓ ସତ୍ୟ #N", explainers "ଚିକିତ୍ସା ପରିଚୟ".
-  Use `--myth-word "ଭ୍ରମ" --fact-word "ସତ୍ୟ"`, the cue
+  "ଚର୍ମ ଯତ୍ନ ଟିପ୍ସ #N", myths "ଭୁଲ ଧାରଣା ଓ ସତ୍ୟ #N", explainers "ଚିକିତ୍ସା ପରିଚୟ".
+  Use `--myth-word "ଭୁଲ ଧାରଣା" --fact-word "ସତ୍ୟ"`, the cue
   `"ସେଭ୍ କରନ୍ତୁ  ·  ଶେୟାର କରନ୍ତୁ"`, and on carousel slides
   `"ସ୍ୱାଇପ୍ କରନ୍ତୁ"`.
 - Write natural, simple Odia rather than a word-for-word translation, and
-  keep product words people actually use (ସନସ୍କ୍ରିନ୍, ମଏଶ୍ଚରାଇଜର).
+  keep product and treatment words people actually use (ସନସ୍କ୍ରିନ୍,
+  ମଏଶ୍ଚରାଇଜର, ପ୍ୟାଚ୍ ଟେଷ୍ଟ, କେମିକାଲ୍ ପିଲ୍, ଲେଜର ହେୟାର ରିଡକ୍ସନ).
+  Preferred words, as used by Odia newspapers' health pages: ଚର୍ମ (skin),
+  ବ୍ରଣ (acne), କଳାଦାଗ (dark marks), ଲାଲପଣ (redness), ତେଲିଆ ଚର୍ମ (oily
+  skin), ଶୁଷ୍କ ଚର୍ମ (dry skin), ଭୁଲ ଧାରଣା (misconception), ଚର୍ମରୋଗ
+  ବିଶେଷଜ୍ଞ (dermatologist), "ବିଶେଷଜ୍ଞଙ୍କ ସହିତ ପରାମର୍ଶ କରନ୍ତୁ".
+- Any wording the owner has corrected in an earlier batch is the standard;
+  reuse it.
 - The Odia caption is the Odia headline as a sentence, a blank line, then
   the English caption and hashtags plus `#odia`.
 - Say in the pull request that the Odia needs the owner's proofreading.

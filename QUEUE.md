@@ -38,7 +38,7 @@ _image_
 
 <img src="queue/auto-20261127-04-moisturise-damp-skin%2Bodia.jpg" width="320" alt="auto-20261127-04-moisturise-damp-skin+odia.jpg">
 
-> ଚର୍ମ ଓଦା ଥିବା ବେଳେ ମଏଶ୍ଚରାଇଜର ଲଗାନ୍ତୁ
+> ମୁହଁ ଧୋଇବା ପରେ ଚର୍ମ ଓଦା ଥିବାବେଳେ ମଏଶ୍ଚରାଇଜର ଲଗାନ୍ତୁ
 > 
 > Moisturiser works best within a few minutes of washing, while the skin is still slightly damp. It helps hold that water in. Pat your face dry gently, then apply.
 > 
@@ -62,7 +62,7 @@ _image_
 
 <img src="queue/auto-20261127-05-darker-skin-sunscreen%2Bodia.jpg" width="320" alt="auto-20261127-05-darker-skin-sunscreen+odia.jpg">
 
-> ସବୁ ରଙ୍ଗର ଚର୍ମକୁ ଖରାରୁ ସୁରକ୍ଷା ଦରକାର। ଖରା ଯୋଗୁଁ କଳା ଦାଗ ମଧ୍ୟ ବଢ଼େ।
+> ସବୁ ରଙ୍ଗର ଚର୍ମକୁ ଖରାରୁ ସୁରକ୍ଷା ଦରକାର। ଖରା ଯୋଗୁଁ କଳାଦାଗ ଆହୁରି ବଢ଼େ।
 > 
 > Melanin gives some natural protection, but not enough to prevent sun damage. In deeper skin tones, sun exposure is also a common reason dark marks and uneven tone linger. Daily sunscreen matters for everyone.
 > 
@@ -86,7 +86,7 @@ _image_
 
 <img src="queue/auto-20261127-06-patch-test%2Bodia.jpg" width="320" alt="auto-20261127-06-patch-test+odia.jpg">
 
-> ନୂଆ ପ୍ରଡକ୍ଟ ଆଗରୁ ପ୍ୟାଚ୍ ଟେଷ୍ଟ କରନ୍ତୁ
+> ନୂଆ ପ୍ରଡକ୍ଟ ବ୍ୟବହାର ଆଗରୁ ପ୍ୟାଚ୍ ଟେଷ୍ଟ କରନ୍ତୁ
 > 
 > Even well-loved products do not suit everyone. Testing a small area first lets you spot redness, itching or burning before it affects your whole face. If a reaction appears, stop using the product; if it is severe or does not settle, see a dermatologist.
 > 
@@ -110,7 +110,7 @@ _image_
 
 <img src="queue/auto-20261127-07-lukewarm-water%2Bodia.jpg" width="320" alt="auto-20261127-07-lukewarm-water+odia.jpg">
 
-> ଗରମ ନୁହେଁ, ଉଷୁମ ପାଣିରେ ମୁହଁ ଧୁଅନ୍ତୁ
+> ଗରମ ପାଣି ନୁହେଁ, ଉଷୁମ ପାଣିରେ ମୁହଁ ଧୁଅନ୍ତୁ
 > 
 > Hot water feels good but strips the skin's natural oils and can leave it dry and irritated. Lukewarm water cleans just as well and is far kinder, especially in winter.
 > 
@@ -134,7 +134,7 @@ _image_
 
 <img src="queue/auto-20261127-08-lemon-toothpaste%2Bodia.jpg" width="320" alt="auto-20261127-08-lemon-toothpaste+odia.jpg">
 
-> ଦୁହେଁ ଚର୍ମକୁ ପୋଡ଼ି ଦେଇପାରେ ଓ କଳା ଦାଗ ଛାଡ଼ିପାରେ।
+> ଏ ଦୁଇଟି ଚର୍ମରେ ଜ୍ୱଳନ ସୃଷ୍ଟି କରିପାରେ ଏବଂ କଳାଦାଗ ଛାଡ଼ିଯାଇପାରେ।
 > 
 > Kitchen and bathroom remedies are not made for facial skin. Lemon juice is acidic and can make skin more sensitive to sunlight; toothpaste contains ingredients that irritate. If breakouts are frequent or leave marks, a dermatologist can assess what will suit your skin.
 > 
@@ -206,7 +206,7 @@ _image_
 
 <img src="queue/auto-20261127-11-scrubbing%2Bodia.jpg" width="320" alt="auto-20261127-11-scrubbing+odia.jpg">
 
-> ଜୋରରେ ଘଷିଲେ ଚର୍ମର ସୁରକ୍ଷା ସ୍ତର ନଷ୍ଟ ହୁଏ; ଲାଲ ପଡ଼େ ଓ ବ୍ରଣ ବଢ଼ିପାରେ।
+> ଜୋରରେ ଘଷିଲେ ଚର୍ମର ସୁରକ୍ଷା ସ୍ତର ନଷ୍ଟ ହୁଏ। ଫଳରେ ଲାଲପଣ ଓ ବ୍ରଣ ବଢ଼ିପାରେ।
 > 
 > Clean skin does not come from force. Rough scrubs and over-washing wear down the skin's protective barrier, leaving it red, tight and easily irritated. Be gentle: fingertips, a mild cleanser, and no more than twice a day.
 > 
@@ -254,7 +254,7 @@ _image_
 
 <img src="queue/auto-20261127-13-one-product-at-a-time%2Bodia.jpg" width="320" alt="auto-20261127-13-one-product-at-a-time+odia.jpg">
 
-> ଥରକେ ଗୋଟିଏ ନୂଆ ପ୍ରଡକ୍ଟ ଆରମ୍ଭ କରନ୍ତୁ
+> ଥରକେ ଗୋଟିଏ ହିଁ ନୂଆ ପ୍ରଡକ୍ଟ ଆରମ୍ଭ କରନ୍ତୁ
 > 
 > Starting several new products together makes it impossible to tell which one is working, or which one is causing a problem. Introduce them one by one and give your skin time to respond.
 > 
@@ -332,7 +332,7 @@ _carousel × 5_
 
 <img src="queue/auto-20261128-02-laser-hair-reduction%2Bodia/1.jpg" width="320" alt="auto-20261128-02-laser-hair-reduction+odia">
 
-> ଲେଜର ଦ୍ୱାରା ଲୋମ ହ୍ରାସ: ଏହା କିପରି କାମ କରେ
+> ଲେଜର ହେୟାର ରିଡକ୍ସନ: ଏହା କିପରି କାମ କରେ
 > 
 > Laser hair reduction uses light that is absorbed by the pigment in the hair. The heat it produces damages the hair follicle, so hair grows back finer and more slowly.
 > 

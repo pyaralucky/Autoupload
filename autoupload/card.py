@@ -333,7 +333,7 @@ def render(
         size, lines, lh, _ = _fit(draw, title, "bold", range(92, 46, -4), inner, title_room)
         y = _block(draw, (MARGIN, y), lines, "bold", size, lh, brand["text"], highlight) + 44
         if body:
-            room = bottom - y - (150 if icon in ICONS else 0)
+            room = bottom - y - (250 if icon in ICONS else 0)
             size, lines, lh, _ = _fit(
                 draw, body, "regular", range(44, 28, -2), inner, room, spacing=1.45
             )
