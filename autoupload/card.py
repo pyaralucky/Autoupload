@@ -89,11 +89,12 @@ def _footer(draw, brand: dict) -> int:
     """Draw the footer and return the y above which content must stay."""
     y = HEIGHT - MARGIN
     if brand.get("tagline"):
-        # Two left-aligned lines: the name, then a smaller second line.
+        # Two centred lines: the name, then a smaller second line.
         rule = y - 112
         draw.line((MARGIN, rule, WIDTH - MARGIN, rule), fill=brand["accent"], width=3)
-        draw.text((MARGIN, y - 44), brand["name"], font=_font("bold", 38), fill=brand["text"], anchor="ls")
-        draw.text((MARGIN, y), brand["tagline"], font=_font("regular", 28), fill=brand["muted"], anchor="ls")
+        mid = WIDTH // 2
+        draw.text((mid, y - 44), brand["name"], font=_font("bold", 38), fill=brand["text"], anchor="ms")
+        draw.text((mid, y), brand["tagline"], font=_font("regular", 28), fill=brand["muted"], anchor="ms")
     else:
         rule = y - 52
         draw.line((MARGIN, rule, WIDTH - MARGIN, rule), fill=brand["accent"], width=3)
