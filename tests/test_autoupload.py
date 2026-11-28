@@ -659,6 +659,24 @@ class PostCommandTests(TempRoot):
         self.assertTrue((self.root / "posted" / "01 first@doctor.txt").is_file())
         self.assertEqual(list(self.queue.glob("01*")), [])
 
+    def test_follow_up_goes_out_after_its_post_in_the_same_run(self):
+        write_jpeg(self.queue / "01 first+odia.jpg")
+        (self.queue / "01 first+odia.txt").write_text("odia cap")
+        write_jpeg(self.queue / "09-orphan+odia.jpg")  # its base was posted earlier
+        items = load_queue(self.queue, self.config)
+        order = [i.name for i in in_posting_order(items, datetime(2026, 1, 1, tzinfo=UTC))]
+        self.assertEqual(order, ["01 first.jpg", "02-second.jpg", "03-third.jpg", "09-orphan+odia.jpg"])
+        waits = []
+        cli._sleep = waits.append
+        self.addCleanup(setattr, cli, "_sleep", __import__("time").sleep)
+        web = FakeWeb()
+        self.run_post(web, count=1)
+        self.assertEqual(waits, [900.0])
+        self.assertEqual([e["item"] for e in self.log()], ["01 first.jpg", "01 first+odia.jpg"])
+        captions = [p["caption"] for m, path, p in web.calls if path == "42/media"]
+        self.assertEqual(captions, ["cap", "odia cap"])
+        self.assertTrue((self.queue / "02-second.jpg").is_file())
+
     def test_second_account_failure_does_not_requeue(self):
         self.toml("[accounts.clinic]\n[accounts.doctor]\nuser_id='43'\n[notify]\nlow_queue=0\n")
         web = FakeWeb()

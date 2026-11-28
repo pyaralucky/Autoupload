@@ -29,6 +29,7 @@ from .queue import (
     Item,
     archive,
     compose_caption,
+    follow_ups,
     in_posting_order,
     is_video,
     load_queue,
@@ -570,6 +571,26 @@ def cmd_post(args, env, session) -> int:
         warned += [f"**{item.name}**: {w}" for w in record.get("warnings", [])]
         posted += 1
 
+        # Language versions and other follow-ups go out a few minutes later.
+        for extra_item in follow_ups(items, item):
+            gap = float(config["schedule"]["followup_minutes"])
+            print(f"Waiting {gap:g} min before {extra_item.name}.", flush=True)
+            _sleep(gap * 60)
+            try:
+                record = _publish_item(
+                    extra_item, clients, extra, config, env, session, root, base,
+                    posted_count(root),
+                )
+            except InstagramError as exc:
+                # Left in the queue: it goes out as an ordinary post next slot.
+                print(f"FOLLOW-UP FAILED {extra_item.name}: {exc}")
+                warned.append(f"**{extra_item.name}**: not posted, will retry: {exc}")
+                continue
+            archive(extra_item, root / "posted", record)
+            done.add(extra_item.name)
+            print(f"POSTED {extra_item.name}: {record['permalink'] or record['media_id']}")
+            warned += [f"**{extra_item.name}**: {w}" for w in record.get("warnings", [])]
+
     if slot is not None:
         schedule.mark_done(root, slot)
     elif getattr(args, "claim_slot", False) and not args.dry_run:
@@ -582,7 +603,7 @@ def cmd_post(args, env, session) -> int:
             print(f"Counted as the {claimed:%a %H:%M %Z} slot.")
 
     remaining = [i for i in items if i.name not in done]
-    usable = [i for i in remaining if not i.problems]
+    usable = [i for i in remaining if not i.problems and not i.follows]
     print(
         f"{posted} {'would be ' if args.dry_run else ''}posted, "
         f"{len(remaining)} left in queue."

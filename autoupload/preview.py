@@ -6,7 +6,7 @@ from datetime import datetime
 from pathlib import Path
 from urllib.parse import quote
 
-from .queue import Item, compose_caption, in_posting_order, is_video, load_queue, posted_count
+from .queue import Item, compose_caption, follow_ups, in_posting_order, is_video, load_queue, posted_count
 from .schedule import timezone_of, upcoming_slots
 
 COLUMNS = 3
@@ -25,6 +25,9 @@ def plan(items: list[Item], config: dict, now: datetime) -> list[tuple[Item, dat
         if not ready:
             continue
         planned.append((ready[0], slot))
+        for follower in follow_ups(remaining, ready[0]):  # same slot, minutes later
+            planned.append((follower, slot))
+            remaining.remove(follower)
         remaining.remove(ready[0])
     planned += [(item, None) for item in remaining]
     return planned
