@@ -241,33 +241,56 @@ def _icon(card, name: str, box, color: str) -> None:
     card.paste(layer, (int(x0), int(y0)), layer)
 
 
+def _tint(base: str, other: str, amount: float) -> tuple:
+    from PIL import ImageColor
+
+    x, y = ImageColor.getrgb(base)[:3], ImageColor.getrgb(other)[:3]
+    return tuple(round(a + (b - a) * amount) for a, b in zip(x, y))
+
+
 def _footer(draw, brand: dict, cue: str) -> int:
     """Draw the footer and return the y above which content must stay."""
     mid = WIDTH // 2
     y = HEIGHT - 56
     if brand.get("disclaimer"):
-        _text(draw, (mid, y), brand["disclaimer"], "regular", 20, brand["muted"], "m")
-        y -= 46
-    else:
-        y -= 16
+        # Set apart in its own tinted strip along the bottom edge.
+        band = 72
+        draw.rectangle((0, HEIGHT - band, WIDTH, HEIGHT), fill=_tint(brand["background"], brand["text"], 0.08))
+        _text(draw, (mid, HEIGHT - band / 2 + 8), brand["disclaimer"], "regular", 22, brand["text"], "m")
+        y = HEIGHT - band - 34
     name, tagline, mono = brand["name"], brand.get("tagline", ""), brand.get("monogram", "")
-    name_w = _length(draw, name, "bold", 38)
-    tag_w = _length(draw, tagline, "regular", 28) if tagline else 0
-    text_w = max(name_w, tag_w)
     badge = 86 if mono else 0
     gap = 26 if mono else 0
-    left = mid - (badge + gap + text_w) / 2
-    centre = left + badge + gap + text_w / 2
     top = y - (86 if tagline else 44)
+    bar = " | "
+    if tagline and bar in name and bar in tagline:
+        # Both lines are split by a bar: stack the bars on the centre line,
+        # with the left parts ending at it and the right parts starting from it.
+        n_left, n_right = name.split(bar, 1)
+        t_left, t_right = tagline.split(bar, 1)
+        pad = 16
+        left_w = max(_length(draw, n_left, "bold", 38), _length(draw, t_left, "regular", 28))
+        _text(draw, (mid - pad, y - 44), n_left, "bold", 38, brand["text"], "r")
+        _text(draw, (mid + pad, y - 44), n_right, "bold", 38, brand["text"])
+        _text(draw, (mid - pad, y), t_left, "regular", 28, brand["muted"], "r")
+        _text(draw, (mid + pad, y), t_right, "regular", 28, brand["muted"])
+        draw.line((mid, y - 78, mid, y + 6), fill=brand["accent"], width=3)
+        left = mid - pad - left_w - gap - badge
+    else:
+        name_w = _length(draw, name, "bold", 38)
+        tag_w = _length(draw, tagline, "regular", 28) if tagline else 0
+        text_w = max(name_w, tag_w)
+        left = mid - (badge + gap + text_w) / 2
+        centre = left + badge + gap + text_w / 2
+        if tagline:
+            _text(draw, (centre, y - 44), name, "bold", 38, brand["text"], "m")
+            _text(draw, (centre, y), tagline, "regular", 28, brand["muted"], "m")
+        else:
+            _text(draw, (centre, y - 8), name, "bold", 38, brand["text"], "m")
     if mono:
         cy = (top + y) / 2 + 4
         draw.ellipse((left, cy - badge / 2, left + badge, cy + badge / 2), fill=brand["text"])
         _text(draw, (left + badge / 2, cy + 12), mono, "bold", 34, brand["accent"], "m")
-    if tagline:
-        _text(draw, (centre, y - 44), name, "bold", 38, brand["text"], "m")
-        _text(draw, (centre, y), tagline, "regular", 28, brand["muted"], "m")
-    else:
-        _text(draw, (centre, y - 8), name, "bold", 38, brand["text"], "m")
     if brand.get("handle"):
         _text(draw, (WIDTH - MARGIN, y), brand["handle"], "regular", 26, brand["muted"], "r")
     rule = top - 34
