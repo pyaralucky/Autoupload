@@ -6,8 +6,8 @@ you create is published until they merge it.
 
 ## Goal
 
-Keep about one week of clinic content waiting in the queue. The account posts
-twice a day, so a full week is 14 posts.
+Keep about one week of clinic content waiting in the queue. The accounts post
+three topics a day, so a full week is 21 topics.
 
 ## Steps
 
@@ -18,8 +18,8 @@ twice a day, so a full week is 14 posts.
    message and create nothing.
 3. Count the posts in `queue/` on the default branch whose names start with
    `auto-` (single `.jpg` files and carousel folders), leaving out the
-   `+odia` versions. Create `14 - that count` posts (none if the
-   count is 14 or more).
+   `+odia` versions. Create `21 - that count` posts (none if the
+   count is 21 or more).
 4. Plan the posts as a balanced mix of the three kinds below, on topics not
    in the history file and not repeating each other.
 5. Create each post (image + caption file) in `queue/`, on a new branch named
