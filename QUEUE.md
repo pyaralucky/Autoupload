@@ -1,6 +1,6 @@
 # Upcoming posts
 
-42 queued. Times are estimates in Asia/Kolkata.
+40 queued. Times are estimates in Asia/Kolkata.
 
 ## Grid
 
@@ -20,36 +20,12 @@ Newest at the top left, as the profile grid will look once everything is posted.
 <tr><td><img src="queue/auto-20261127-09-neck-and-hands%2Bodia.jpg" width="220" alt="auto-20261127-09-neck-and-hands+odia.jpg"></td><td><img src="queue/auto-20261127-09-neck-and-hands.jpg" width="220" alt="auto-20261127-09-neck-and-hands.jpg"></td><td><img src="queue/auto-20261127-08-lemon-toothpaste%2Bodia.jpg" width="220" alt="auto-20261127-08-lemon-toothpaste+odia.jpg"></td></tr>
 <tr><td><img src="queue/auto-20261127-08-lemon-toothpaste.jpg" width="220" alt="auto-20261127-08-lemon-toothpaste.jpg"></td><td><img src="queue/auto-20261127-07-lukewarm-water%2Bodia.jpg" width="220" alt="auto-20261127-07-lukewarm-water+odia.jpg"></td><td><img src="queue/auto-20261127-07-lukewarm-water.jpg" width="220" alt="auto-20261127-07-lukewarm-water.jpg"></td></tr>
 <tr><td><img src="queue/auto-20261127-06-patch-test%2Bodia.jpg" width="220" alt="auto-20261127-06-patch-test+odia.jpg"></td><td><img src="queue/auto-20261127-06-patch-test.jpg" width="220" alt="auto-20261127-06-patch-test.jpg"></td><td><img src="queue/auto-20261127-05-darker-skin-sunscreen%2Bodia.jpg" width="220" alt="auto-20261127-05-darker-skin-sunscreen+odia.jpg"></td></tr>
-<tr><td><img src="queue/auto-20261127-05-darker-skin-sunscreen.jpg" width="220" alt="auto-20261127-05-darker-skin-sunscreen.jpg"></td><td><img src="queue/auto-20261127-04-moisturise-damp-skin%2Bodia.jpg" width="220" alt="auto-20261127-04-moisturise-damp-skin+odia.jpg"></td><td><img src="queue/auto-20261127-04-moisturise-damp-skin.jpg" width="220" alt="auto-20261127-04-moisturise-damp-skin.jpg"></td></tr>
+<tr><td><img src="queue/auto-20261127-05-darker-skin-sunscreen.jpg" width="220" alt="auto-20261127-05-darker-skin-sunscreen.jpg"></td></tr>
 </table>
 
 ## Schedule
 
-### Sun 29 Nov 2026, 10:30 — auto-20261127-04-moisturise-damp-skin.jpg
-
-_image_
-
-<img src="queue/auto-20261127-04-moisturise-damp-skin.jpg" width="320" alt="auto-20261127-04-moisturise-damp-skin.jpg">
-
-> Moisturiser works best within a few minutes of washing, while the skin is still slightly damp. It helps hold that water in. Pat your face dry gently, then apply.
-> 
-> #moisturiser #hydration #dryskin #skincaretips #skincareroutine #healthyskin
-
-- Alt text: Skincare tip card reading: Moisturise while your skin is still damp. Above the text is a still-life photograph of skincare items.
-
-### Sun 29 Nov 2026, 10:30 — auto-20261127-04-moisturise-damp-skin+odia.jpg
-
-_image_
-
-<img src="queue/auto-20261127-04-moisturise-damp-skin%2Bodia.jpg" width="320" alt="auto-20261127-04-moisturise-damp-skin+odia.jpg">
-
-> ମୁହଁ ଧୋଇବା ପରେ ଚର୍ମ ଓଦା ଥିବାବେଳେ ମଏଶ୍ଚରାଇଜର ଲଗାନ୍ତୁ
-> 
-> Moisturiser works best within a few minutes of washing, while the skin is still slightly damp. It helps hold that water in. Pat your face dry gently, then apply.
-> 
-> #moisturiser #hydration #dryskin #skincaretips #skincareroutine #healthyskin #odia
-
-### Sun 29 Nov 2026, 14:30 — auto-20261127-05-darker-skin-sunscreen.jpg
+### Sun 29 Nov 2026, 10:30 — auto-20261127-05-darker-skin-sunscreen.jpg
 
 _image_
 
@@ -61,7 +37,7 @@ _image_
 
 - Alt text: Card reading: Myth: Darker skin does not need sunscreen. Fact: Every skin tone needs sun protection. Sun exposure also worsens dark patches and uneven tone.
 
-### Sun 29 Nov 2026, 14:30 — auto-20261127-05-darker-skin-sunscreen+odia.jpg
+### Sun 29 Nov 2026, 10:30 — auto-20261127-05-darker-skin-sunscreen+odia.jpg
 
 _image_
 
@@ -73,7 +49,7 @@ _image_
 > 
 > #sunscreen #melanin #pigmentation #skincaremyths #mythvsfact #indianskin #dermatology #odia
 
-### Sun 29 Nov 2026, 19:00 — auto-20261127-06-patch-test.jpg
+### Sun 29 Nov 2026, 14:30 — auto-20261127-06-patch-test.jpg
 
 _image_
 
@@ -85,7 +61,7 @@ _image_
 
 - Alt text: Skincare tip card reading: Patch test before you commit. Try a new product on a small area, such as behind the ear or the inner forearm, for a few days before using it on your whole face.
 
-### Sun 29 Nov 2026, 19:00 — auto-20261127-06-patch-test+odia.jpg
+### Sun 29 Nov 2026, 14:30 — auto-20261127-06-patch-test+odia.jpg
 
 _image_
 
@@ -97,7 +73,7 @@ _image_
 > 
 > #patchtest #sensitiveskin #newskincare #skincaretips #healthyskin #dermatology #odia
 
-### Mon 30 Nov 2026, 10:30 — auto-20261127-07-lukewarm-water.jpg
+### Sun 29 Nov 2026, 19:00 — auto-20261127-07-lukewarm-water.jpg
 
 _image_
 
@@ -109,7 +85,7 @@ _image_
 
 - Alt text: Skincare tip card reading: Wash with lukewarm water, not hot. Above the text is a still-life photograph of skincare items.
 
-### Mon 30 Nov 2026, 10:30 — auto-20261127-07-lukewarm-water+odia.jpg
+### Sun 29 Nov 2026, 19:00 — auto-20261127-07-lukewarm-water+odia.jpg
 
 _image_
 
@@ -121,7 +97,7 @@ _image_
 > 
 > #gentleskincare #dryskin #cleansing #winterskincare #skincaretips #healthyskin #odia
 
-### Mon 30 Nov 2026, 14:30 — auto-20261127-08-lemon-toothpaste.jpg
+### Mon 30 Nov 2026, 10:30 — auto-20261127-08-lemon-toothpaste.jpg
 
 _image_
 
@@ -133,7 +109,7 @@ _image_
 
 - Alt text: Card reading: Myth: Lemon juice or toothpaste will clear a pimple. Fact: Both can irritate and burn the skin, and may leave a dark mark behind.
 
-### Mon 30 Nov 2026, 14:30 — auto-20261127-08-lemon-toothpaste+odia.jpg
+### Mon 30 Nov 2026, 10:30 — auto-20261127-08-lemon-toothpaste+odia.jpg
 
 _image_
 
@@ -145,7 +121,7 @@ _image_
 > 
 > #acne #pimples #homeremedies #skincaremyths #mythvsfact #dermatology #odia
 
-### Mon 30 Nov 2026, 19:00 — auto-20261127-09-neck-and-hands.jpg
+### Mon 30 Nov 2026, 14:30 — auto-20261127-09-neck-and-hands.jpg
 
 _image_
 
@@ -157,7 +133,7 @@ _image_
 
 - Alt text: Skincare tip card reading: Your neck and hands need sunscreen too. Above the text is a still-life photograph of skincare items.
 
-### Mon 30 Nov 2026, 19:00 — auto-20261127-09-neck-and-hands+odia.jpg
+### Mon 30 Nov 2026, 14:30 — auto-20261127-09-neck-and-hands+odia.jpg
 
 _image_
 
@@ -169,7 +145,7 @@ _image_
 > 
 > #sunscreen #sunprotection #spf #skincaretips #healthyskin #dermatology #odia
 
-### Tue 01 Dec 2026, 10:30 — auto-20261127-10-dont-pick.jpg
+### Mon 30 Nov 2026, 19:00 — auto-20261127-10-dont-pick.jpg
 
 _image_
 
@@ -181,7 +157,7 @@ _image_
 
 - Alt text: Skincare tip card reading: Hands off that pimple. Squeezing pushes inflammation deeper and raises the chance of a scar or a dark mark.
 
-### Tue 01 Dec 2026, 10:30 — auto-20261127-10-dont-pick+odia.jpg
+### Mon 30 Nov 2026, 19:00 — auto-20261127-10-dont-pick+odia.jpg
 
 _image_
 
@@ -193,7 +169,7 @@ _image_
 > 
 > #acne #pimples #acnescars #skincaretips #healthyskin #dermatology #odia
 
-### Tue 01 Dec 2026, 14:30 — auto-20261127-11-scrubbing.jpg
+### Tue 01 Dec 2026, 10:30 — auto-20261127-11-scrubbing.jpg
 
 _image_
 
@@ -205,7 +181,7 @@ _image_
 
 - Alt text: Card reading: Myth: The harder you scrub, the cleaner your skin. Fact: Harsh scrubbing damages the skin barrier and can cause redness and more breakouts.
 
-### Tue 01 Dec 2026, 14:30 — auto-20261127-11-scrubbing+odia.jpg
+### Tue 01 Dec 2026, 10:30 — auto-20261127-11-scrubbing+odia.jpg
 
 _image_
 
@@ -217,7 +193,7 @@ _image_
 > 
 > #exfoliation #skinbarrier #gentleskincare #skincaremyths #mythvsfact #dermatology #odia
 
-### Tue 01 Dec 2026, 19:00 — auto-20261127-12-fresh-pillowcase.jpg
+### Tue 01 Dec 2026, 14:30 — auto-20261127-12-fresh-pillowcase.jpg
 
 _image_
 
@@ -229,7 +205,7 @@ _image_
 
 - Alt text: Skincare tip card reading: Change your pillowcase every week. Above the text is a still-life photograph of skincare items.
 
-### Tue 01 Dec 2026, 19:00 — auto-20261127-12-fresh-pillowcase+odia.jpg
+### Tue 01 Dec 2026, 14:30 — auto-20261127-12-fresh-pillowcase+odia.jpg
 
 _image_
 
@@ -241,7 +217,7 @@ _image_
 > 
 > #skincarehabits #cleanskin #acnecare #skincaretips #healthyskin #dermatology #odia
 
-### Wed 02 Dec 2026, 10:30 — auto-20261127-13-one-product-at-a-time.jpg
+### Tue 01 Dec 2026, 19:00 — auto-20261127-13-one-product-at-a-time.jpg
 
 _image_
 
@@ -253,7 +229,7 @@ _image_
 
 - Alt text: Skincare tip card reading: Add one new product at a time. Give each new product two to three weeks before adding another, so you know what is helping and what is not.
 
-### Wed 02 Dec 2026, 10:30 — auto-20261127-13-one-product-at-a-time+odia.jpg
+### Tue 01 Dec 2026, 19:00 — auto-20261127-13-one-product-at-a-time+odia.jpg
 
 _image_
 
@@ -265,7 +241,7 @@ _image_
 > 
 > #skincareroutine #newskincare #sensitiveskin #skincaretips #healthyskin #dermatology #odia
 
-### Wed 02 Dec 2026, 14:30 — auto-20261127-14-acne-dirty-skin.jpg
+### Wed 02 Dec 2026, 10:30 — auto-20261127-14-acne-dirty-skin.jpg
 
 _image_
 
@@ -277,7 +253,7 @@ _image_
 
 - Alt text: Card reading: Myth: Acne means your skin is dirty. Fact: Acne is driven by oil, hormones and blocked pores, not by poor hygiene.
 
-### Wed 02 Dec 2026, 14:30 — auto-20261127-14-acne-dirty-skin+odia.jpg
+### Wed 02 Dec 2026, 10:30 — auto-20261127-14-acne-dirty-skin+odia.jpg
 
 _image_
 
@@ -289,7 +265,7 @@ _image_
 > 
 > #acne #acnemyths #skincaremyths #mythvsfact #acnecare #dermatology #odia
 
-### Wed 02 Dec 2026, 19:00 — auto-20261128-01-chemical-peels
+### Wed 02 Dec 2026, 14:30 — auto-20261128-01-chemical-peels
 
 _carousel × 5_
 
@@ -303,7 +279,7 @@ _carousel × 5_
 
 - Alt text: Treatment explained card reading: Chemical peels: what they are and what to expect. Above the text is a still-life photograph of a small glass bowl, a brush and a dropper bottle.
 
-### Wed 02 Dec 2026, 19:00 — auto-20261128-01-chemical-peels+odia
+### Wed 02 Dec 2026, 14:30 — auto-20261128-01-chemical-peels+odia
 
 _carousel × 5_
 
@@ -317,7 +293,7 @@ _carousel × 5_
 > 
 > #chemicalpeel #skintreatment #pigmentation #acnecare #skinclinic #dermatology #odia
 
-### Thu 03 Dec 2026, 10:30 — auto-20261128-02-laser-hair-reduction
+### Wed 02 Dec 2026, 19:00 — auto-20261128-02-laser-hair-reduction
 
 _carousel × 5_
 
@@ -331,7 +307,7 @@ _carousel × 5_
 
 - Alt text: Treatment explained card reading: Laser hair reduction: how it works. Above the text is a picture of a dermatologist in gloves and safety goggles holding a laser handpiece against a patient's lower leg, with the laser machine beside the bed.
 
-### Thu 03 Dec 2026, 10:30 — auto-20261128-02-laser-hair-reduction+odia
+### Wed 02 Dec 2026, 19:00 — auto-20261128-02-laser-hair-reduction+odia
 
 _carousel × 5_
 
@@ -345,7 +321,7 @@ _carousel × 5_
 > 
 > #laserhairreduction #laserhairremoval #unwantedhair #skinclinic #dermatology #skincare #odia
 
-### Thu 03 Dec 2026, 14:30 — auto-20261129-01-gentle-cleanser.jpg
+### Thu 03 Dec 2026, 10:30 — auto-20261129-01-gentle-cleanser.jpg
 
 _image_
 
@@ -357,7 +333,7 @@ _image_
 
 - Alt text: Skin tip card reading: Use a gentle face wash, not soap, on your face.
 
-### Thu 03 Dec 2026, 14:30 — auto-20261129-01-gentle-cleanser+odia.jpg
+### Thu 03 Dec 2026, 10:30 — auto-20261129-01-gentle-cleanser+odia.jpg
 
 _image_
 
@@ -371,7 +347,7 @@ _image_
 
 - Alt text: Skin tip card reading: Use a gentle face wash, not soap, on your face. (Odia version)
 
-### Thu 03 Dec 2026, 19:00 — auto-20261129-02-acne-treatment
+### Thu 03 Dec 2026, 14:30 — auto-20261129-02-acne-treatment
 
 _carousel × 5_
 
@@ -383,7 +359,7 @@ _carousel × 5_
 
 - Alt text: Five-slide explainer on acne treatment: causes, how it is treated, what to expect, and when to see a dermatologist.
 
-### Thu 03 Dec 2026, 19:00 — auto-20261129-02-acne-treatment+odia
+### Thu 03 Dec 2026, 14:30 — auto-20261129-02-acne-treatment+odia
 
 _carousel × 5_
 
@@ -397,7 +373,7 @@ _carousel × 5_
 
 - Alt text: Five-slide explainer on acne treatment: causes, how it is treated, what to expect, and when to see a dermatologist. (Odia version)
 
-### Fri 04 Dec 2026, 10:30 — auto-20261129-03-sunscreen-winter-indoors.jpg
+### Thu 03 Dec 2026, 19:00 — auto-20261129-03-sunscreen-winter-indoors.jpg
 
 _image_
 
@@ -409,7 +385,7 @@ _image_
 
 - Alt text: Card reading: Myth: You don't need sunscreen in winter or indoors. Fact: UV rays are present all year. They pass through clouds and window glass too.
 
-### Fri 04 Dec 2026, 10:30 — auto-20261129-03-sunscreen-winter-indoors+odia.jpg
+### Thu 03 Dec 2026, 19:00 — auto-20261129-03-sunscreen-winter-indoors+odia.jpg
 
 _image_
 
@@ -423,7 +399,7 @@ _image_
 
 - Alt text: Card reading: Myth: You don't need sunscreen in winter or indoors. Fact: UV rays are present all year. They pass through clouds and window glass too. (Odia version)
 
-### Fri 04 Dec 2026, 14:30 — auto-20261129-04-reapply-sunscreen.jpg
+### Fri 04 Dec 2026, 10:30 — auto-20261129-04-reapply-sunscreen.jpg
 
 _image_
 
@@ -435,7 +411,7 @@ _image_
 
 - Alt text: Skin tip card reading: Outdoors? Reapply sunscreen every 2 to 3 hours. Above the text is a still-life photograph of a sunscreen tube, a cap and a water bottle.
 
-### Fri 04 Dec 2026, 14:30 — auto-20261129-04-reapply-sunscreen+odia.jpg
+### Fri 04 Dec 2026, 10:30 — auto-20261129-04-reapply-sunscreen+odia.jpg
 
 _image_
 
@@ -449,7 +425,7 @@ _image_
 
 - Alt text: Skin tip card reading: Outdoors? Reapply sunscreen every 2 to 3 hours. Above the text is a still-life photograph of a sunscreen tube, a cap and a water bottle. (Odia version)
 
-### Fri 04 Dec 2026, 19:00 — auto-20261129-05-pigmentation-treatment
+### Fri 04 Dec 2026, 14:30 — auto-20261129-05-pigmentation-treatment
 
 _carousel × 5_
 
@@ -461,7 +437,7 @@ _carousel × 5_
 
 - Alt text: Five-slide explainer on pigmentation treatment: what it is, why it happens, how it is treated, and what to expect.
 
-### Fri 04 Dec 2026, 19:00 — auto-20261129-05-pigmentation-treatment+odia
+### Fri 04 Dec 2026, 14:30 — auto-20261129-05-pigmentation-treatment+odia
 
 _carousel × 5_
 
@@ -475,7 +451,7 @@ _carousel × 5_
 
 - Alt text: Five-slide explainer on pigmentation treatment: what it is, why it happens, how it is treated, and what to expect. (Odia version)
 
-### Sat 05 Dec 2026, 10:30 — auto-20261129-06-fairness-creams.jpg
+### Fri 04 Dec 2026, 19:00 — auto-20261129-06-fairness-creams.jpg
 
 _image_
 
@@ -487,7 +463,7 @@ _image_
 
 - Alt text: Card reading: Myth: Fairness creams from the shop are safe to use every day. Fact: Many contain hidden steroids that can thin the skin. Use creams only on a dermatologist's advice.
 
-### Sat 05 Dec 2026, 10:30 — auto-20261129-06-fairness-creams+odia.jpg
+### Fri 04 Dec 2026, 19:00 — auto-20261129-06-fairness-creams+odia.jpg
 
 _image_
 
@@ -501,7 +477,7 @@ _image_
 
 - Alt text: Card reading: Myth: Fairness creams from the shop are safe to use every day. Fact: Many contain hidden steroids that can thin the skin. Use creams only on a dermatologist's advice. (Odia version)
 
-### Sat 05 Dec 2026, 14:30 — auto-20261129-07-winter-moisturise.jpg
+### Sat 05 Dec 2026, 10:30 — auto-20261129-07-winter-moisturise.jpg
 
 _image_
 
@@ -513,7 +489,7 @@ _image_
 
 - Alt text: Skin tip card reading: In winter, moisturise right after your bath. Above the text is a still-life photograph of a lotion bottle, a towel and a bathrobe.
 
-### Sat 05 Dec 2026, 14:30 — auto-20261129-07-winter-moisturise+odia.jpg
+### Sat 05 Dec 2026, 10:30 — auto-20261129-07-winter-moisturise+odia.jpg
 
 _image_
 
@@ -527,7 +503,7 @@ _image_
 
 - Alt text: Skin tip card reading: In winter, moisturise right after your bath. Above the text is a still-life photograph of a lotion bottle, a towel and a bathrobe. (Odia version)
 
-### Sat 05 Dec 2026, 19:00 — auto-20261129-08-hair-fall
+### Sat 05 Dec 2026, 14:30 — auto-20261129-08-hair-fall
 
 _carousel × 5_
 
@@ -539,7 +515,7 @@ _carousel × 5_
 
 - Alt text: Five-slide explainer on hair fall: what is normal, causes, how it is treated, and what to expect.
 
-### Sat 05 Dec 2026, 19:00 — auto-20261129-08-hair-fall+odia
+### Sat 05 Dec 2026, 14:30 — auto-20261129-08-hair-fall+odia
 
 _carousel × 5_
 
