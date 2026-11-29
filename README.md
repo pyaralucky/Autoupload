@@ -214,6 +214,9 @@ user_id = "17841400000000000"    # the second account's Instagram user id
 - Posts in `queue/@doctor/` go to **that account only**. A line
   `@account: doctor` in a caption file does the same for a single post.
 - Each posting slot publishes one item, whoever it is for.
+- `hashtags = ["#place", "#clinicname"]` under an account adds those tags to
+  the end of every caption posted on that account, so each account can carry
+  its own location and clinic name.
 - One access token covers all accounts if it was generated with every
   account ticked in Meta's consent screen. An account with a separate token
   sets `token_secret = "NAME_OF_SECRET"`.

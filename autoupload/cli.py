@@ -27,6 +27,7 @@ from .instagram import (
 from .notify import notify
 from .queue import (
     Item,
+    account_hashtags,
     archive,
     compose_caption,
     follow_ups,
@@ -437,6 +438,12 @@ def _post_for(item, account, config, root, base, index, session) -> tuple[Post, 
     own_caption = variant_caption(item, account)
     source = item if own_caption is None else replace(item, caption=own_caption)
     caption, comment = compose_caption(source, config, index)
+    own_tags = account_hashtags(config, account)
+    if own_tags and item.kind != "story":
+        # Joined to the caption's last line when that line is already hashtags.
+        last = caption.rstrip().rsplit("\n", 1)[-1]
+        joiner = " " if last.startswith("#") else "\n\n"
+        caption = f"{caption.rstrip()}{joiner}{own_tags}" if caption.strip() else own_tags
     media = []
     for path in item.media:
         chosen = variant(path, account) or path

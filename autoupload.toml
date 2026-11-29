@@ -40,9 +40,12 @@ threads = false             # also publish to Threads
 # "@NAME" (photo@NAME.jpg, photo@NAME.txt) replaces that post's image or
 # caption on that one account.
 [accounts.revivalskinclinic]          # uses the IG_USER_ID secret
+# Added to the end of every caption posted on this account.
+hashtags = ["#revivalskinclinic", "#drlaxmanbesra", "#bhubaneswar", "#chandrasekharpur", "#skinclinicbhubaneswar", "#dermatologistbhubaneswar"]
 
 [accounts.baripada_skinclinic]
 user_id = "17841431706871434"         # Instagram user id (not secret)
+hashtags = ["#romamedical", "#drlaxmanbesra", "#baripada", "#mayurbhanj", "#skinclinicbaripada", "#dermatologistbaripada"]
 
 [brand]                     # used on the graphic cards (`python -m autoupload card`)
 name = "Dr. Laxman Besra | Dermatologist"   # first footer line

@@ -677,6 +677,20 @@ class PostCommandTests(TempRoot):
         self.assertEqual(captions, ["cap", "odia cap"])
         self.assertTrue((self.queue / "02-second.jpg").is_file())
 
+    def test_each_account_adds_its_own_hashtags(self):
+        self.toml(
+            "[accounts.clinic]\nhashtags=['#bbsr','clinicone']\n"
+            "[accounts.doctor]\nuser_id='43'\nhashtags=['#baripada']\n[notify]\nlow_queue=0\n"
+        )
+        (self.queue / "02-second.txt").write_text("Body\n\n#skin #care")
+        web = FakeWeb()
+        self.run_post(web, count=2)
+        captions = [p["caption"] for m, path, p in web.calls if path.endswith("/media")]
+        self.assertEqual(captions[0], "cap\n\n#bbsr #clinicone")
+        self.assertEqual(captions[1], "cap\n\n#baripada")
+        self.assertEqual(captions[2], "Body\n\n#skin #care #bbsr #clinicone")
+        self.assertEqual(captions[3], "Body\n\n#skin #care #baripada")
+
     def test_second_account_failure_does_not_requeue(self):
         self.toml("[accounts.clinic]\n[accounts.doctor]\nuser_id='43'\n[notify]\nlow_queue=0\n")
         web = FakeWeb()

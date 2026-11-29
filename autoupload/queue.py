@@ -256,6 +256,13 @@ def compose_caption(item: Item, config: dict, post_index: int = 0) -> tuple[str,
     return "\n\n".join(p for p in parts if p), comment
 
 
+def account_hashtags(config: dict, account: str) -> str:
+    """The hashtags one account adds to every caption, as a single line."""
+    spec = (config.get("accounts") or {}).get(account) or {}
+    tags = spec.get("hashtags") or []
+    return " ".join(t if t.startswith("#") else f"#{t}" for t in tags)
+
+
 def _check_caption(item: Item, config: dict) -> None:
     sets = [s for s in config["caption"]["hashtag_sets"] if s] or [[]]
     longest = 0
@@ -264,6 +271,10 @@ def _check_caption(item: Item, config: dict) -> None:
         caption, _ = compose_caption(item, config, index)
         longest = max(longest, len(caption))
         most_tags = max(most_tags, count_hashtags(caption))
+    if item.kind != "story":  # each account adds its own hashtags when posting
+        own = [account_hashtags(config, name) for name in (config.get("accounts") or {})]
+        longest += max((len(t) + 1 for t in own), default=0)
+        most_tags += max((count_hashtags(t) for t in own), default=0)
     if longest > MAX_CAPTION_CHARS:
         item.problems.append(
             f"caption is {longest} characters with footer and hashtags (max {MAX_CAPTION_CHARS})"
