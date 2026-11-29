@@ -41,7 +41,7 @@ threads = false             # also publish to Threads
 # caption on that one account.
 [accounts.revivalskinclinic]          # uses the IG_USER_ID secret
 # Added to the end of every caption posted on this account.
-hashtags = ["#revivalskinclinic", "#drlaxmanbesra", "#bhubaneswar", "#chandrasekharpur", "#skinclinicbhubaneswar", "#dermatologistbhubaneswar"]
+hashtags = ["#newsadhanaclinic", "#revivalskinclinic", "#drlaxmanbesra", "#bhubaneswar", "#chandrasekharpur", "#skinclinicbhubaneswar", "#dermatologistbhubaneswar"]
 
 [accounts.baripada_skinclinic]
 user_id = "17841431706871434"         # Instagram user id (not secret)
