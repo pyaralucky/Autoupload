@@ -394,7 +394,8 @@ def cmd_card(args, env, session) -> int:
         raise ConfigError(f"card: --layout must be one of {', '.join(card.LAYOUTS)}")
     if layout == "hook":
         path = card.render_hook(args.out, brand, label=args.label, title=args.title,
-                                body=args.body, cue=args.cue or "Swipe", page=args.page)
+                                body=args.body, cue=args.cue or "Swipe", page=args.page,
+                                image=args.image)
     elif layout == "steps":
         if not args.step:
             raise ConfigError("card: --layout steps needs at least one --step 'Heading|detail'")

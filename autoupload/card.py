@@ -408,15 +408,39 @@ def _kicker(draw, brand: dict, text: str, page: str = "") -> int:
     return MARGIN + 70
 
 
-def render_hook(out, brand, *, label, title, body="", cue="Swipe", page=""):
-    """Carousel cover: a few very large words that earn the swipe."""
+def render_hook(out, brand, *, label, title, body="", cue="Swipe", page="", image=None):
+    """Carousel cover: a few very large words that earn the swipe.
+
+    With ``image`` the picture fills the slide behind a dark gradient and the
+    words sit in the lower half; use the dark style so the text stays light.
+    """
     card, draw = _canvas(brand)
     inner = WIDTH - 2 * MARGIN
+    if image is not None:
+        from PIL import Image, ImageDraw, ImageOps
+
+        with Image.open(image) as photo:
+            photo = ImageOps.fit(ImageOps.exif_transpose(photo).convert("RGB"), (WIDTH, HEIGHT), Image.LANCZOS)
+        shade = Image.new("L", (1, HEIGHT), 0)
+        for row in range(HEIGHT):
+            depth = min(1.0, max(0.0, (row - 260) / 520))
+            lid = max(0.0, 1 - row / 240)  # a darker strip so the label reads
+            shade.putpixel((0, row), int(max(60 + depth * 185, 60 + lid * 130)))
+        card.paste(photo, (0, 0))
+        card.paste(Image.new("RGB", (WIDTH, HEIGHT), brand["background"]), (0, 0), shade.resize((WIDTH, HEIGHT)))
+        draw = ImageDraw.Draw(card)
     bottom = _footer(draw, brand, "")
     top = _kicker(draw, brand, label, page) + 50
+    if image is not None:
+        # Keep the picture visible above: size the words first, then sit them low.
+        pill_h = 84
+        room = min(620, bottom - top - pill_h - 60)
+        size, lines, lh, height = _fit(draw, title, "bold", range(132, 70, -6), inner, room, spacing=1.06)
+        top = bottom - pill_h - 50 - height - (70 if body else 0)
     pill_h = 84
-    room = bottom - top - pill_h - 60 - (90 if body else 0)
-    size, lines, lh, height = _fit(draw, title, "bold", range(176, 76, -6), inner, room, spacing=1.06)
+    if image is None:
+        room = bottom - top - pill_h - 60 - (90 if body else 0)
+        size, lines, lh, height = _fit(draw, title, "bold", range(176, 76, -6), inner, room, spacing=1.06)
     y = _block(draw, (MARGIN, top), lines, "bold", size, lh, brand["text"], brand.get("highlight"))
     if body:
         bsize, blines, blh, _ = _fit(draw, body, "regular", range(44, 30, -2), inner, 120, spacing=1.3)

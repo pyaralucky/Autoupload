@@ -109,7 +109,8 @@ and myth is a folder of three to five slides (`queue/NAME/1.jpg`, `2.jpg`,
    alarming for its own sake.
 
        python -m autoupload card --out queue/NAME/1.jpg --layout hook --style dark \
-           --label "Skin tip #12" --title "Is hot water *drying out* your skin?"
+           --label "Skin tip #12" --title "Is hot water *drying out* your skin?" \
+           --image /path/to/picture.jpg
 
 2. **The main card**: the tip (text or image card) or the myth/fact card,
    made as described above.
@@ -193,20 +194,30 @@ automatically after its English post; never give it a name of its own.
 When counting how many posts are waiting (step 3), count topics, not files:
 an English post and its `+odia` version are one.
 
-### Pictures for image cards
+### Pictures
 
-About a third of the batch should be image cards (treatment posts first,
-then some tips); the rest are text and myth/fact cards.
+The owner has given standing permission to use the Higgsfield image tool
+freely for this content, so use pictures wherever they make a post stronger:
+
+- **Every carousel's hook cover** carries a picture behind the words:
+  `--layout hook --style dark --image /path/to/picture.jpg`.
+- The **main card** of a tip uses an image card whenever a picture adds
+  something; myth/fact cards stay as text.
+- Treatment explainers keep their picture on the first slide.
 
 First look in `content/photos/` for one of the owner's own photos that
 suits the post; a real photo is always preferred. Move a photo you use to
 `content/photos/used/`. Otherwise generate the picture with the Higgsfield
-image tool, landscape (3:2).
-Each one spends the owner's credits, so:
+image tool, landscape (3:2) for image cards and portrait (4:5) for hook
+covers, with the main subject in the upper half of a hook cover because the
+words cover the lower half.
 
-- check the credit balance first; if it cannot cover the pictures planned,
-  make text cards instead and say so in the pull request;
-- generate one picture per image card, no variations or retries for taste.
+Spend sensibly even though it is permitted: check the credit balance first
+and say in the pull request how many credits the batch used; one picture
+per slide that needs one; regenerate a picture once if it comes out wrong
+(a visible face, lettering, anything odd), not for taste. Never buy
+credits, change the plan or use a costlier model to get round a failure. If
+the balance cannot cover the batch, make text covers instead and say so.
 
 What the pictures show depends on the kind of post.
 
