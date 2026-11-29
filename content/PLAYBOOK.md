@@ -97,6 +97,60 @@ Image card (a picture above the headline):
   and look at each finished card to check nothing is cut off, overlapping
   or awkwardly wrapped.
 
+### Tips and myths are short carousels
+
+Carousels are saved and shared far more than single images, so every tip
+and myth is a folder of three to five slides (`queue/NAME/1.jpg`, `2.jpg`,
+...), with the caption in `queue/NAME/caption.txt`:
+
+1. **A hook cover**, dark, with a few very large words that make people want
+   to swipe. A question or a surprising but true statement, eight words or
+   fewer. Never a claim the later slides do not support, and nothing
+   alarming for its own sake.
+
+       python -m autoupload card --out queue/NAME/1.jpg --layout hook --style dark \
+           --label "Skin tip #12" --title "Is hot water *drying out* your skin?"
+
+2. **The main card**: the tip (text or image card) or the myth/fact card,
+   made as described above.
+3. **A closing slide that people will save**: whichever of these suits the
+   topic best.
+
+       # a numbered checklist
+       python -m autoupload card --out queue/NAME/3.jpg --layout steps --label "Skin tip #12" \
+           --title "Winter routine in *3 steps*" \
+           --step "Short bath|in lukewarm water" --step "Pat dry|do not rub" --step "Moisturise|within minutes"
+
+       # do / don't columns
+       python -m autoupload card --out queue/NAME/3.jpg --layout compare --label "Skin tip #10" \
+           --dont "Bar soap on the face" --do "Mild face wash" --dont "Hot water" --do "Lukewarm water"
+
+       # one large figure
+       python -m autoupload card --out queue/NAME/3.jpg --layout number --label "Hair fall" \
+           --number "50–100" --title "hairs a day is *normal*" --body "One supporting sentence."
+
+       # or a plain text card with a heading such as "Why it matters"
+
+Use a mix of closing slides across a batch. The Odia version of a carousel
+is the folder `NAME+odia/` with the same slides translated; in Odia the
+column headings are `--dont-word "କରନ୍ତୁ ନାହିଁ" --do-word "କରନ୍ତୁ"` and
+the hook's cue is `--cue "ସ୍ୱାଇପ୍ କରନ୍ତୁ"`.
+
+### One post a week in the doctor's own voice
+
+If `content/photos/doctor/` holds at least one photograph of the doctor,
+make one post in each weekly batch with the quote layout: a short piece of
+advice in his voice (plain, warm, one idea), drawn from the content rules
+above and never a promise of results.
+
+    python -m autoupload card --out queue/NAME.jpg --layout quote --style dark \
+        --photo content/photos/doctor/FILE.jpg --title "The best skincare product is the one you use *every day*." \
+        --body "Consistency beats an expensive routine."
+
+Rotate through the photographs. If the folder is empty, make no such post
+and say in the pull request that a photograph would allow one. Never use a
+generated or stock face for this.
+
 ### Treatment explainers are carousels
 
 A treatment explainer is a folder of five slides, `queue/NAME/1.jpg` to

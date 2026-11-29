@@ -383,17 +383,50 @@ def cmd_card(args, env, session) -> int:
     from . import card
 
     config = settings(args.root, env)
-    if not (args.title or (args.myth and args.fact)):
-        raise ConfigError("card needs --title, or both --myth and --fact")
-    if args.image and not args.image.is_file():
-        raise ConfigError(f"card: image not found: {args.image}")
-    if args.icon and args.icon not in card.ICONS:
-        raise ConfigError(f"card: --icon must be one of {', '.join(card.ICONS)}")
-    path = card.render(
-        args.out, brand_for(config, args.account), label=args.label, title=args.title,
-        body=args.body, myth=args.myth, fact=args.fact, image=args.image, icon=args.icon,
-        page=args.page, cue=args.cue, myth_word=args.myth_word, fact_word=args.fact_word,
-    )
+    brand = brand_for(config, args.account)
+    if args.style == "dark":
+        brand = card.dark(brand)
+    for path in (args.image, args.photo):
+        if path and not path.is_file():
+            raise ConfigError(f"card: file not found: {path}")
+    layout = args.layout
+    if layout and layout not in card.LAYOUTS:
+        raise ConfigError(f"card: --layout must be one of {', '.join(card.LAYOUTS)}")
+    if layout == "hook":
+        path = card.render_hook(args.out, brand, label=args.label, title=args.title,
+                                body=args.body, cue=args.cue or "Swipe", page=args.page)
+    elif layout == "steps":
+        if not args.step:
+            raise ConfigError("card: --layout steps needs at least one --step 'Heading|detail'")
+        path = card.render_steps(args.out, brand, label=args.label, title=args.title,
+                                 steps=args.step, cue=args.cue, page=args.page)
+    elif layout == "compare":
+        if not args.dont or len(args.dont) != len(args.do):
+            raise ConfigError("card: --layout compare needs matching --dont and --do options")
+        path = card.render_compare(args.out, brand, label=args.label, title=args.title,
+                                   pairs=list(zip(args.dont, args.do)), dont_word=args.dont_word,
+                                   do_word=args.do_word, cue=args.cue, page=args.page)
+    elif layout == "number":
+        if not args.number:
+            raise ConfigError("card: --layout number needs --number")
+        path = card.render_number(args.out, brand, label=args.label, number=args.number,
+                                  title=args.title, body=args.body, cue=args.cue, page=args.page)
+    elif layout == "quote":
+        if not args.photo:
+            raise ConfigError("card: --layout quote needs --photo (a real photograph)")
+        name, _, role = config["brand"]["name"].partition(" | ")
+        path = card.render_quote(args.out, brand, title=args.title, photo=args.photo,
+                                 name=name, role=role, body=args.body, cue=args.cue)
+    else:
+        if not (args.title or (args.myth and args.fact)):
+            raise ConfigError("card needs --title, or both --myth and --fact")
+        if args.icon and args.icon not in card.ICONS:
+            raise ConfigError(f"card: --icon must be one of {', '.join(card.ICONS)}")
+        path = card.render(
+            args.out, brand, label=args.label, title=args.title,
+            body=args.body, myth=args.myth, fact=args.fact, image=args.image, icon=args.icon,
+            page=args.page, cue=args.cue, myth_word=args.myth_word, fact_word=args.fact_word,
+        )
     print(f"Wrote {path}")
     return 0
 
@@ -686,6 +719,15 @@ def main(argv: list[str] | None = None) -> int:
     card.add_argument("--page", default="", help="slide counter for carousels, e.g. '2 / 5'")
     card.add_argument("--cue", default=None, help="replace the prompt above the footer (e.g. 'Swipe')")
     card.add_argument("--account", default="", help="use this account's footer overrides")
+    card.add_argument("--layout", default="", help="special layout: hook, steps, compare, number, quote")
+    card.add_argument("--style", default="light", choices=["light", "dark"], help="dark swaps background and text")
+    card.add_argument("--step", action="append", default=[], help="steps layout: 'Heading|detail' (repeat)")
+    card.add_argument("--dont", action="append", default=[], help="compare layout: what not to do (repeat)")
+    card.add_argument("--do", action="append", default=[], help="compare layout: what to do instead (repeat)")
+    card.add_argument("--dont-word", default="DON'T", help="compare layout: left column heading")
+    card.add_argument("--do-word", default="DO", help="compare layout: right column heading")
+    card.add_argument("--number", default="", help="number layout: the large figure")
+    card.add_argument("--photo", type=Path, help="quote layout: a real photograph of the speaker")
     card.add_argument("--myth-word", default="MYTH", help="word above the myth (for other languages)")
     card.add_argument("--fact-word", default="FACT", help="word above the fact (for other languages)")
     card.set_defaults(func=cmd_card)

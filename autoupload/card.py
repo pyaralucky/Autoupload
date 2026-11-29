@@ -368,3 +368,192 @@ def render(
     out.parent.mkdir(parents=True, exist_ok=True)
     card.save(out, "JPEG", quality=92, optimize=True)
     return out
+
+
+# -- additional layouts -------------------------------------------------------
+
+LAYOUTS = ("hook", "steps", "compare", "number", "quote")
+
+
+def dark(brand: dict) -> dict:
+    """The brand with background and text swapped, for dark slides."""
+    light = brand["background"]
+    return dict(
+        brand,
+        background=brand["text"],
+        text=light,
+        muted="#%02x%02x%02x" % _tint(brand["text"], light, 0.72),
+        highlight=brand["accent"],
+    )
+
+
+def _canvas(brand: dict):
+    from PIL import Image, ImageDraw
+
+    card = Image.new("RGB", (WIDTH, HEIGHT), brand["background"])
+    return card, ImageDraw.Draw(card)
+
+
+def _save(card, out: Path) -> Path:
+    out.parent.mkdir(parents=True, exist_ok=True)
+    card.save(out, "JPEG", quality=92, optimize=True)
+    return out
+
+
+def _kicker(draw, brand: dict, text: str, page: str = "") -> int:
+    shown = text if has_odia(text) else text.upper()
+    _text(draw, (MARGIN, MARGIN + 38), shown, "bold", 34, brand.get("highlight") or brand["accent"])
+    if page:
+        _text(draw, (WIDTH - MARGIN, MARGIN + 38), page, "bold", 28, brand["muted"], "r")
+    return MARGIN + 70
+
+
+def render_hook(out, brand, *, label, title, body="", cue="Swipe", page=""):
+    """Carousel cover: a few very large words that earn the swipe."""
+    card, draw = _canvas(brand)
+    inner = WIDTH - 2 * MARGIN
+    bottom = _footer(draw, brand, "")
+    top = _kicker(draw, brand, label, page) + 50
+    pill_h = 84
+    room = bottom - top - pill_h - 60 - (90 if body else 0)
+    size, lines, lh, height = _fit(draw, title, "bold", range(176, 76, -6), inner, room, spacing=1.06)
+    y = _block(draw, (MARGIN, top), lines, "bold", size, lh, brand["text"], brand.get("highlight"))
+    if body:
+        bsize, blines, blh, _ = _fit(draw, body, "regular", range(44, 30, -2), inner, 120, spacing=1.3)
+        _block(draw, (MARGIN, y + 16), blines, "regular", bsize, blh, brand["muted"])
+    if cue:
+        shown = f"{cue}  →"
+        width = _length(draw, shown, "bold", 36) + 72
+        py = bottom - pill_h
+        draw.rounded_rectangle((MARGIN, py, MARGIN + width, py + pill_h), pill_h // 2, fill=brand["accent"])
+        _text(draw, (MARGIN + 36, py + 55), shown, "bold", 36, brand["background"])
+    return _save(card, out)
+
+
+def render_steps(out, brand, *, label, title, steps, cue=None, page=""):
+    """A numbered checklist; each step is 'Heading|detail'."""
+    card, draw = _canvas(brand)
+    inner = WIDTH - 2 * MARGIN
+    bottom = _footer(draw, brand, brand.get("cue", "") if cue is None else cue)
+    top = _kicker(draw, brand, label, page) + 30
+    size, lines, lh, _ = _fit(draw, title, "bold", range(88, 50, -4), inner, 230)
+    y = _block(draw, (MARGIN, top), lines, "bold", size, lh, brand["text"], brand.get("highlight")) + 36
+    rows = [s.split("|", 1) + [""] for s in steps]
+    gap = 22
+    row_h = min(190, (bottom - y - gap * (len(rows) - 1)) // max(1, len(rows)))
+    panel = _tint(brand["background"], "#ffffff" if brand["background"] != "#ffffff" else brand["text"], 0.9)
+    if sum(_tint(brand["background"], "#000000", 0)) < 300:  # dark slide: lighten the panel slightly
+        panel = _tint(brand["background"], "#ffffff", 0.10)
+    for n, row in enumerate(rows, 1):
+        head, sub = row[0].strip(), row[1].strip()
+        draw.rounded_rectangle((MARGIN, y, WIDTH - MARGIN, y + row_h), 28, fill=panel)
+        r = min(44, row_h // 2 - 16)
+        cx, cy = MARGIN + 30 + r, y + row_h // 2
+        draw.ellipse((cx - r, cy - r, cx + r, cy + r), fill=brand["text"])
+        _text(draw, (cx, cy + r * 0.38), str(n), "bold", int(r * 1.1), brand["accent"], "m")
+        tx = cx + r + 30
+        width = WIDTH - MARGIN - 30 - tx
+        hsize = 46
+        while hsize > 30 and _length(draw, head, "bold", hsize) > width:
+            hsize -= 2
+        if sub:
+            ssize = 31
+            while ssize > 22 and _length(draw, sub, "regular", ssize) > width:
+                ssize -= 1
+            _text(draw, (tx, cy - 6), head, "bold", hsize, brand["text"])
+            _text(draw, (tx, cy + 40), sub, "regular", ssize, brand["muted"])
+        else:
+            _text(draw, (tx, cy + hsize * 0.34), head, "bold", hsize, brand["text"])
+        y += row_h + gap
+    return _save(card, out)
+
+
+def render_compare(out, brand, *, label, title="", pairs, dont_word="DON'T", do_word="DO",
+                   cue=None, page=""):
+    """Two columns; each pair is (what not to do, what to do instead)."""
+    card, draw = _canvas(brand)
+    inner = WIDTH - 2 * MARGIN
+    bottom = _footer(draw, brand, brand.get("cue", "") if cue is None else cue)
+    y = _kicker(draw, brand, label, page) + 30
+    if title:
+        size, lines, lh, _ = _fit(draw, title, "bold", range(76, 46, -4), inner, 180)
+        y = _block(draw, (MARGIN, y), lines, "bold", size, lh, brand["text"], brand.get("highlight")) + 30
+    gap = 20
+    col = (inner - gap) // 2
+    left, right = MARGIN, MARGIN + col + gap
+    is_dark = sum(_tint(brand["background"], "#000000", 0)) < 300
+    navy = brand["background"] if is_dark else brand["text"]
+    cream = brand["text"] if is_dark else brand["background"]
+    left_fill = _tint(navy, "#ffffff", 0.10) if is_dark else navy
+    right_fill = cream if is_dark else "#ffffff"
+    draw.rounded_rectangle((left, y, left + col, bottom), 30, fill=left_fill)
+    draw.rounded_rectangle((right, y, right + col, bottom), 30, fill=right_fill)
+    pad = 34
+    _text(draw, (left + pad, y + 76), dont_word, "bold", 50, "#e8847a")
+    _text(draw, (right + pad, y + 76), do_word, "bold", 50, "#2f8f6b")
+    top = y + 116
+    row_h = (bottom - top - 16) // max(1, len(pairs))
+    width = col - 2 * pad
+    for i, (bad, good) in enumerate(pairs):
+        ry = top + i * row_h
+        if i:
+            draw.line((left + pad, ry, left + col - pad, ry), fill=_tint(left_fill, "#ffffff", 0.18), width=2)
+            draw.line((right + pad, ry, right + col - pad, ry), fill=_tint(right_fill, "#000000", 0.12), width=2)
+        for x, text, fill in ((left + pad, bad, cream), (right + pad, good, navy)):
+            size, lines, lh, height = _fit(draw, text, "bold", range(42, 24, -2), width, row_h - 36, spacing=1.2)
+            _block(draw, (x, ry + (row_h - height) // 2), lines, "bold", size, lh, fill)
+    return _save(card, out)
+
+
+def render_number(out, brand, *, label, number, title, body="", cue=None, page=""):
+    """One large figure with a line explaining it."""
+    card, draw = _canvas(brand)
+    inner = WIDTH - 2 * MARGIN
+    bottom = _footer(draw, brand, brand.get("cue", "") if cue is None else cue)
+    y = _kicker(draw, brand, label, page) + 40
+    size = 300
+    while size > 120 and _length(draw, number, "bold", size) > inner:
+        size -= 10
+    _text(draw, (MARGIN - 4, y + int(size * 0.80)), number, "bold", size, brand["text"])
+    y += int(size * 0.98)
+    draw.line((MARGIN, y, MARGIN + 330, y), fill=brand["accent"], width=10)
+    y += 44
+    tsize, lines, lh, _ = _fit(draw, title, "bold", range(112, 56, -4), inner, (bottom - y) * (0.6 if body else 1))
+    y = _block(draw, (MARGIN, y), lines, "bold", tsize, lh, brand["text"], brand.get("highlight")) + 30
+    if body:
+        bsize, blines, blh, _ = _fit(draw, body, "regular", range(44, 28, -2), inner, bottom - y, spacing=1.4)
+        _block(draw, (MARGIN, y), blines, "regular", bsize, blh, brand["muted"])
+    return _save(card, out)
+
+
+def render_quote(out, brand, *, title, photo: Path, name: str, role: str = "", body="", cue=None):
+    """The doctor's own words beside their photograph."""
+    from PIL import Image, ImageDraw, ImageOps
+
+    card, draw = _canvas(brand)
+    inner = WIDTH - 2 * MARGIN
+    bottom = _footer(draw, brand, brand.get("cue", "") if cue is None else cue)
+    d = 320
+    with Image.open(photo) as im:
+        face = ImageOps.fit(ImageOps.exif_transpose(im).convert("RGB"), (d, d), Image.LANCZOS, centering=(0.5, 0.35))
+    mask = Image.new("L", (d * 3, d * 3), 0)
+    ImageDraw.Draw(mask).ellipse((0, 0, d * 3 - 1, d * 3 - 1), fill=255)
+    card.paste(face, (MARGIN, MARGIN), mask.resize((d, d), Image.LANCZOS))
+    draw = ImageDraw.Draw(card)
+    draw.ellipse((MARGIN - 4, MARGIN - 4, MARGIN + d + 4, MARGIN + d + 4), outline=brand["accent"], width=8)
+    tx = MARGIN + d + 44
+    nsize = 50
+    while nsize > 34 and _length(draw, name, "bold", nsize) > WIDTH - MARGIN - tx:
+        nsize -= 2
+    _text(draw, (tx, MARGIN + d // 2 - 6), name, "bold", nsize, brand["text"])
+    if role:
+        _text(draw, (tx, MARGIN + d // 2 + 46), role, "regular", 34, brand.get("highlight") or brand["accent"])
+    y = MARGIN + d + 20
+    _text(draw, (MARGIN - 10, y + 190), "“", "bold", 250, brand["accent"])
+    y += 150
+    size, lines, lh, _ = _fit(draw, title, "bold", range(92, 50, -4), inner, (bottom - y) * (0.75 if body else 1), spacing=1.16)
+    y = _block(draw, (MARGIN, y), lines, "bold", size, lh, brand["text"], brand.get("highlight")) + 26
+    if body:
+        bsize, blines, blh, _ = _fit(draw, body, "regular", range(40, 28, -2), inner, bottom - y, spacing=1.4)
+        _block(draw, (MARGIN, y), blines, "regular", bsize, blh, brand["muted"])
+    return _save(card, out)

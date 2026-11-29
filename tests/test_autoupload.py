@@ -478,6 +478,29 @@ class CardTests(TempRoot):
             self.assertFalse(item.problems or item.fixes)
 
 
+class CardLayoutTests(TempRoot):
+    def test_special_layouts_are_valid_queue_images(self):
+        from autoupload import card
+
+        brand = self.config["brand"] | {"name": "Dr. A B | Dermatologist", "tagline": "X | Y"}
+        photo = write_image(self.root / "me.jpg", (900, 1200))
+        card.render_hook(self.queue / "1.jpg", card.dark(brand), label="Skin tip #5",
+                         title="Is hot water *drying out* your skin?", body="Three things to change")
+        card.render_steps(self.queue / "2.jpg", brand, label="Routine", title="Winter routine in *3 steps*",
+                          steps=["Short bath|in lukewarm water", "Pat dry", "Moisturise|within minutes"])
+        card.render_compare(self.queue / "3.jpg", brand, label="Acne care",
+                            pairs=[("Squeeze or pick", "Leave it alone"), ("ଗରମ ପାଣି", "ଉଷୁମ ପାଣି")])
+        card.render_number(self.queue / "4.jpg", brand, label="Hair fall", number="50–100",
+                           title="hairs a day is *normal*", body="Sudden loss is worth checking.")
+        card.render_quote(self.queue / "5.jpg", card.dark(brand), title="Use it *every day*.",
+                          photo=photo, name="Dr. A B", role="Dermatologist")
+        items = load_queue(self.queue, self.config)
+        self.assertEqual(len(items), 5)
+        for item in items:
+            self.assertEqual(jpeg_size(item.media[0]), (1080, 1350))
+            self.assertFalse(item.problems or item.fixes)
+
+
 class PostCommandTests(TempRoot):
     ENV = {
         "IG_USER_ID": "42",
