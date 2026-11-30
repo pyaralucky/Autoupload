@@ -38,6 +38,7 @@ class Post:
     caption: str = ""
     alt: list[str] = field(default_factory=list)
     location: str = ""
+    cover: float = 0.0
 
 
 class GraphAPI:
@@ -155,6 +156,8 @@ class InstagramClient(GraphAPI):
                     "caption": post.caption,
                     "location_id": post.location,
                 }
+                if post.cover:
+                    params["thumb_offset"] = str(int(post.cover * 1000))
             else:
                 params = {
                     "image_url": url,

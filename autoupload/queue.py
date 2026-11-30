@@ -18,6 +18,7 @@ Caption files may contain directive lines, which are removed from the caption::
 
     @alt: Sunrise over the hills          (repeat once per carousel image)
     @location: 106078429431815            (Facebook Page id of a place)
+    @cover: 2                             (Reels: second to use as the cover)
     @comment: posted as the first comment
     @crosspost: off
 
@@ -53,7 +54,7 @@ STORIES_DIR = "stories"
 ACCOUNT_PREFIX = "@"
 FOLLOW_MARK = "+"  # NAME+odia.jpg is published shortly after NAME.jpg
 
-_DIRECTIVE = re.compile(r"^@(alt|location|comment|crosspost|account):\s*(.*)$", re.IGNORECASE)
+_DIRECTIVE = re.compile(r"^@(alt|location|comment|crosspost|account|cover):\s*(.*)$", re.IGNORECASE)
 _DATE = re.compile(r"^(\d{4})-(\d{2})-(\d{2})(?:[-_T](\d{2})(\d{2}))?(?=[-_ .]|$)")
 
 
@@ -66,6 +67,7 @@ class Item:
     caption: str = ""
     alt: list[str] = field(default_factory=list)
     location: str = ""
+    cover: float = 0.0  # Reels: second of the video to use as the cover
     comment: str = ""
     crosspost: bool = True
     accounts: list[str] | None = None  # None: every account
@@ -198,6 +200,11 @@ def _read_caption(item: Item, default: str) -> None:
             item.alt.append(value)
         elif key == "location":
             item.location = value
+        elif key == "cover":
+            try:
+                item.cover = max(0.0, float(value))
+            except ValueError:
+                item.problems.append(f"@cover must be a number of seconds, not {value!r}")
         elif key == "comment":
             item.comment = f"{item.comment}\n{value}".strip()
         elif key == "account":

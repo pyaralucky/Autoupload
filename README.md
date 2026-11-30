@@ -83,6 +83,7 @@ Golden hour at the lake.
 | `@alt:` | Alt text for screen readers. Repeat it once per image in a carousel. Images only. |
 | `@location:` | Tags a place. The value is the Facebook Page id of the location. |
 | `@comment:` | Posted as the first comment after publishing. |
+| `@cover: 2` | Reels only: the second of the video to show as the cover. |
 | `@crosspost: off` | Keep this item on Instagram only. |
 
 Limits checked before posting: 2,200 characters and 30 hashtags, counted

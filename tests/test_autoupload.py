@@ -225,6 +225,11 @@ class InstagramClientTests(unittest.TestCase):
         client(web).publish(Post("story", [("https://h/s.jpg", False)], "ignored"))
         self.assertEqual(web.calls[0][2], {"media_type": "STORIES", "image_url": "https://h/s.jpg"})
 
+    def test_reel_cover_offset(self):
+        web = FakeWeb()
+        client(web).publish(Post("reel", [("https://h/v.mp4", True)], "cap", cover=2.5))
+        self.assertEqual(web.calls[0][2]["thumb_offset"], "2500")
+
     def test_container_error_is_media_rejected(self):
         with self.assertRaises(MediaRejected):
             client(FakeWeb(container_status="ERROR")).publish_image("https://h/a.jpg")

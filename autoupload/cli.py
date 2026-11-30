@@ -484,7 +484,7 @@ def _post_for(item, account, config, root, base, index, session) -> tuple[Post, 
         url = media_url(base, root, chosen)
         check_reachable(url, session)
         media.append((url, is_video(chosen)))
-    return Post(item.kind, media, caption, item.alt, item.location), comment
+    return Post(item.kind, media, caption, item.alt, item.location, item.cover), comment
 
 
 def _publish_item(item, clients, extra, config, env, session, root, base, index) -> dict:
