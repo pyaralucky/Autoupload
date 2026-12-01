@@ -7,15 +7,15 @@
 Newest at the top left, as the profile grid will look once everything is posted.
 
 <table>
-<tr><td>🎬</td><td>🎬</td><td>🎬</td></tr>
-<tr><td>🎬</td><td>🎬</td><td>🎬</td></tr>
-<tr><td><img src="queue/auto-20261129-08-hair-fall%2Bodia/1.jpg" width="220" alt="auto-20261129-08-hair-fall+odia"></td><td><img src="queue/auto-20261129-08-hair-fall/1.jpg" width="220" alt="auto-20261129-08-hair-fall"></td><td><img src="queue/auto-20261129-07-winter-moisturise%2Bodia/1.jpg" width="220" alt="auto-20261129-07-winter-moisturise+odia"></td></tr>
-<tr><td><img src="queue/auto-20261129-07-winter-moisturise/1.jpg" width="220" alt="auto-20261129-07-winter-moisturise"></td><td><img src="queue/auto-20261129-06-fairness-creams%2Bodia/1.jpg" width="220" alt="auto-20261129-06-fairness-creams+odia"></td><td><img src="queue/auto-20261129-06-fairness-creams/1.jpg" width="220" alt="auto-20261129-06-fairness-creams"></td></tr>
-<tr><td><img src="queue/auto-20261129-05-pigmentation-treatment%2Bodia/1.jpg" width="220" alt="auto-20261129-05-pigmentation-treatment+odia"></td><td><img src="queue/auto-20261129-05-pigmentation-treatment/1.jpg" width="220" alt="auto-20261129-05-pigmentation-treatment"></td><td><img src="queue/auto-20261129-04-reapply-sunscreen%2Bodia/1.jpg" width="220" alt="auto-20261129-04-reapply-sunscreen+odia"></td></tr>
+<tr><td>🎬</td><td><img src="queue/auto-20261129-08-hair-fall%2Bodia/1.jpg" width="220" alt="auto-20261129-08-hair-fall+odia"></td><td><img src="queue/auto-20261129-08-hair-fall/1.jpg" width="220" alt="auto-20261129-08-hair-fall"></td></tr>
+<tr><td><img src="queue/auto-20261129-07-winter-moisturise%2Bodia/1.jpg" width="220" alt="auto-20261129-07-winter-moisturise+odia"></td><td><img src="queue/auto-20261129-07-winter-moisturise/1.jpg" width="220" alt="auto-20261129-07-winter-moisturise"></td><td>🎬</td></tr>
+<tr><td><img src="queue/auto-20261129-06-fairness-creams%2Bodia/1.jpg" width="220" alt="auto-20261129-06-fairness-creams+odia"></td><td><img src="queue/auto-20261129-06-fairness-creams/1.jpg" width="220" alt="auto-20261129-06-fairness-creams"></td><td><img src="queue/auto-20261129-05-pigmentation-treatment%2Bodia/1.jpg" width="220" alt="auto-20261129-05-pigmentation-treatment+odia"></td></tr>
+<tr><td><img src="queue/auto-20261129-05-pigmentation-treatment/1.jpg" width="220" alt="auto-20261129-05-pigmentation-treatment"></td><td>🎬</td><td><img src="queue/auto-20261129-04-reapply-sunscreen%2Bodia/1.jpg" width="220" alt="auto-20261129-04-reapply-sunscreen+odia"></td></tr>
 <tr><td><img src="queue/auto-20261129-04-reapply-sunscreen/1.jpg" width="220" alt="auto-20261129-04-reapply-sunscreen"></td><td><img src="queue/auto-20261129-03-sunscreen-winter-indoors%2Bodia/1.jpg" width="220" alt="auto-20261129-03-sunscreen-winter-indoors+odia"></td><td><img src="queue/auto-20261129-03-sunscreen-winter-indoors/1.jpg" width="220" alt="auto-20261129-03-sunscreen-winter-indoors"></td></tr>
-<tr><td><img src="queue/auto-20261129-02-acne-treatment%2Bodia/1.jpg" width="220" alt="auto-20261129-02-acne-treatment+odia"></td><td><img src="queue/auto-20261129-02-acne-treatment/1.jpg" width="220" alt="auto-20261129-02-acne-treatment"></td><td><img src="queue/auto-20261129-01-gentle-cleanser%2Bodia/1.jpg" width="220" alt="auto-20261129-01-gentle-cleanser+odia"></td></tr>
-<tr><td><img src="queue/auto-20261129-01-gentle-cleanser/1.jpg" width="220" alt="auto-20261129-01-gentle-cleanser"></td><td><img src="queue/auto-20261128-02-laser-hair-reduction%2Bodia/1.jpg" width="220" alt="auto-20261128-02-laser-hair-reduction+odia"></td><td><img src="queue/auto-20261128-02-laser-hair-reduction/1.jpg" width="220" alt="auto-20261128-02-laser-hair-reduction"></td></tr>
-<tr><td><img src="queue/auto-20261128-01-chemical-peels%2Bodia/1.jpg" width="220" alt="auto-20261128-01-chemical-peels+odia"></td><td><img src="queue/auto-20261128-01-chemical-peels/1.jpg" width="220" alt="auto-20261128-01-chemical-peels"></td><td><img src="queue/auto-20261127-14-acne-dirty-skin%2Bodia/1.jpg" width="220" alt="auto-20261127-14-acne-dirty-skin+odia"></td></tr>
+<tr><td>🎬</td><td><img src="queue/auto-20261129-02-acne-treatment%2Bodia/1.jpg" width="220" alt="auto-20261129-02-acne-treatment+odia"></td><td><img src="queue/auto-20261129-02-acne-treatment/1.jpg" width="220" alt="auto-20261129-02-acne-treatment"></td></tr>
+<tr><td><img src="queue/auto-20261129-01-gentle-cleanser%2Bodia/1.jpg" width="220" alt="auto-20261129-01-gentle-cleanser+odia"></td><td><img src="queue/auto-20261129-01-gentle-cleanser/1.jpg" width="220" alt="auto-20261129-01-gentle-cleanser"></td><td>🎬</td></tr>
+<tr><td><img src="queue/auto-20261128-02-laser-hair-reduction%2Bodia/1.jpg" width="220" alt="auto-20261128-02-laser-hair-reduction+odia"></td><td><img src="queue/auto-20261128-02-laser-hair-reduction/1.jpg" width="220" alt="auto-20261128-02-laser-hair-reduction"></td><td><img src="queue/auto-20261128-01-chemical-peels%2Bodia/1.jpg" width="220" alt="auto-20261128-01-chemical-peels+odia"></td></tr>
+<tr><td><img src="queue/auto-20261128-01-chemical-peels/1.jpg" width="220" alt="auto-20261128-01-chemical-peels"></td><td>🎬</td><td><img src="queue/auto-20261127-14-acne-dirty-skin%2Bodia/1.jpg" width="220" alt="auto-20261127-14-acne-dirty-skin+odia"></td></tr>
 <tr><td><img src="queue/auto-20261127-14-acne-dirty-skin/1.jpg" width="220" alt="auto-20261127-14-acne-dirty-skin"></td><td><img src="queue/auto-20261127-13-one-product-at-a-time%2Bodia/1.jpg" width="220" alt="auto-20261127-13-one-product-at-a-time+odia"></td><td><img src="queue/auto-20261127-13-one-product-at-a-time/1.jpg" width="220" alt="auto-20261127-13-one-product-at-a-time"></td></tr>
 </table>
 
@@ -69,7 +69,21 @@ _carousel × 3_
 > 
 > #acne #acnemyths #skincaremyths #mythvsfact #acnecare #dermatology #odia
 
-### Wed 02 Dec 2026, 19:00 — auto-20261128-01-chemical-peels
+### Wed 02 Dec 2026, 19:00 — 2026-12-02-1800-reel-diet-healthy-skin.mp4
+
+_reel_
+
+🎬
+
+> Healthy skin starts on your plate. Fill half of it with colourful fruits and vegetables, add protein at every meal, include nuts and seeds, drink enough water, and go easy on sugar and fried snacks.
+> 
+> Save this for your next grocery run.
+> 
+> #skindiet #healthyskin #skincaretips #nutrition #glowingskin #dermatology #reels
+
+- Held until 02 Dec 2026 18:00
+
+### Thu 03 Dec 2026, 10:30 — auto-20261128-01-chemical-peels
 
 _carousel × 5_
 
@@ -83,7 +97,7 @@ _carousel × 5_
 
 - Alt text: Treatment explained card reading: Chemical peels: what they are and what to expect. Above the text is a still-life photograph of a small glass bowl, a brush and a dropper bottle.
 
-### Wed 02 Dec 2026, 19:00 — auto-20261128-01-chemical-peels+odia
+### Thu 03 Dec 2026, 10:30 — auto-20261128-01-chemical-peels+odia
 
 _carousel × 5_
 
@@ -97,7 +111,7 @@ _carousel × 5_
 > 
 > #chemicalpeel #skintreatment #pigmentation #acnecare #skinclinic #dermatology #odia
 
-### Thu 03 Dec 2026, 10:30 — auto-20261128-02-laser-hair-reduction
+### Thu 03 Dec 2026, 14:30 — auto-20261128-02-laser-hair-reduction
 
 _carousel × 5_
 
@@ -111,7 +125,7 @@ _carousel × 5_
 
 - Alt text: Treatment explained card reading: Laser hair reduction: how it works. Above the text is a picture of a dermatologist in gloves and safety goggles holding a laser handpiece against a patient's lower leg, with the laser machine beside the bed.
 
-### Thu 03 Dec 2026, 10:30 — auto-20261128-02-laser-hair-reduction+odia
+### Thu 03 Dec 2026, 14:30 — auto-20261128-02-laser-hair-reduction+odia
 
 _carousel × 5_
 
@@ -125,7 +139,21 @@ _carousel × 5_
 > 
 > #laserhairreduction #laserhairremoval #unwantedhair #skinclinic #dermatology #skincare #odia
 
-### Thu 03 Dec 2026, 14:30 — auto-20261129-01-gentle-cleanser
+### Thu 03 Dec 2026, 19:00 — 2026-12-03-1800-reel-diet-stronger-hair.mp4
+
+_reel_
+
+🎬
+
+> Hair is built from what you eat. Include protein every day, iron-rich foods like leafy greens and lentils, and a handful of nuts and seeds. Avoid crash diets: sudden weight loss can trigger hair fall.
+> 
+> If hair fall continues for more than a few weeks, see a dermatologist.
+> 
+> #hairdiet #hairfall #haircare #healthyhair #nutrition #dermatology #reels
+
+- Held until 03 Dec 2026 18:00
+
+### Fri 04 Dec 2026, 10:30 — auto-20261129-01-gentle-cleanser
 
 _carousel × 3_
 
@@ -137,7 +165,7 @@ _carousel × 3_
 
 - Alt text: Skin tip card reading: Use a gentle face wash, not soap, on your face.
 
-### Thu 03 Dec 2026, 14:30 — auto-20261129-01-gentle-cleanser+odia
+### Fri 04 Dec 2026, 10:30 — auto-20261129-01-gentle-cleanser+odia
 
 _carousel × 3_
 
@@ -151,7 +179,7 @@ _carousel × 3_
 
 - Alt text: Skin tip card reading: Use a gentle face wash, not soap, on your face. (Odia version)
 
-### Thu 03 Dec 2026, 19:00 — auto-20261129-02-acne-treatment
+### Fri 04 Dec 2026, 14:30 — auto-20261129-02-acne-treatment
 
 _carousel × 5_
 
@@ -163,7 +191,7 @@ _carousel × 5_
 
 - Alt text: Five-slide explainer on acne treatment: causes, how it is treated, what to expect, and when to see a dermatologist.
 
-### Thu 03 Dec 2026, 19:00 — auto-20261129-02-acne-treatment+odia
+### Fri 04 Dec 2026, 14:30 — auto-20261129-02-acne-treatment+odia
 
 _carousel × 5_
 
@@ -177,7 +205,21 @@ _carousel × 5_
 
 - Alt text: Five-slide explainer on acne treatment: causes, how it is treated, what to expect, and when to see a dermatologist. (Odia version)
 
-### Fri 04 Dec 2026, 10:30 — auto-20261129-03-sunscreen-winter-indoors
+### Fri 04 Dec 2026, 19:00 — 2026-12-04-1800-reel-diet-stronger-nails.mp4
+
+_reel_
+
+🎬
+
+> Brittle nails can reflect what is missing from your plate. Eat enough protein, include iron-rich greens and lentils, add nuts and seeds, and drink enough water.
+> 
+> A change in nail colour or shape needs a dermatologist's check, not just a diet change.
+> 
+> #naildiet #nailhealth #brittlenails #nutrition #skincaretips #dermatology #reels
+
+- Held until 04 Dec 2026 18:00
+
+### Sat 05 Dec 2026, 10:30 — auto-20261129-03-sunscreen-winter-indoors
 
 _carousel × 3_
 
@@ -189,7 +231,7 @@ _carousel × 3_
 
 - Alt text: Card reading: Myth: You don't need sunscreen in winter or indoors. Fact: UV rays are present all year. They pass through clouds and window glass too.
 
-### Fri 04 Dec 2026, 10:30 — auto-20261129-03-sunscreen-winter-indoors+odia
+### Sat 05 Dec 2026, 10:30 — auto-20261129-03-sunscreen-winter-indoors+odia
 
 _carousel × 3_
 
@@ -203,7 +245,7 @@ _carousel × 3_
 
 - Alt text: Card reading: Myth: You don't need sunscreen in winter or indoors. Fact: UV rays are present all year. They pass through clouds and window glass too. (Odia version)
 
-### Fri 04 Dec 2026, 14:30 — auto-20261129-04-reapply-sunscreen
+### Sat 05 Dec 2026, 14:30 — auto-20261129-04-reapply-sunscreen
 
 _carousel × 3_
 
@@ -215,7 +257,7 @@ _carousel × 3_
 
 - Alt text: Skin tip card reading: Outdoors? Reapply sunscreen every 2 to 3 hours. Above the text is a still-life photograph of a sunscreen tube, a cap and a water bottle.
 
-### Fri 04 Dec 2026, 14:30 — auto-20261129-04-reapply-sunscreen+odia
+### Sat 05 Dec 2026, 14:30 — auto-20261129-04-reapply-sunscreen+odia
 
 _carousel × 3_
 
@@ -229,7 +271,21 @@ _carousel × 3_
 
 - Alt text: Skin tip card reading: Outdoors? Reapply sunscreen every 2 to 3 hours. Above the text is a still-life photograph of a sunscreen tube, a cap and a water bottle. (Odia version)
 
-### Fri 04 Dec 2026, 19:00 — auto-20261129-05-pigmentation-treatment
+### Sat 05 Dec 2026, 19:00 — 2026-12-05-1800-reel-diet-and-acne.mp4
+
+_reel_
+
+🎬
+
+> Food can affect acne for many people. Sugary drinks, sweets and white bread raise blood sugar quickly and can worsen breakouts, and milk or whey protein trigger pimples in some people. Choose whole grains, dal, vegetables and fruit.
+> 
+> Diet supports acne treatment; it does not replace it.
+> 
+> #acnediet #acne #pimples #acnetips #nutrition #dermatology #reels
+
+- Held until 05 Dec 2026 18:00
+
+### Sun 06 Dec 2026, 10:30 — auto-20261129-05-pigmentation-treatment
 
 _carousel × 5_
 
@@ -241,7 +297,7 @@ _carousel × 5_
 
 - Alt text: Five-slide explainer on pigmentation treatment: what it is, why it happens, how it is treated, and what to expect.
 
-### Fri 04 Dec 2026, 19:00 — auto-20261129-05-pigmentation-treatment+odia
+### Sun 06 Dec 2026, 10:30 — auto-20261129-05-pigmentation-treatment+odia
 
 _carousel × 5_
 
@@ -255,7 +311,7 @@ _carousel × 5_
 
 - Alt text: Five-slide explainer on pigmentation treatment: what it is, why it happens, how it is treated, and what to expect. (Odia version)
 
-### Sat 05 Dec 2026, 10:30 — auto-20261129-06-fairness-creams
+### Sun 06 Dec 2026, 14:30 — auto-20261129-06-fairness-creams
 
 _carousel × 3_
 
@@ -267,7 +323,7 @@ _carousel × 3_
 
 - Alt text: Card reading: Myth: Fairness creams from the shop are safe to use every day. Fact: Many contain hidden steroids that can thin the skin. Use creams only on a dermatologist's advice.
 
-### Sat 05 Dec 2026, 10:30 — auto-20261129-06-fairness-creams+odia
+### Sun 06 Dec 2026, 14:30 — auto-20261129-06-fairness-creams+odia
 
 _carousel × 3_
 
@@ -281,7 +337,21 @@ _carousel × 3_
 
 - Alt text: Card reading: Myth: Fairness creams from the shop are safe to use every day. Fact: Many contain hidden steroids that can thin the skin. Use creams only on a dermatologist's advice. (Odia version)
 
-### Sat 05 Dec 2026, 14:30 — auto-20261129-07-winter-moisturise
+### Sun 06 Dec 2026, 19:00 — 2026-12-06-1800-reel-diet-for-dry-skin.mp4
+
+_reel_
+
+🎬
+
+> Dry, rough skin in winter? Food helps from the inside: healthy fats every day, colourful fruits and vegetables, and enough water even when you are not thirsty.
+> 
+> Keep moisturising too. Diet works alongside it, not instead of it.
+> 
+> #dryskin #winterskincare #skindiet #healthyskin #nutrition #dermatology #reels
+
+- Held until 06 Dec 2026 18:00
+
+### Mon 07 Dec 2026, 10:30 — auto-20261129-07-winter-moisturise
 
 _carousel × 3_
 
@@ -293,7 +363,7 @@ _carousel × 3_
 
 - Alt text: Skin tip card reading: In winter, moisturise right after your bath. Above the text is a still-life photograph of a lotion bottle, a towel and a bathrobe.
 
-### Sat 05 Dec 2026, 14:30 — auto-20261129-07-winter-moisturise+odia
+### Mon 07 Dec 2026, 10:30 — auto-20261129-07-winter-moisturise+odia
 
 _carousel × 3_
 
@@ -307,7 +377,7 @@ _carousel × 3_
 
 - Alt text: Skin tip card reading: In winter, moisturise right after your bath. Above the text is a still-life photograph of a lotion bottle, a towel and a bathrobe. (Odia version)
 
-### Sat 05 Dec 2026, 19:00 — auto-20261129-08-hair-fall
+### Mon 07 Dec 2026, 14:30 — auto-20261129-08-hair-fall
 
 _carousel × 5_
 
@@ -319,7 +389,7 @@ _carousel × 5_
 
 - Alt text: Five-slide explainer on hair fall: what is normal, causes, how it is treated, and what to expect.
 
-### Sat 05 Dec 2026, 19:00 — auto-20261129-08-hair-fall+odia
+### Mon 07 Dec 2026, 14:30 — auto-20261129-08-hair-fall+odia
 
 _carousel × 5_
 
@@ -333,67 +403,7 @@ _carousel × 5_
 
 - Alt text: Five-slide explainer on hair fall: what is normal, causes, how it is treated, and what to expect. (Odia version)
 
-### Sun 06 Dec 2026, 10:30 — auto-20261201-r1-diet-healthy-skin.mp4
-
-_reel_
-
-🎬
-
-> Healthy skin starts on your plate. Fill half of it with colourful fruits and vegetables, add protein at every meal, include nuts and seeds, drink enough water, and go easy on sugar and fried snacks.
-> 
-> Save this for your next grocery run.
-> 
-> #skindiet #healthyskin #skincaretips #nutrition #glowingskin #dermatology #reels
-
-### Sun 06 Dec 2026, 14:30 — auto-20261201-r2-diet-stronger-hair.mp4
-
-_reel_
-
-🎬
-
-> Hair is built from what you eat. Include protein every day, iron-rich foods like leafy greens and lentils, and a handful of nuts and seeds. Avoid crash diets: sudden weight loss can trigger hair fall.
-> 
-> If hair fall continues for more than a few weeks, see a dermatologist.
-> 
-> #hairdiet #hairfall #haircare #healthyhair #nutrition #dermatology #reels
-
-### Sun 06 Dec 2026, 19:00 — auto-20261201-r3-diet-stronger-nails.mp4
-
-_reel_
-
-🎬
-
-> Brittle nails can reflect what is missing from your plate. Eat enough protein, include iron-rich greens and lentils, add nuts and seeds, and drink enough water.
-> 
-> A change in nail colour or shape needs a dermatologist's check, not just a diet change.
-> 
-> #naildiet #nailhealth #brittlenails #nutrition #skincaretips #dermatology #reels
-
-### Mon 07 Dec 2026, 10:30 — auto-20261201-r4-diet-and-acne.mp4
-
-_reel_
-
-🎬
-
-> Food can affect acne for many people. Sugary drinks, sweets and white bread raise blood sugar quickly and can worsen breakouts, and milk or whey protein trigger pimples in some people. Choose whole grains, dal, vegetables and fruit.
-> 
-> Diet supports acne treatment; it does not replace it.
-> 
-> #acnediet #acne #pimples #acnetips #nutrition #dermatology #reels
-
-### Mon 07 Dec 2026, 14:30 — auto-20261201-r5-diet-for-dry-skin.mp4
-
-_reel_
-
-🎬
-
-> Dry, rough skin in winter? Food helps from the inside: healthy fats every day, colourful fruits and vegetables, and enough water even when you are not thirsty.
-> 
-> Keep moisturising too. Diet works alongside it, not instead of it.
-> 
-> #dryskin #winterskincare #skindiet #healthyskin #nutrition #dermatology #reels
-
-### Mon 07 Dec 2026, 19:00 — auto-20261201-r6-diet-and-dandruff.mp4
+### Mon 07 Dec 2026, 19:00 — 2026-12-07-1800-reel-diet-and-dandruff.mp4
 
 _reel_
 
@@ -404,3 +414,5 @@ _reel_
 > For lasting control, use a medicated shampoo as your dermatologist advises.
 > 
 > #dandruff #scalpcare #hairdiet #haircare #nutrition #dermatology #reels
+
+- Held until 07 Dec 2026 18:00
