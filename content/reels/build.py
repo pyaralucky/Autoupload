@@ -12,7 +12,8 @@ sys.path.insert(0, "/home/user/Autoupload")
 from autoupload.card import _text, _length
 
 D = sys.argv[1]
-ONLY = [int(a) for a in sys.argv[2:]]
+SPEC = sys.argv[2] if len(sys.argv) > 2 and sys.argv[2].endswith(".json") else "spec.json"
+ONLY = [int(a) for a in sys.argv[2:] if a.isdigit()]
 W, H, FPS = 1080, 1920, 30
 NAVY, GOLD, CREAM, MUTED, DEEP, SOFT, WHITE = (15,42,74), (201,162,75), (246,243,236), (93,107,124), (166,124,26), (201,211,223), (255,255,255)
 SR = 24000
@@ -173,7 +174,8 @@ def frame(img, box, rad, pic):
 def build(spec):
     n = spec["n"]; items = spec["items"]
     vpath, st, ln, vend, DUR, factor = voice_track(n, len(spec["say"]))
-    pics = [Image.open(f"{D}/img/{n}{k}.png").convert("RGB") for k in range(len(items) + 1)]
+    names = spec.get("pics") or [f"{n}{k}" for k in range(len(items) + 1)]
+    pics = [Image.open(f"{D}/img/{p}.png").convert("RGB") for p in names]
     back_dark = Image.blend(ImageEnhance.Brightness(cover(pics[0], W, H, 1.15).filter(ImageFilter.GaussianBlur(26))).enhance(0.55), NAVY_IMG, 0.64)
     cuts = [0.0] + [s - 0.15 for s in st[1:-1]] + [st[-1] - 0.2, DUR]   # hook, items..., note, end
     probe = ImageDraw.Draw(Image.new("RGB", (8, 8)))
@@ -267,5 +269,5 @@ def build(spec):
     print(f"reel {n}: {DUR:.1f}s, voice ends {vend:.1f}s (pause {DUR - vend:.1f}s), tempo x{factor:.2f}, {words} words, "
           f"clips {[round(x, 1) for x in ln]}", flush=True)
 
-for spec in json.load(open(f"{D}/code/spec.json")):
+for spec in json.load(open(f"{D}/code/{SPEC}")):
     if not ONLY or spec["n"] in ONLY: build(spec)
