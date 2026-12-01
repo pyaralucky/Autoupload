@@ -16,7 +16,7 @@ ONLY = [int(a) for a in sys.argv[2:]]
 W, H, FPS = 1080, 1920, 30
 NAVY, GOLD, CREAM, MUTED, DEEP, SOFT, WHITE = (15,42,74), (201,162,75), (246,243,236), (93,107,124), (166,124,26), (201,211,223), (255,255,255)
 SR = 24000
-MAX_LEN, PAUSE_AFTER, LEAD, GAP, GAP_END = 29.0, 1.7, 0.35, 0.26, 0.45
+MAX_LEN, PAUSE_AFTER, LEAD, GAP, GAP_END = 29.8, 1.7, 0.25, 0.14, 0.32
 
 # ------------------------------------------------------------------ voice
 def read(path):
@@ -43,16 +43,30 @@ def clean(x):
     # a short burst separated by a long silence at the very end (or start) is a cut-off artefact
     while len(merged) > 1 and merged[-1][1] - merged[-1][0] < 40 and merged[-1][0] - merged[-2][1] >= 70: merged.pop()
     while len(merged) > 1 and merged[0][1] - merged[0][0] < 40 and merged[1][0] - merged[0][1] >= 70: merged.pop(0)
+    # quiet consonants ("s", "ps", "f") sit far below the speech threshold: follow each
+    # segment out until the sound has really died away, so no word loses its ending
+    floor = max(12.0, float(np.percentile(e, 5)) * 2.5)
+    for k, s in enumerate(merged):
+        limit = merged[k + 1][0] - 3 if k + 1 < len(merged) else len(e)
+        j, quiet = s[1], 0
+        while j < min(limit, s[1] + 60) and quiet < 8:
+            quiet = quiet + 1 if e[j] < floor else 0; j += 1
+        s[1] = j
+        lo = merged[k - 1][1] + 1 if k else 0
+        j, quiet = s[0], 0
+        while j > max(lo, s[0] - 20) and quiet < 4:
+            j -= 1; quiet = quiet + 1 if e[j] < floor else 0
+        s[0] = j
     out = []
     for k, (a, b) in enumerate(merged):
-        s0, s1 = max(0, a * f - int(.03 * SR)), min(len(x), b * f + int(.09 * SR))
-        if k + 1 < len(merged): s1 = min(s1, merged[k + 1][0] * f - int(.03 * SR))
-        seg = x[s0:s1].copy(); fi, fo = int(.008 * SR), int(.05 * SR)
-        seg[:fi] *= np.linspace(0, 1, fi); seg[-fo:] *= np.linspace(1, 0, fo) ** 1.5
+        s0, s1 = max(0, a * f - int(.02 * SR)), min(len(x), b * f + int(.04 * SR))
+        if k + 1 < len(merged): s1 = min(s1, merged[k + 1][0] * f)
+        seg = x[s0:s1].copy(); fi, fo = int(.008 * SR), int(.03 * SR)
+        seg[:fi] *= np.linspace(0, 1, fi); seg[-fo:] *= np.linspace(1, 0, fo)
         out.append(seg)
         if k + 1 < len(merged):
             gap = (merged[k + 1][0] - b) * 0.01
-            out.append(np.zeros(int(min(max(gap - 0.12, 0.0), 0.30) * SR)))
+            out.append(np.zeros(int(min(max(gap, 0.0), 0.12) * SR)))
     y = np.concatenate(out)
     f2 = int(SR * .03); ee = np.array([np.sqrt((y[i:i + f2] ** 2).mean()) for i in range(0, len(y) - f2, f2)])
     return y * (3000 / np.sqrt((ee[ee > 300] ** 2).mean()))
@@ -71,7 +85,7 @@ def voice_track(n, count):
             starts.append(t); t += len(c) / SR + (GAP_END if i == len(cl) - 2 else GAP)
         return starts, starts[-1] + len(cl[-1]) / SR
     starts, end = layout(clips)
-    factor = min(1.14, max(1.0, (end - LEAD) / (MAX_LEN - PAUSE_AFTER - LEAD)))
+    factor = min(1.10, max(1.0, (end - LEAD) / (MAX_LEN - PAUSE_AFTER - LEAD)))
     if factor > 1.0:
         clips = [tempo(c, factor) for c in clips]; starts, end = layout(clips)
     dur = max(20.0, round(end + PAUSE_AFTER, 2))

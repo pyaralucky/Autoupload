@@ -2,7 +2,7 @@
 
 Six English Reels on diet for skin, hair and nails. Nothing here is published until this pull request is merged.
 
-Each Reel is 27 to 29 seconds, with a voice-over that ends on "Follow for more skin tips" followed by a 1.7 second pause. Your name is not spoken; it appears only as text on the end card.
+Each Reel is 28 to 30 seconds, with a voice-over that ends on "Follow for more skin tips" followed by a 1.7 second pause. Your name is not spoken; it appears only as text on the end card.
 
 GitHub cannot play the videos inside this page. Click a video link to open it, or use the files sent in the chat.
 
@@ -34,7 +34,7 @@ Video: [queue/auto-20261201-r2-diet-stronger-hair.mp4](../queue/auto-20261201-r2
 
 **Voice-over**
 
-> Hair fall? Your diet may be part of the story. Hair is made of protein, so include dal, eggs, paneer or fish every day. Low iron is often linked to hair fall. Eat leafy greens, lentils and chickpeas. Add a handful of nuts and seeds for zinc and healthy fats. And avoid crash diets. Sudden weight loss can trigger hair fall. Follow for more skin tips.
+> Hair fall? Your diet may be part of the story. Hair is made of protein, so include dal, eggs, paneer or fish every day. Low iron is often linked to hair fall. Eat leafy greens, lentils and chickpeas. Add a handful of nuts and seeds for zinc and healthy fats. And avoid crash diets. They can trigger hair fall. Follow for more skin tips.
 
 **Caption**
 
