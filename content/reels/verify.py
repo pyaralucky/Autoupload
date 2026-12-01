@@ -30,7 +30,10 @@ for r in json.load(open(f"{D}/code/{SPEC}")):
             ratio = difflib.SequenceMatcher(None, want, got).ratio()
             wps = len(want) / max(speech, 0.1)
             # too fast to have said every word, or the recogniser heard far fewer words
-            flag = wps > 4.2 or len(got) < 0.7 * len(want) or ratio < 0.45
+            # repeated words: the voice sometimes says a phrase twice
+            rep = any(got[k:k + 2] == got[k + 2:k + 4] or got[k:k + 3] == got[k + 3:k + 6] for k in range(len(got) - 3))
+            slow = wps < 1.75 and len(want) >= 6
+            flag = wps > 4.2 or len(got) < 0.7 * len(want) or ratio < 0.45 or len(got) > 1.2 * len(want) + 1 or rep or slow
             if flag: bad += 1
             if flag or "-v" in sys.argv:
                 print(f"{'CHECK' if flag else 'ok   '} {n}{i}: {speech:.1f}s, {wps:.1f} words/s, match {ratio:.2f} | want: {text} | heard: {' '.join(got)}")

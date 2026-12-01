@@ -137,7 +137,7 @@
   "label": "GREY HAIR DIET",
   "hook": [
    "*Grey hair* early?",
-   "Food plays a part."
+   "Food can play a part."
   ],
   "pics": [
    "10h",
@@ -164,9 +164,9 @@
    "Get a *blood test* done."
   ],
   "say": [
-   "Grey hair showing up early? Genes matter most, but food plays a part.",
+   "Noticing grey hair early? Genes matter most, but food can play a part.",
    "Low vitamin B12 is one cause. Include milk, curd, eggs or fish.",
-   "Eat iron-rich greens and lentils.",
+   "Eat iron-rich leafy greens and lentils.",
    "Add nuts, seeds and whole grains for copper and zinc.",
    "If greying starts very young, get a blood test done."
   ],

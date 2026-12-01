@@ -104,7 +104,7 @@ Video: [queue/2026-12-12-2000-reel-festive-season-skin.mp4](../queue/2026-12-12-
 > #festiveseason #weddingseason #acne #skindiet #skincaretips #dermatology #reels
 
 
-## 6. Grey Hair Diet: Grey hair early? Food plays a part. (Sun 13 Dec)
+## 6. Grey Hair Diet: Grey hair early? Food can play a part. (Sun 13 Dec)
 
 ![Frames](review/reel-diet-grey-hair.jpg)
 
@@ -112,7 +112,7 @@ Video: [queue/2026-12-13-2000-reel-diet-grey-hair.mp4](../queue/2026-12-13-2000-
 
 **Voice-over**
 
-> Grey hair showing up early? Genes matter most, but food plays a part. Low vitamin B12 is one cause. Include milk, curd, eggs or fish. Eat iron-rich greens and lentils. Add nuts, seeds and whole grains for copper and zinc. If greying starts very young, get a blood test done. Follow for more skin tips.
+> Noticing grey hair early? Genes matter most, but food can play a part. Low vitamin B12 is one cause. Include milk, curd, eggs or fish. Eat iron-rich leafy greens and lentils. Add nuts, seeds and whole grains for copper and zinc. If greying starts very young, get a blood test done. Follow for more skin tips.
 
 **Caption**
 
