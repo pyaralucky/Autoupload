@@ -4,7 +4,7 @@ usage: build.py WORKDIR [reel numbers...]
 WORKDIR holds a/ (narration clips NS.wav, 99.wav closing line, music.mp3),
 img/ (NK.png pictures), code/spec.json and out/.
 """
-import json, math, random, subprocess, sys, wave
+import glob, json, math, random, subprocess, sys, wave
 import numpy as np
 from PIL import Image, ImageDraw, ImageFilter, ImageEnhance
 
@@ -17,7 +17,7 @@ ONLY = [int(a) for a in sys.argv[2:] if a.isdigit()]
 W, H, FPS = 1080, 1920, 30
 NAVY, GOLD, CREAM, MUTED, DEEP, SOFT, WHITE = (15,42,74), (201,162,75), (246,243,236), (93,107,124), (166,124,26), (201,211,223), (255,255,255)
 SR = 24000
-MAX_LEN, PAUSE_AFTER, LEAD, GAP, GAP_END = 29.8, 1.7, 0.25, 0.14, 0.32
+MAX_LEN, PAUSE_AFTER, LEAD, GAP, GAP_END = 39.5, 1.7, 0.25, 0.14, 0.32   # up to 40 seconds when the content needs it
 
 # ------------------------------------------------------------------ voice
 def read(path):
@@ -96,6 +96,14 @@ def voice_track(n, count):
     w = wave.open(path, "wb"); w.setnchannels(1); w.setsampwidth(2); w.setframerate(SR)
     w.writeframes(np.clip(track[:int(dur * SR)], -32767, 32767).astype(np.int16).tobytes()); w.close()
     return path, starts, [len(c) / SR for c in clips], end, dur, factor
+
+def music_lead(path):
+    """Seconds of quiet intro to skip at the start of a music track."""
+    raw = subprocess.run(["ffmpeg", "-loglevel", "error", "-i", path, "-ac", "1", "-ar", "8000", "-f", "s16le", "-"], capture_output=True).stdout
+    x = np.frombuffer(raw, dtype=np.int16).astype(np.float64); f = 800
+    e = np.array([np.sqrt((x[i:i + f] ** 2).mean()) for i in range(0, len(x) - f, f)])
+    loud = np.where(e > 0.35 * np.percentile(e, 80))[0]
+    return max(0.0, loud[0] * 0.1 - 0.2)
 
 # ------------------------------------------------------------------ drawing
 ease = lambda p: 1 - (1 - min(1, max(0, p))) ** 3
@@ -238,9 +246,12 @@ def build(spec):
     scenes = [s_hook] + [s_item(k) for k in range(len(items))] + [s_note, s_end]
     XF = 0.32
     out = f"{D}/out/{n:02d}-{spec['slug']}.mp4"
+    # rotate the background music so consecutive Reels never share a track
+    tracks = sorted(glob.glob(f"{D}/a/music[0-9].mp3")) or [f"{D}/a/music.mp3"]
+    music = tracks[(n * 3 + 1) % len(tracks)]; moff = music_lead(music)
     ff = subprocess.Popen(["ffmpeg", "-y", "-loglevel", "error", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}", "-r", str(FPS), "-i", "-",
-        "-i", vpath, "-i", f"{D}/a/music.mp3", "-filter_complex",
-        f"[1:a]aresample=48000,loudnorm=I=-15:TP=-1.5,aresample=48000,asplit[v][sc];[2:a]aresample=48000,loudnorm=I=-26:TP=-3,aresample=48000,afade=t=in:d=0.4,afade=t=out:st={DUR-1.6}:d=1.6[m0];"
+        "-i", vpath, "-i", music, "-filter_complex",
+        f"[1:a]aresample=48000,loudnorm=I=-15:TP=-1.5,aresample=48000,asplit[v][sc];[2:a]atrim=start={moff:.2f},asetpts=PTS-STARTPTS,aresample=48000,loudnorm=I=-26:TP=-3,aresample=48000,afade=t=in:d=0.4,afade=t=out:st={DUR-1.6}:d=1.6[m0];"
         f"[m0][sc]sidechaincompress=threshold=0.05:ratio=4:attack=40:release=400[m];[v][m]amix=inputs=2:duration=first:normalize=0,pan=stereo|c0=c0|c1=c0[a]",
         "-map", "0:v", "-map", "[a]", "-c:v", "libx264", "-preset", "medium", "-crf", "20", "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "192k",
         "-ar", "48000", "-movflags", "+faststart", "-t", f"{DUR:.2f}", out], stdin=subprocess.PIPE)

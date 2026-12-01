@@ -11,4 +11,8 @@ and music are generated with Higgsfield and are not stored in this repository.
 
 Rules it enforces: the voice ends on the closing line, the video continues
 for 1.7 seconds after it, stray sounds cut off at the end of a narration
-clip are removed, and the whole Reel stays under 30 seconds.
+clip are removed, and the whole Reel stays under 40 seconds (most are 20 to 30).
+
+Background music rotates across the tracks `a/music0.mp3` to `a/music9.mp3`, so
+consecutive Reels never share one. `remix.py` swaps the music on Reels that
+are already queued without touching the picture or the voice.
