@@ -1,12 +1,18 @@
 # Upcoming posts
 
-30 queued. Times are estimates in Asia/Kolkata.
+48 queued. Times are estimates in Asia/Kolkata.
 
 ## Grid
 
 Newest at the top left, as the profile grid will look once everything is posted.
 
 <table>
+<tr><td>🎬</td><td>🎬</td><td>🎬</td></tr>
+<tr><td>🎬</td><td>🎬</td><td>🎬</td></tr>
+<tr><td>🎬</td><td>🎬</td><td>🎬</td></tr>
+<tr><td>🎬</td><td>🎬</td><td>🎬</td></tr>
+<tr><td>🎬</td><td>🎬</td><td>🎬</td></tr>
+<tr><td>🎬</td><td>🎬</td><td>🎬</td></tr>
 <tr><td>🎬</td><td><img src="queue/auto-20261129-08-hair-fall%2Bodia/1.jpg" width="220" alt="auto-20261129-08-hair-fall+odia"></td><td><img src="queue/auto-20261129-08-hair-fall/1.jpg" width="220" alt="auto-20261129-08-hair-fall"></td></tr>
 <tr><td>🎬</td><td><img src="queue/auto-20261129-07-winter-moisturise%2Bodia/1.jpg" width="220" alt="auto-20261129-07-winter-moisturise+odia"></td><td><img src="queue/auto-20261129-07-winter-moisturise/1.jpg" width="220" alt="auto-20261129-07-winter-moisturise"></td></tr>
 <tr><td><img src="queue/auto-20261129-06-fairness-creams%2Bodia/1.jpg" width="220" alt="auto-20261129-06-fairness-creams+odia"></td><td><img src="queue/auto-20261129-06-fairness-creams/1.jpg" width="220" alt="auto-20261129-06-fairness-creams"></td><td>🎬</td></tr>
@@ -416,3 +422,255 @@ _reel_
 > #dandruff #scalpcare #hairdiet #haircare #nutrition #dermatology #reels
 
 - Held until 07 Dec 2026 20:00
+
+### Wed 09 Dec 2026, 10:30 — 2026-12-08-2000-reel-diet-pigmentation.mp4
+
+_reel_
+
+🎬
+
+> Dark spots and uneven tone? Food can support your treatment: vitamin C rich fruits, colourful vegetables, and nuts and seeds for vitamin E.
+> 
+> But daily sunscreen matters more than anything on your plate.
+> 
+> #pigmentation #darkspots #skindiet #sunscreen #skincaretips #dermatology #reels
+
+- Held until 08 Dec 2026 20:00
+
+### Thu 10 Dec 2026, 10:30 — 2026-12-09-2000-reel-winter-skin-plate.mp4
+
+_reel_
+
+🎬
+
+> Winter in Odisha brings the best food for your skin: oranges, guava and amla, carrots and fresh saga, and til, peanuts and jaggery sweets in small amounts.
+> 
+> Eat what is in season, and keep moisturising.
+> 
+> #winterskincare #odisha #skindiet #seasonalfood #healthyskin #dermatology #reels
+
+- Held until 09 Dec 2026 20:00
+
+### Fri 11 Dec 2026, 10:30 — 2026-12-10-2000-reel-diet-dark-circles.mp4
+
+_reel_
+
+🎬
+
+> Dark circles have many causes, and diet is one part of the answer. Eat iron-rich foods, cut down on salty snacks and drink enough water.
+> 
+> And sleep seven to eight hours: no food can replace that.
+> 
+> #darkcircles #undereye #skindiet #skincaretips #healthyskin #dermatology #reels
+
+- Held until 10 Dec 2026 20:00
+
+### Sat 12 Dec 2026, 10:30 — 2026-12-11-2000-reel-diet-oily-skin.mp4
+
+_reel_
+
+🎬
+
+> Oily, shiny skin by noon? Your plate may play a part. Cut down on sweets, sugary drinks and refined flour, eat more fibre, and choose dal, curd and nuts over fried snacks.
+> 
+> Wash your face twice a day, not more.
+> 
+> #oilyskin #skindiet #acne #skincaretips #healthyskin #dermatology #reels
+
+- Held until 11 Dec 2026 20:00
+
+### Sun 13 Dec 2026, 10:30 — 2026-12-12-2000-reel-festive-season-skin.mp4
+
+_reel_
+
+🎬
+
+> Wedding and festival season? Enjoy the sweets without the breakouts: have them after a meal, pick one or two favourites, and keep water, fruit and salad on your plate.
+> 
+> And never sleep with make-up on.
+> 
+> #festiveseason #weddingseason #acne #skindiet #skincaretips #dermatology #reels
+
+- Held until 12 Dec 2026 20:00
+
+### Mon 14 Dec 2026, 10:30 — 2026-12-13-2000-reel-diet-grey-hair.mp4
+
+_reel_
+
+🎬
+
+> Early grey hair is mostly down to genes, but food plays a part. Include vitamin B12 sources, iron-rich greens and lentils, and nuts, seeds and whole grains.
+> 
+> If greying starts very young, a blood test can check for a deficiency.
+> 
+> #greyhair #hairdiet #haircare #vitaminb12 #nutrition #dermatology #reels
+
+- Held until 13 Dec 2026 20:00
+
+### Tue 15 Dec 2026, 10:30 — 2026-12-14-2000-reel-diet-eczema.mp4
+
+_reel_
+
+🎬
+
+> There is no single eczema diet. Do not cut out foods on your own; if one food clearly causes flares, tell your doctor. Keep a balanced plate.
+> 
+> Daily moisturising helps more than any diet.
+> 
+> #eczema #sensitiveskin #skindiet #skincaretips #moisturise #dermatology #reels
+
+- Held until 14 Dec 2026 20:00
+
+### Wed 16 Dec 2026, 10:30 — 2026-12-15-2000-reel-chocolate-and-pimples.mp4
+
+_reel_
+
+🎬
+
+> Does chocolate cause pimples? Not exactly. Cocoa itself is not the problem; the sugar and milk in most chocolate can worsen acne in some people. A small piece of dark chocolate is a better choice.
+> 
+> If you break out every time, cut down and see what changes.
+> 
+> #acnemyths #chocolate #pimples #acne #skincaretips #dermatology #reels
+
+- Held until 15 Dec 2026 20:00
+
+### Thu 17 Dec 2026, 10:30 — 2026-12-16-2000-reel-diet-psoriasis.mp4
+
+_reel_
+
+🎬
+
+> Food cannot cure psoriasis, but it can help. A healthy weight makes treatment work better, alcohol can trigger flares, and a plate rich in vegetables, fruit, whole grains and fish supports your skin.
+> 
+> Keep taking the treatment your dermatologist prescribed.
+> 
+> #psoriasis #skindiet #skinhealth #nutrition #skincaretips #dermatology #reels
+
+- Held until 16 Dec 2026 20:00
+
+### Fri 18 Dec 2026, 10:30 — 2026-12-17-2000-reel-vitamin-c-for-skin.mp4
+
+_reel_
+
+🎬
+
+> Vitamin C helps your skin make collagen. Amla is one of the richest sources; guava, oranges, lemon, tomatoes, capsicum and fresh coriander are easy to add every day.
+> 
+> For most people, food is enough and tablets are rarely needed.
+> 
+> #vitaminc #amla #skindiet #collagen #healthyskin #dermatology #reels
+
+- Held until 17 Dec 2026 20:00
+
+### Sat 19 Dec 2026, 10:30 — 2026-12-18-2000-reel-diet-hives.mp4
+
+_reel_
+
+🎬
+
+> Itchy welts that come and go may be hives. Food is one possible trigger: shellfish, eggs, nuts and food colours are common ones. Keep a food diary, and do not ban many foods without testing.
+> 
+> Swelling of the lips or throat is an emergency: go to a hospital immediately.
+> 
+> #hives #urticaria #skinallergy #skincaretips #skinhealth #dermatology #reels
+
+- Held until 18 Dec 2026 20:00
+
+### Sun 20 Dec 2026, 10:30 — 2026-12-19-2000-reel-oily-food-oily-skin.mp4
+
+_reel_
+
+🎬
+
+> Does oily food make your skin oily? Not directly: oil you eat does not come out through your pores. High-sugar foods have a stronger link with acne, and fried snacks are often high in refined flour and sugar too.
+> 
+> Eat them less, for your skin and your health.
+> 
+> #acnemyths #oilyskin #acne #skindiet #skincaretips #dermatology #reels
+
+- Held until 19 Dec 2026 20:00
+
+### Mon 21 Dec 2026, 10:30 — 2026-12-20-2000-reel-iron-for-hair.mp4
+
+_reel_
+
+🎬
+
+> Vegetarian and losing hair? Check your iron. Eat leafy greens, lentils, chickpeas and ragi, add lemon or amla to help absorb it, and keep tea and coffee away from meals.
+> 
+> Do not start iron tablets without a blood test.
+> 
+> #hairfall #iron #hairdiet #vegetarian #haircare #dermatology #reels
+
+- Held until 20 Dec 2026 20:00
+
+### Tue 22 Dec 2026, 10:30 — 2026-12-21-2000-reel-vegetarian-protein.mp4
+
+_reel_
+
+🎬
+
+> Skin, hair and nails are built from protein, and vegetarians have plenty of options: dal, rajma and chickpeas at meals, paneer, curd and milk through the day, and soya, sprouts and peanuts as snacks.
+> 
+> Aim for some protein at every meal.
+> 
+> #protein #vegetarian #skindiet #hairdiet #nutrition #dermatology #reels
+
+- Held until 21 Dec 2026 20:00
+
+### Wed 23 Dec 2026, 10:30 — 2026-12-22-2000-reel-water-and-clear-skin.mp4
+
+_reel_
+
+🎬
+
+> Will drinking more water clear your skin? Only partly. Dehydration can make skin look dull, but extra water will not cure acne or pigmentation. Drink enough that you are not thirsty.
+> 
+> Real skin problems need the right treatment.
+> 
+> #skinmyths #hydration #clearskin #skincaretips #healthyskin #dermatology #reels
+
+- Held until 22 Dec 2026 20:00
+
+### Thu 24 Dec 2026, 10:30 — 2026-12-23-2000-reel-vitamin-d.mp4
+
+_reel_
+
+🎬
+
+> Low vitamin D is very common in India. A short time in morning sunlight helps, food sources are few, and many people need a supplement.
+> 
+> Get a blood test first, and take only the dose your doctor advises.
+> 
+> #vitamind #skinhealth #hairfall #nutrition #skincaretips #dermatology #reels
+
+- Held until 23 Dec 2026 20:00
+
+### Fri 25 Dec 2026, 10:30 — 2026-12-24-2000-reel-biotin-facts.mp4
+
+_reel_
+
+🎬
+
+> Thinking of biotin for hair fall? True deficiency is rare, and extra biotin is unlikely to help if you are not deficient. Eggs, nuts, seeds and whole grains give you enough.
+> 
+> High doses can distort some blood test results, so tell your doctor if you take it.
+> 
+> #biotin #hairfall #hairdiet #haircare #supplements #dermatology #reels
+
+- Held until 24 Dec 2026 20:00
+
+### Sat 26 Dec 2026, 10:30 — 2026-12-25-2000-reel-collagen-drinks.mp4
+
+_reel_
+
+🎬
+
+> Are collagen drinks worth it? The evidence is still limited. Some small studies show a little benefit, but your body breaks collagen down like any other protein. Protein and vitamin C from food help you make your own.
+> 
+> Sunscreen protects the collagen you already have.
+> 
+> #collagen #skinmyths #antiageing #skindiet #sunscreen #dermatology #reels
+
+- Held until 25 Dec 2026 20:00
