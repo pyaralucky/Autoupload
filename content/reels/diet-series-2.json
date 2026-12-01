@@ -1,0 +1,785 @@
+[
+ {
+  "n": 7,
+  "slug": "diet-pigmentation",
+  "label": "PIGMENTATION DIET",
+  "hook": [
+   "*Dark spots?*",
+   "Food can support",
+   "your treatment."
+  ],
+  "pics": [
+   "7h",
+   "7a",
+   "7b",
+   "7c"
+  ],
+  "items": [
+   [
+    "Vitamin C fruits",
+    "Amla, guava and oranges"
+   ],
+   [
+    "Colourful vegetables",
+    "Tomatoes, carrots and leafy greens"
+   ],
+   [
+    "Nuts and seeds",
+    "A source of vitamin E"
+   ]
+  ],
+  "note": [
+   "*Sunscreen* every day",
+   "matters more",
+   "than any food."
+  ],
+  "say": [
+   "Dark spots and uneven tone? Food can support your treatment.",
+   "Eat vitamin C rich fruits like amla, guava and oranges.",
+   "Add tomatoes, carrots and leafy greens for antioxidants.",
+   "Include nuts and seeds for vitamin E.",
+   "But sunscreen every day matters more than any food."
+  ],
+  "caption": "Dark spots and uneven tone? Food can support your treatment: vitamin C rich fruits, colourful vegetables, and nuts and seeds for vitamin E.\n\nBut daily sunscreen matters more than anything on your plate.",
+  "tags": "#pigmentation #darkspots #skindiet #sunscreen #skincaretips #dermatology #reels"
+ },
+ {
+  "n": 8,
+  "slug": "diet-dark-circles",
+  "label": "DARK CIRCLES",
+  "hook": [
+   "*Dark circles?*",
+   "Diet is one part",
+   "of the answer."
+  ],
+  "pics": [
+   "8h",
+   "8a",
+   "8b",
+   "8c"
+  ],
+  "items": [
+   [
+    "Iron-rich foods",
+    "Leafy greens, lentils and chickpeas"
+   ],
+   [
+    "Less salt",
+    "Salty snacks can cause puffiness"
+   ],
+   [
+    "Enough water",
+    "Through the day"
+   ]
+  ],
+  "note": [
+   "*Sleep* 7 to 8 hours.",
+   "No food can",
+   "replace that."
+  ],
+  "say": [
+   "Dark circles under your eyes? Diet is one part of the answer.",
+   "Low iron can make them look worse. Eat leafy greens, lentils and chickpeas.",
+   "Cut down on salty snacks, which can cause puffiness.",
+   "Drink enough water through the day.",
+   "And sleep seven to eight hours. No food can replace that."
+  ],
+  "caption": "Dark circles have many causes, and diet is one part of the answer. Eat iron-rich foods, cut down on salty snacks and drink enough water.\n\nAnd sleep seven to eight hours: no food can replace that.",
+  "tags": "#darkcircles #undereye #skindiet #skincaretips #healthyskin #dermatology #reels"
+ },
+ {
+  "n": 9,
+  "slug": "diet-oily-skin",
+  "label": "OILY SKIN DIET",
+  "hook": [
+   "*Oily skin* by noon?",
+   "Your plate may",
+   "play a part."
+  ],
+  "pics": [
+   "9h",
+   "9a",
+   "9b",
+   "9c"
+  ],
+  "items": [
+   [
+    "Less sugar and maida",
+    "Sweets, sugary drinks and refined flour"
+   ],
+   [
+    "More fibre",
+    "Vegetables, fruit and whole grains"
+   ],
+   [
+    "Smarter snacks",
+    "Dal, curd and nuts over fried food"
+   ]
+  ],
+  "note": [
+   "Wash your face",
+   "*twice a day,*",
+   "not more."
+  ],
+  "say": [
+   "Oily, shiny skin by noon? Your plate may play a part.",
+   "Cut down on sweets, sugary drinks and refined flour.",
+   "Fill up on fibre from vegetables, fruit and whole grains.",
+   "Choose dal, curd and nuts over fried snacks.",
+   "And wash your face twice a day, not more."
+  ],
+  "caption": "Oily, shiny skin by noon? Your plate may play a part. Cut down on sweets, sugary drinks and refined flour, eat more fibre, and choose dal, curd and nuts over fried snacks.\n\nWash your face twice a day, not more.",
+  "tags": "#oilyskin #skindiet #acne #skincaretips #healthyskin #dermatology #reels"
+ },
+ {
+  "n": 10,
+  "slug": "diet-grey-hair",
+  "label": "GREY HAIR DIET",
+  "hook": [
+   "*Grey hair* early?",
+   "Food plays a part."
+  ],
+  "pics": [
+   "10h",
+   "10a",
+   "10b",
+   "10c"
+  ],
+  "items": [
+   [
+    "Vitamin B12",
+    "Milk, curd, eggs or fish"
+   ],
+   [
+    "Iron-rich foods",
+    "Leafy greens and lentils"
+   ],
+   [
+    "Copper and zinc",
+    "Nuts, seeds and whole grains"
+   ]
+  ],
+  "note": [
+   "Greying very young?",
+   "Get a *blood test* done."
+  ],
+  "say": [
+   "Grey hair showing up early? Genes matter most, but food plays a part.",
+   "Low vitamin B12 is one cause. Include milk, curd, eggs or fish.",
+   "Eat iron-rich greens and lentils.",
+   "Add nuts, seeds and whole grains for copper and zinc.",
+   "If greying starts very young, get a blood test done."
+  ],
+  "caption": "Early grey hair is mostly down to genes, but food plays a part. Include vitamin B12 sources, iron-rich greens and lentils, and nuts, seeds and whole grains.\n\nIf greying starts very young, a blood test can check for a deficiency.",
+  "tags": "#greyhair #hairdiet #haircare #vitaminb12 #nutrition #dermatology #reels"
+ },
+ {
+  "n": 11,
+  "slug": "diet-eczema",
+  "label": "ECZEMA AND DIET",
+  "hook": [
+   "*Eczema?*",
+   "Be careful with",
+   "diet advice."
+  ],
+  "pics": [
+   "11h",
+   "11a",
+   "11b",
+   "11c"
+  ],
+  "items": [
+   [
+    "No blanket food bans",
+    "Do not cut out foods on your own"
+   ],
+   [
+    "Spot your own triggers",
+    "If a food causes flares, tell your doctor"
+   ],
+   [
+    "A balanced plate",
+    "Vegetables, fruit and healthy fats"
+   ]
+  ],
+  "note": [
+   "*Moisturise* every day.",
+   "It helps more",
+   "than any diet."
+  ],
+  "say": [
+   "Eczema or very sensitive skin? Be careful with diet advice.",
+   "There is no single eczema diet, so do not cut out foods on your own.",
+   "If a food clearly causes flares, tell your doctor.",
+   "Eat a balanced plate with vegetables, fruit and healthy fats.",
+   "And moisturise every day. That helps more than any diet."
+  ],
+  "caption": "There is no single eczema diet. Do not cut out foods on your own; if one food clearly causes flares, tell your doctor. Keep a balanced plate.\n\nDaily moisturising helps more than any diet.",
+  "tags": "#eczema #sensitiveskin #skindiet #skincaretips #moisturise #dermatology #reels"
+ },
+ {
+  "n": 12,
+  "slug": "diet-psoriasis",
+  "label": "PSORIASIS AND DIET",
+  "hook": [
+   "*Psoriasis:*",
+   "food cannot cure it,",
+   "but it can help."
+  ],
+  "pics": [
+   "12h",
+   "12a",
+   "12b",
+   "12c"
+  ],
+  "items": [
+   [
+    "A healthy weight",
+    "It helps treatment work better"
+   ],
+   [
+    "Limit alcohol",
+    "It can trigger flares"
+   ],
+   [
+    "A wholesome plate",
+    "Vegetables, fruit, whole grains and fish"
+   ]
+  ],
+  "note": [
+   "Keep taking your",
+   "*prescribed treatment.*"
+  ],
+  "say": [
+   "Living with psoriasis? Food cannot cure it, but it can help.",
+   "Keeping a healthy weight makes treatment work better.",
+   "Limit alcohol, which can trigger flares.",
+   "Eat more vegetables, fruit, whole grains and fish.",
+   "And keep taking the treatment your dermatologist prescribed."
+  ],
+  "caption": "Food cannot cure psoriasis, but it can help. A healthy weight makes treatment work better, alcohol can trigger flares, and a plate rich in vegetables, fruit, whole grains and fish supports your skin.\n\nKeep taking the treatment your dermatologist prescribed.",
+  "tags": "#psoriasis #skindiet #skinhealth #nutrition #skincaretips #dermatology #reels"
+ },
+ {
+  "n": 13,
+  "slug": "diet-hives",
+  "label": "HIVES AND FOOD",
+  "hook": [
+   "Itchy welts that",
+   "come and go?",
+   "It may be *hives.*"
+  ],
+  "pics": [
+   "13h",
+   "13a",
+   "13b",
+   "13c"
+  ],
+  "items": [
+   [
+    "Possible triggers",
+    "Shellfish, eggs, nuts and food colours"
+   ],
+   [
+    "Keep a food diary",
+    "To spot a pattern"
+   ],
+   [
+    "No blanket bans",
+    "Do not avoid many foods without testing"
+   ]
+  ],
+  "note": [
+   "Lips or throat swelling?",
+   "Go to a *hospital*",
+   "*immediately.*"
+  ],
+  "say": [
+   "Itchy red welts that come and go? That may be hives.",
+   "Food is one possible trigger. Common ones are shellfish, eggs, nuts and food colours.",
+   "Keep a simple food diary to spot a pattern.",
+   "Do not ban many foods without testing.",
+   "If your lips or throat swell, go to a hospital immediately."
+  ],
+  "caption": "Itchy welts that come and go may be hives. Food is one possible trigger: shellfish, eggs, nuts and food colours are common ones. Keep a food diary, and do not ban many foods without testing.\n\nSwelling of the lips or throat is an emergency: go to a hospital immediately.",
+  "tags": "#hives #urticaria #skinallergy #skincaretips #skinhealth #dermatology #reels"
+ },
+ {
+  "n": 14,
+  "slug": "vitamin-c-for-skin",
+  "label": "VITAMIN C",
+  "hook": [
+   "*Vitamin C*",
+   "helps your skin",
+   "make collagen."
+  ],
+  "pics": [
+   "14h",
+   "14a",
+   "14b",
+   "14c"
+  ],
+  "items": [
+   [
+    "Amla",
+    "One of the richest sources"
+   ],
+   [
+    "Guava, oranges and lemon",
+    "Easy to add every day"
+   ],
+   [
+    "Tomatoes and capsicum",
+    "Fresh coriander too"
+   ]
+  ],
+  "note": [
+   "For most people,",
+   "*food is enough.*",
+   "Tablets are rarely needed."
+  ],
+  "say": [
+   "Vitamin C helps your skin make collagen. Here is where to get it.",
+   "Amla is one of the richest sources.",
+   "Guava, oranges and lemon are easy to add every day.",
+   "So are tomatoes, capsicum and fresh coriander.",
+   "For most people, food is enough. Tablets are rarely needed."
+  ],
+  "caption": "Vitamin C helps your skin make collagen. Amla is one of the richest sources; guava, oranges, lemon, tomatoes, capsicum and fresh coriander are easy to add every day.\n\nFor most people, food is enough and tablets are rarely needed.",
+  "tags": "#vitaminc #amla #skindiet #collagen #healthyskin #dermatology #reels"
+ },
+ {
+  "n": 15,
+  "slug": "iron-for-hair",
+  "label": "IRON FOR HAIR",
+  "hook": [
+   "Vegetarian and",
+   "losing hair?",
+   "Check your *iron.*"
+  ],
+  "pics": [
+   "15h",
+   "15a",
+   "15b",
+   "15c"
+  ],
+  "items": [
+   [
+    "Plant sources of iron",
+    "Leafy greens, lentils, chickpeas and ragi"
+   ],
+   [
+    "Add lemon or amla",
+    "Vitamin C helps you absorb iron"
+   ],
+   [
+    "Tea and coffee later",
+    "Not right after meals"
+   ]
+  ],
+  "note": [
+   "No iron tablets",
+   "without a *blood test.*"
+  ],
+  "say": [
+   "Vegetarian and losing hair? Check your iron.",
+   "Eat leafy greens, lentils, chickpeas and ragi.",
+   "Add lemon or amla to the meal. Vitamin C helps you absorb iron.",
+   "Avoid tea or coffee right after meals.",
+   "Do not start iron tablets without a blood test."
+  ],
+  "caption": "Vegetarian and losing hair? Check your iron. Eat leafy greens, lentils, chickpeas and ragi, add lemon or amla to help absorb it, and keep tea and coffee away from meals.\n\nDo not start iron tablets without a blood test.",
+  "tags": "#hairfall #iron #hairdiet #vegetarian #haircare #dermatology #reels"
+ },
+ {
+  "n": 16,
+  "slug": "vegetarian-protein",
+  "label": "VEGETARIAN PROTEIN",
+  "hook": [
+   "Vegetarian?",
+   "Plenty of *protein*",
+   "options."
+  ],
+  "pics": [
+   "16h",
+   "16a",
+   "16b",
+   "16c"
+  ],
+  "items": [
+   [
+    "Dal, rajma and chickpeas",
+    "At lunch and dinner"
+   ],
+   [
+    "Paneer, curd and milk",
+    "Through the day"
+   ],
+   [
+    "Soya, sprouts and peanuts",
+    "As snacks"
+   ]
+  ],
+  "note": [
+   "Some *protein*",
+   "at *every meal.*"
+  ],
+  "say": [
+   "Skin, hair and nails are built from protein. Vegetarian? You have plenty of options.",
+   "Dal, rajma and chickpeas at lunch and dinner.",
+   "Paneer, curd and milk through the day.",
+   "Soya, sprouts and peanuts as snacks.",
+   "Aim for some protein at every meal."
+  ],
+  "caption": "Skin, hair and nails are built from protein, and vegetarians have plenty of options: dal, rajma and chickpeas at meals, paneer, curd and milk through the day, and soya, sprouts and peanuts as snacks.\n\nAim for some protein at every meal.",
+  "tags": "#protein #vegetarian #skindiet #hairdiet #nutrition #dermatology #reels"
+ },
+ {
+  "n": 17,
+  "slug": "vitamin-d",
+  "label": "VITAMIN D",
+  "hook": [
+   "Low *vitamin D*",
+   "is very common",
+   "in India."
+  ],
+  "pics": [
+   "17h",
+   "17a",
+   "17b",
+   "17c"
+  ],
+  "items": [
+   [
+    "A little morning sun",
+    "It helps your body make vitamin D"
+   ],
+   [
+    "Few food sources",
+    "Eggs, fish and fortified milk"
+   ],
+   [
+    "Supplements",
+    "Many people need one"
+   ]
+  ],
+  "note": [
+   "*Blood test* first.",
+   "Take only the dose",
+   "your doctor advises."
+  ],
+  "say": [
+   "Low vitamin D is very common in India, and it may affect skin and hair.",
+   "A short time in morning sunlight helps your body make it.",
+   "Food sources are few: eggs, fish and fortified milk.",
+   "Many people need a supplement.",
+   "But get a blood test first, and take only the dose your doctor advises."
+  ],
+  "caption": "Low vitamin D is very common in India. A short time in morning sunlight helps, food sources are few, and many people need a supplement.\n\nGet a blood test first, and take only the dose your doctor advises.",
+  "tags": "#vitamind #skinhealth #hairfall #nutrition #skincaretips #dermatology #reels"
+ },
+ {
+  "n": 18,
+  "slug": "biotin-facts",
+  "label": "BIOTIN FACTS",
+  "hook": [
+   "*Biotin* tablets",
+   "for hair fall?",
+   "Hear this first."
+  ],
+  "pics": [
+   "18h",
+   "18a",
+   "18b",
+   "18c"
+  ],
+  "items": [
+   [
+    "Deficiency is rare",
+    "Most people get enough from food"
+   ],
+   [
+    "Extra is unlikely to help",
+    "Unless you are deficient"
+   ],
+   [
+    "Food sources",
+    "Eggs, nuts, seeds and whole grains"
+   ]
+  ],
+  "note": [
+   "High doses can distort",
+   "*blood test* results.",
+   "Tell your doctor."
+  ],
+  "say": [
+   "Thinking of biotin tablets for hair fall? Hear this first.",
+   "True biotin deficiency is rare.",
+   "If you are not deficient, extra biotin is unlikely to help.",
+   "Eggs, nuts, seeds and whole grains give you enough.",
+   "High doses can also give wrong results in blood tests, so tell your doctor."
+  ],
+  "caption": "Thinking of biotin for hair fall? True deficiency is rare, and extra biotin is unlikely to help if you are not deficient. Eggs, nuts, seeds and whole grains give you enough.\n\nHigh doses can distort some blood test results, so tell your doctor if you take it.",
+  "tags": "#biotin #hairfall #hairdiet #haircare #supplements #dermatology #reels"
+ },
+ {
+  "n": 19,
+  "slug": "chocolate-and-pimples",
+  "label": "MYTH OR FACT",
+  "hook": [
+   "Does *chocolate*",
+   "cause pimples?",
+   "Not exactly."
+  ],
+  "pics": [
+   "19h",
+   "19a",
+   "19b",
+   "19c"
+  ],
+  "items": [
+   [
+    "Cocoa is not the problem",
+    "The evidence does not blame cocoa"
+   ],
+   [
+    "Sugar and milk are",
+    "They can worsen acne in some people"
+   ],
+   [
+    "A better choice",
+    "A small piece of dark chocolate"
+   ]
+  ],
+  "note": [
+   "Break out every time?",
+   "*Cut down* and see",
+   "what changes."
+  ],
+  "say": [
+   "Does chocolate cause pimples? Not exactly.",
+   "Cocoa itself is not the problem.",
+   "The sugar and milk in most chocolate can worsen acne in some people.",
+   "A small piece of dark chocolate is a better choice.",
+   "If you break out every time, cut down and see what changes."
+  ],
+  "caption": "Does chocolate cause pimples? Not exactly. Cocoa itself is not the problem; the sugar and milk in most chocolate can worsen acne in some people. A small piece of dark chocolate is a better choice.\n\nIf you break out every time, cut down and see what changes.",
+  "tags": "#acnemyths #chocolate #pimples #acne #skincaretips #dermatology #reels"
+ },
+ {
+  "n": 20,
+  "slug": "oily-food-oily-skin",
+  "label": "MYTH OR FACT",
+  "hook": [
+   "Does *oily food*",
+   "make skin oily?",
+   "Not directly."
+  ],
+  "pics": [
+   "20h",
+   "20a",
+   "20b",
+   "20c"
+  ],
+  "items": [
+   [
+    "Not a direct link",
+    "Oil you eat does not come out of your pores"
+   ],
+   [
+    "Sugar matters more",
+    "High-sugar foods have a stronger link with acne"
+   ],
+   [
+    "Fried snacks still count",
+    "Often high in refined flour and sugar too"
+   ]
+  ],
+  "note": [
+   "Eat them *less,*",
+   "for your skin",
+   "and your health."
+  ],
+  "say": [
+   "Does oily food make your skin oily? Not directly.",
+   "Oil you eat does not come out through your pores.",
+   "High-sugar foods have a stronger link with acne.",
+   "But fried snacks are often high in refined flour and sugar too.",
+   "So eat them less, for your skin and your health."
+  ],
+  "caption": "Does oily food make your skin oily? Not directly: oil you eat does not come out through your pores. High-sugar foods have a stronger link with acne, and fried snacks are often high in refined flour and sugar too.\n\nEat them less, for your skin and your health.",
+  "tags": "#acnemyths #oilyskin #acne #skindiet #skincaretips #dermatology #reels"
+ },
+ {
+  "n": 21,
+  "slug": "water-and-clear-skin",
+  "label": "MYTH OR FACT",
+  "hook": [
+   "Will more *water*",
+   "clear your skin?",
+   "Only partly."
+  ],
+  "pics": [
+   "21h",
+   "21a",
+   "21b",
+   "21c"
+  ],
+  "items": [
+   [
+    "Dehydration shows",
+    "Skin can look dull and tired"
+   ],
+   [
+    "Not a cure",
+    "Extra water will not clear acne or pigmentation"
+   ],
+   [
+    "How much?",
+    "Enough that you are not thirsty"
+   ]
+  ],
+  "note": [
+   "Real skin problems need",
+   "the *right treatment.*"
+  ],
+  "say": [
+   "Will drinking more water clear your skin? Only partly.",
+   "Being dehydrated can make skin look dull and tired.",
+   "But extra water will not cure acne or pigmentation.",
+   "Drink enough that you are not thirsty through the day.",
+   "For real skin problems, you need the right treatment."
+  ],
+  "caption": "Will drinking more water clear your skin? Only partly. Dehydration can make skin look dull, but extra water will not cure acne or pigmentation. Drink enough that you are not thirsty.\n\nReal skin problems need the right treatment.",
+  "tags": "#skinmyths #hydration #clearskin #skincaretips #healthyskin #dermatology #reels"
+ },
+ {
+  "n": 22,
+  "slug": "collagen-drinks",
+  "label": "COLLAGEN FACTS",
+  "hook": [
+   "Are *collagen drinks*",
+   "worth it?"
+  ],
+  "pics": [
+   "22h",
+   "22a",
+   "22b",
+   "22c"
+  ],
+  "items": [
+   [
+    "Limited evidence",
+    "Some small studies show a little benefit"
+   ],
+   [
+    "It is still a protein",
+    "Your body breaks it down like any other"
+   ],
+   [
+    "Make your own",
+    "Protein and vitamin C from food"
+   ]
+  ],
+  "note": [
+   "*Sunscreen* protects",
+   "the collagen",
+   "you already have."
+  ],
+  "say": [
+   "Are collagen drinks worth it? The evidence is still limited.",
+   "Some small studies show a little benefit for skin.",
+   "But your body breaks collagen down like any other protein.",
+   "Protein and vitamin C from food help you make your own.",
+   "Sunscreen protects the collagen you already have."
+  ],
+  "caption": "Are collagen drinks worth it? The evidence is still limited. Some small studies show a little benefit, but your body breaks collagen down like any other protein. Protein and vitamin C from food help you make your own.\n\nSunscreen protects the collagen you already have.",
+  "tags": "#collagen #skinmyths #antiageing #skindiet #sunscreen #dermatology #reels"
+ },
+ {
+  "n": 23,
+  "slug": "winter-skin-plate",
+  "label": "WINTER SKIN PLATE",
+  "hook": [
+   "*Winter* brings",
+   "the best food",
+   "for your skin."
+  ],
+  "pics": [
+   "23h",
+   "23a",
+   "23b",
+   "23c"
+  ],
+  "items": [
+   [
+    "Winter fruits",
+    "Oranges, guava and amla"
+   ],
+   [
+    "Fresh greens and carrots",
+    "Spinach and seasonal saga"
+   ],
+   [
+    "Til and peanuts",
+    "Jaggery sweets in small amounts"
+   ]
+  ],
+  "note": [
+   "Eat what is *in season,*",
+   "and keep moisturising."
+  ],
+  "say": [
+   "Winter in Odisha brings the best food for your skin.",
+   "Oranges, guava and amla for vitamin C.",
+   "Carrots, spinach and other fresh greens.",
+   "Sesame seeds, peanuts and jaggery sweets in small amounts.",
+   "Eat what is in season, and keep moisturising."
+  ],
+  "caption": "Winter in Odisha brings the best food for your skin: oranges, guava and amla, carrots and fresh saga, and til, peanuts and jaggery sweets in small amounts.\n\nEat what is in season, and keep moisturising.",
+  "tags": "#winterskincare #odisha #skindiet #seasonalfood #healthyskin #dermatology #reels"
+ },
+ {
+  "n": 24,
+  "slug": "festive-season-skin",
+  "label": "FESTIVE SEASON",
+  "hook": [
+   "*Festive season?*",
+   "Sweets without",
+   "the breakouts."
+  ],
+  "pics": [
+   "24h",
+   "24a",
+   "24b",
+   "24c"
+  ],
+  "items": [
+   [
+    "Sweets after a meal",
+    "Not on an empty stomach"
+   ],
+   [
+    "One or two favourites",
+    "Not everything on the table"
+   ],
+   [
+    "Balance the plate",
+    "Water, fruit and salad"
+   ]
+  ],
+  "note": [
+   "Never sleep with",
+   "*make-up* on."
+  ],
+  "say": [
+   "Wedding and festival season? Enjoy the sweets without the breakouts.",
+   "Have sweets after a meal, not on an empty stomach.",
+   "Pick one or two favourites, not everything on the table.",
+   "Drink water, and keep fruit and salad on your plate.",
+   "And never sleep with make-up on."
+  ],
+  "caption": "Wedding and festival season? Enjoy the sweets without the breakouts: have them after a meal, pick one or two favourites, and keep water, fruit and salad on your plate.\n\nAnd never sleep with make-up on.",
+  "tags": "#festiveseason #weddingseason #acne #skindiet #skincaretips #dermatology #reels"
+ }
+]
