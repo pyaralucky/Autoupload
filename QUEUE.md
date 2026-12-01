@@ -1,12 +1,17 @@
 # Upcoming posts
 
-48 queued. Times are estimates in Asia/Kolkata.
+63 queued. Times are estimates in Asia/Kolkata.
 
 ## Grid
 
 Newest at the top left, as the profile grid will look once everything is posted.
 
 <table>
+<tr><td>🎬</td><td>🎬</td><td>🎬</td></tr>
+<tr><td>🎬</td><td>🎬</td><td>🎬</td></tr>
+<tr><td>🎬</td><td>🎬</td><td>🎬</td></tr>
+<tr><td>🎬</td><td>🎬</td><td>🎬</td></tr>
+<tr><td>🎬</td><td>🎬</td><td>🎬</td></tr>
 <tr><td>🎬</td><td>🎬</td><td>🎬</td></tr>
 <tr><td>🎬</td><td>🎬</td><td>🎬</td></tr>
 <tr><td>🎬</td><td>🎬</td><td>🎬</td></tr>
@@ -674,3 +679,273 @@ _reel_
 > #collagen #skinmyths #antiageing #skindiet #sunscreen #dermatology #reels
 
 - Held until 25 Dec 2026 20:00
+
+### Sun 27 Dec 2026, 10:30 — 2026-12-26-2000-reel-winter-face-routine.mp4
+
+_reel_
+
+🎬
+
+> Winter face care needs just three steps.
+> 
+> • Gentle cleanser: soap-free, twice a day
+> • Moisturise on damp skin: within minutes of washing
+> • Sunscreen every morning: even on cool days
+> 
+> Skip harsh scrubs until the weather warms up.
+> 
+> #winterskincare #skincareroutine #dryskin #moisturiser #skincaretips #dermatology #reels
+
+- Held until 26 Dec 2026 20:00
+
+### Mon 28 Dec 2026, 10:30 — 2026-12-27-2000-reel-cracked-heels.mp4
+
+_reel_
+
+🎬
+
+> Cracked heels every winter? Here is what works.
+> 
+> • Soak for ten minutes: lukewarm water, not hot
+> • Thick cream on damp feet: urea cream or petroleum jelly
+> • Cotton socks at night: to seal the moisture in
+> 
+> Deep, painful or bleeding cracks need a doctor, especially if you have diabetes.
+> 
+> #crackedheels #footcare #winterskincare #dryskin #skincaretips #dermatology #reels
+
+- Held until 27 Dec 2026 20:00
+
+### Tue 29 Dec 2026, 10:30 — 2026-12-28-2000-reel-chapped-lips.mp4
+
+_reel_
+
+🎬
+
+> Chapped lips? Licking them makes it worse.
+> 
+> • Stop licking: saliva dries lips further
+> • Seal with a plain balm: petroleum jelly, several times a day
+> • Skip flavours and scents: they can irritate
+> 
+> Lips that stay cracked for weeks need a check-up.
+> 
+> #chappedlips #lipcare #winterskincare #dryskin #skincaretips #dermatology #reels
+
+- Held until 28 Dec 2026 20:00
+
+### Wed 30 Dec 2026, 10:30 — 2026-12-29-2000-reel-hot-showers-winter-itch.mp4
+
+_reel_
+
+🎬
+
+> Itchy skin after a hot winter bath? The water is part of the problem.
+> 
+> • Hot water strips oils: that leaves skin dry and itchy
+> • Lukewarm and short: under ten minutes
+> • Moisturise within three minutes: pat dry first
+> 
+> Use a mild soap, and only where you need it.
+> 
+> #winteritch #dryskin #skincaretips #moisturise #dermatology #reels
+
+- Held until 29 Dec 2026 20:00
+
+### Thu 31 Dec 2026, 10:30 — 2026-12-30-2000-reel-winter-dry-scalp.mp4
+
+_reel_
+
+🎬
+
+> White flakes in winter? It may be a dry scalp, not dandruff.
+> 
+> • Tell them apart: dry scalp: small white flakes. Dandruff: larger, oily
+> • Dry scalp: wash less often, lukewarm water
+> • Dandruff: medicated shampoo works better than oil
+> 
+> If the scalp is red, thick or very itchy, see a dermatologist.
+> 
+> #dandruff #dryscalp #scalpcare #haircare #skincaretips #dermatology #reels
+
+- Held until 30 Dec 2026 20:00
+
+### Fri 01 Jan 2027, 10:30 — 2026-12-31-2000-reel-hand-care.mp4
+
+_reel_
+
+🎬
+
+> Washing your hands many times a day? Protect them.
+> 
+> • Mild soap, lukewarm water: hot water dries hands faster
+> • Cream after every wash: keep a tube by the sink
+> • Gloves for wet work: dishes and cleaning
+> 
+> Cracks or a rash that will not heal may be hand eczema.
+> 
+> #handcare #dryhands #handeczema #skincaretips #dermatology #reels
+
+- Held until 31 Dec 2026 20:00
+
+### Sat 02 Jan 2027, 10:30 — 2027-01-01-2000-reel-new-year-skin-resolutions.mp4
+
+_reel_
+
+🎬
+
+> Three skin resolutions that are worth keeping.
+> 
+> • Sunscreen every morning: all year round
+> • Make-up off before bed: every night
+> • Stop picking: pimples, scabs and dry skin
+> 
+> Small habits, kept all year, do more than any expensive cream.
+> 
+> #newyear #skincareresolutions #skincaretips #healthyskin #dermatology #reels
+
+- Held until 01 Jan 2027 20:00
+
+### Sun 03 Jan 2027, 10:30 — 2027-01-02-2000-reel-sunscreen-two-finger-rule.mp4
+
+_reel_
+
+🎬
+
+> Most people use far too little sunscreen.
+> 
+> • Two finger lengths: for the face and neck
+> • Fifteen minutes before: give it time to settle
+> • Reapply outdoors: every two to three hours
+> 
+> Too little sunscreen gives much less protection than the label says.
+> 
+> #sunscreen #spf #sunprotection #skincaretips #dermatology #reels
+
+- Held until 02 Jan 2027 20:00
+
+### Mon 04 Jan 2027, 10:30 — 2027-01-03-2000-reel-sunscreen-indoors-winter.mp4
+
+_reel_
+
+🎬
+
+> Do you need sunscreen indoors, or in winter? Often, yes.
+> 
+> • UVA passes through glass: and through clouds
+> • It works all year: tanning, pigmentation and ageing
+> • Near windows or travelling: apply it
+> 
+> On a fully indoor day away from windows, you can skip it.
+> 
+> #sunscreen #uva #sunprotection #pigmentation #skincaretips #dermatology #reels
+
+- Held until 03 Jan 2027 20:00
+
+### Tue 05 Jan 2027, 10:30 — 2027-01-04-2000-reel-spf-numbers-explained.mp4
+
+_reel_
+
+🎬
+
+> What do the numbers on your sunscreen mean?
+> 
+> • SPF 30 or higher: protection against burning rays
+> • PA +++ or more: against tanning and ageing rays
+> • Broad spectrum: look for it on the label
+> 
+> A higher number does not mean you can apply less.
+> 
+> #sunscreen #spf #sunprotection #skincaretips #dermatology #reels
+
+- Held until 04 Jan 2027 20:00
+
+### Wed 06 Jan 2027, 10:30 — 2027-01-05-2000-reel-tanning-what-helps.mp4
+
+_reel_
+
+🎬
+
+> Got a tan? Here is what actually helps it fade.
+> 
+> • It fades in weeks: if you protect your skin
+> • Sunscreen and shade: stop it getting darker
+> • Skip lemon and scrubs: they can irritate and darken skin
+> 
+> Patchy darkness that does not fade may be pigmentation, not a tan.
+> 
+> #tanning #suntan #sunscreen #pigmentation #skincaretips #dermatology #reels
+
+- Held until 05 Jan 2027 20:00
+
+### Thu 07 Jan 2027, 10:30 — 2027-01-06-2000-reel-melasma-triggers.mp4
+
+_reel_
+
+🎬
+
+> Melasma, the brown patches on the cheeks? Three things make it worse.
+> 
+> • Sun exposure: even a little, every day
+> • Heat: such as long hours near a stove
+> • Steroid and fairness creams: used without medical advice
+> 
+> Melasma can be controlled, but it needs patience and daily sunscreen.
+> 
+> #melasma #pigmentation #sunscreen #skincaretips #dermatology #reels
+
+- Held until 06 Jan 2027 20:00
+
+### Fri 08 Jan 2027, 10:30 — 2027-01-07-2000-reel-steroid-fairness-creams.mp4
+
+_reel_
+
+🎬
+
+> Using a fairness cream from the medical shop? Check the label.
+> 
+> • Hidden steroids: some fairness creams contain them
+> • The damage: redness, pimples, thin skin, visible veins
+> • Do not stop suddenly: it can cause a flare
+> 
+> Bring the tube to your dermatologist and stop it safely.
+> 
+> #steroidcream #fairnesscream #skinsafety #dermatology #skincaretips #dermatology #reels
+
+- Held until 07 Jan 2027 20:00
+
+### Sat 09 Jan 2027, 10:30 — 2027-01-08-2000-reel-dark-neck-insulin.mp4
+
+_reel_
+
+🎬
+
+> Dark, velvety skin on the neck or underarms? It is not dirt.
+> 
+> • It is not dirt: scrubbing can make it worse
+> • Often linked to insulin: and to weight gain
+> • Check your blood sugar: a simple test
+> 
+> Treating the cause helps the skin more than any cream.
+> 
+> #darkneck #acanthosisnigricans #insulinresistance #skinhealth #skincaretips #dermatology #reels
+
+- Held until 08 Jan 2027 20:00
+
+### Sun 10 Jan 2027, 10:30 — 2027-01-09-2000-reel-simple-acne-routine.mp4
+
+_reel_
+
+🎬
+
+> Acne does not need ten products. It needs three.
+> 
+> • Gentle face wash: twice a day
+> • Light moisturiser: non-comedogenic
+> • One prescribed treatment: chosen by your dermatologist
+> 
+> Give it eight to twelve weeks before judging the result.
+> 
+> #acne #acneroutine #pimples #skincaretips #dermatology #reels
+
+- Held until 09 Jan 2027 20:00
