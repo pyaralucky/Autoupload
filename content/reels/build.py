@@ -238,7 +238,7 @@ def build(spec):
     out = f"{D}/out/{n:02d}-{spec['slug']}.mp4"
     ff = subprocess.Popen(["ffmpeg", "-y", "-loglevel", "error", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}", "-r", str(FPS), "-i", "-",
         "-i", vpath, "-i", f"{D}/a/music.mp3", "-filter_complex",
-        f"[1:a]aresample=48000,loudnorm=I=-15:TP=-1.5,asplit[v][sc];[2:a]aresample=48000,loudnorm=I=-26:TP=-3,afade=t=in:d=0.4,afade=t=out:st={DUR-1.6}:d=1.6[m0];"
+        f"[1:a]aresample=48000,loudnorm=I=-15:TP=-1.5,aresample=48000,asplit[v][sc];[2:a]aresample=48000,loudnorm=I=-26:TP=-3,aresample=48000,afade=t=in:d=0.4,afade=t=out:st={DUR-1.6}:d=1.6[m0];"
         f"[m0][sc]sidechaincompress=threshold=0.05:ratio=4:attack=40:release=400[m];[v][m]amix=inputs=2:duration=first:normalize=0,pan=stereo|c0=c0|c1=c0[a]",
         "-map", "0:v", "-map", "[a]", "-c:v", "libx264", "-preset", "medium", "-crf", "20", "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "192k",
         "-ar", "48000", "-movflags", "+faststart", "-t", f"{DUR:.2f}", out], stdin=subprocess.PIPE)
@@ -255,6 +255,11 @@ def build(spec):
         for i, m in enumerate(marks):
             if abs(t - m) < 0.5 / FPS: stills[i] = img.copy()
     ff.stdin.close(); ff.wait()
+    # the sound must run the full length: loudnorm changes the sample rate, and a mix at
+    # the wrong rate once ended the audio three seconds early, cutting the closing line
+    got = float(subprocess.run(["ffprobe", "-v", "error", "-select_streams", "a", "-show_entries", "stream=duration", "-of", "csv=p=0", out],
+                               capture_output=True, text=True).stdout.strip())
+    assert got >= DUR - 0.1, f"audio is {got:.2f}s but the video is {DUR:.2f}s"
     sheet = Image.new("RGB", (len(marks) * 270, 480))
     for i in sorted(stills): sheet.paste(stills[i].resize((270, 480)), (i * 270, 0))
     sheet.save(f"{D}/out/{n:02d}-frames.jpg", quality=88); stills[0].save(f"{D}/out/{n:02d}-cover.jpg", quality=90)
