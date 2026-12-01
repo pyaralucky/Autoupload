@@ -1,6 +1,6 @@
 # Upcoming posts
 
-63 queued. Times are estimates in Asia/Kolkata.
+79 queued. Times are estimates in Asia/Kolkata.
 
 ## Grid
 
@@ -18,16 +18,22 @@ Newest at the top left, as the profile grid will look once everything is posted.
 <tr><td>🎬</td><td>🎬</td><td>🎬</td></tr>
 <tr><td>🎬</td><td>🎬</td><td>🎬</td></tr>
 <tr><td>🎬</td><td>🎬</td><td>🎬</td></tr>
-<tr><td>🎬</td><td><img src="queue/auto-20261129-08-hair-fall%2Bodia/1.jpg" width="220" alt="auto-20261129-08-hair-fall+odia"></td><td><img src="queue/auto-20261129-08-hair-fall/1.jpg" width="220" alt="auto-20261129-08-hair-fall"></td></tr>
-<tr><td>🎬</td><td><img src="queue/auto-20261129-07-winter-moisturise%2Bodia/1.jpg" width="220" alt="auto-20261129-07-winter-moisturise+odia"></td><td><img src="queue/auto-20261129-07-winter-moisturise/1.jpg" width="220" alt="auto-20261129-07-winter-moisturise"></td></tr>
-<tr><td><img src="queue/auto-20261129-06-fairness-creams%2Bodia/1.jpg" width="220" alt="auto-20261129-06-fairness-creams+odia"></td><td><img src="queue/auto-20261129-06-fairness-creams/1.jpg" width="220" alt="auto-20261129-06-fairness-creams"></td><td>🎬</td></tr>
-<tr><td><img src="queue/auto-20261129-05-pigmentation-treatment%2Bodia/1.jpg" width="220" alt="auto-20261129-05-pigmentation-treatment+odia"></td><td><img src="queue/auto-20261129-05-pigmentation-treatment/1.jpg" width="220" alt="auto-20261129-05-pigmentation-treatment"></td><td><img src="queue/auto-20261129-04-reapply-sunscreen%2Bodia/1.jpg" width="220" alt="auto-20261129-04-reapply-sunscreen+odia"></td></tr>
-<tr><td><img src="queue/auto-20261129-04-reapply-sunscreen/1.jpg" width="220" alt="auto-20261129-04-reapply-sunscreen"></td><td>🎬</td><td><img src="queue/auto-20261129-03-sunscreen-winter-indoors%2Bodia/1.jpg" width="220" alt="auto-20261129-03-sunscreen-winter-indoors+odia"></td></tr>
-<tr><td><img src="queue/auto-20261129-03-sunscreen-winter-indoors/1.jpg" width="220" alt="auto-20261129-03-sunscreen-winter-indoors"></td><td><img src="queue/auto-20261129-02-acne-treatment%2Bodia/1.jpg" width="220" alt="auto-20261129-02-acne-treatment+odia"></td><td><img src="queue/auto-20261129-02-acne-treatment/1.jpg" width="220" alt="auto-20261129-02-acne-treatment"></td></tr>
-<tr><td>🎬</td><td><img src="queue/auto-20261129-01-gentle-cleanser%2Bodia/1.jpg" width="220" alt="auto-20261129-01-gentle-cleanser+odia"></td><td><img src="queue/auto-20261129-01-gentle-cleanser/1.jpg" width="220" alt="auto-20261129-01-gentle-cleanser"></td></tr>
-<tr><td><img src="queue/auto-20261128-02-laser-hair-reduction%2Bodia/1.jpg" width="220" alt="auto-20261128-02-laser-hair-reduction+odia"></td><td><img src="queue/auto-20261128-02-laser-hair-reduction/1.jpg" width="220" alt="auto-20261128-02-laser-hair-reduction"></td><td>🎬</td></tr>
-<tr><td><img src="queue/auto-20261128-01-chemical-peels%2Bodia/1.jpg" width="220" alt="auto-20261128-01-chemical-peels+odia"></td><td><img src="queue/auto-20261128-01-chemical-peels/1.jpg" width="220" alt="auto-20261128-01-chemical-peels"></td><td><img src="queue/auto-20261127-14-acne-dirty-skin%2Bodia/1.jpg" width="220" alt="auto-20261127-14-acne-dirty-skin+odia"></td></tr>
-<tr><td><img src="queue/auto-20261127-14-acne-dirty-skin/1.jpg" width="220" alt="auto-20261127-14-acne-dirty-skin"></td><td><img src="queue/auto-20261127-13-one-product-at-a-time%2Bodia/1.jpg" width="220" alt="auto-20261127-13-one-product-at-a-time+odia"></td><td><img src="queue/auto-20261127-13-one-product-at-a-time/1.jpg" width="220" alt="auto-20261127-13-one-product-at-a-time"></td></tr>
+<tr><td>🎬</td><td>🎬</td><td>🎬</td></tr>
+<tr><td>🎬</td><td>🎬</td><td>🎬</td></tr>
+<tr><td>🎬</td><td>🎬</td><td>🎬</td></tr>
+<tr><td>🎬</td><td>🎬</td><td>🎬</td></tr>
+<tr><td>🎬</td><td>🎬</td><td>🎬</td></tr>
+<tr><td>🎬</td><td>🎬</td><td><img src="queue/auto-20261129-08-hair-fall%2Bodia/1.jpg" width="220" alt="auto-20261129-08-hair-fall+odia"></td></tr>
+<tr><td><img src="queue/auto-20261129-08-hair-fall/1.jpg" width="220" alt="auto-20261129-08-hair-fall"></td><td>🎬</td><td><img src="queue/auto-20261129-07-winter-moisturise%2Bodia/1.jpg" width="220" alt="auto-20261129-07-winter-moisturise+odia"></td></tr>
+<tr><td><img src="queue/auto-20261129-07-winter-moisturise/1.jpg" width="220" alt="auto-20261129-07-winter-moisturise"></td><td><img src="queue/auto-20261129-06-fairness-creams%2Bodia/1.jpg" width="220" alt="auto-20261129-06-fairness-creams+odia"></td><td><img src="queue/auto-20261129-06-fairness-creams/1.jpg" width="220" alt="auto-20261129-06-fairness-creams"></td></tr>
+<tr><td>🎬</td><td><img src="queue/auto-20261129-05-pigmentation-treatment%2Bodia/1.jpg" width="220" alt="auto-20261129-05-pigmentation-treatment+odia"></td><td><img src="queue/auto-20261129-05-pigmentation-treatment/1.jpg" width="220" alt="auto-20261129-05-pigmentation-treatment"></td></tr>
+<tr><td><img src="queue/auto-20261129-04-reapply-sunscreen%2Bodia/1.jpg" width="220" alt="auto-20261129-04-reapply-sunscreen+odia"></td><td><img src="queue/auto-20261129-04-reapply-sunscreen/1.jpg" width="220" alt="auto-20261129-04-reapply-sunscreen"></td><td>🎬</td></tr>
+<tr><td><img src="queue/auto-20261129-03-sunscreen-winter-indoors%2Bodia/1.jpg" width="220" alt="auto-20261129-03-sunscreen-winter-indoors+odia"></td><td><img src="queue/auto-20261129-03-sunscreen-winter-indoors/1.jpg" width="220" alt="auto-20261129-03-sunscreen-winter-indoors"></td><td><img src="queue/auto-20261129-02-acne-treatment%2Bodia/1.jpg" width="220" alt="auto-20261129-02-acne-treatment+odia"></td></tr>
+<tr><td><img src="queue/auto-20261129-02-acne-treatment/1.jpg" width="220" alt="auto-20261129-02-acne-treatment"></td><td>🎬</td><td><img src="queue/auto-20261129-01-gentle-cleanser%2Bodia/1.jpg" width="220" alt="auto-20261129-01-gentle-cleanser+odia"></td></tr>
+<tr><td><img src="queue/auto-20261129-01-gentle-cleanser/1.jpg" width="220" alt="auto-20261129-01-gentle-cleanser"></td><td><img src="queue/auto-20261128-02-laser-hair-reduction%2Bodia/1.jpg" width="220" alt="auto-20261128-02-laser-hair-reduction+odia"></td><td><img src="queue/auto-20261128-02-laser-hair-reduction/1.jpg" width="220" alt="auto-20261128-02-laser-hair-reduction"></td></tr>
+<tr><td>🎬</td><td><img src="queue/auto-20261128-01-chemical-peels%2Bodia/1.jpg" width="220" alt="auto-20261128-01-chemical-peels+odia"></td><td><img src="queue/auto-20261128-01-chemical-peels/1.jpg" width="220" alt="auto-20261128-01-chemical-peels"></td></tr>
+<tr><td><img src="queue/auto-20261127-14-acne-dirty-skin%2Bodia/1.jpg" width="220" alt="auto-20261127-14-acne-dirty-skin+odia"></td><td><img src="queue/auto-20261127-14-acne-dirty-skin/1.jpg" width="220" alt="auto-20261127-14-acne-dirty-skin"></td><td><img src="queue/auto-20261127-13-one-product-at-a-time%2Bodia/1.jpg" width="220" alt="auto-20261127-13-one-product-at-a-time+odia"></td></tr>
+<tr><td><img src="queue/auto-20261127-13-one-product-at-a-time/1.jpg" width="220" alt="auto-20261127-13-one-product-at-a-time"></td></tr>
 </table>
 
 ## Schedule
@@ -949,3 +955,291 @@ _reel_
 > #acne #acneroutine #pimples #skincaretips #dermatology #reels
 
 - Held until 09 Jan 2027 20:00
+
+### Mon 11 Jan 2027, 10:30 — 2027-01-10-2000-reel-pimple-quick-fixes.mp4
+
+_reel_
+
+🎬
+
+> Toothpaste on a pimple? Please do not.
+> 
+> • Not toothpaste or lemon: they can burn and leave dark marks
+> • Pimple patches: protect the spot, stop picking
+> • Benzoyl peroxide gel: a small dab on the spot
+> 
+> For frequent breakouts, you need a routine, not a quick fix.
+> 
+> #acnemyths #pimples #acne #skincaretips #dermatology #reels
+
+- Held until 10 Jan 2027 20:00
+
+### Tue 12 Jan 2027, 10:30 — 2027-01-11-2000-reel-phone-helmet-pillowcase.mp4
+
+_reel_
+
+🎬
+
+> Pimples on one cheek or along the forehead? Check what touches your skin.
+> 
+> • Your phone screen: wipe it every day
+> • Under your helmet: a clean cotton cloth
+> • Your pillowcase: change it twice a week
+> 
+> And keep your hands away from your face.
+> 
+> #acne #pimples #acnetips #skincaretips #dermatology #reels
+
+- Held until 11 Jan 2027 20:00
+
+### Wed 13 Jan 2027, 10:30 — 2027-01-12-2000-reel-back-and-chest-acne.mp4
+
+_reel_
+
+🎬
+
+> Acne on your back or chest? A few habits help.
+> 
+> • Shower after sweating: do not sit in sweat
+> • Loose cotton clothes: change out of damp ones
+> • Rinse off conditioner: do not leave it on your back
+> 
+> If it is widespread or leaving marks, it needs treatment.
+> 
+> #bodyacne #backacne #acne #skincaretips #dermatology #reels
+
+- Held until 12 Jan 2027 20:00
+
+### Thu 14 Jan 2027, 10:30 — 2027-01-13-2000-reel-makeup-and-acne.mp4
+
+_reel_
+
+🎬
+
+> Acne-prone and love make-up? You can have both.
+> 
+> • Check the label: non-comedogenic or oil-free
+> • Clean your tools: brushes and sponges, every week
+> • Never share, never sleep in it: remove it every night
+> 
+> If a product breaks you out, stop it rather than cover it.
+> 
+> #makeup #acne #acnesafe #skincaretips #dermatology #reels
+
+- Held until 13 Jan 2027 20:00
+
+### Fri 15 Jan 2027, 10:30 — 2027-01-14-2000-reel-acne-scars-prevention.mp4
+
+_reel_
+
+🎬
+
+> Acne scars are easier to prevent than to treat.
+> 
+> • Do not squeeze or pick: most scars start this way
+> • Treat acne early: before it becomes deep and painful
+> • Sunscreen daily: so marks fade faster
+> 
+> Existing scars can be improved with procedures. Ask your dermatologist.
+> 
+> #acnescars #acne #scarprevention #dermatology #skincaretips #dermatology #reels
+
+- Held until 14 Jan 2027 20:00
+
+### Sat 16 Jan 2027, 10:30 — 2027-01-15-2000-reel-when-acne-needs-a-doctor.mp4
+
+_reel_
+
+🎬
+
+> When does acne need a dermatologist?
+> 
+> • Deep or painful pimples: or ones leaving scars
+> • No change in two months: with over-the-counter creams
+> • It affects your confidence: that is reason enough
+> 
+> Acne is a medical condition. You do not have to wait it out.
+> 
+> #acne #acnetreatment #dermatologist #skincaretips #dermatology #reels
+
+- Held until 15 Jan 2027 20:00
+
+### Sun 17 Jan 2027, 10:30 — 2027-01-16-2000-reel-how-often-to-wash-hair.mp4
+
+_reel_
+
+🎬
+
+> How often should you wash your hair? It depends on your scalp.
+> 
+> • Oily scalp: every day or every other day
+> • Dry or curly hair: two or three times a week
+> • Washing is not hair fall: it releases hair already shed
+> 
+> Use a mild shampoo on the scalp, and conditioner on the lengths.
+> 
+> #haircare #hairwash #shampoo #healthyhair #skincaretips #dermatology #reels
+
+- Held until 16 Jan 2027 20:00
+
+### Mon 18 Jan 2027, 10:30 — 2027-01-17-2000-reel-hair-oiling-facts.mp4
+
+_reel_
+
+🎬
+
+> Does oiling make hair grow? Not quite.
+> 
+> • It does not grow hair: or make it thicker
+> • It protects the lengths: less breakage and dryness
+> • A little, a few hours: then wash it off
+> 
+> If you have dandruff, heavy oiling can make it worse.
+> 
+> #hairoil #haircare #hairgrowth #hairmyths #skincaretips #dermatology #reels
+
+- Held until 17 Jan 2027 20:00
+
+### Tue 19 Jan 2027, 10:30 — 2027-01-18-2000-reel-hair-fall-after-illness.mp4
+
+_reel_
+
+🎬
+
+> Sudden heavy hair fall after fever, illness or childbirth? There is a reason.
+> 
+> • The body was stressed: hairs shift into a resting phase
+> • It shows months later: about two to three months
+> • It usually recovers: within about six months
+> 
+> If it continues, get your iron, thyroid and vitamin levels checked.
+> 
+> #hairfall #telogeneffluvium #postpartumhairloss #haircare #skincaretips #dermatology #reels
+
+- Held until 18 Jan 2027 20:00
+
+### Wed 20 Jan 2027, 10:30 — 2027-01-19-2000-reel-hair-dye-patch-test.mp4
+
+_reel_
+
+🎬
+
+> Colouring your hair or using black henna? Do a patch test first.
+> 
+> • Allergy can be severe: swelling of the face and scalp
+> • Test behind the ear: wait 48 hours
+> • Every time: even with a familiar brand
+> 
+> Avoid black henna. It often contains strong dye chemicals.
+> 
+> #hairdye #haircolour #patchtest #henna #skincaretips #dermatology #reels
+
+- Held until 19 Jan 2027 20:00
+
+### Thu 21 Jan 2027, 10:30 — 2027-01-20-2000-reel-nail-biting-and-cuticles.mp4
+
+_reel_
+
+🎬
+
+> Bite your nails or cut your cuticles? Your nails are paying for it.
+> 
+> • The cuticle is a seal: it keeps germs out
+> • Push back, never cut: gently, after a bath
+> • Short and filed: less to bite
+> 
+> Redness, swelling or pus around a nail needs treatment.
+> 
+> #nailcare #nailbiting #cuticles #healthynails #skincaretips #dermatology #reels
+
+- Held until 20 Jan 2027 20:00
+
+### Fri 22 Jan 2027, 10:30 — 2027-01-21-2000-reel-fungal-nail-infection.mp4
+
+_reel_
+
+🎬
+
+> A thick, yellow, crumbling nail? It may be a fungal infection.
+> 
+> • Creams often fail: they cannot get through the nail
+> • Tablets for months: most people need them
+> • Dry feet, own clippers: stop it spreading
+> 
+> Get it confirmed first. Other nail problems can look the same.
+> 
+> #nailfungus #fungalnail #nailhealth #footcare #skincaretips #dermatology #reels
+
+- Held until 21 Jan 2027 20:00
+
+### Sat 23 Jan 2027, 10:30 — 2027-01-22-2000-reel-ringworm-steroid-creams.mp4
+
+_reel_
+
+🎬
+
+> An itchy ring-shaped rash? Do not buy a mixed cream from the shop.
+> 
+> • Mixed creams hide steroids: common in over-the-counter tubes
+> • Itch settles, fungus spreads: the steroid feeds the problem
+> • It comes back worse: larger and harder to treat
+> 
+> See a dermatologist and finish the full course.
+> 
+> #ringworm #fungalinfection #steroidcream #dermatology #skincaretips #dermatology #reels
+
+- Held until 22 Jan 2027 20:00
+
+### Sun 24 Jan 2027, 10:30 — 2027-01-23-2000-reel-shaving-bumps.mp4
+
+_reel_
+
+🎬
+
+> Bumps and ingrown hairs after shaving? Change how you shave.
+> 
+> • Prepare the skin: warm water, then gel or foam
+> • Shave with the grain: in the direction of growth
+> • Sharp blade, relaxed skin: do not stretch it
+> 
+> If bumps keep returning, trimming may suit you better than shaving.
+> 
+> #shaving #razorbumps #ingrownhair #mensgrooming #skincaretips #dermatology #reels
+
+- Held until 23 Jan 2027 20:00
+
+### Mon 25 Jan 2027, 10:30 — 2027-01-24-2000-reel-body-odour-and-sweat.mp4
+
+_reel_
+
+🎬
+
+> Body odour is not caused by sweat alone.
+> 
+> • Bacteria cause the smell: not sweat alone
+> • Wash and dry well: especially the underarms
+> • Antiperspirant at night: that is when it works best
+> 
+> Sudden, heavy sweating or a new strong odour is worth a check-up.
+> 
+> #bodyodour #sweat #hygiene #skincaretips #dermatology #reels
+
+- Held until 24 Jan 2027 20:00
+
+### Tue 26 Jan 2027, 10:30 — 2027-01-25-2000-reel-mole-warning-signs.mp4
+
+_reel_
+
+🎬
+
+> Most moles are harmless. A few changes need a check.
+> 
+> • Growing or changing shape: compare with old photos
+> • Uneven colour or border: different from your other moles
+> • Itching or bleeding: or a sore that does not heal
+> 
+> If you notice any of these, show it to a dermatologist soon.
+> 
+> #moles #molecheck #skincheck #dermatology #skincaretips #dermatology #reels
+
+- Held until 25 Jan 2027 20:00
