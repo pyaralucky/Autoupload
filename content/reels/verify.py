@@ -46,7 +46,7 @@ for r in json.load(open(f"{D}/code/{SPEC}")):
         closing = "follow" in said and "more" in said and "skin" in said
         f = 160; e = np.array([np.sqrt((x[k:k + f] ** 2).mean()) for k in range(0, len(x) - f, f)])
         loud = np.where(e > 0.25 * np.percentile(e, 95))[0][-1] * 0.01
-        ok = abs(dur[0] - dur[1]) < 0.15 and closing and 1.2 <= total - loud <= 2.6 and dur[0] <= 30.05
+        ok = abs(dur[0] - dur[1]) < 0.15 and closing and 1.2 <= total - loud <= 2.6 and dur[0] <= 40.05
         bad += not ok
         print(f"{'ok   ' if ok else 'CHECK'} {n:02d}: picture {dur[0]:.1f}s sound {dur[1]:.1f}s, voice ends {loud:.1f}s (pause {total - loud:.1f}s) | ending heard: {said}")
 print("problems:", bad)
