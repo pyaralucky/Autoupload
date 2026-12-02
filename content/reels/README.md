@@ -1,18 +1,25 @@
-# Reel builder
+# Reel kit
 
-`build.py` turns a spec such as `diet-series.json` into narrated vertical
-Reels: a hook over a full-screen picture, numbered points with framed
-pictures, a closing note and the brand end card.
+Everything needed to make the narrated Reels. The procedure is in
+[`../REELS.md`](../REELS.md); this folder holds the tools.
 
-It expects a working folder with `a/` (one narration clip per sentence,
-`NS.wav`, plus `99.wav` for the closing line and `music.mp3`), `img/`
-(`NK.png` pictures), `code/spec.json` and `out/`. The pictures, narration
-and music are generated with Higgsfield and are not stored in this repository.
+| File | What it does |
+| --- | --- |
+| `plan.py` | Turns a series file into a working folder: narration lines, picture prompts, request batches |
+| `fetch.py` | Downloads each wave of finished narration and pictures |
+| `build.py` | Builds the videos: hook, three points, closing note, end card, voice and music |
+| `verify.py` | Checks narration clips and finished videos for missing, repeated or cut-off speech |
+| `review.py` | Queues a built series by date and writes its review page |
+| `remix.py` | Swaps the music on Reels already queued, leaving picture and voice alone |
+| `assets/` | Eight background music tracks and the "Follow for more skin tips" closing clip |
+| `history.md` | Every Reel topic made so far, so batches never repeat one |
+| `*-series.json` | The scripts of each batch |
 
-Rules it enforces: the voice ends on the closing line, the video continues
-for 1.7 seconds after it, stray sounds cut off at the end of a narration
-clip are removed, and the whole Reel stays under 40 seconds (most are 20 to 30).
+Rules the builder enforces: the voice ends on the closing line, the video
+continues for 1.7 seconds after it, the sound runs the full length of the
+picture, stray sounds cut off at the end of a narration clip are removed,
+and a Reel stays under 40 seconds. The music rotates so consecutive Reels
+never share a track.
 
-Background music rotates across the tracks `a/music0.mp3` to `a/music9.mp3`, so
-consecutive Reels never share one. `remix.py` swaps the music on Reels that
-are already queued without touching the picture or the voice.
+Pictures, narration and the finished working folder are generated with
+Higgsfield and are not stored here; only the queued videos are.

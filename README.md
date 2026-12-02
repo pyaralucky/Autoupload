@@ -243,6 +243,14 @@ files on that branch first; to change a caption, edit its `.txt` file there.
 - Files it creates start with `auto-`, so your own numbered photos are
   always posted ahead of them.
 
+### Reels
+
+A second scheduled task prepares narrated Reels: on the 10th of each month it
+checks how many are left in the queue and, if fewer than three weeks remain,
+makes the next 30 and opens a "Reels for review" pull request. One Reel goes
+out each evening at 9 pm as a fourth post. The rules are in
+[`content/REELS.md`](content/REELS.md) and the tools in `content/reels/`.
+
 ## Running locally
 
 ```

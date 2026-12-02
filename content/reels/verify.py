@@ -1,8 +1,7 @@
 """Check narration completeness.
 
 verify.py WORKDIR SPEC clips   - each raw sentence clip against its text
-verify.py WORKDIR SPEC videos  - each finished video: sound runs full length and
-                                 the closing line is heard, followed by a pause
+verify.py WORKDIR SPEC videos  - each finished video against its clean voice track
 """
 import difflib, json, re, subprocess, sys
 import numpy as np
@@ -38,15 +37,18 @@ for r in json.load(open(f"{D}/code/{SPEC}")):
             if flag or "-v" in sys.argv:
                 print(f"{'CHECK' if flag else 'ok   '} {n}{i}: {speech:.1f}s, {wps:.1f} words/s, match {ratio:.2f} | want: {text} | heard: {' '.join(got)}")
     else:
+        # compare the finished video with its clean voice track: same length, the voice
+        # is intact to its last word, the closing line is there and a pause follows
         p = f"{D}/out/{n:02d}-{r['slug']}.mp4"
         dur = [float(v) for v in subprocess.run(["ffprobe", "-v", "error", "-show_entries", "stream=duration", "-of", "csv=p=0", p], capture_output=True, text=True).stdout.split()]
-        raw = pcm(p); x = np.frombuffer(raw, dtype=np.int16).astype(float); total = len(x) / 16000
-        words = hear(x[int((total - 6.5) * 16000):].astype(np.int16).tobytes())
-        said = " ".join(w for w, _, _ in words)
-        closing = "follow" in said and "more" in said and "skin" in said
-        f = 160; e = np.array([np.sqrt((x[k:k + f] ** 2).mean()) for k in range(0, len(x) - f, f)])
-        loud = np.where(e > 0.25 * np.percentile(e, 95))[0][-1] * 0.01
-        ok = abs(dur[0] - dur[1]) < 0.15 and closing and 1.2 <= total - loud <= 2.6 and dur[0] <= 40.05
+        band = lambda path: np.frombuffer(subprocess.run(["ffmpeg", "-loglevel", "error", "-i", path, "-ac", "1", "-ar", "16000", "-af", "highpass=f=300,lowpass=f=3400", "-f", "s16le", "-"], capture_output=True).stdout, dtype=np.int16).astype(float)
+        v, m = band(f"{D}/out/voice{n}.wav"), band(p); L = min(len(v), len(m)); fr = 1600
+        ev = np.array([np.sqrt((v[i:i + fr] ** 2).mean()) for i in range(0, L - fr, fr)]); em = np.array([np.sqrt((m[i:i + fr] ** 2).mean()) for i in range(0, L - fr, fr)])
+        last = np.where(ev > 0.1 * ev.max())[0][-1]; seg = slice(max(0, last - 20), last + 1)
+        match = np.corrcoef(ev[seg], em[seg])[0, 1]; pause = len(v) / 16000 - (last + 1) * 0.1
+        raw = pcm(f"{D}/out/voice{n}.wav"); said = " ".join(w for w, _, _ in hear(raw[-int(5.5 * 16000) * 2:]))
+        closing = "for more skin" in said
+        ok = abs(dur[0] - dur[1]) < 0.15 and match > 0.8 and 1.4 <= pause <= 2.6 and closing and dur[0] <= 40.05
         bad += not ok
-        print(f"{'ok   ' if ok else 'CHECK'} {n:02d}: picture {dur[0]:.1f}s sound {dur[1]:.1f}s, voice ends {loud:.1f}s (pause {total - loud:.1f}s) | ending heard: {said}")
+        print(f"{'ok   ' if ok else 'CHECK'} {n:02d}: picture {dur[0]:.1f}s sound {dur[1]:.1f}s, voice match {match:.2f}, pause after voice {pause:.1f}s, closing line {'heard' if closing else 'NOT HEARD'}")
 print("problems:", bad)
