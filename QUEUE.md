@@ -1,12 +1,22 @@
 # Upcoming posts
 
-79 queued. Times are estimates in Asia/Kolkata.
+109 queued. Times are estimates in Asia/Kolkata.
 
 ## Grid
 
 Newest at the top left, as the profile grid will look once everything is posted.
 
 <table>
+<tr><td>🎬</td><td>🎬</td><td>🎬</td></tr>
+<tr><td>🎬</td><td>🎬</td><td>🎬</td></tr>
+<tr><td>🎬</td><td>🎬</td><td>🎬</td></tr>
+<tr><td>🎬</td><td>🎬</td><td>🎬</td></tr>
+<tr><td>🎬</td><td>🎬</td><td>🎬</td></tr>
+<tr><td>🎬</td><td>🎬</td><td>🎬</td></tr>
+<tr><td>🎬</td><td>🎬</td><td>🎬</td></tr>
+<tr><td>🎬</td><td>🎬</td><td>🎬</td></tr>
+<tr><td>🎬</td><td>🎬</td><td>🎬</td></tr>
+<tr><td>🎬</td><td>🎬</td><td>🎬</td></tr>
 <tr><td>🎬</td><td>🎬</td><td>🎬</td></tr>
 <tr><td>🎬</td><td>🎬</td><td>🎬</td></tr>
 <tr><td>🎬</td><td>🎬</td><td>🎬</td></tr>
@@ -1243,3 +1253,543 @@ _reel_
 > #moles #molecheck #skincheck #dermatology #skincaretips #dermatology #reels
 
 - Held until 25 Jan 2027 20:00
+
+### Wed 27 Jan 2027, 10:30 — 2027-01-26-2000-reel-retinol-how-to-start.mp4
+
+_reel_
+
+🎬
+
+> Starting retinol? Go slowly, and your skin will thank you.
+> 
+> • A pea-sized amount: at night, twice a week to begin
+> • Buffer with moisturiser: before and after, for dry or sensitive skin
+> • Sunscreen every morning: retinol makes skin sun-sensitive
+> 
+> Do not use it if you are pregnant or planning a pregnancy.
+> 
+> #retinol #skincareroutine #antiageing #skincaretips #dermatology #reels
+
+- Held until 26 Jan 2027 20:00
+
+### Thu 28 Jan 2027, 10:30 — 2027-01-27-2000-reel-vitamin-c-serum.mp4
+
+_reel_
+
+🎬
+
+> Vitamin C serum: is it worth using?
+> 
+> • What it does: brightens and helps fade dark marks
+> • How to use it: a few drops in the morning, under sunscreen
+> • Store it well: closed, cool and dark. Replace if it turns brown
+> 
+> If it stings or causes redness, stop and ask your dermatologist.
+> 
+> #vitamincserum #brightskin #skincareroutine #skincaretips #dermatology #reels
+
+- Held until 27 Jan 2027 20:00
+
+### Fri 29 Jan 2027, 10:30 — 2027-01-28-2000-reel-niacinamide.mp4
+
+_reel_
+
+🎬
+
+> Niacinamide is everywhere. Here is what it actually does.
+> 
+> • Oil and pores: less shine, pores look smaller
+> • Calms and protects: less redness, a stronger skin barrier
+> • Easy to use: suits most skin and most routines
+> 
+> It will not treat acne or pigmentation by itself.
+> 
+> #niacinamide #oilyskin #skincareingredients #skincaretips #dermatology #reels
+
+- Held until 28 Jan 2027 20:00
+
+### Sat 30 Jan 2027, 10:30 — 2027-01-29-2000-reel-salicylic-acid-vs-benzoyl-peroxide.mp4
+
+_reel_
+
+🎬
+
+> Salicylic acid or benzoyl peroxide? They do different jobs.
+> 
+> • Salicylic acid: unclogs pores: blackheads and whiteheads
+> • Benzoyl peroxide: kills bacteria: red, inflamed pimples
+> • Start low: once a day, and moisturise
+> 
+> Benzoyl peroxide can bleach towels and pillowcases, so use white ones.
+> 
+> #acne #salicylicacid #benzoylperoxide #skincaretips #dermatology #reels
+
+- Held until 29 Jan 2027 20:00
+
+### Sun 31 Jan 2027, 10:30 — 2027-01-30-2000-reel-moisturiser-types.mp4
+
+_reel_
+
+🎬
+
+> Gel, lotion or cream? Pick a moisturiser by your skin type.
+> 
+> • Oily or acne-prone: a light gel
+> • Normal or combination: a lotion
+> • Dry or mature: a thicker cream
+> 
+> Whatever you choose, apply it on slightly damp skin.
+> 
+> #moisturiser #skintype #skincareroutine #skincaretips #dermatology #reels
+
+- Held until 30 Jan 2027 20:00
+
+### Mon 01 Feb 2027, 10:30 — 2027-01-31-2000-reel-skincare-layering-order.mp4
+
+_reel_
+
+🎬
+
+> Confused about what goes first? Here is the order.
+> 
+> • Thinnest first: cleanser, then serum
+> • Then moisturiser: to seal it in
+> • Sunscreen last: every morning
+> 
+> Wait a minute between layers, and keep the routine short.
+> 
+> #skincareroutine #skincareorder #skincaretips #skincaretips #dermatology #reels
+
+- Held until 31 Jan 2027 20:00
+
+### Tue 02 Feb 2027, 10:30 — 2027-02-01-2000-reel-too-many-actives.mp4
+
+_reel_
+
+🎬
+
+> Burning, redness and peeling from your skincare? You may be overdoing it.
+> 
+> • The cause: too many acids, scrubs and strong serums
+> • Stop for two weeks: pause every active product
+> • Back to basics: gentle cleanser, plain moisturiser, sunscreen
+> 
+> Then restart one product at a time.
+> 
+> #skinbarrier #sensitiveskin #skincaremistakes #skincaretips #dermatology #reels
+
+- Held until 01 Feb 2027 20:00
+
+### Wed 03 Feb 2027, 10:30 — 2027-02-02-2000-reel-chemical-peel-what-to-expect.mp4
+
+_reel_
+
+🎬
+
+> Thinking about a chemical peel? Here is what to expect.
+> 
+> • What it is: a mild acid removes the dull top layer
+> • What it helps: acne marks, pigmentation, uneven tone
+> • After the peel: mild redness and flaking for a few days
+> 
+> Avoid the sun and use sunscreen strictly afterwards. Never try strong peels at home.
+> 
+> #chemicalpeel #skintreatment #pigmentation #skincaretips #dermatology #reels
+
+- Held until 02 Feb 2027 20:00
+
+### Thu 04 Feb 2027, 10:30 — 2027-02-03-2000-reel-laser-hair-reduction-sessions.mp4
+
+_reel_
+
+🎬
+
+> Laser hair reduction: why does it take several sessions?
+> 
+> • How it works: the laser targets growing hair roots
+> • Why several sessions: only some hairs are growing at a time
+> • How many: usually six to eight, weeks apart
+> 
+> Shave before a session. Do not wax or pluck in between.
+> 
+> #laserhairreduction #hairremoval #skintreatment #skincaretips #dermatology #reels
+
+- Held until 03 Feb 2027 20:00
+
+### Fri 05 Feb 2027, 10:30 — 2027-02-04-2000-reel-prp-and-gfc-for-hair.mp4
+
+_reel_
+
+🎬
+
+> PRP and GFC for hair fall: who do they suit?
+> 
+> • What they are: growth factors from your own blood
+> • How they are used: injected into the scalp
+> • Who benefits: early thinning, with medical treatment
+> 
+> They cannot regrow hair on a completely bald area.
+> 
+> #prp #gfc #hairfalltreatment #skincaretips #dermatology #reels
+
+- Held until 04 Feb 2027 20:00
+
+### Sat 06 Feb 2027, 10:30 — 2027-02-05-2000-reel-wart-mole-skin-tag-removal.mp4
+
+_reel_
+
+🎬
+
+> Warts, moles and skin tags: please do not remove them at home.
+> 
+> • Home removal harms: bleeding, infection and scars
+> • Shop acids burn: they damage healthy skin
+> • At the clinic: minutes, under local anaesthesia
+> 
+> A mole should be examined first, before any removal.
+> 
+> #warts #skintags #moleremoval #skincaretips #dermatology #reels
+
+- Held until 05 Feb 2027 20:00
+
+### Sun 07 Feb 2027, 10:30 — 2027-02-06-2000-reel-acne-scar-treatment-options.mp4
+
+_reel_
+
+🎬
+
+> Acne scars can be improved. Here are the main options.
+> 
+> • Peels: for marks and shallow scars
+> • Microneedling and lasers: rebuild collagen in deeper scars
+> • Small procedures: to release tethered scars
+> 
+> Most people need several sessions, and acne must be controlled first.
+> 
+> #acnescars #scartreatment #microneedling #skincaretips #dermatology #reels
+
+- Held until 06 Feb 2027 20:00
+
+### Mon 08 Feb 2027, 10:30 — 2027-02-07-2000-reel-laser-toning-for-pigmentation.mp4
+
+_reel_
+
+🎬
+
+> Laser toning for pigmentation: what can it really do?
+> 
+> • How it works: gentle laser energy breaks up pigment
+> • What to expect: gradual lightening over several sessions
+> • Be realistic: results vary. Melasma can return
+> 
+> It works alongside creams and sunscreen, not instead of them.
+> 
+> #lasertoning #pigmentation #melasma #skincaretips #dermatology #reels
+
+- Held until 07 Feb 2027 20:00
+
+### Tue 09 Feb 2027, 10:30 — 2027-02-08-2000-reel-procedure-aftercare.mp4
+
+_reel_
+
+🎬
+
+> After any skin procedure, three rules protect your result.
+> 
+> • No sun: sunscreen and shade, strictly
+> • Hands off: no picking, scrubbing or peeling
+> • Only advised products: nothing new until you are told
+> 
+> Call the clinic if you notice severe pain, pus or spreading redness.
+> 
+> #aftercare #skintreatment #skincaretips #skincaretips #dermatology #reels
+
+- Held until 08 Feb 2027 20:00
+
+### Wed 10 Feb 2027, 10:30 — 2027-02-09-2000-reel-baby-skin-care.mp4
+
+_reel_
+
+🎬
+
+> Baby skin needs fewer products, not more.
+> 
+> • Gentle bath: lukewarm water, mild fragrance-free cleanser
+> • Plain moisturiser: fragrance-free, after the bath
+> • Skip these: talcum powder, kajal and mustard oil
+> 
+> A rash with fever, or one that is spreading, needs a doctor the same day.
+> 
+> #babyskin #babycare #newborncare #skincaretips #dermatology #reels
+
+- Held until 09 Feb 2027 20:00
+
+### Thu 11 Feb 2027, 10:30 — 2027-02-10-2000-reel-nappy-rash.mp4
+
+_reel_
+
+🎬
+
+> Nappy rash? A few changes usually clear it.
+> 
+> • Change often: clean gently with water
+> • Air time: let the skin dry for a few minutes
+> • Barrier cream: zinc oxide, a thick layer every change
+> 
+> If it lasts beyond three days or has pimples or sores, see a doctor.
+> 
+> #nappyrash #diaperrash #babycare #skincaretips #dermatology #reels
+
+- Held until 10 Feb 2027 20:00
+
+### Fri 12 Feb 2027, 10:30 — 2027-02-11-2000-reel-teen-first-routine.mp4
+
+_reel_
+
+🎬
+
+> A first skincare routine for teenagers should be simple.
+> 
+> • Gentle face wash: twice a day
+> • Light moisturiser: oil-free
+> • Sunscreen: every morning
+> 
+> Skip the ten-step routines online. If pimples are painful or scarring, see a dermatologist.
+> 
+> #teenskin #teenskincare #acne #skincaretips #dermatology #reels
+
+- Held until 11 Feb 2027 20:00
+
+### Sat 13 Feb 2027, 10:30 — 2027-02-12-2000-reel-pregnancy-skin-changes.mp4
+
+_reel_
+
+🎬
+
+> Skin changes in pregnancy are common, and most are harmless.
+> 
+> • Dark patches: often fade after delivery. Sunscreen daily
+> • Stretch marks: largely genetic. Moisturise for comfort
+> • Check every product: avoid retinoids. Ask your doctor
+> 
+> Severe itching, especially on the palms and soles, needs prompt medical attention.
+> 
+> #pregnancyskin #pregnancycare #stretchmarks #skincaretips #dermatology #reels
+
+- Held until 12 Feb 2027 20:00
+
+### Sun 14 Feb 2027, 10:30 — 2027-02-13-2000-reel-skin-after-40.mp4
+
+_reel_
+
+🎬
+
+> What really changes in your skin after forty?
+> 
+> • Drier skin: switch to a richer moisturiser
+> • Less collagen: a night retinoid can help
+> • Sun spots appear: daily sunscreen matters most
+> 
+> Any new or changing spot deserves a check.
+> 
+> #skinafter40 #antiageing #matureskin #skincaretips #dermatology #reels
+
+- Held until 13 Feb 2027 20:00
+
+### Mon 15 Feb 2027, 10:30 — 2027-02-14-2000-reel-mens-skin-three-habits.mp4
+
+_reel_
+
+🎬
+
+> Men's skincare can be three habits.
+> 
+> • Face wash, not soap: twice a day
+> • Moisturise after shaving: it calms the skin
+> • Sunscreen outdoors: riding or working in the sun
+> 
+> That is enough for most men. Add more only if you have a problem to treat.
+> 
+> #mensskincare #mensgrooming #skincaretips #skincaretips #dermatology #reels
+
+- Held until 14 Feb 2027 20:00
+
+### Tue 16 Feb 2027, 10:30 — 2027-02-15-2000-reel-elderly-skin-care.mp4
+
+_reel_
+
+🎬
+
+> Older skin is thinner, drier and itches easily.
+> 
+> • Mild soap, sparingly: only where it is needed
+> • Thick moisturiser: twice a day, legs and arms
+> • Short lukewarm baths: hot water worsens dryness
+> 
+> Itching that will not settle, or a sore that does not heal, needs a doctor.
+> 
+> #elderlycare #dryskin #seniorskin #skincaretips #dermatology #reels
+
+- Held until 15 Feb 2027 20:00
+
+### Wed 17 Feb 2027, 10:30 — 2027-02-16-2000-reel-prickly-heat.mp4
+
+_reel_
+
+🎬
+
+> Summer is coming. Here is how to avoid prickly heat.
+> 
+> • Why it happens: sweat trapped under the skin
+> • Loose cotton, cool air: let the skin breathe
+> • Cool showers: skip thick creams and oils
+> 
+> It usually settles in a few days once the skin stays cool.
+> 
+> #pricklyheat #summerskincare #heatrash #skincaretips #dermatology #reels
+
+- Held until 16 Feb 2027 20:00
+
+### Thu 18 Feb 2027, 10:30 — 2027-02-17-2000-reel-fungal-infection-skin-folds.mp4
+
+_reel_
+
+🎬
+
+> Itchy red rash in the groin or under the breasts? Moisture is the cause.
+> 
+> • Where it grows: warm, damp skin folds
+> • Dry well: after every bath
+> • Loose cotton: change out of sweaty clothes
+> 
+> Do not use steroid creams. See a dermatologist for the right antifungal.
+> 
+> #fungalinfection #skinrash #summerskincare #skincaretips #dermatology #reels
+
+- Held until 17 Feb 2027 20:00
+
+### Fri 19 Feb 2027, 10:30 — 2027-02-18-2000-reel-scabies-treat-the-family.mp4
+
+_reel_
+
+🎬
+
+> Intense itching at night, in several family members? It could be scabies.
+> 
+> • What it is: a tiny mite, spread by close contact
+> • Treat everyone together: same day, even without itching
+> • Clothes and bedding: hot wash, sun dry
+> 
+> Itching can continue for two weeks after treatment. That is normal.
+> 
+> #scabies #itching #skininfection #skincaretips #dermatology #reels
+
+- Held until 18 Feb 2027 20:00
+
+### Sat 20 Feb 2027, 10:30 — 2027-02-19-2000-reel-vitiligo-myths.mp4
+
+_reel_
+
+🎬
+
+> White patches on the skin? Let us clear up some myths about vitiligo.
+> 
+> • Not contagious: you cannot catch it by touch
+> • Not caused by food: fish and milk do not cause it
+> • Treatable: especially when started early
+> 
+> It affects the skin, not a person's health or worth.
+> 
+> #vitiligo #vitiligoawareness #skinpositivity #skincaretips #dermatology #reels
+
+- Held until 19 Feb 2027 20:00
+
+### Sun 21 Feb 2027, 10:30 — 2027-02-20-2000-reel-insect-bites-itching.mp4
+
+_reel_
+
+🎬
+
+> Itchy insect bites? Here is what calms them.
+> 
+> • Cool it: wash, then a cold compress
+> • Calamine lotion: and try not to scratch
+> • Prevent new bites: nets and repellent
+> 
+> Spreading redness, pus or fever means the bite is infected. See a doctor.
+> 
+> #insectbites #mosquitobites #itching #skincaretips #dermatology #reels
+
+- Held until 20 Feb 2027 20:00
+
+### Mon 22 Feb 2027, 10:30 — 2027-02-21-2000-reel-summer-acne.mp4
+
+_reel_
+
+🎬
+
+> More pimples in summer? Sweat and heat are part of it.
+> 
+> • After sweating: wash, but not more than three times a day
+> • Switch to gels: gel moisturiser, gel sunscreen
+> • A clean cotton cloth: not your hands
+> 
+> Do not stop your acne treatment because of the season.
+> 
+> #summeracne #acne #summerskincare #skincaretips #dermatology #reels
+
+- Held until 21 Feb 2027 20:00
+
+### Tue 23 Feb 2027, 10:30 — 2027-02-22-2000-reel-summer-scalp-care.mp4
+
+_reel_
+
+🎬
+
+> Heat and sweat are hard on your scalp.
+> 
+> • Wash more often: with a mild shampoo
+> • Dry before tying: or before wearing a helmet
+> • Less oil: not overnight in the heat
+> 
+> Itchy bumps or sore patches on the scalp need treatment.
+> 
+> #summerhaircare #scalpcare #haircare #skincaretips #dermatology #reels
+
+- Held until 22 Feb 2027 20:00
+
+### Wed 24 Feb 2027, 10:30 — 2027-02-23-2000-reel-prepare-for-dermatologist-visit.mp4
+
+_reel_
+
+🎬
+
+> Seeing a dermatologist? A little preparation helps.
+> 
+> • Bring your products: every cream and tablet you use
+> • Know the story: when it began, what worsens it
+> • Come as you are: no make-up or nail polish on the area
+> 
+> And bring photos if the rash comes and goes.
+> 
+> #dermatologist #clinicvisit #skincaretips #skincaretips #dermatology #reels
+
+- Held until 23 Feb 2027 20:00
+
+### Thu 25 Feb 2027, 10:30 — 2027-02-24-2000-reel-never-self-treat.mp4
+
+_reel_
+
+🎬
+
+> Some skin problems should never be treated at home.
+> 
+> • Rash with fever: or spreading blisters
+> • Swelling: of lips, face or throat
+> • A sore that will not heal: or a mole that bleeds or grows
+> 
+> For these, skip the home remedies and see a doctor quickly.
+> 
+> #skinemergency #skinhealth #seeadoctor #skincaretips #dermatology #reels
+
+- Held until 24 Feb 2027 20:00
