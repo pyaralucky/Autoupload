@@ -1,6 +1,6 @@
 # Upcoming posts
 
-96 queued. Times are estimates in Asia/Kolkata.
+95 queued. Times are estimates in Asia/Kolkata.
 
 ## Grid
 
@@ -34,30 +34,16 @@ Newest at the top left, as the profile grid will look once everything is posted.
 <tr><td>🎬</td><td>🎬</td><td>🎬</td></tr>
 <tr><td>🎬</td><td>🎬</td><td>🎬</td></tr>
 <tr><td>🎬</td><td>🎬</td><td>🎬</td></tr>
-<tr><td><img src="queue/auto-20261129-08-hair-fall%2Bodia/1.jpg" width="220" alt="auto-20261129-08-hair-fall+odia"></td><td><img src="queue/auto-20261129-08-hair-fall/1.jpg" width="220" alt="auto-20261129-08-hair-fall"></td><td><img src="queue/auto-20261129-07-winter-moisturise%2Bodia/1.jpg" width="220" alt="auto-20261129-07-winter-moisturise+odia"></td></tr>
-<tr><td><img src="queue/auto-20261129-07-winter-moisturise/1.jpg" width="220" alt="auto-20261129-07-winter-moisturise"></td><td>🎬</td><td><img src="queue/auto-20261129-06-fairness-creams%2Bodia/1.jpg" width="220" alt="auto-20261129-06-fairness-creams+odia"></td></tr>
-<tr><td><img src="queue/auto-20261129-06-fairness-creams/1.jpg" width="220" alt="auto-20261129-06-fairness-creams"></td><td><img src="queue/auto-20261129-05-pigmentation-treatment%2Bodia/1.jpg" width="220" alt="auto-20261129-05-pigmentation-treatment+odia"></td><td><img src="queue/auto-20261129-05-pigmentation-treatment/1.jpg" width="220" alt="auto-20261129-05-pigmentation-treatment"></td></tr>
-<tr><td>🎬</td><td><img src="queue/auto-20261129-04-reapply-sunscreen%2Bodia/1.jpg" width="220" alt="auto-20261129-04-reapply-sunscreen+odia"></td><td><img src="queue/auto-20261129-04-reapply-sunscreen/1.jpg" width="220" alt="auto-20261129-04-reapply-sunscreen"></td></tr>
-<tr><td><img src="queue/auto-20261129-03-sunscreen-winter-indoors%2Bodia/1.jpg" width="220" alt="auto-20261129-03-sunscreen-winter-indoors+odia"></td><td><img src="queue/auto-20261129-03-sunscreen-winter-indoors/1.jpg" width="220" alt="auto-20261129-03-sunscreen-winter-indoors"></td><td>🎬</td></tr>
+<tr><td><img src="queue/auto-20261129-08-hair-fall%2Bodia/1.jpg" width="220" alt="auto-20261129-08-hair-fall+odia"></td><td><img src="queue/auto-20261129-08-hair-fall/1.jpg" width="220" alt="auto-20261129-08-hair-fall"></td><td>🎬</td></tr>
+<tr><td><img src="queue/auto-20261129-07-winter-moisturise%2Bodia/1.jpg" width="220" alt="auto-20261129-07-winter-moisturise+odia"></td><td><img src="queue/auto-20261129-07-winter-moisturise/1.jpg" width="220" alt="auto-20261129-07-winter-moisturise"></td><td><img src="queue/auto-20261129-06-fairness-creams%2Bodia/1.jpg" width="220" alt="auto-20261129-06-fairness-creams+odia"></td></tr>
+<tr><td><img src="queue/auto-20261129-06-fairness-creams/1.jpg" width="220" alt="auto-20261129-06-fairness-creams"></td><td>🎬</td><td><img src="queue/auto-20261129-05-pigmentation-treatment%2Bodia/1.jpg" width="220" alt="auto-20261129-05-pigmentation-treatment+odia"></td></tr>
+<tr><td><img src="queue/auto-20261129-05-pigmentation-treatment/1.jpg" width="220" alt="auto-20261129-05-pigmentation-treatment"></td><td><img src="queue/auto-20261129-04-reapply-sunscreen%2Bodia/1.jpg" width="220" alt="auto-20261129-04-reapply-sunscreen+odia"></td><td><img src="queue/auto-20261129-04-reapply-sunscreen/1.jpg" width="220" alt="auto-20261129-04-reapply-sunscreen"></td></tr>
+<tr><td><img src="queue/auto-20261129-03-sunscreen-winter-indoors%2Bodia/1.jpg" width="220" alt="auto-20261129-03-sunscreen-winter-indoors+odia"></td><td><img src="queue/auto-20261129-03-sunscreen-winter-indoors/1.jpg" width="220" alt="auto-20261129-03-sunscreen-winter-indoors"></td></tr>
 </table>
 
 ## Schedule
 
-### Fri 04 Dec 2026, 10:30 — 2026-12-03-2000-reel-diet-stronger-hair.mp4
-
-_reel_
-
-🎬
-
-> Hair is built from what you eat. Include protein every day, iron-rich foods like leafy greens and lentils, and a handful of nuts and seeds. Avoid crash diets: sudden weight loss can trigger hair fall.
-> 
-> If hair fall continues for more than a few weeks, see a dermatologist.
-> 
-> #hairdiet #hairfall #haircare #healthyhair #nutrition #dermatology #reels
-
-- Held until 03 Dec 2026 20:00
-
-### Fri 04 Dec 2026, 14:30 — auto-20261129-03-sunscreen-winter-indoors
+### Fri 04 Dec 2026, 10:30 — auto-20261129-03-sunscreen-winter-indoors
 
 _carousel × 3_
 
@@ -69,7 +55,7 @@ _carousel × 3_
 
 - Alt text: Card reading: Myth: You don't need sunscreen in winter or indoors. Fact: UV rays are present all year. They pass through clouds and window glass too.
 
-### Fri 04 Dec 2026, 14:30 — auto-20261129-03-sunscreen-winter-indoors+odia
+### Fri 04 Dec 2026, 10:30 — auto-20261129-03-sunscreen-winter-indoors+odia
 
 _carousel × 3_
 
@@ -83,7 +69,7 @@ _carousel × 3_
 
 - Alt text: Card reading: Myth: You don't need sunscreen in winter or indoors. Fact: UV rays are present all year. They pass through clouds and window glass too. (Odia version)
 
-### Fri 04 Dec 2026, 19:00 — auto-20261129-04-reapply-sunscreen
+### Fri 04 Dec 2026, 14:30 — auto-20261129-04-reapply-sunscreen
 
 _carousel × 3_
 
@@ -95,7 +81,7 @@ _carousel × 3_
 
 - Alt text: Skin tip card reading: Outdoors? Reapply sunscreen every 2 to 3 hours. Above the text is a still-life photograph of a sunscreen tube, a cap and a water bottle.
 
-### Fri 04 Dec 2026, 19:00 — auto-20261129-04-reapply-sunscreen+odia
+### Fri 04 Dec 2026, 14:30 — auto-20261129-04-reapply-sunscreen+odia
 
 _carousel × 3_
 
@@ -108,6 +94,32 @@ _carousel × 3_
 > #sunscreen #spf #sunprotection #skincare #skincaretips #healthyskin #dermatology #dermatologist #odia
 
 - Alt text: Skin tip card reading: Outdoors? Reapply sunscreen every 2 to 3 hours. Above the text is a still-life photograph of a sunscreen tube, a cap and a water bottle. (Odia version)
+
+### Fri 04 Dec 2026, 19:00 — auto-20261129-05-pigmentation-treatment
+
+_carousel × 5_
+
+<img src="queue/auto-20261129-05-pigmentation-treatment/1.jpg" width="320" alt="auto-20261129-05-pigmentation-treatment">
+
+> Dark patches on the skin have several possible causes, and the right treatment depends on which one it is. Sun protection is the foundation in every case. Swipe through for what pigmentation is, why it happens and how it is treated. A dermatologist should assess your skin before any treatment is started.
+> 
+> #pigmentation #melasma #darkspots #sunscreen #skincare #skincaretips #healthyskin #dermatology #dermatologist
+
+- Alt text: Five-slide explainer on pigmentation treatment: what it is, why it happens, how it is treated, and what to expect.
+
+### Fri 04 Dec 2026, 19:00 — auto-20261129-05-pigmentation-treatment+odia
+
+_carousel × 5_
+
+<img src="queue/auto-20261129-05-pigmentation-treatment%2Bodia/1.jpg" width="320" alt="auto-20261129-05-pigmentation-treatment+odia">
+
+> ପିଗମେଣ୍ଟେସନ୍ ଚିକିତ୍ସା: କଳାଦାଗ ବିଷୟରେ ଜାଣନ୍ତୁ
+> 
+> Dark patches on the skin have several possible causes, and the right treatment depends on which one it is. Sun protection is the foundation in every case. Swipe through for what pigmentation is, why it happens and how it is treated. A dermatologist should assess your skin before any treatment is started.
+> 
+> #pigmentation #melasma #darkspots #sunscreen #skincare #skincaretips #healthyskin #dermatology #dermatologist #odia
+
+- Alt text: Five-slide explainer on pigmentation treatment: what it is, why it happens, how it is treated, and what to expect. (Odia version)
 
 ### Sat 05 Dec 2026, 10:30 — 2026-12-04-2000-reel-diet-stronger-nails.mp4
 
@@ -123,33 +135,7 @@ _reel_
 
 - Held until 04 Dec 2026 20:00
 
-### Sat 05 Dec 2026, 14:30 — auto-20261129-05-pigmentation-treatment
-
-_carousel × 5_
-
-<img src="queue/auto-20261129-05-pigmentation-treatment/1.jpg" width="320" alt="auto-20261129-05-pigmentation-treatment">
-
-> Dark patches on the skin have several possible causes, and the right treatment depends on which one it is. Sun protection is the foundation in every case. Swipe through for what pigmentation is, why it happens and how it is treated. A dermatologist should assess your skin before any treatment is started.
-> 
-> #pigmentation #melasma #darkspots #sunscreen #skincare #skincaretips #healthyskin #dermatology #dermatologist
-
-- Alt text: Five-slide explainer on pigmentation treatment: what it is, why it happens, how it is treated, and what to expect.
-
-### Sat 05 Dec 2026, 14:30 — auto-20261129-05-pigmentation-treatment+odia
-
-_carousel × 5_
-
-<img src="queue/auto-20261129-05-pigmentation-treatment%2Bodia/1.jpg" width="320" alt="auto-20261129-05-pigmentation-treatment+odia">
-
-> ପିଗମେଣ୍ଟେସନ୍ ଚିକିତ୍ସା: କଳାଦାଗ ବିଷୟରେ ଜାଣନ୍ତୁ
-> 
-> Dark patches on the skin have several possible causes, and the right treatment depends on which one it is. Sun protection is the foundation in every case. Swipe through for what pigmentation is, why it happens and how it is treated. A dermatologist should assess your skin before any treatment is started.
-> 
-> #pigmentation #melasma #darkspots #sunscreen #skincare #skincaretips #healthyskin #dermatology #dermatologist #odia
-
-- Alt text: Five-slide explainer on pigmentation treatment: what it is, why it happens, how it is treated, and what to expect. (Odia version)
-
-### Sat 05 Dec 2026, 19:00 — auto-20261129-06-fairness-creams
+### Sat 05 Dec 2026, 14:30 — auto-20261129-06-fairness-creams
 
 _carousel × 3_
 
@@ -161,7 +147,7 @@ _carousel × 3_
 
 - Alt text: Card reading: Myth: Fairness creams from the shop are safe to use every day. Fact: Many contain hidden steroids that can thin the skin. Use creams only on a dermatologist's advice.
 
-### Sat 05 Dec 2026, 19:00 — auto-20261129-06-fairness-creams+odia
+### Sat 05 Dec 2026, 14:30 — auto-20261129-06-fairness-creams+odia
 
 _carousel × 3_
 
@@ -174,6 +160,32 @@ _carousel × 3_
 > #steroidcream #fairnesscream #skincaremyths #mythvsfact #skincare #skincaretips #healthyskin #dermatology #dermatologist #odia
 
 - Alt text: Card reading: Myth: Fairness creams from the shop are safe to use every day. Fact: Many contain hidden steroids that can thin the skin. Use creams only on a dermatologist's advice. (Odia version)
+
+### Sat 05 Dec 2026, 19:00 — auto-20261129-07-winter-moisturise
+
+_carousel × 3_
+
+<img src="queue/auto-20261129-07-winter-moisturise/1.jpg" width="320" alt="auto-20261129-07-winter-moisturise">
+
+> Cold, dry air pulls moisture out of the skin. Applying moisturiser within a few minutes of bathing, while the skin is still slightly damp, helps hold that moisture in. Keep baths short and the water lukewarm.
+> 
+> #winterskincare #dryskin #moisturiser #skincare #skincaretips #healthyskin #dermatology #dermatologist
+
+- Alt text: Skin tip card reading: In winter, moisturise right after your bath. Above the text is a still-life photograph of a lotion bottle, a towel and a bathrobe.
+
+### Sat 05 Dec 2026, 19:00 — auto-20261129-07-winter-moisturise+odia
+
+_carousel × 3_
+
+<img src="queue/auto-20261129-07-winter-moisturise%2Bodia/1.jpg" width="320" alt="auto-20261129-07-winter-moisturise+odia">
+
+> ଶୀତଦିନେ ଗାଧୋଇବା ପରେ ପରେ ମଏଶ୍ଚରାଇଜର ଲଗାନ୍ତୁ
+> 
+> Cold, dry air pulls moisture out of the skin. Applying moisturiser within a few minutes of bathing, while the skin is still slightly damp, helps hold that moisture in. Keep baths short and the water lukewarm.
+> 
+> #winterskincare #dryskin #moisturiser #skincare #skincaretips #healthyskin #dermatology #dermatologist #odia
+
+- Alt text: Skin tip card reading: In winter, moisturise right after your bath. Above the text is a still-life photograph of a lotion bottle, a towel and a bathrobe. (Odia version)
 
 ### Sun 06 Dec 2026, 10:30 — 2026-12-05-2000-reel-diet-and-acne.mp4
 
@@ -189,33 +201,7 @@ _reel_
 
 - Held until 05 Dec 2026 20:00
 
-### Sun 06 Dec 2026, 14:30 — auto-20261129-07-winter-moisturise
-
-_carousel × 3_
-
-<img src="queue/auto-20261129-07-winter-moisturise/1.jpg" width="320" alt="auto-20261129-07-winter-moisturise">
-
-> Cold, dry air pulls moisture out of the skin. Applying moisturiser within a few minutes of bathing, while the skin is still slightly damp, helps hold that moisture in. Keep baths short and the water lukewarm.
-> 
-> #winterskincare #dryskin #moisturiser #skincare #skincaretips #healthyskin #dermatology #dermatologist
-
-- Alt text: Skin tip card reading: In winter, moisturise right after your bath. Above the text is a still-life photograph of a lotion bottle, a towel and a bathrobe.
-
-### Sun 06 Dec 2026, 14:30 — auto-20261129-07-winter-moisturise+odia
-
-_carousel × 3_
-
-<img src="queue/auto-20261129-07-winter-moisturise%2Bodia/1.jpg" width="320" alt="auto-20261129-07-winter-moisturise+odia">
-
-> ଶୀତଦିନେ ଗାଧୋଇବା ପରେ ପରେ ମଏଶ୍ଚରାଇଜର ଲଗାନ୍ତୁ
-> 
-> Cold, dry air pulls moisture out of the skin. Applying moisturiser within a few minutes of bathing, while the skin is still slightly damp, helps hold that moisture in. Keep baths short and the water lukewarm.
-> 
-> #winterskincare #dryskin #moisturiser #skincare #skincaretips #healthyskin #dermatology #dermatologist #odia
-
-- Alt text: Skin tip card reading: In winter, moisturise right after your bath. Above the text is a still-life photograph of a lotion bottle, a towel and a bathrobe. (Odia version)
-
-### Sun 06 Dec 2026, 19:00 — auto-20261129-08-hair-fall
+### Sun 06 Dec 2026, 14:30 — auto-20261129-08-hair-fall
 
 _carousel × 5_
 
@@ -227,7 +213,7 @@ _carousel × 5_
 
 - Alt text: Five-slide explainer on hair fall: what is normal, causes, how it is treated, and what to expect.
 
-### Sun 06 Dec 2026, 19:00 — auto-20261129-08-hair-fall+odia
+### Sun 06 Dec 2026, 14:30 — auto-20261129-08-hair-fall+odia
 
 _carousel × 5_
 
