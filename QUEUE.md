@@ -1,6 +1,6 @@
 # Upcoming posts
 
-89 queued. Times are estimates in Asia/Kolkata.
+88 queued. Times are estimates in Asia/Kolkata.
 
 ## Grid
 
@@ -34,28 +34,14 @@ Newest at the top left, as the profile grid will look once everything is posted.
 <tr><td>🎬</td><td>🎬</td><td>🎬</td></tr>
 <tr><td>🎬</td><td>🎬</td><td>🎬</td></tr>
 <tr><td>🎬</td><td>🎬</td><td>🎬</td></tr>
-<tr><td><img src="queue/auto-20261129-08-hair-fall%2Bodia/1.jpg" width="220" alt="auto-20261129-08-hair-fall+odia"></td><td><img src="queue/auto-20261129-08-hair-fall/1.jpg" width="220" alt="auto-20261129-08-hair-fall"></td><td>🎬</td></tr>
+<tr><td>🎬</td><td><img src="queue/auto-20261129-08-hair-fall%2Bodia/1.jpg" width="220" alt="auto-20261129-08-hair-fall+odia"></td><td><img src="queue/auto-20261129-08-hair-fall/1.jpg" width="220" alt="auto-20261129-08-hair-fall"></td></tr>
 <tr><td><img src="queue/auto-20261129-07-winter-moisturise%2Bodia/1.jpg" width="220" alt="auto-20261129-07-winter-moisturise+odia"></td><td><img src="queue/auto-20261129-07-winter-moisturise/1.jpg" width="220" alt="auto-20261129-07-winter-moisturise"></td><td><img src="queue/auto-20261129-06-fairness-creams%2Bodia/1.jpg" width="220" alt="auto-20261129-06-fairness-creams+odia"></td></tr>
-<tr><td><img src="queue/auto-20261129-06-fairness-creams/1.jpg" width="220" alt="auto-20261129-06-fairness-creams"></td><td>🎬</td></tr>
+<tr><td><img src="queue/auto-20261129-06-fairness-creams/1.jpg" width="220" alt="auto-20261129-06-fairness-creams"></td></tr>
 </table>
 
 ## Schedule
 
-### Sat 05 Dec 2026, 10:30 — 2026-12-04-2000-reel-diet-stronger-nails.mp4
-
-_reel_
-
-🎬
-
-> Brittle nails can reflect what is missing from your plate. Eat enough protein, include iron-rich greens and lentils, add nuts and seeds, and drink enough water.
-> 
-> A change in nail colour or shape needs a dermatologist's check, not just a diet change.
-> 
-> #naildiet #nailhealth #brittlenails #nutrition #skincaretips #dermatology #reels
-
-- Held until 04 Dec 2026 20:00
-
-### Sat 05 Dec 2026, 14:30 — auto-20261129-06-fairness-creams
+### Sat 05 Dec 2026, 10:30 — auto-20261129-06-fairness-creams
 
 _carousel × 3_
 
@@ -67,7 +53,7 @@ _carousel × 3_
 
 - Alt text: Card reading: Myth: Fairness creams from the shop are safe to use every day. Fact: Many contain hidden steroids that can thin the skin. Use creams only on a dermatologist's advice.
 
-### Sat 05 Dec 2026, 14:30 — auto-20261129-06-fairness-creams+odia
+### Sat 05 Dec 2026, 10:30 — auto-20261129-06-fairness-creams+odia
 
 _carousel × 3_
 
@@ -81,7 +67,7 @@ _carousel × 3_
 
 - Alt text: Card reading: Myth: Fairness creams from the shop are safe to use every day. Fact: Many contain hidden steroids that can thin the skin. Use creams only on a dermatologist's advice. (Odia version)
 
-### Sat 05 Dec 2026, 19:00 — auto-20261129-07-winter-moisturise
+### Sat 05 Dec 2026, 14:30 — auto-20261129-07-winter-moisturise
 
 _carousel × 3_
 
@@ -93,7 +79,7 @@ _carousel × 3_
 
 - Alt text: Skin tip card reading: In winter, moisturise right after your bath. Above the text is a still-life photograph of a lotion bottle, a towel and a bathrobe.
 
-### Sat 05 Dec 2026, 19:00 — auto-20261129-07-winter-moisturise+odia
+### Sat 05 Dec 2026, 14:30 — auto-20261129-07-winter-moisturise+odia
 
 _carousel × 3_
 
@@ -106,6 +92,32 @@ _carousel × 3_
 > #winterskincare #dryskin #moisturiser #skincare #skincaretips #healthyskin #dermatology #dermatologist #odia
 
 - Alt text: Skin tip card reading: In winter, moisturise right after your bath. Above the text is a still-life photograph of a lotion bottle, a towel and a bathrobe. (Odia version)
+
+### Sat 05 Dec 2026, 19:00 — auto-20261129-08-hair-fall
+
+_carousel × 5_
+
+<img src="queue/auto-20261129-08-hair-fall/1.jpg" width="320" alt="auto-20261129-08-hair-fall">
+
+> Some hair fall every day is normal. Sudden, patchy or heavy hair loss can have many causes, and the treatment depends on finding the right one. Swipe through for what is normal, what can cause it and how it is treated. A dermatologist should examine your scalp before treatment is chosen.
+> 
+> #hairfall #hairloss #scalpcare #haircare #skincare #skincaretips #healthyskin #dermatology #dermatologist
+
+- Alt text: Five-slide explainer on hair fall: what is normal, causes, how it is treated, and what to expect.
+
+### Sat 05 Dec 2026, 19:00 — auto-20261129-08-hair-fall+odia
+
+_carousel × 5_
+
+<img src="queue/auto-20261129-08-hair-fall%2Bodia/1.jpg" width="320" alt="auto-20261129-08-hair-fall+odia">
+
+> କେଶ ଝଡ଼ା: କେବେ ଦେଖାଇବା ଦରକାର
+> 
+> Some hair fall every day is normal. Sudden, patchy or heavy hair loss can have many causes, and the treatment depends on finding the right one. Swipe through for what is normal, what can cause it and how it is treated. A dermatologist should examine your scalp before treatment is chosen.
+> 
+> #hairfall #hairloss #scalpcare #haircare #skincare #skincaretips #healthyskin #dermatology #dermatologist #odia
+
+- Alt text: Five-slide explainer on hair fall: what is normal, causes, how it is treated, and what to expect. (Odia version)
 
 ### Sun 06 Dec 2026, 10:30 — 2026-12-05-2000-reel-diet-and-acne.mp4
 
@@ -120,32 +132,6 @@ _reel_
 > #acnediet #acne #pimples #acnetips #nutrition #dermatology #reels
 
 - Held until 05 Dec 2026 20:00
-
-### Sun 06 Dec 2026, 14:30 — auto-20261129-08-hair-fall
-
-_carousel × 5_
-
-<img src="queue/auto-20261129-08-hair-fall/1.jpg" width="320" alt="auto-20261129-08-hair-fall">
-
-> Some hair fall every day is normal. Sudden, patchy or heavy hair loss can have many causes, and the treatment depends on finding the right one. Swipe through for what is normal, what can cause it and how it is treated. A dermatologist should examine your scalp before treatment is chosen.
-> 
-> #hairfall #hairloss #scalpcare #haircare #skincare #skincaretips #healthyskin #dermatology #dermatologist
-
-- Alt text: Five-slide explainer on hair fall: what is normal, causes, how it is treated, and what to expect.
-
-### Sun 06 Dec 2026, 14:30 — auto-20261129-08-hair-fall+odia
-
-_carousel × 5_
-
-<img src="queue/auto-20261129-08-hair-fall%2Bodia/1.jpg" width="320" alt="auto-20261129-08-hair-fall+odia">
-
-> କେଶ ଝଡ଼ା: କେବେ ଦେଖାଇବା ଦରକାର
-> 
-> Some hair fall every day is normal. Sudden, patchy or heavy hair loss can have many causes, and the treatment depends on finding the right one. Swipe through for what is normal, what can cause it and how it is treated. A dermatologist should examine your scalp before treatment is chosen.
-> 
-> #hairfall #hairloss #scalpcare #haircare #skincare #skincaretips #healthyskin #dermatology #dermatologist #odia
-
-- Alt text: Five-slide explainer on hair fall: what is normal, causes, how it is treated, and what to expect. (Odia version)
 
 ### Mon 07 Dec 2026, 10:30 — 2026-12-06-2000-reel-diet-for-dry-skin.mp4
 
