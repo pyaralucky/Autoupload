@@ -32,7 +32,7 @@ language = "English"
 voice = ""                  # describe your style, e.g. "Warm, short, first person, no emoji."
 
 [crosspost]
-facebook = false            # also publish to a Facebook Page
+facebook = true             # also publish to a Facebook Page (each account's own Page, below)
 threads = false             # also publish to Threads
 
 # Instagram accounts. Posts in queue/ go to every account listed; posts in
@@ -40,11 +40,13 @@ threads = false             # also publish to Threads
 # "@NAME" (photo@NAME.jpg, photo@NAME.txt) replaces that post's image or
 # caption on that one account.
 [accounts.revivalskinclinic]          # uses the IG_USER_ID secret
+facebook_page_id = "116599178707534"  # Facebook Page: Revival Skin Clinic
 # Added to the end of every caption posted on this account.
 hashtags = ["#newsadhanaclinic", "#revivalskinclinic", "#drlaxmanbesra", "#bhubaneswar", "#chandrasekharpur", "#skinclinicbhubaneswar", "#dermatologistbhubaneswar"]
 
 [accounts.baripada_skinclinic]
 user_id = "17841431706871434"         # Instagram user id (not secret)
+facebook_page_id = "1448167921718788" # Facebook Page: Baripada Skin Clinic
 hashtags = ["#romamedical", "#drlaxmanbesra", "#baripada", "#mayurbhanj", "#skinclinicbaripada", "#dermatologistbaripada"]
 
 [brand]                     # used on the graphic cards (`python -m autoupload card`)
