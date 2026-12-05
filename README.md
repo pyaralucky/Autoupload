@@ -187,6 +187,15 @@ Videos are not captioned.
 the Facebook Page and/or Threads. Threads text is cut to 500 characters. If a
 cross-post fails, the Instagram post stays up and you get an alert.
 
+**A Facebook Page per account.** Give an account its own Page with
+`facebook_page_id = "..."` under `[accounts.NAME]` (and `facebook = true` under
+`[crosspost]`). That account's version of each post, with its own hashtags,
+goes to its Page right after the Instagram post; Reels are posted as Facebook
+Reels. The Page's token is looked up with the Instagram token, which then needs
+`pages_show_list`, `pages_read_engagement` and `pages_manage_posts` for those
+Pages; or name a secret holding a Page token with `facebook_token_secret`.
+`python -m autoupload check` (the *Check setup* workflow) tests each Page.
+
 **Alerts.** Issues are labelled `autoupload`. The same alert is not repeated
 while its issue is open and less than `repeat_hours` old; close the issue
 once you have dealt with it.

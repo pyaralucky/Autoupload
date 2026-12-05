@@ -111,6 +111,14 @@ class FakeWeb:
             return FakeResponse(body={"id": "page1_77"})
         if path == "page1/videos":
             return FakeResponse(body={"id": "vid9"})
+        if path in ("page1/video_reels", "page2/video_reels"):
+            return FakeResponse(body={"video_id": "rv5"} if payload.get("upload_phase") == "start" else {"success": True})
+        if "rupload.facebook.com" in url:
+            return FakeResponse(body={"success": True})
+        if path == "page2/photos":
+            return FakeResponse(body={"id": self._id("ph"), "post_id": "page2_66"})
+        if path in ("page1", "page2") and payload.get("fields") == "access_token":
+            return FakeResponse(body={"access_token": "pagetok-" + path})
 
         if path in ("42/media", "43/media"):
             return FakeResponse(body={"id": self._id("c")})
@@ -255,6 +263,21 @@ class CrosspostTests(unittest.TestCase):
         self.assertEqual(link, "https://www.facebook.com/page1_77")
         feed = web.payload("page1/feed")
         self.assertEqual(json.loads(feed["attached_media[1]"])["media_fbid"], "ph103")
+
+    def test_facebook_reel_with_page_token_lookup(self):
+        web = FakeWeb()
+        page = crosspost.FacebookPage("page1", "usertok", user_token=True, session=web)
+        link = page.publish(Post("reel", [("https://h/r.mp4", True)], "cap"))
+        self.assertEqual(link, "https://www.facebook.com/reel/rv5")
+        self.assertEqual(page._headers["Authorization"], "Bearer pagetok-page1")
+        self.assertEqual(web.payload("page1/video_reels")["upload_phase"], "start")
+
+    def test_facebook_reel_falls_back_to_video(self):
+        web = FakeWeb()
+        web.fail.add("video_reels")
+        page = crosspost.FacebookPage("page1", "ptok", session=web)
+        link = page.publish(Post("reel", [("https://h/r.mp4", True)], "cap"))
+        self.assertEqual(link, "https://www.facebook.com/vid9")
 
     def test_threads_truncates_and_publishes(self):
         web = FakeWeb()
@@ -597,6 +620,22 @@ class PostCommandTests(TempRoot):
         self.assertEqual(entry["facebook"], "https://www.facebook.com/page1_55")
         self.assertIn("threads:", entry["warnings"][0])
         self.assertEqual([i["title"] for i in web.issues], ["Autoupload: posted with warnings"])
+
+    def test_facebook_page_per_account(self):
+        self.toml(
+            "[crosspost]\nfacebook=true\n"
+            "[accounts.clinic]\nfacebook_page_id='page1'\nhashtags=['#bbsr']\n"
+            "[accounts.doctor]\nuser_id='43'\nfacebook_page_id='page2'\nhashtags=['#baripada']\n"
+            "[notify]\nlow_queue=0\n"
+        )
+        web = FakeWeb()
+        self.assertEqual(self.run_post(web), 0)
+        entry = self.log()[0]
+        self.assertEqual(entry["accounts"]["clinic"]["facebook"], "https://www.facebook.com/page1_55")
+        self.assertEqual(entry["accounts"]["doctor"]["facebook"], "https://www.facebook.com/page2_66")
+        self.assertNotIn("warnings", entry)
+        self.assertIn("#baripada", web.payload("page2/photos")["message"])
+        self.assertNotIn("#baripada", web.payload("page1/photos")["message"])
 
     def test_low_queue_alert_is_not_repeated(self):
         self.toml("[notify]\nlow_queue=3\n")

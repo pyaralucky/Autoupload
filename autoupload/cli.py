@@ -282,6 +282,14 @@ def cmd_check(args, env, session) -> int:
         if wanted:
             state = "credentials present" if name in active else "enabled but credentials missing"
             print(f"Cross-post to {name}: {state}")
+    for key, page in active.items():
+        if key.startswith("facebook:"):
+            try:
+                page._page_token()
+                info = page.call("GET", page.page_id, fields="name")
+                print(f"Facebook Page for {key[9:]} OK: {info.get('name', '?')}")
+            except InstagramError as exc:
+                print(f"Facebook Page for {key[9:]} does NOT work: {exc}")
     return 0
 
 
@@ -529,11 +537,24 @@ def _publish_item(item, clients, extra, config, env, session, root, base, index)
                 record["accounts"][name]["story"] = True
             except InstagramError as exc:
                 warnings.append(f"story ({name}): {exc}")
+        page = extra.get(f"facebook:{name}")
+        if page and item.crosspost and item.kind != "story":
+            try:
+                fb = page.publish(post)
+                record["accounts"][name]["facebook"] = fb
+                print(f"  also on the Facebook Page of {name}: {fb}")
+            except InstagramError as exc:
+                warnings.append(f"facebook ({name}): {exc}")
     main_post = posts[targets[0]][0]
     if len(clients) == 1:
+        only = next(iter(record["accounts"].values()), {})
+        if "facebook" in only:
+            record["facebook"] = only["facebook"]
         del record["accounts"]
     if item.crosspost and item.kind != "story":
         for name, target in extra.items():
+            if ":" in name:
+                continue  # a Page that belongs to one account: posted above
             try:
                 record[name] = target.publish(main_post)
                 print(f"  also on {name}: {record[name]}")
