@@ -1,6 +1,6 @@
 # Upcoming posts
 
-88 queued. Times are estimates in Asia/Kolkata.
+86 queued. Times are estimates in Asia/Kolkata.
 
 ## Grid
 
@@ -35,39 +35,12 @@ Newest at the top left, as the profile grid will look once everything is posted.
 <tr><td>🎬</td><td>🎬</td><td>🎬</td></tr>
 <tr><td>🎬</td><td>🎬</td><td>🎬</td></tr>
 <tr><td>🎬</td><td><img src="queue/auto-20261129-08-hair-fall%2Bodia/1.jpg" width="220" alt="auto-20261129-08-hair-fall+odia"></td><td><img src="queue/auto-20261129-08-hair-fall/1.jpg" width="220" alt="auto-20261129-08-hair-fall"></td></tr>
-<tr><td><img src="queue/auto-20261129-07-winter-moisturise%2Bodia/1.jpg" width="220" alt="auto-20261129-07-winter-moisturise+odia"></td><td><img src="queue/auto-20261129-07-winter-moisturise/1.jpg" width="220" alt="auto-20261129-07-winter-moisturise"></td><td><img src="queue/auto-20261129-06-fairness-creams%2Bodia/1.jpg" width="220" alt="auto-20261129-06-fairness-creams+odia"></td></tr>
-<tr><td><img src="queue/auto-20261129-06-fairness-creams/1.jpg" width="220" alt="auto-20261129-06-fairness-creams"></td></tr>
+<tr><td><img src="queue/auto-20261129-07-winter-moisturise%2Bodia/1.jpg" width="220" alt="auto-20261129-07-winter-moisturise+odia"></td><td><img src="queue/auto-20261129-07-winter-moisturise/1.jpg" width="220" alt="auto-20261129-07-winter-moisturise"></td></tr>
 </table>
 
 ## Schedule
 
-### Sat 05 Dec 2026, 10:30 — auto-20261129-06-fairness-creams
-
-_carousel × 3_
-
-<img src="queue/auto-20261129-06-fairness-creams/1.jpg" width="320" alt="auto-20261129-06-fairness-creams">
-
-> Some creams sold for fairness or quick glow contain steroids that are not always clear from the pack. Used for weeks or months they can thin the skin, cause redness and acne, and make the skin dependent on them. If you have been using one for a long time, do not stop suddenly on your own; see a dermatologist.
-> 
-> #steroidcream #fairnesscream #skincaremyths #mythvsfact #skincare #skincaretips #healthyskin #dermatology #dermatologist
-
-- Alt text: Card reading: Myth: Fairness creams from the shop are safe to use every day. Fact: Many contain hidden steroids that can thin the skin. Use creams only on a dermatologist's advice.
-
-### Sat 05 Dec 2026, 10:30 — auto-20261129-06-fairness-creams+odia
-
-_carousel × 3_
-
-<img src="queue/auto-20261129-06-fairness-creams%2Bodia/1.jpg" width="320" alt="auto-20261129-06-fairness-creams+odia">
-
-> ଅନେକ କ୍ରିମରେ ଲୁଚି ରହିଥିବା ଷ୍ଟେରଏଡ୍ ଥାଏ, ଯାହା ଚର୍ମକୁ ପତଳା କରିଦିଏ। କେବଳ ଚର୍ମରୋଗ ବିଶେଷଜ୍ଞଙ୍କ ପରାମର୍ଶରେ କ୍ରିମ୍ ବ୍ୟବହାର କରନ୍ତୁ।
-> 
-> Some creams sold for fairness or quick glow contain steroids that are not always clear from the pack. Used for weeks or months they can thin the skin, cause redness and acne, and make the skin dependent on them. If you have been using one for a long time, do not stop suddenly on your own; see a dermatologist.
-> 
-> #steroidcream #fairnesscream #skincaremyths #mythvsfact #skincare #skincaretips #healthyskin #dermatology #dermatologist #odia
-
-- Alt text: Card reading: Myth: Fairness creams from the shop are safe to use every day. Fact: Many contain hidden steroids that can thin the skin. Use creams only on a dermatologist's advice. (Odia version)
-
-### Sat 05 Dec 2026, 14:30 — auto-20261129-07-winter-moisturise
+### Sat 05 Dec 2026, 10:30 — auto-20261129-07-winter-moisturise
 
 _carousel × 3_
 
@@ -79,7 +52,7 @@ _carousel × 3_
 
 - Alt text: Skin tip card reading: In winter, moisturise right after your bath. Above the text is a still-life photograph of a lotion bottle, a towel and a bathrobe.
 
-### Sat 05 Dec 2026, 14:30 — auto-20261129-07-winter-moisturise+odia
+### Sat 05 Dec 2026, 10:30 — auto-20261129-07-winter-moisturise+odia
 
 _carousel × 3_
 
@@ -93,7 +66,7 @@ _carousel × 3_
 
 - Alt text: Skin tip card reading: In winter, moisturise right after your bath. Above the text is a still-life photograph of a lotion bottle, a towel and a bathrobe. (Odia version)
 
-### Sat 05 Dec 2026, 19:00 — auto-20261129-08-hair-fall
+### Sat 05 Dec 2026, 14:30 — auto-20261129-08-hair-fall
 
 _carousel × 5_
 
@@ -105,7 +78,7 @@ _carousel × 5_
 
 - Alt text: Five-slide explainer on hair fall: what is normal, causes, how it is treated, and what to expect.
 
-### Sat 05 Dec 2026, 19:00 — auto-20261129-08-hair-fall+odia
+### Sat 05 Dec 2026, 14:30 — auto-20261129-08-hair-fall+odia
 
 _carousel × 5_
 
