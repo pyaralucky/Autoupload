@@ -26,3 +26,22 @@ Claude adds a line here for every post it creates, so topics are not repeated.
 - 2026-11-29 | Myth vs fact #7 | Fairness creams from the shop are safe to use every day
 - 2026-11-29 | Skin tip #12 | In winter, moisturise right after your bath
 - 2026-11-29 | Treatment explained | Hair fall: when to get it checked
+- 2026-12-05 | Treatment explained | Acne scars: what can help
+- 2026-12-05 | Skin tip #13 | Don't lick dry lips
+- 2026-12-05 | Myth vs fact #8 | Natural or herbal products cannot harm the skin
+- 2026-12-05 | Treatment explained | Laser toning and resurfacing, explained
+- 2026-12-05 | Skin tip #14 | Care for your heels at night
+- 2026-12-05 | Myth vs fact #9 | Dandruff means a dry scalp, so oiling will cure it
+- 2026-12-05 | Treatment explained | PRP and GFC for hair: how they work
+- 2026-12-05 | Skin tip #15 | Use enough sunscreen
+- 2026-12-05 | Myth vs fact #10 | Shaving makes hair grow back thicker and darker
+- 2026-12-05 | Treatment explained | Anti-wrinkle injections, explained
+- 2026-12-05 | Skin tip #16 | Sensitive skin? Choose fragrance-free
+- 2026-12-05 | Myth vs fact #11 | A high SPF means you don't need to reapply
+- 2026-12-05 | Treatment explained | Dermal fillers: what they do
+- 2026-12-05 | Skin tip #17 | Wash soon after sweating
+- 2026-12-05 | Myth vs fact #12 | Mixed creams from the chemist clear ringworm
+- 2026-12-05 | Treatment explained | Moles, warts and skin tags: removal explained
+- 2026-12-05 | Skin tip #18 | Keep towels and razors personal
+- 2026-12-05 | Treatment explained | Laser tattoo removal: how it works
+- 2026-12-05 | Skin tip #19 | Check the open-jar symbol
