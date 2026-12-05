@@ -40,7 +40,7 @@ Newest at the top left, as the profile grid will look once everything is posted.
 
 ## Schedule
 
-### Sat 05 Dec 2026, 10:30 — auto-20261129-07-winter-moisturise
+### Sat 05 Dec 2026, 14:30 — auto-20261129-07-winter-moisturise
 
 _carousel × 3_
 
@@ -52,7 +52,7 @@ _carousel × 3_
 
 - Alt text: Skin tip card reading: In winter, moisturise right after your bath. Above the text is a still-life photograph of a lotion bottle, a towel and a bathrobe.
 
-### Sat 05 Dec 2026, 10:30 — auto-20261129-07-winter-moisturise+odia
+### Sat 05 Dec 2026, 14:30 — auto-20261129-07-winter-moisturise+odia
 
 _carousel × 3_
 
@@ -66,7 +66,7 @@ _carousel × 3_
 
 - Alt text: Skin tip card reading: In winter, moisturise right after your bath. Above the text is a still-life photograph of a lotion bottle, a towel and a bathrobe. (Odia version)
 
-### Sat 05 Dec 2026, 14:30 — auto-20261129-08-hair-fall
+### Sat 05 Dec 2026, 19:00 — auto-20261129-08-hair-fall
 
 _carousel × 5_
 
@@ -78,7 +78,7 @@ _carousel × 5_
 
 - Alt text: Five-slide explainer on hair fall: what is normal, causes, how it is treated, and what to expect.
 
-### Sat 05 Dec 2026, 14:30 — auto-20261129-08-hair-fall+odia
+### Sat 05 Dec 2026, 19:00 — auto-20261129-08-hair-fall+odia
 
 _carousel × 5_
 
