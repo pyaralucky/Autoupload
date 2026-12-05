@@ -333,8 +333,14 @@ def render(
             card.paste(ImageOps.fit(photo, (WIDTH, photo_h), Image.LANCZOS), (0, 0))
         top = photo_h + 44
         y = _pill(draw, (MARGIN, top), label, brand) + 30
-        size, lines, lh, _ = _fit(draw, title, "bold", range(70, 38, -4), inner, bottom - y)
-        _block(draw, (MARGIN, y), lines, "bold", size, lh, brand["text"], highlight)
+        room = (bottom - y) * (0.45 if body else 1.0)
+        size, lines, lh, _ = _fit(draw, title, "bold", range(70, 38, -4), inner, room)
+        y = _block(draw, (MARGIN, y), lines, "bold", size, lh, brand["text"], highlight) + 28
+        if body:  # optional line of explanation under the title
+            size, lines, lh, _ = _fit(
+                draw, body, "regular", range(38, 26, -2), inner, bottom - y - 20, spacing=1.45
+            )
+            _block(draw, (MARGIN, y), lines, "regular", size, lh, brand["text"], highlight)
     elif myth or fact:
         top = MARGIN
         y = _pill(draw, (MARGIN, top), label, brand) + 64
