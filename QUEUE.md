@@ -1,6 +1,6 @@
 # Upcoming posts
 
-86 queued. Times are estimates in Asia/Kolkata.
+84 queued. Times are estimates in Asia/Kolkata.
 
 ## Grid
 
@@ -35,38 +35,11 @@ Newest at the top left, as the profile grid will look once everything is posted.
 <tr><td>🎬</td><td>🎬</td><td>🎬</td></tr>
 <tr><td>🎬</td><td>🎬</td><td>🎬</td></tr>
 <tr><td>🎬</td><td><img src="queue/auto-20261129-08-hair-fall%2Bodia/1.jpg" width="220" alt="auto-20261129-08-hair-fall+odia"></td><td><img src="queue/auto-20261129-08-hair-fall/1.jpg" width="220" alt="auto-20261129-08-hair-fall"></td></tr>
-<tr><td><img src="queue/auto-20261129-07-winter-moisturise%2Bodia/1.jpg" width="220" alt="auto-20261129-07-winter-moisturise+odia"></td><td><img src="queue/auto-20261129-07-winter-moisturise/1.jpg" width="220" alt="auto-20261129-07-winter-moisturise"></td></tr>
 </table>
 
 ## Schedule
 
-### Sat 05 Dec 2026, 14:30 — auto-20261129-07-winter-moisturise
-
-_carousel × 3_
-
-<img src="queue/auto-20261129-07-winter-moisturise/1.jpg" width="320" alt="auto-20261129-07-winter-moisturise">
-
-> Cold, dry air pulls moisture out of the skin. Applying moisturiser within a few minutes of bathing, while the skin is still slightly damp, helps hold that moisture in. Keep baths short and the water lukewarm.
-> 
-> #winterskincare #dryskin #moisturiser #skincare #skincaretips #healthyskin #dermatology #dermatologist
-
-- Alt text: Skin tip card reading: In winter, moisturise right after your bath. Above the text is a still-life photograph of a lotion bottle, a towel and a bathrobe.
-
-### Sat 05 Dec 2026, 14:30 — auto-20261129-07-winter-moisturise+odia
-
-_carousel × 3_
-
-<img src="queue/auto-20261129-07-winter-moisturise%2Bodia/1.jpg" width="320" alt="auto-20261129-07-winter-moisturise+odia">
-
-> ଶୀତଦିନେ ଗାଧୋଇବା ପରେ ପରେ ମଏଶ୍ଚରାଇଜର ଲଗାନ୍ତୁ
-> 
-> Cold, dry air pulls moisture out of the skin. Applying moisturiser within a few minutes of bathing, while the skin is still slightly damp, helps hold that moisture in. Keep baths short and the water lukewarm.
-> 
-> #winterskincare #dryskin #moisturiser #skincare #skincaretips #healthyskin #dermatology #dermatologist #odia
-
-- Alt text: Skin tip card reading: In winter, moisturise right after your bath. Above the text is a still-life photograph of a lotion bottle, a towel and a bathrobe. (Odia version)
-
-### Sat 05 Dec 2026, 19:00 — auto-20261129-08-hair-fall
+### Sat 05 Dec 2026, 14:30 — auto-20261129-08-hair-fall
 
 _carousel × 5_
 
@@ -78,7 +51,7 @@ _carousel × 5_
 
 - Alt text: Five-slide explainer on hair fall: what is normal, causes, how it is treated, and what to expect.
 
-### Sat 05 Dec 2026, 19:00 — auto-20261129-08-hair-fall+odia
+### Sat 05 Dec 2026, 14:30 — auto-20261129-08-hair-fall+odia
 
 _carousel × 5_
 
