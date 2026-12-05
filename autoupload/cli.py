@@ -284,6 +284,8 @@ def cmd_check(args, env, session) -> int:
     active = crosspost.targets(config, env, session)
     for name, wanted in config["crosspost"].items():
         if wanted:
+            if name not in active and any(k.startswith(f"{name}:") for k in active):
+                continue  # only per-account Pages: reported below
             state = "credentials present" if name in active else "enabled but credentials missing"
             print(f"Cross-post to {name}: {state}")
     _reachable_pages(env, session)
