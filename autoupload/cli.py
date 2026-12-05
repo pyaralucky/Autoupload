@@ -282,6 +282,7 @@ def cmd_check(args, env, session) -> int:
         if wanted:
             state = "credentials present" if name in active else "enabled but credentials missing"
             print(f"Cross-post to {name}: {state}")
+    _reachable_pages(env, session)
     for key, page in active.items():
         if key.startswith("facebook:"):
             try:
@@ -332,6 +333,31 @@ def _reachable_accounts(env: dict, session) -> None:
             name = "(name unavailable)"
         # Spaced out so the log's secret masking cannot hide the number.
         print(f"  {name}  user_id: {' '.join(str(account_id))}")
+
+
+def _reachable_pages(env: dict, session) -> None:
+    """List the Facebook Pages this token may post to, with their ids."""
+    from .instagram import GraphAPI
+
+    base = (env.get("IG_API_BASE") or DEFAULT_API_BASE).rstrip("/")
+    if "graph.instagram.com" in base:
+        return
+    graph = GraphAPI(f"{base}/{env.get('IG_API_VERSION') or DEFAULT_API_VERSION}",
+                     env["IG_ACCESS_TOKEN"], session=session)
+    try:
+        pages = graph.call("GET", "me/accounts", fields="id,name,tasks,instagram_business_account{username}",
+                           limit="100").get("data", [])
+    except InstagramError as exc:
+        print(f"(could not list Facebook Pages: {exc})")
+        return
+    if not pages:
+        print("Facebook Pages: none (the token lacks pages_show_list, or no Page was ticked)")
+    for p in pages:
+        ig = (p.get("instagram_business_account") or {}).get("username")
+        can = "can post" if "CREATE_CONTENT" in (p.get("tasks") or []) else "cannot post"
+        # Spaced out so the log's secret masking cannot hide the number.
+        print(f"Facebook Page {p.get('name')} ({can}; Instagram @{ig or '-'}): "
+              f"facebook_page_id {' '.join(str(p['id']))}")
 
 
 def cmd_lookup(args, env, session) -> int:
