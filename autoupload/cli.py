@@ -177,6 +177,10 @@ def _token_details(env: dict, session) -> None:
         ("instagram_content_publish", "posting"),
         ("instagram_manage_comments", "first comments"),
         ("instagram_manage_insights", "insights report"),
+        ("pages_show_list", "find Facebook Pages"),
+        ("pages_manage_posts", "post to Facebook Pages"),
+        ("pages_read_engagement", "read Facebook Pages"),
+        ("business_management", "Pages owned by a Business portfolio"),
     ):
         print(f"  {'yes' if scope in scopes else 'NO '}  {scope} ({purpose})")
 
@@ -351,6 +355,26 @@ def _reachable_pages(env: dict, session) -> None:
         print(f"(could not list Facebook Pages: {exc})")
         return
     if not pages:
+        # Pages owned through a Business portfolio may not appear in me/accounts,
+        # but the token still records which Pages were ticked.
+        try:
+            data = graph.call("GET", "debug_token", input_token=env["IG_ACCESS_TOKEN"]).get("data", {})
+            ids = []
+            for grant in data.get("granular_scopes") or []:
+                if grant.get("scope", "").startswith("pages_"):
+                    ids += [i for i in grant.get("target_ids") or [] if i not in ids]
+            for page_id in ids:
+                try:
+                    info = graph.call("GET", page_id, fields="id,name,access_token")
+                    can = "can post" if info.get("access_token") else "no Page token"
+                except InstagramError as exc:
+                    info, can = {"id": page_id, "name": "?"}, f"error: {exc}"
+                pages.append(info)
+                print(f"Facebook Page {info.get('name')} ({can}): facebook_page_id {' '.join(str(page_id))}")
+        except InstagramError as exc:
+            print(f"(could not read the token's Page grants: {exc})")
+        if pages:
+            return
         print("Facebook Pages: none (the token lacks pages_show_list, or no Page was ticked)")
     for p in pages:
         ig = (p.get("instagram_business_account") or {}).get("username")
