@@ -1,4 +1,4 @@
-# Runs on demand, and whenever this file changes.
+# Runs on demand, and whenever this file changes (setup check).
 name: Check credentials
 
 # Confirms the Instagram secrets work and suggests fixes. Run it by hand from the Actions tab;

@@ -361,6 +361,9 @@ def _reachable_pages(env: dict, session) -> None:
             data = graph.call("GET", "debug_token", input_token=env["IG_ACCESS_TOKEN"]).get("data", {})
             ids = []
             for grant in data.get("granular_scopes") or []:
+                print(f"  grant {grant.get('scope')}: "
+                      f"{len(grant.get('target_ids') or [])} target(s)" if grant.get("target_ids") is not None
+                      else f"  grant {grant.get('scope')}: all")
                 if grant.get("scope", "").startswith("pages_"):
                     ids += [i for i in grant.get("target_ids") or [] if i not in ids]
             for page_id in ids:
