@@ -1,6 +1,6 @@
 # Upcoming posts
 
-115 queued. Times are estimates in Asia/Kolkata.
+113 queued. Times are estimates in Asia/Kolkata.
 
 ## Grid
 
@@ -32,49 +32,48 @@ Newest at the top left, as the profile grid will look once everything is posted.
 <tr><td>🎬</td><td>🎬</td><td>🎬</td></tr>
 <tr><td>🎬</td><td>🎬</td><td>🎬</td></tr>
 <tr><td>🎬</td><td><img src="queue/auto-20261205-19-open-jar-symbol%2Bodia/1.jpg" width="220" alt="auto-20261205-19-open-jar-symbol+odia"></td><td><img src="queue/auto-20261205-19-open-jar-symbol/1.jpg" width="220" alt="auto-20261205-19-open-jar-symbol"></td></tr>
-<tr><td><img src="queue/auto-20261205-18-laser-tattoo-removal%2Bodia/1.jpg" width="220" alt="auto-20261205-18-laser-tattoo-removal+odia"></td><td><img src="queue/auto-20261205-18-laser-tattoo-removal/1.jpg" width="220" alt="auto-20261205-18-laser-tattoo-removal"></td><td>🎬</td></tr>
-<tr><td><img src="queue/auto-20261205-17-dont-share-towels%2Bodia/1.jpg" width="220" alt="auto-20261205-17-dont-share-towels+odia"></td><td><img src="queue/auto-20261205-17-dont-share-towels/1.jpg" width="220" alt="auto-20261205-17-dont-share-towels"></td><td><img src="queue/auto-20261205-16-mole-wart-skin-tag-removal%2Bodia/1.jpg" width="220" alt="auto-20261205-16-mole-wart-skin-tag-removal+odia"></td></tr>
-<tr><td><img src="queue/auto-20261205-16-mole-wart-skin-tag-removal/1.jpg" width="220" alt="auto-20261205-16-mole-wart-skin-tag-removal"></td><td>🎬</td><td><img src="queue/auto-20261205-15-steroid-mixed-creams-ringworm%2Bodia/1.jpg" width="220" alt="auto-20261205-15-steroid-mixed-creams-ringworm+odia"></td></tr>
-<tr><td><img src="queue/auto-20261205-15-steroid-mixed-creams-ringworm/1.jpg" width="220" alt="auto-20261205-15-steroid-mixed-creams-ringworm"></td><td><img src="queue/auto-20261205-14-wash-after-sweating%2Bodia/1.jpg" width="220" alt="auto-20261205-14-wash-after-sweating+odia"></td><td><img src="queue/auto-20261205-14-wash-after-sweating/1.jpg" width="220" alt="auto-20261205-14-wash-after-sweating"></td></tr>
-<tr><td>🎬</td><td><img src="queue/auto-20261205-13-dermal-fillers%2Bodia/1.jpg" width="220" alt="auto-20261205-13-dermal-fillers+odia"></td><td><img src="queue/auto-20261205-13-dermal-fillers/1.jpg" width="220" alt="auto-20261205-13-dermal-fillers"></td></tr>
-<tr><td><img src="queue/auto-20261205-12-high-spf-all-day%2Bodia/1.jpg" width="220" alt="auto-20261205-12-high-spf-all-day+odia"></td><td><img src="queue/auto-20261205-12-high-spf-all-day/1.jpg" width="220" alt="auto-20261205-12-high-spf-all-day"></td><td>🎬</td></tr>
-<tr><td><img src="queue/auto-20261205-11-fragrance-free-sensitive%2Bodia/1.jpg" width="220" alt="auto-20261205-11-fragrance-free-sensitive+odia"></td><td><img src="queue/auto-20261205-11-fragrance-free-sensitive/1.jpg" width="220" alt="auto-20261205-11-fragrance-free-sensitive"></td><td><img src="queue/auto-20261205-10-anti-wrinkle-injections%2Bodia/1.jpg" width="220" alt="auto-20261205-10-anti-wrinkle-injections+odia"></td></tr>
-<tr><td><img src="queue/auto-20261205-10-anti-wrinkle-injections/1.jpg" width="220" alt="auto-20261205-10-anti-wrinkle-injections"></td><td>🎬</td><td><img src="queue/auto-20261205-09-shaving-thicker-hair%2Bodia/1.jpg" width="220" alt="auto-20261205-09-shaving-thicker-hair+odia"></td></tr>
-<tr><td><img src="queue/auto-20261205-09-shaving-thicker-hair/1.jpg" width="220" alt="auto-20261205-09-shaving-thicker-hair"></td><td><img src="queue/auto-20261205-08-how-much-sunscreen%2Bodia/1.jpg" width="220" alt="auto-20261205-08-how-much-sunscreen+odia"></td><td><img src="queue/auto-20261205-08-how-much-sunscreen/1.jpg" width="220" alt="auto-20261205-08-how-much-sunscreen"></td></tr>
-<tr><td>🎬</td><td><img src="queue/auto-20261205-07-prp-gfc-hair%2Bodia/1.jpg" width="220" alt="auto-20261205-07-prp-gfc-hair+odia"></td><td><img src="queue/auto-20261205-07-prp-gfc-hair/1.jpg" width="220" alt="auto-20261205-07-prp-gfc-hair"></td></tr>
-<tr><td><img src="queue/auto-20261205-06-dandruff-dry-scalp%2Bodia/1.jpg" width="220" alt="auto-20261205-06-dandruff-dry-scalp+odia"></td><td><img src="queue/auto-20261205-06-dandruff-dry-scalp/1.jpg" width="220" alt="auto-20261205-06-dandruff-dry-scalp"></td><td>🎬</td></tr>
-<tr><td><img src="queue/auto-20261205-05-cracked-heels-winter%2Bodia/1.jpg" width="220" alt="auto-20261205-05-cracked-heels-winter+odia"></td><td><img src="queue/auto-20261205-05-cracked-heels-winter/1.jpg" width="220" alt="auto-20261205-05-cracked-heels-winter"></td><td><img src="queue/auto-20261205-04-laser-toning%2Bodia/1.jpg" width="220" alt="auto-20261205-04-laser-toning+odia"></td></tr>
-<tr><td><img src="queue/auto-20261205-04-laser-toning/1.jpg" width="220" alt="auto-20261205-04-laser-toning"></td><td>🎬</td><td><img src="queue/auto-20261205-03-natural-means-safe%2Bodia/1.jpg" width="220" alt="auto-20261205-03-natural-means-safe+odia"></td></tr>
-<tr><td><img src="queue/auto-20261205-03-natural-means-safe/1.jpg" width="220" alt="auto-20261205-03-natural-means-safe"></td></tr>
+<tr><td>🎬</td><td><img src="queue/auto-20261205-18-laser-tattoo-removal%2Bodia/1.jpg" width="220" alt="auto-20261205-18-laser-tattoo-removal+odia"></td><td><img src="queue/auto-20261205-18-laser-tattoo-removal/1.jpg" width="220" alt="auto-20261205-18-laser-tattoo-removal"></td></tr>
+<tr><td><img src="queue/auto-20261205-17-dont-share-towels%2Bodia/1.jpg" width="220" alt="auto-20261205-17-dont-share-towels+odia"></td><td><img src="queue/auto-20261205-17-dont-share-towels/1.jpg" width="220" alt="auto-20261205-17-dont-share-towels"></td><td>🎬</td></tr>
+<tr><td><img src="queue/auto-20261205-16-mole-wart-skin-tag-removal%2Bodia/1.jpg" width="220" alt="auto-20261205-16-mole-wart-skin-tag-removal+odia"></td><td><img src="queue/auto-20261205-16-mole-wart-skin-tag-removal/1.jpg" width="220" alt="auto-20261205-16-mole-wart-skin-tag-removal"></td><td><img src="queue/auto-20261205-15-steroid-mixed-creams-ringworm%2Bodia/1.jpg" width="220" alt="auto-20261205-15-steroid-mixed-creams-ringworm+odia"></td></tr>
+<tr><td><img src="queue/auto-20261205-15-steroid-mixed-creams-ringworm/1.jpg" width="220" alt="auto-20261205-15-steroid-mixed-creams-ringworm"></td><td>🎬</td><td><img src="queue/auto-20261205-14-wash-after-sweating%2Bodia/1.jpg" width="220" alt="auto-20261205-14-wash-after-sweating+odia"></td></tr>
+<tr><td><img src="queue/auto-20261205-14-wash-after-sweating/1.jpg" width="220" alt="auto-20261205-14-wash-after-sweating"></td><td><img src="queue/auto-20261205-13-dermal-fillers%2Bodia/1.jpg" width="220" alt="auto-20261205-13-dermal-fillers+odia"></td><td><img src="queue/auto-20261205-13-dermal-fillers/1.jpg" width="220" alt="auto-20261205-13-dermal-fillers"></td></tr>
+<tr><td>🎬</td><td><img src="queue/auto-20261205-12-high-spf-all-day%2Bodia/1.jpg" width="220" alt="auto-20261205-12-high-spf-all-day+odia"></td><td><img src="queue/auto-20261205-12-high-spf-all-day/1.jpg" width="220" alt="auto-20261205-12-high-spf-all-day"></td></tr>
+<tr><td><img src="queue/auto-20261205-11-fragrance-free-sensitive%2Bodia/1.jpg" width="220" alt="auto-20261205-11-fragrance-free-sensitive+odia"></td><td><img src="queue/auto-20261205-11-fragrance-free-sensitive/1.jpg" width="220" alt="auto-20261205-11-fragrance-free-sensitive"></td><td>🎬</td></tr>
+<tr><td><img src="queue/auto-20261205-10-anti-wrinkle-injections%2Bodia/1.jpg" width="220" alt="auto-20261205-10-anti-wrinkle-injections+odia"></td><td><img src="queue/auto-20261205-10-anti-wrinkle-injections/1.jpg" width="220" alt="auto-20261205-10-anti-wrinkle-injections"></td><td><img src="queue/auto-20261205-09-shaving-thicker-hair%2Bodia/1.jpg" width="220" alt="auto-20261205-09-shaving-thicker-hair+odia"></td></tr>
+<tr><td><img src="queue/auto-20261205-09-shaving-thicker-hair/1.jpg" width="220" alt="auto-20261205-09-shaving-thicker-hair"></td><td>🎬</td><td><img src="queue/auto-20261205-08-how-much-sunscreen%2Bodia/1.jpg" width="220" alt="auto-20261205-08-how-much-sunscreen+odia"></td></tr>
+<tr><td><img src="queue/auto-20261205-08-how-much-sunscreen/1.jpg" width="220" alt="auto-20261205-08-how-much-sunscreen"></td><td><img src="queue/auto-20261205-07-prp-gfc-hair%2Bodia/1.jpg" width="220" alt="auto-20261205-07-prp-gfc-hair+odia"></td><td><img src="queue/auto-20261205-07-prp-gfc-hair/1.jpg" width="220" alt="auto-20261205-07-prp-gfc-hair"></td></tr>
+<tr><td>🎬</td><td><img src="queue/auto-20261205-06-dandruff-dry-scalp%2Bodia/1.jpg" width="220" alt="auto-20261205-06-dandruff-dry-scalp+odia"></td><td><img src="queue/auto-20261205-06-dandruff-dry-scalp/1.jpg" width="220" alt="auto-20261205-06-dandruff-dry-scalp"></td></tr>
+<tr><td><img src="queue/auto-20261205-05-cracked-heels-winter%2Bodia/1.jpg" width="220" alt="auto-20261205-05-cracked-heels-winter+odia"></td><td><img src="queue/auto-20261205-05-cracked-heels-winter/1.jpg" width="220" alt="auto-20261205-05-cracked-heels-winter"></td><td>🎬</td></tr>
+<tr><td><img src="queue/auto-20261205-04-laser-toning%2Bodia/1.jpg" width="220" alt="auto-20261205-04-laser-toning+odia"></td><td><img src="queue/auto-20261205-04-laser-toning/1.jpg" width="220" alt="auto-20261205-04-laser-toning"></td></tr>
 </table>
 
 ## Schedule
 
-### Sun 06 Dec 2026, 19:00 — auto-20261205-03-natural-means-safe
+### Sun 06 Dec 2026, 19:00 — auto-20261205-04-laser-toning
 
-_carousel × 3_
+_carousel × 5_
 
-<img src="queue/auto-20261205-03-natural-means-safe/1.jpg" width="320" alt="auto-20261205-03-natural-means-safe">
+<img src="queue/auto-20261205-04-laser-toning/1.jpg" width="320" alt="auto-20261205-04-laser-toning">
 
-> Many of the strongest skin irritants come from plants. Herbal and home-made products can cause rashes and allergies just like any other product. Patch test before using something new, and if a rash develops, stop and see a dermatologist.
+> Laser toning and resurfacing use medical lasers to work on uneven tone, dark patches, texture and some scars. Different lasers suit different skin types and concerns. Swipe through for what they do and what a session involves. A dermatologist should assess your skin before any laser treatment.
 > 
-> #naturalskincare #herbal #skinallergy #skincaremyths #mythvsfact #skincare #skincaretips #healthyskin #dermatology #dermatologist
+> #lasertoning #laserresurfacing #lasertreatment #pigmentation #skincare #skincaretips #healthyskin #dermatology #dermatologist
 
-- Alt text: Myth vs fact carousel: Natural or herbal products cannot harm the skin. Fact: plant ingredients can also cause irritation and allergy.
+- Alt text: Five-slide explainer on laser toning and resurfacing: what it is, what it is used for, what to expect and suitability.
 
-### Sun 06 Dec 2026, 19:00 — auto-20261205-03-natural-means-safe+odia
+### Sun 06 Dec 2026, 19:00 — auto-20261205-04-laser-toning+odia
 
-_carousel × 3_
+_carousel × 5_
 
-<img src="queue/auto-20261205-03-natural-means-safe%2Bodia/1.jpg" width="320" alt="auto-20261205-03-natural-means-safe+odia">
+<img src="queue/auto-20261205-04-laser-toning%2Bodia/1.jpg" width="320" alt="auto-20261205-04-laser-toning+odia">
 
-> ପ୍ରାକୃତିକ ପ୍ରଡକ୍ଟ ମଧ୍ୟ ଚର୍ମର କ୍ଷତି କରିପାରେ।
+> ଲେଜର ଟୋନିଂ ଓ ରିସରଫେସିଂ: ସହଜରେ ବୁଝନ୍ତୁ
 > 
-> Many of the strongest skin irritants come from plants. Herbal and home-made products can cause rashes and allergies just like any other product. Patch test before using something new, and if a rash develops, stop and see a dermatologist.
+> Laser toning and resurfacing use medical lasers to work on uneven tone, dark patches, texture and some scars. Different lasers suit different skin types and concerns. Swipe through for what they do and what a session involves. A dermatologist should assess your skin before any laser treatment.
 > 
-> #naturalskincare #herbal #skinallergy #skincaremyths #mythvsfact #skincare #skincaretips #healthyskin #dermatology #dermatologist #odia
+> #lasertoning #laserresurfacing #lasertreatment #pigmentation #skincare #skincaretips #healthyskin #dermatology #dermatologist #odia
 
-- Alt text: Myth vs fact carousel: Natural or herbal products cannot harm the skin. Fact: plant ingredients can also cause irritation and allergy. (Odia version)
+- Alt text: Five-slide explainer on laser toning and resurfacing: what it is, what it is used for, what to expect and suitability. (Odia version)
 
 ### Mon 07 Dec 2026, 10:30 — 2026-12-06-2000-reel-diet-for-dry-skin.mp4
 
@@ -90,33 +89,7 @@ _reel_
 
 - Held until 06 Dec 2026 20:00
 
-### Mon 07 Dec 2026, 14:30 — auto-20261205-04-laser-toning
-
-_carousel × 5_
-
-<img src="queue/auto-20261205-04-laser-toning/1.jpg" width="320" alt="auto-20261205-04-laser-toning">
-
-> Laser toning and resurfacing use medical lasers to work on uneven tone, dark patches, texture and some scars. Different lasers suit different skin types and concerns. Swipe through for what they do and what a session involves. A dermatologist should assess your skin before any laser treatment.
-> 
-> #lasertoning #laserresurfacing #lasertreatment #pigmentation #skincare #skincaretips #healthyskin #dermatology #dermatologist
-
-- Alt text: Five-slide explainer on laser toning and resurfacing: what it is, what it is used for, what to expect and suitability.
-
-### Mon 07 Dec 2026, 14:30 — auto-20261205-04-laser-toning+odia
-
-_carousel × 5_
-
-<img src="queue/auto-20261205-04-laser-toning%2Bodia/1.jpg" width="320" alt="auto-20261205-04-laser-toning+odia">
-
-> ଲେଜର ଟୋନିଂ ଓ ରିସରଫେସିଂ: ସହଜରେ ବୁଝନ୍ତୁ
-> 
-> Laser toning and resurfacing use medical lasers to work on uneven tone, dark patches, texture and some scars. Different lasers suit different skin types and concerns. Swipe through for what they do and what a session involves. A dermatologist should assess your skin before any laser treatment.
-> 
-> #lasertoning #laserresurfacing #lasertreatment #pigmentation #skincare #skincaretips #healthyskin #dermatology #dermatologist #odia
-
-- Alt text: Five-slide explainer on laser toning and resurfacing: what it is, what it is used for, what to expect and suitability. (Odia version)
-
-### Mon 07 Dec 2026, 19:00 — auto-20261205-05-cracked-heels-winter
+### Mon 07 Dec 2026, 14:30 — auto-20261205-05-cracked-heels-winter
 
 _carousel × 3_
 
@@ -128,7 +101,7 @@ _carousel × 3_
 
 - Alt text: Skin tip carousel: Care for your heels at night. Photograph of a foot cream jar and cotton socks.
 
-### Mon 07 Dec 2026, 19:00 — auto-20261205-05-cracked-heels-winter+odia
+### Mon 07 Dec 2026, 14:30 — auto-20261205-05-cracked-heels-winter+odia
 
 _carousel × 3_
 
@@ -141,6 +114,32 @@ _carousel × 3_
 > #crackedheels #footcare #dryskin #winterskincare #skincare #skincaretips #healthyskin #dermatology #dermatologist #odia
 
 - Alt text: Skin tip carousel: Care for your heels at night. Photograph of a foot cream jar and cotton socks. (Odia version)
+
+### Mon 07 Dec 2026, 19:00 — auto-20261205-06-dandruff-dry-scalp
+
+_carousel × 3_
+
+<img src="queue/auto-20261205-06-dandruff-dry-scalp/1.jpg" width="320" alt="auto-20261205-06-dandruff-dry-scalp">
+
+> Dandruff is not simply dryness. It is linked to a yeast that lives on the scalp, and thick oil left on for hours can make it worse. Medicated shampoos usually help. Severe flaking, redness or itching that does not settle should be assessed by a dermatologist.
+> 
+> #dandruff #scalpcare #haircare #skincaremyths #mythvsfact #skincare #skincaretips #healthyskin #dermatology #dermatologist
+
+- Alt text: Myth vs fact carousel: Dandruff means a dry scalp, so oiling will cure it. Fact: dandruff is linked to a yeast on the scalp.
+
+### Mon 07 Dec 2026, 19:00 — auto-20261205-06-dandruff-dry-scalp+odia
+
+_carousel × 3_
+
+<img src="queue/auto-20261205-06-dandruff-dry-scalp%2Bodia/1.jpg" width="320" alt="auto-20261205-06-dandruff-dry-scalp+odia">
+
+> ରୂପି ପାଇଁ ଅଧିକ ତେଲ ଲଗାଇଲେ ଆହୁରି ବଢ଼ିପାରେ।
+> 
+> Dandruff is not simply dryness. It is linked to a yeast that lives on the scalp, and thick oil left on for hours can make it worse. Medicated shampoos usually help. Severe flaking, redness or itching that does not settle should be assessed by a dermatologist.
+> 
+> #dandruff #scalpcare #haircare #skincaremyths #mythvsfact #skincare #skincaretips #healthyskin #dermatology #dermatologist #odia
+
+- Alt text: Myth vs fact carousel: Dandruff means a dry scalp, so oiling will cure it. Fact: dandruff is linked to a yeast on the scalp. (Odia version)
 
 ### Tue 08 Dec 2026, 10:30 — 2026-12-07-2000-reel-diet-and-dandruff.mp4
 
@@ -156,33 +155,7 @@ _reel_
 
 - Held until 07 Dec 2026 20:00
 
-### Tue 08 Dec 2026, 14:30 — auto-20261205-06-dandruff-dry-scalp
-
-_carousel × 3_
-
-<img src="queue/auto-20261205-06-dandruff-dry-scalp/1.jpg" width="320" alt="auto-20261205-06-dandruff-dry-scalp">
-
-> Dandruff is not simply dryness. It is linked to a yeast that lives on the scalp, and thick oil left on for hours can make it worse. Medicated shampoos usually help. Severe flaking, redness or itching that does not settle should be assessed by a dermatologist.
-> 
-> #dandruff #scalpcare #haircare #skincaremyths #mythvsfact #skincare #skincaretips #healthyskin #dermatology #dermatologist
-
-- Alt text: Myth vs fact carousel: Dandruff means a dry scalp, so oiling will cure it. Fact: dandruff is linked to a yeast on the scalp.
-
-### Tue 08 Dec 2026, 14:30 — auto-20261205-06-dandruff-dry-scalp+odia
-
-_carousel × 3_
-
-<img src="queue/auto-20261205-06-dandruff-dry-scalp%2Bodia/1.jpg" width="320" alt="auto-20261205-06-dandruff-dry-scalp+odia">
-
-> ରୂପି ପାଇଁ ଅଧିକ ତେଲ ଲଗାଇଲେ ଆହୁରି ବଢ଼ିପାରେ।
-> 
-> Dandruff is not simply dryness. It is linked to a yeast that lives on the scalp, and thick oil left on for hours can make it worse. Medicated shampoos usually help. Severe flaking, redness or itching that does not settle should be assessed by a dermatologist.
-> 
-> #dandruff #scalpcare #haircare #skincaremyths #mythvsfact #skincare #skincaretips #healthyskin #dermatology #dermatologist #odia
-
-- Alt text: Myth vs fact carousel: Dandruff means a dry scalp, so oiling will cure it. Fact: dandruff is linked to a yeast on the scalp. (Odia version)
-
-### Tue 08 Dec 2026, 19:00 — auto-20261205-07-prp-gfc-hair
+### Tue 08 Dec 2026, 14:30 — auto-20261205-07-prp-gfc-hair
 
 _carousel × 5_
 
@@ -194,7 +167,7 @@ _carousel × 5_
 
 - Alt text: Five-slide explainer on PRP and GFC for hair: what they are, who they are for, what to expect and suitability.
 
-### Tue 08 Dec 2026, 19:00 — auto-20261205-07-prp-gfc-hair+odia
+### Tue 08 Dec 2026, 14:30 — auto-20261205-07-prp-gfc-hair+odia
 
 _carousel × 5_
 
@@ -207,6 +180,32 @@ _carousel × 5_
 > #prp #gfc #hairloss #hairthinning #haircare #skincare #skincaretips #healthyskin #dermatology #dermatologist #odia
 
 - Alt text: Five-slide explainer on PRP and GFC for hair: what they are, who they are for, what to expect and suitability. (Odia version)
+
+### Tue 08 Dec 2026, 19:00 — auto-20261205-08-how-much-sunscreen
+
+_carousel × 3_
+
+<img src="queue/auto-20261205-08-how-much-sunscreen/1.jpg" width="320" alt="auto-20261205-08-how-much-sunscreen">
+
+> The SPF on the label is measured with a generous layer. A thin smear gives much less protection. A simple guide: two finger-lengths of sunscreen for the face and neck, every morning.
+> 
+> #sunscreen #spf #sunprotection #skincareroutine #skincare #skincaretips #healthyskin #dermatology #dermatologist
+
+- Alt text: Skin tip carousel: Use enough sunscreen. Two finger-lengths for the face and neck.
+
+### Tue 08 Dec 2026, 19:00 — auto-20261205-08-how-much-sunscreen+odia
+
+_carousel × 3_
+
+<img src="queue/auto-20261205-08-how-much-sunscreen%2Bodia/1.jpg" width="320" alt="auto-20261205-08-how-much-sunscreen+odia">
+
+> ମୁହଁ ଓ ବେକ ପାଇଁ ଦୁଇ ଆଙ୍ଗୁଠି ଲମ୍ବ ସନସ୍କ୍ରିନ୍ ଲଗାନ୍ତୁ।
+> 
+> The SPF on the label is measured with a generous layer. A thin smear gives much less protection. A simple guide: two finger-lengths of sunscreen for the face and neck, every morning.
+> 
+> #sunscreen #spf #sunprotection #skincareroutine #skincare #skincaretips #healthyskin #dermatology #dermatologist #odia
+
+- Alt text: Skin tip carousel: Use enough sunscreen. Two finger-lengths for the face and neck. (Odia version)
 
 ### Wed 09 Dec 2026, 10:30 — 2026-12-08-2000-reel-diet-pigmentation.mp4
 
@@ -222,33 +221,7 @@ _reel_
 
 - Held until 08 Dec 2026 20:00
 
-### Wed 09 Dec 2026, 14:30 — auto-20261205-08-how-much-sunscreen
-
-_carousel × 3_
-
-<img src="queue/auto-20261205-08-how-much-sunscreen/1.jpg" width="320" alt="auto-20261205-08-how-much-sunscreen">
-
-> The SPF on the label is measured with a generous layer. A thin smear gives much less protection. A simple guide: two finger-lengths of sunscreen for the face and neck, every morning.
-> 
-> #sunscreen #spf #sunprotection #skincareroutine #skincare #skincaretips #healthyskin #dermatology #dermatologist
-
-- Alt text: Skin tip carousel: Use enough sunscreen. Two finger-lengths for the face and neck.
-
-### Wed 09 Dec 2026, 14:30 — auto-20261205-08-how-much-sunscreen+odia
-
-_carousel × 3_
-
-<img src="queue/auto-20261205-08-how-much-sunscreen%2Bodia/1.jpg" width="320" alt="auto-20261205-08-how-much-sunscreen+odia">
-
-> ମୁହଁ ଓ ବେକ ପାଇଁ ଦୁଇ ଆଙ୍ଗୁଠି ଲମ୍ବ ସନସ୍କ୍ରିନ୍ ଲଗାନ୍ତୁ।
-> 
-> The SPF on the label is measured with a generous layer. A thin smear gives much less protection. A simple guide: two finger-lengths of sunscreen for the face and neck, every morning.
-> 
-> #sunscreen #spf #sunprotection #skincareroutine #skincare #skincaretips #healthyskin #dermatology #dermatologist #odia
-
-- Alt text: Skin tip carousel: Use enough sunscreen. Two finger-lengths for the face and neck. (Odia version)
-
-### Wed 09 Dec 2026, 19:00 — auto-20261205-09-shaving-thicker-hair
+### Wed 09 Dec 2026, 14:30 — auto-20261205-09-shaving-thicker-hair
 
 _carousel × 3_
 
@@ -260,7 +233,7 @@ _carousel × 3_
 
 - Alt text: Myth vs fact carousel: Shaving makes hair grow back thicker and darker. Fact: shaving does not change the root, thickness or colour.
 
-### Wed 09 Dec 2026, 19:00 — auto-20261205-09-shaving-thicker-hair+odia
+### Wed 09 Dec 2026, 14:30 — auto-20261205-09-shaving-thicker-hair+odia
 
 _carousel × 3_
 
@@ -273,6 +246,32 @@ _carousel × 3_
 > #shaving #hairremoval #bodyhair #skincaremyths #mythvsfact #skincare #skincaretips #healthyskin #dermatology #dermatologist #odia
 
 - Alt text: Myth vs fact carousel: Shaving makes hair grow back thicker and darker. Fact: shaving does not change the root, thickness or colour. (Odia version)
+
+### Wed 09 Dec 2026, 19:00 — auto-20261205-10-anti-wrinkle-injections
+
+_carousel × 5_
+
+<img src="queue/auto-20261205-10-anti-wrinkle-injections/1.jpg" width="320" alt="auto-20261205-10-anti-wrinkle-injections">
+
+> Anti-wrinkle injections soften lines that form when the face moves, such as forehead and frown lines. The effect is temporary and builds over a few days. Swipe through for what they are and what a session involves. They should only be given by a trained doctor after an assessment.
+> 
+> #antiwrinkle #wrinkletreatment #finelines #aestheticdermatology #skincare #skincaretips #healthyskin #dermatology #dermatologist
+
+- Alt text: Five-slide explainer on anti-wrinkle injections: what they are, what they are used for, what to expect and suitability.
+
+### Wed 09 Dec 2026, 19:00 — auto-20261205-10-anti-wrinkle-injections+odia
+
+_carousel × 5_
+
+<img src="queue/auto-20261205-10-anti-wrinkle-injections%2Bodia/1.jpg" width="320" alt="auto-20261205-10-anti-wrinkle-injections+odia">
+
+> ଆଣ୍ଟି-ରିଙ୍କଲ୍ ଇଞ୍ଜେକ୍ସନ୍: ସହଜରେ ବୁଝନ୍ତୁ
+> 
+> Anti-wrinkle injections soften lines that form when the face moves, such as forehead and frown lines. The effect is temporary and builds over a few days. Swipe through for what they are and what a session involves. They should only be given by a trained doctor after an assessment.
+> 
+> #antiwrinkle #wrinkletreatment #finelines #aestheticdermatology #skincare #skincaretips #healthyskin #dermatology #dermatologist #odia
+
+- Alt text: Five-slide explainer on anti-wrinkle injections: what they are, what they are used for, what to expect and suitability. (Odia version)
 
 ### Thu 10 Dec 2026, 10:30 — 2026-12-09-2000-reel-winter-skin-plate.mp4
 
@@ -288,33 +287,7 @@ _reel_
 
 - Held until 09 Dec 2026 20:00
 
-### Thu 10 Dec 2026, 14:30 — auto-20261205-10-anti-wrinkle-injections
-
-_carousel × 5_
-
-<img src="queue/auto-20261205-10-anti-wrinkle-injections/1.jpg" width="320" alt="auto-20261205-10-anti-wrinkle-injections">
-
-> Anti-wrinkle injections soften lines that form when the face moves, such as forehead and frown lines. The effect is temporary and builds over a few days. Swipe through for what they are and what a session involves. They should only be given by a trained doctor after an assessment.
-> 
-> #antiwrinkle #wrinkletreatment #finelines #aestheticdermatology #skincare #skincaretips #healthyskin #dermatology #dermatologist
-
-- Alt text: Five-slide explainer on anti-wrinkle injections: what they are, what they are used for, what to expect and suitability.
-
-### Thu 10 Dec 2026, 14:30 — auto-20261205-10-anti-wrinkle-injections+odia
-
-_carousel × 5_
-
-<img src="queue/auto-20261205-10-anti-wrinkle-injections%2Bodia/1.jpg" width="320" alt="auto-20261205-10-anti-wrinkle-injections+odia">
-
-> ଆଣ୍ଟି-ରିଙ୍କଲ୍ ଇଞ୍ଜେକ୍ସନ୍: ସହଜରେ ବୁଝନ୍ତୁ
-> 
-> Anti-wrinkle injections soften lines that form when the face moves, such as forehead and frown lines. The effect is temporary and builds over a few days. Swipe through for what they are and what a session involves. They should only be given by a trained doctor after an assessment.
-> 
-> #antiwrinkle #wrinkletreatment #finelines #aestheticdermatology #skincare #skincaretips #healthyskin #dermatology #dermatologist #odia
-
-- Alt text: Five-slide explainer on anti-wrinkle injections: what they are, what they are used for, what to expect and suitability. (Odia version)
-
-### Thu 10 Dec 2026, 19:00 — auto-20261205-11-fragrance-free-sensitive
+### Thu 10 Dec 2026, 14:30 — auto-20261205-11-fragrance-free-sensitive
 
 _carousel × 3_
 
@@ -326,7 +299,7 @@ _carousel × 3_
 
 - Alt text: Skin tip carousel: Sensitive skin? Choose fragrance-free. Photograph of plain white skincare bottles.
 
-### Thu 10 Dec 2026, 19:00 — auto-20261205-11-fragrance-free-sensitive+odia
+### Thu 10 Dec 2026, 14:30 — auto-20261205-11-fragrance-free-sensitive+odia
 
 _carousel × 3_
 
@@ -339,6 +312,32 @@ _carousel × 3_
 > #sensitiveskin #fragrancefree #skinallergy #gentleskincare #skincare #skincaretips #healthyskin #dermatology #dermatologist #odia
 
 - Alt text: Skin tip carousel: Sensitive skin? Choose fragrance-free. Photograph of plain white skincare bottles. (Odia version)
+
+### Thu 10 Dec 2026, 19:00 — auto-20261205-12-high-spf-all-day
+
+_carousel × 3_
+
+<img src="queue/auto-20261205-12-high-spf-all-day/1.jpg" width="320" alt="auto-20261205-12-high-spf-all-day">
+
+> A higher SPF filters more UV rays, but it does not last longer on the skin. Sweat, water, rubbing and time remove every sunscreen. When you are outdoors, reapply every two to three hours and after swimming or heavy sweating.
+> 
+> #sunscreen #spf #sunprotection #skincaremyths #mythvsfact #skincare #skincaretips #healthyskin #dermatology #dermatologist
+
+- Alt text: Myth vs fact carousel: A high SPF means you don't need to reapply. Fact: every sunscreen wears off with sweat, water and time.
+
+### Thu 10 Dec 2026, 19:00 — auto-20261205-12-high-spf-all-day+odia
+
+_carousel × 3_
+
+<img src="queue/auto-20261205-12-high-spf-all-day%2Bodia/1.jpg" width="320" alt="auto-20261205-12-high-spf-all-day+odia">
+
+> ଅଧିକ SPF ଥିଲେ ମଧ୍ୟ ପୁଣି ସନସ୍କ୍ରିନ୍ ଲଗାଇବା ଦରକାର।
+> 
+> A higher SPF filters more UV rays, but it does not last longer on the skin. Sweat, water, rubbing and time remove every sunscreen. When you are outdoors, reapply every two to three hours and after swimming or heavy sweating.
+> 
+> #sunscreen #spf #sunprotection #skincaremyths #mythvsfact #skincare #skincaretips #healthyskin #dermatology #dermatologist #odia
+
+- Alt text: Myth vs fact carousel: A high SPF means you don't need to reapply. Fact: every sunscreen wears off with sweat, water and time. (Odia version)
 
 ### Fri 11 Dec 2026, 10:30 — 2026-12-10-2000-reel-diet-dark-circles.mp4
 
@@ -354,33 +353,7 @@ _reel_
 
 - Held until 10 Dec 2026 20:00
 
-### Fri 11 Dec 2026, 14:30 — auto-20261205-12-high-spf-all-day
-
-_carousel × 3_
-
-<img src="queue/auto-20261205-12-high-spf-all-day/1.jpg" width="320" alt="auto-20261205-12-high-spf-all-day">
-
-> A higher SPF filters more UV rays, but it does not last longer on the skin. Sweat, water, rubbing and time remove every sunscreen. When you are outdoors, reapply every two to three hours and after swimming or heavy sweating.
-> 
-> #sunscreen #spf #sunprotection #skincaremyths #mythvsfact #skincare #skincaretips #healthyskin #dermatology #dermatologist
-
-- Alt text: Myth vs fact carousel: A high SPF means you don't need to reapply. Fact: every sunscreen wears off with sweat, water and time.
-
-### Fri 11 Dec 2026, 14:30 — auto-20261205-12-high-spf-all-day+odia
-
-_carousel × 3_
-
-<img src="queue/auto-20261205-12-high-spf-all-day%2Bodia/1.jpg" width="320" alt="auto-20261205-12-high-spf-all-day+odia">
-
-> ଅଧିକ SPF ଥିଲେ ମଧ୍ୟ ପୁଣି ସନସ୍କ୍ରିନ୍ ଲଗାଇବା ଦରକାର।
-> 
-> A higher SPF filters more UV rays, but it does not last longer on the skin. Sweat, water, rubbing and time remove every sunscreen. When you are outdoors, reapply every two to three hours and after swimming or heavy sweating.
-> 
-> #sunscreen #spf #sunprotection #skincaremyths #mythvsfact #skincare #skincaretips #healthyskin #dermatology #dermatologist #odia
-
-- Alt text: Myth vs fact carousel: A high SPF means you don't need to reapply. Fact: every sunscreen wears off with sweat, water and time. (Odia version)
-
-### Fri 11 Dec 2026, 19:00 — auto-20261205-13-dermal-fillers
+### Fri 11 Dec 2026, 14:30 — auto-20261205-13-dermal-fillers
 
 _carousel × 5_
 
@@ -392,7 +365,7 @@ _carousel × 5_
 
 - Alt text: Five-slide explainer on dermal fillers: what they are, what they are used for, what to expect and suitability.
 
-### Fri 11 Dec 2026, 19:00 — auto-20261205-13-dermal-fillers+odia
+### Fri 11 Dec 2026, 14:30 — auto-20261205-13-dermal-fillers+odia
 
 _carousel × 5_
 
@@ -405,6 +378,32 @@ _carousel × 5_
 > #dermalfillers #fillers #hyaluronicacid #aestheticdermatology #skincare #skincaretips #healthyskin #dermatology #dermatologist #odia
 
 - Alt text: Five-slide explainer on dermal fillers: what they are, what they are used for, what to expect and suitability. (Odia version)
+
+### Fri 11 Dec 2026, 19:00 — auto-20261205-14-wash-after-sweating
+
+_carousel × 3_
+
+<img src="queue/auto-20261205-14-wash-after-sweating/1.jpg" width="320" alt="auto-20261205-14-wash-after-sweating">
+
+> Exercise is good for you and your skin, but sweat, oil and dirt left sitting on the skin can block pores. Change out of damp clothes and rinse with a mild cleanser soon after a workout. Breakouts that persist despite this should be assessed by a dermatologist.
+> 
+> #workoutskincare #acne #bodyacne #skincarehabits #skincare #skincaretips #healthyskin #dermatology #dermatologist
+
+- Alt text: Skin tip carousel: Wash soon after sweating. Photograph of a towel and cleanser after a workout.
+
+### Fri 11 Dec 2026, 19:00 — auto-20261205-14-wash-after-sweating+odia
+
+_carousel × 3_
+
+<img src="queue/auto-20261205-14-wash-after-sweating%2Bodia/1.jpg" width="320" alt="auto-20261205-14-wash-after-sweating+odia">
+
+> ବ୍ୟାୟାମ ପରେ ଶୀଘ୍ର ମୁହଁ ଓ ଦେହ ଧୁଅନ୍ତୁ।
+> 
+> Exercise is good for you and your skin, but sweat, oil and dirt left sitting on the skin can block pores. Change out of damp clothes and rinse with a mild cleanser soon after a workout. Breakouts that persist despite this should be assessed by a dermatologist.
+> 
+> #workoutskincare #acne #bodyacne #skincarehabits #skincare #skincaretips #healthyskin #dermatology #dermatologist #odia
+
+- Alt text: Skin tip carousel: Wash soon after sweating. Photograph of a towel and cleanser after a workout. (Odia version)
 
 ### Sat 12 Dec 2026, 10:30 — 2026-12-11-2000-reel-diet-oily-skin.mp4
 
@@ -420,33 +419,7 @@ _reel_
 
 - Held until 11 Dec 2026 20:00
 
-### Sat 12 Dec 2026, 14:30 — auto-20261205-14-wash-after-sweating
-
-_carousel × 3_
-
-<img src="queue/auto-20261205-14-wash-after-sweating/1.jpg" width="320" alt="auto-20261205-14-wash-after-sweating">
-
-> Exercise is good for you and your skin, but sweat, oil and dirt left sitting on the skin can block pores. Change out of damp clothes and rinse with a mild cleanser soon after a workout. Breakouts that persist despite this should be assessed by a dermatologist.
-> 
-> #workoutskincare #acne #bodyacne #skincarehabits #skincare #skincaretips #healthyskin #dermatology #dermatologist
-
-- Alt text: Skin tip carousel: Wash soon after sweating. Photograph of a towel and cleanser after a workout.
-
-### Sat 12 Dec 2026, 14:30 — auto-20261205-14-wash-after-sweating+odia
-
-_carousel × 3_
-
-<img src="queue/auto-20261205-14-wash-after-sweating%2Bodia/1.jpg" width="320" alt="auto-20261205-14-wash-after-sweating+odia">
-
-> ବ୍ୟାୟାମ ପରେ ଶୀଘ୍ର ମୁହଁ ଓ ଦେହ ଧୁଅନ୍ତୁ।
-> 
-> Exercise is good for you and your skin, but sweat, oil and dirt left sitting on the skin can block pores. Change out of damp clothes and rinse with a mild cleanser soon after a workout. Breakouts that persist despite this should be assessed by a dermatologist.
-> 
-> #workoutskincare #acne #bodyacne #skincarehabits #skincare #skincaretips #healthyskin #dermatology #dermatologist #odia
-
-- Alt text: Skin tip carousel: Wash soon after sweating. Photograph of a towel and cleanser after a workout. (Odia version)
-
-### Sat 12 Dec 2026, 19:00 — auto-20261205-15-steroid-mixed-creams-ringworm
+### Sat 12 Dec 2026, 14:30 — auto-20261205-15-steroid-mixed-creams-ringworm
 
 _carousel × 3_
 
@@ -458,7 +431,7 @@ _carousel × 3_
 
 - Alt text: Myth vs fact carousel: Mixed creams from the chemist clear ringworm. Fact: many contain a steroid that can let the fungus spread.
 
-### Sat 12 Dec 2026, 19:00 — auto-20261205-15-steroid-mixed-creams-ringworm+odia
+### Sat 12 Dec 2026, 14:30 — auto-20261205-15-steroid-mixed-creams-ringworm+odia
 
 _carousel × 3_
 
@@ -471,6 +444,32 @@ _carousel × 3_
 > #ringworm #fungalinfection #steroidcream #skincaremyths #mythvsfact #skincare #skincaretips #healthyskin #dermatology #dermatologist #odia
 
 - Alt text: Myth vs fact carousel: Mixed creams from the chemist clear ringworm. Fact: many contain a steroid that can let the fungus spread. (Odia version)
+
+### Sat 12 Dec 2026, 19:00 — auto-20261205-16-mole-wart-skin-tag-removal
+
+_carousel × 5_
+
+<img src="queue/auto-20261205-16-mole-wart-skin-tag-removal/1.jpg" width="320" alt="auto-20261205-16-mole-wart-skin-tag-removal">
+
+> Moles, warts and skin tags are common and can usually be removed with a short clinic procedure. Each is treated differently, and a mole that is changing must be examined first. Swipe through for how removal works and what to expect. Please do not try to cut, tie or burn a growth at home.
+> 
+> #moleremoval #wartremoval #skintagremoval #skincheck #skincare #skincaretips #healthyskin #dermatology #dermatologist
+
+- Alt text: Five-slide explainer on removing moles, warts and skin tags: what they are, removal methods, what to expect and safety.
+
+### Sat 12 Dec 2026, 19:00 — auto-20261205-16-mole-wart-skin-tag-removal+odia
+
+_carousel × 5_
+
+<img src="queue/auto-20261205-16-mole-wart-skin-tag-removal%2Bodia/1.jpg" width="320" alt="auto-20261205-16-mole-wart-skin-tag-removal+odia">
+
+> ତିଲ, ଆଞ୍ଚିଲ ଓ ସ୍କିନ୍ ଟ୍ୟାଗ୍: କିପରି କାଢ଼ାଯାଏ
+> 
+> Moles, warts and skin tags are common and can usually be removed with a short clinic procedure. Each is treated differently, and a mole that is changing must be examined first. Swipe through for how removal works and what to expect. Please do not try to cut, tie or burn a growth at home.
+> 
+> #moleremoval #wartremoval #skintagremoval #skincheck #skincare #skincaretips #healthyskin #dermatology #dermatologist #odia
+
+- Alt text: Five-slide explainer on removing moles, warts and skin tags: what they are, removal methods, what to expect and safety. (Odia version)
 
 ### Sun 13 Dec 2026, 10:30 — 2026-12-12-2000-reel-festive-season-skin.mp4
 
@@ -486,33 +485,7 @@ _reel_
 
 - Held until 12 Dec 2026 20:00
 
-### Sun 13 Dec 2026, 14:30 — auto-20261205-16-mole-wart-skin-tag-removal
-
-_carousel × 5_
-
-<img src="queue/auto-20261205-16-mole-wart-skin-tag-removal/1.jpg" width="320" alt="auto-20261205-16-mole-wart-skin-tag-removal">
-
-> Moles, warts and skin tags are common and can usually be removed with a short clinic procedure. Each is treated differently, and a mole that is changing must be examined first. Swipe through for how removal works and what to expect. Please do not try to cut, tie or burn a growth at home.
-> 
-> #moleremoval #wartremoval #skintagremoval #skincheck #skincare #skincaretips #healthyskin #dermatology #dermatologist
-
-- Alt text: Five-slide explainer on removing moles, warts and skin tags: what they are, removal methods, what to expect and safety.
-
-### Sun 13 Dec 2026, 14:30 — auto-20261205-16-mole-wart-skin-tag-removal+odia
-
-_carousel × 5_
-
-<img src="queue/auto-20261205-16-mole-wart-skin-tag-removal%2Bodia/1.jpg" width="320" alt="auto-20261205-16-mole-wart-skin-tag-removal+odia">
-
-> ତିଲ, ଆଞ୍ଚିଲ ଓ ସ୍କିନ୍ ଟ୍ୟାଗ୍: କିପରି କାଢ଼ାଯାଏ
-> 
-> Moles, warts and skin tags are common and can usually be removed with a short clinic procedure. Each is treated differently, and a mole that is changing must be examined first. Swipe through for how removal works and what to expect. Please do not try to cut, tie or burn a growth at home.
-> 
-> #moleremoval #wartremoval #skintagremoval #skincheck #skincare #skincaretips #healthyskin #dermatology #dermatologist #odia
-
-- Alt text: Five-slide explainer on removing moles, warts and skin tags: what they are, removal methods, what to expect and safety. (Odia version)
-
-### Sun 13 Dec 2026, 19:00 — auto-20261205-17-dont-share-towels
+### Sun 13 Dec 2026, 14:30 — auto-20261205-17-dont-share-towels
 
 _carousel × 3_
 
@@ -524,7 +497,7 @@ _carousel × 3_
 
 - Alt text: Skin tip carousel: Keep towels and razors personal. Photograph of separate folded towels on a bathroom shelf.
 
-### Sun 13 Dec 2026, 19:00 — auto-20261205-17-dont-share-towels+odia
+### Sun 13 Dec 2026, 14:30 — auto-20261205-17-dont-share-towels+odia
 
 _carousel × 3_
 
@@ -537,6 +510,32 @@ _carousel × 3_
 > #ringworm #fungalinfection #hygiene #skininfection #skincare #skincaretips #healthyskin #dermatology #dermatologist #odia
 
 - Alt text: Skin tip carousel: Keep towels and razors personal. Photograph of separate folded towels on a bathroom shelf. (Odia version)
+
+### Sun 13 Dec 2026, 19:00 — auto-20261205-18-laser-tattoo-removal
+
+_carousel × 5_
+
+<img src="queue/auto-20261205-18-laser-tattoo-removal/1.jpg" width="320" alt="auto-20261205-18-laser-tattoo-removal">
+
+> Laser tattoo removal breaks ink into tiny particles that the body clears over time. How well a tattoo fades depends on its colours, depth and age, and on your skin type. Swipe through for how it works and what to expect. A dermatologist should assess the tattoo before treatment begins.
+> 
+> #tattooremoval #lasertattooremoval #lasertreatment #tattoo #skincare #skincaretips #healthyskin #dermatology #dermatologist
+
+- Alt text: Five-slide explainer on laser tattoo removal: how it works, what affects results, what to expect and suitability.
+
+### Sun 13 Dec 2026, 19:00 — auto-20261205-18-laser-tattoo-removal+odia
+
+_carousel × 5_
+
+<img src="queue/auto-20261205-18-laser-tattoo-removal%2Bodia/1.jpg" width="320" alt="auto-20261205-18-laser-tattoo-removal+odia">
+
+> ଲେଜର ଟାଟୁ ରିମୁଭାଲ୍: କିପରି କାମ କରେ
+> 
+> Laser tattoo removal breaks ink into tiny particles that the body clears over time. How well a tattoo fades depends on its colours, depth and age, and on your skin type. Swipe through for how it works and what to expect. A dermatologist should assess the tattoo before treatment begins.
+> 
+> #tattooremoval #lasertattooremoval #lasertreatment #tattoo #skincare #skincaretips #healthyskin #dermatology #dermatologist #odia
+
+- Alt text: Five-slide explainer on laser tattoo removal: how it works, what affects results, what to expect and suitability. (Odia version)
 
 ### Mon 14 Dec 2026, 10:30 — 2026-12-13-2000-reel-diet-grey-hair.mp4
 
@@ -552,33 +551,7 @@ _reel_
 
 - Held until 13 Dec 2026 20:00
 
-### Mon 14 Dec 2026, 14:30 — auto-20261205-18-laser-tattoo-removal
-
-_carousel × 5_
-
-<img src="queue/auto-20261205-18-laser-tattoo-removal/1.jpg" width="320" alt="auto-20261205-18-laser-tattoo-removal">
-
-> Laser tattoo removal breaks ink into tiny particles that the body clears over time. How well a tattoo fades depends on its colours, depth and age, and on your skin type. Swipe through for how it works and what to expect. A dermatologist should assess the tattoo before treatment begins.
-> 
-> #tattooremoval #lasertattooremoval #lasertreatment #tattoo #skincare #skincaretips #healthyskin #dermatology #dermatologist
-
-- Alt text: Five-slide explainer on laser tattoo removal: how it works, what affects results, what to expect and suitability.
-
-### Mon 14 Dec 2026, 14:30 — auto-20261205-18-laser-tattoo-removal+odia
-
-_carousel × 5_
-
-<img src="queue/auto-20261205-18-laser-tattoo-removal%2Bodia/1.jpg" width="320" alt="auto-20261205-18-laser-tattoo-removal+odia">
-
-> ଲେଜର ଟାଟୁ ରିମୁଭାଲ୍: କିପରି କାମ କରେ
-> 
-> Laser tattoo removal breaks ink into tiny particles that the body clears over time. How well a tattoo fades depends on its colours, depth and age, and on your skin type. Swipe through for how it works and what to expect. A dermatologist should assess the tattoo before treatment begins.
-> 
-> #tattooremoval #lasertattooremoval #lasertreatment #tattoo #skincare #skincaretips #healthyskin #dermatology #dermatologist #odia
-
-- Alt text: Five-slide explainer on laser tattoo removal: how it works, what affects results, what to expect and suitability. (Odia version)
-
-### Mon 14 Dec 2026, 19:00 — auto-20261205-19-open-jar-symbol
+### Mon 14 Dec 2026, 14:30 — auto-20261205-19-open-jar-symbol
 
 _carousel × 3_
 
@@ -590,7 +563,7 @@ _carousel × 3_
 
 - Alt text: Skin tip carousel: Check the open-jar symbol. Photograph of skincare jars on a shelf.
 
-### Mon 14 Dec 2026, 19:00 — auto-20261205-19-open-jar-symbol+odia
+### Mon 14 Dec 2026, 14:30 — auto-20261205-19-open-jar-symbol+odia
 
 _carousel × 3_
 
