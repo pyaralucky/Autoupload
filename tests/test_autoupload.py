@@ -61,6 +61,7 @@ class FakeWeb:
         self.public = public
         self.issues = []
         self.fail = set()  # path fragments that should return an API error
+        self.not_ready = 0  # media_publish calls that answer "not ready" first
         self._next = 100
 
     def paths(self, method=None):
@@ -123,6 +124,9 @@ class FakeWeb:
         if path in ("42/media", "43/media"):
             return FakeResponse(body={"id": self._id("c")})
         if path == "42/media_publish":
+            if self.not_ready > 0:
+                self.not_ready -= 1
+                return FakeResponse(400, {"error": {"message": "The media is not ready for publishing, please wait for a moment", "code": 9007, "error_subcode": 2207027}})
             return FakeResponse(body={"id": "m1"})
         if path == "43/media_publish":
             return FakeResponse(body={"id": "m2"})
@@ -205,6 +209,20 @@ class InstagramClientTests(unittest.TestCase):
         )
         self.assertEqual(web.paths("GET").count("c101"), 3)
         self.assertEqual(web.calls[-1][1:], ("42/media_publish", {"creation_id": "c101"}))
+
+    def test_publish_retries_when_media_not_ready(self):
+        web = FakeWeb(); web.not_ready = 2; waits = []
+        api = InstagramClient("42", "tok", session=web, sleep=waits.append, poll_interval=0)
+        self.assertEqual(api.publish(Post("image", [("https://h/a.jpg", False)], "hi")), "m1")
+        self.assertEqual(web.paths("POST").count("42/media_publish"), 3)
+        self.assertEqual(waits.count(30.0), 2)
+
+    def test_publish_gives_up_after_retries(self):
+        web = FakeWeb(); web.not_ready = 10
+        api = InstagramClient("42", "tok", session=web, sleep=lambda s: None, poll_interval=0)
+        with self.assertRaises(InstagramError):
+            api.publish(Post("image", [("https://h/a.jpg", False)], "hi"))
+        self.assertEqual(web.paths("POST").count("42/media_publish"), 4)
 
     def test_carousel_with_video_child(self):
         web = FakeWeb()

@@ -29,6 +29,15 @@ class MediaRejected(InstagramError):
     """The request was accepted but this media could not be processed."""
 
 
+class MediaNotReady(InstagramError):
+    """Publishing was refused because the media is still being processed."""
+
+
+NOT_READY_CODE = 9007  # "The media is not ready for publishing, please wait"
+PUBLISH_RETRIES = 3
+PUBLISH_RETRY_WAIT = 30.0
+
+
 @dataclass
 class Post:
     """What to publish, independent of the destination network."""
@@ -84,7 +93,8 @@ class GraphAPI:
             code = err.get("code", "?")
             sub = err.get("error_subcode")
             tag = f"code {code}" + (f"/{sub}" if sub else "")
-            raise InstagramError(
+            error = MediaNotReady if code == NOT_READY_CODE else InstagramError
+            raise error(
                 f"{method} {path} failed (HTTP {resp.status_code}, {tag}): {detail}"
             )
         return body
@@ -166,9 +176,20 @@ class InstagramClient(GraphAPI):
                     "location_id": post.location,
                 }
             container = self._container(video, **params)
-        return self.call(
-            "POST", f"{self.user_id}/media_publish", creation_id=container
-        )["id"]
+        return self._publish_container(container)
+
+    def _publish_container(self, container: str) -> str:
+        """Publish a ready container. Instagram sometimes still answers "not
+        ready" after reporting FINISHED, so wait and try again a few times."""
+        for attempt in range(PUBLISH_RETRIES + 1):
+            try:
+                return self.call(
+                    "POST", f"{self.user_id}/media_publish", creation_id=container
+                )["id"]
+            except MediaNotReady:
+                if attempt == PUBLISH_RETRIES:
+                    raise
+                self._sleep(PUBLISH_RETRY_WAIT)
 
     def publish_image(self, image_url: str, caption: str = "") -> str:
         return self.publish(Post("image", [(image_url, False)], caption))
