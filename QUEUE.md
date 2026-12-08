@@ -1,6 +1,6 @@
 # Upcoming posts
 
-101 queued. Times are estimates in Asia/Kolkata.
+99 queued. Times are estimates in Asia/Kolkata.
 
 ## Grid
 
@@ -31,47 +31,20 @@ Newest at the top left, as the profile grid will look once everything is posted.
 <tr><td>🎬</td><td>🎬</td><td>🎬</td></tr>
 <tr><td>🎬</td><td>🎬</td><td>🎬</td></tr>
 <tr><td>🎬</td><td>🎬</td><td>🎬</td></tr>
-<tr><td>🎬</td><td>🎬</td><td><img src="queue/auto-20261205-19-open-jar-symbol%2Bodia/1.jpg" width="220" alt="auto-20261205-19-open-jar-symbol+odia"></td></tr>
-<tr><td><img src="queue/auto-20261205-19-open-jar-symbol/1.jpg" width="220" alt="auto-20261205-19-open-jar-symbol"></td><td>🎬</td><td><img src="queue/auto-20261205-18-laser-tattoo-removal%2Bodia/1.jpg" width="220" alt="auto-20261205-18-laser-tattoo-removal+odia"></td></tr>
-<tr><td><img src="queue/auto-20261205-18-laser-tattoo-removal/1.jpg" width="220" alt="auto-20261205-18-laser-tattoo-removal"></td><td><img src="queue/auto-20261205-17-dont-share-towels%2Bodia/1.jpg" width="220" alt="auto-20261205-17-dont-share-towels+odia"></td><td><img src="queue/auto-20261205-17-dont-share-towels/1.jpg" width="220" alt="auto-20261205-17-dont-share-towels"></td></tr>
-<tr><td>🎬</td><td><img src="queue/auto-20261205-16-mole-wart-skin-tag-removal%2Bodia/1.jpg" width="220" alt="auto-20261205-16-mole-wart-skin-tag-removal+odia"></td><td><img src="queue/auto-20261205-16-mole-wart-skin-tag-removal/1.jpg" width="220" alt="auto-20261205-16-mole-wart-skin-tag-removal"></td></tr>
-<tr><td><img src="queue/auto-20261205-15-steroid-mixed-creams-ringworm%2Bodia/1.jpg" width="220" alt="auto-20261205-15-steroid-mixed-creams-ringworm+odia"></td><td><img src="queue/auto-20261205-15-steroid-mixed-creams-ringworm/1.jpg" width="220" alt="auto-20261205-15-steroid-mixed-creams-ringworm"></td><td>🎬</td></tr>
-<tr><td><img src="queue/auto-20261205-14-wash-after-sweating%2Bodia/1.jpg" width="220" alt="auto-20261205-14-wash-after-sweating+odia"></td><td><img src="queue/auto-20261205-14-wash-after-sweating/1.jpg" width="220" alt="auto-20261205-14-wash-after-sweating"></td><td><img src="queue/auto-20261205-13-dermal-fillers%2Bodia/1.jpg" width="220" alt="auto-20261205-13-dermal-fillers+odia"></td></tr>
-<tr><td><img src="queue/auto-20261205-13-dermal-fillers/1.jpg" width="220" alt="auto-20261205-13-dermal-fillers"></td><td>🎬</td><td><img src="queue/auto-20261205-12-high-spf-all-day%2Bodia/1.jpg" width="220" alt="auto-20261205-12-high-spf-all-day+odia"></td></tr>
-<tr><td><img src="queue/auto-20261205-12-high-spf-all-day/1.jpg" width="220" alt="auto-20261205-12-high-spf-all-day"></td><td><img src="queue/auto-20261205-11-fragrance-free-sensitive%2Bodia/1.jpg" width="220" alt="auto-20261205-11-fragrance-free-sensitive+odia"></td><td><img src="queue/auto-20261205-11-fragrance-free-sensitive/1.jpg" width="220" alt="auto-20261205-11-fragrance-free-sensitive"></td></tr>
-<tr><td>🎬</td><td><img src="queue/auto-20261205-10-anti-wrinkle-injections%2Bodia/1.jpg" width="220" alt="auto-20261205-10-anti-wrinkle-injections+odia"></td><td><img src="queue/auto-20261205-10-anti-wrinkle-injections/1.jpg" width="220" alt="auto-20261205-10-anti-wrinkle-injections"></td></tr>
-<tr><td><img src="queue/auto-20261205-09-shaving-thicker-hair%2Bodia/1.jpg" width="220" alt="auto-20261205-09-shaving-thicker-hair+odia"></td><td><img src="queue/auto-20261205-09-shaving-thicker-hair/1.jpg" width="220" alt="auto-20261205-09-shaving-thicker-hair"></td></tr>
+<tr><td>🎬</td><td>🎬</td><td>🎬</td></tr>
+<tr><td><img src="queue/auto-20261205-19-open-jar-symbol%2Bodia/1.jpg" width="220" alt="auto-20261205-19-open-jar-symbol+odia"></td><td><img src="queue/auto-20261205-19-open-jar-symbol/1.jpg" width="220" alt="auto-20261205-19-open-jar-symbol"></td><td><img src="queue/auto-20261205-18-laser-tattoo-removal%2Bodia/1.jpg" width="220" alt="auto-20261205-18-laser-tattoo-removal+odia"></td></tr>
+<tr><td><img src="queue/auto-20261205-18-laser-tattoo-removal/1.jpg" width="220" alt="auto-20261205-18-laser-tattoo-removal"></td><td>🎬</td><td><img src="queue/auto-20261205-17-dont-share-towels%2Bodia/1.jpg" width="220" alt="auto-20261205-17-dont-share-towels+odia"></td></tr>
+<tr><td><img src="queue/auto-20261205-17-dont-share-towels/1.jpg" width="220" alt="auto-20261205-17-dont-share-towels"></td><td><img src="queue/auto-20261205-16-mole-wart-skin-tag-removal%2Bodia/1.jpg" width="220" alt="auto-20261205-16-mole-wart-skin-tag-removal+odia"></td><td><img src="queue/auto-20261205-16-mole-wart-skin-tag-removal/1.jpg" width="220" alt="auto-20261205-16-mole-wart-skin-tag-removal"></td></tr>
+<tr><td>🎬</td><td><img src="queue/auto-20261205-15-steroid-mixed-creams-ringworm%2Bodia/1.jpg" width="220" alt="auto-20261205-15-steroid-mixed-creams-ringworm+odia"></td><td><img src="queue/auto-20261205-15-steroid-mixed-creams-ringworm/1.jpg" width="220" alt="auto-20261205-15-steroid-mixed-creams-ringworm"></td></tr>
+<tr><td><img src="queue/auto-20261205-14-wash-after-sweating%2Bodia/1.jpg" width="220" alt="auto-20261205-14-wash-after-sweating+odia"></td><td><img src="queue/auto-20261205-14-wash-after-sweating/1.jpg" width="220" alt="auto-20261205-14-wash-after-sweating"></td><td>🎬</td></tr>
+<tr><td><img src="queue/auto-20261205-13-dermal-fillers%2Bodia/1.jpg" width="220" alt="auto-20261205-13-dermal-fillers+odia"></td><td><img src="queue/auto-20261205-13-dermal-fillers/1.jpg" width="220" alt="auto-20261205-13-dermal-fillers"></td><td><img src="queue/auto-20261205-12-high-spf-all-day%2Bodia/1.jpg" width="220" alt="auto-20261205-12-high-spf-all-day+odia"></td></tr>
+<tr><td><img src="queue/auto-20261205-12-high-spf-all-day/1.jpg" width="220" alt="auto-20261205-12-high-spf-all-day"></td><td>🎬</td><td><img src="queue/auto-20261205-11-fragrance-free-sensitive%2Bodia/1.jpg" width="220" alt="auto-20261205-11-fragrance-free-sensitive+odia"></td></tr>
+<tr><td><img src="queue/auto-20261205-11-fragrance-free-sensitive/1.jpg" width="220" alt="auto-20261205-11-fragrance-free-sensitive"></td><td><img src="queue/auto-20261205-10-anti-wrinkle-injections%2Bodia/1.jpg" width="220" alt="auto-20261205-10-anti-wrinkle-injections+odia"></td><td><img src="queue/auto-20261205-10-anti-wrinkle-injections/1.jpg" width="220" alt="auto-20261205-10-anti-wrinkle-injections"></td></tr>
 </table>
 
 ## Schedule
 
-### Tue 08 Dec 2026, 14:30 — auto-20261205-09-shaving-thicker-hair
-
-_carousel × 3_
-
-<img src="queue/auto-20261205-09-shaving-thicker-hair/1.jpg" width="320" alt="auto-20261205-09-shaving-thicker-hair">
-
-> This is one of the oldest beauty myths. Shaving trims hair at the skin's surface; it cannot reach the root, so it cannot change how thick, dark or fast hair grows. Shave with a clean, sharp razor in the direction of hair growth to reduce irritation.
-> 
-> #shaving #hairremoval #bodyhair #skincaremyths #mythvsfact #skincare #skincaretips #healthyskin #dermatology #dermatologist
-
-- Alt text: Myth vs fact carousel: Shaving makes hair grow back thicker and darker. Fact: shaving does not change the root, thickness or colour.
-
-### Tue 08 Dec 2026, 14:30 — auto-20261205-09-shaving-thicker-hair+odia
-
-_carousel × 3_
-
-<img src="queue/auto-20261205-09-shaving-thicker-hair%2Bodia/1.jpg" width="320" alt="auto-20261205-09-shaving-thicker-hair+odia">
-
-> ସେଭ୍ କଲେ କେଶ ମୋଟା ହୁଏ ନାହିଁ।
-> 
-> This is one of the oldest beauty myths. Shaving trims hair at the skin's surface; it cannot reach the root, so it cannot change how thick, dark or fast hair grows. Shave with a clean, sharp razor in the direction of hair growth to reduce irritation.
-> 
-> #shaving #hairremoval #bodyhair #skincaremyths #mythvsfact #skincare #skincaretips #healthyskin #dermatology #dermatologist #odia
-
-- Alt text: Myth vs fact carousel: Shaving makes hair grow back thicker and darker. Fact: shaving does not change the root, thickness or colour. (Odia version)
-
-### Tue 08 Dec 2026, 19:00 — auto-20261205-10-anti-wrinkle-injections
+### Tue 08 Dec 2026, 14:30 — auto-20261205-10-anti-wrinkle-injections
 
 _carousel × 5_
 
@@ -83,7 +56,7 @@ _carousel × 5_
 
 - Alt text: Five-slide explainer on anti-wrinkle injections: what they are, what they are used for, what to expect and suitability.
 
-### Tue 08 Dec 2026, 19:00 — auto-20261205-10-anti-wrinkle-injections+odia
+### Tue 08 Dec 2026, 14:30 — auto-20261205-10-anti-wrinkle-injections+odia
 
 _carousel × 5_
 
@@ -96,6 +69,32 @@ _carousel × 5_
 > #antiwrinkle #wrinkletreatment #finelines #aestheticdermatology #skincare #skincaretips #healthyskin #dermatology #dermatologist #odia
 
 - Alt text: Five-slide explainer on anti-wrinkle injections: what they are, what they are used for, what to expect and suitability. (Odia version)
+
+### Tue 08 Dec 2026, 19:00 — auto-20261205-11-fragrance-free-sensitive
+
+_carousel × 3_
+
+<img src="queue/auto-20261205-11-fragrance-free-sensitive/1.jpg" width="320" alt="auto-20261205-11-fragrance-free-sensitive">
+
+> Fragrance makes products pleasant to use, but it is one of the commonest reasons skin reacts with redness, itching or stinging. If your skin is sensitive, simple fragrance-free products are usually a safer choice. A rash that keeps coming back should be assessed by a dermatologist.
+> 
+> #sensitiveskin #fragrancefree #skinallergy #gentleskincare #skincare #skincaretips #healthyskin #dermatology #dermatologist
+
+- Alt text: Skin tip carousel: Sensitive skin? Choose fragrance-free. Photograph of plain white skincare bottles.
+
+### Tue 08 Dec 2026, 19:00 — auto-20261205-11-fragrance-free-sensitive+odia
+
+_carousel × 3_
+
+<img src="queue/auto-20261205-11-fragrance-free-sensitive%2Bodia/1.jpg" width="320" alt="auto-20261205-11-fragrance-free-sensitive+odia">
+
+> ସମ୍ବେଦନଶୀଳ ଚର୍ମ ପାଇଁ ସୁଗନ୍ଧ ନ ଥିବା ପ୍ରଡକ୍ଟ ବାଛନ୍ତୁ।
+> 
+> Fragrance makes products pleasant to use, but it is one of the commonest reasons skin reacts with redness, itching or stinging. If your skin is sensitive, simple fragrance-free products are usually a safer choice. A rash that keeps coming back should be assessed by a dermatologist.
+> 
+> #sensitiveskin #fragrancefree #skinallergy #gentleskincare #skincare #skincaretips #healthyskin #dermatology #dermatologist #odia
+
+- Alt text: Skin tip carousel: Sensitive skin? Choose fragrance-free. Photograph of plain white skincare bottles. (Odia version)
 
 ### Wed 09 Dec 2026, 10:30 — 2026-12-08-2000-reel-diet-pigmentation.mp4
 
@@ -111,33 +110,7 @@ _reel_
 
 - Held until 08 Dec 2026 20:00
 
-### Wed 09 Dec 2026, 14:30 — auto-20261205-11-fragrance-free-sensitive
-
-_carousel × 3_
-
-<img src="queue/auto-20261205-11-fragrance-free-sensitive/1.jpg" width="320" alt="auto-20261205-11-fragrance-free-sensitive">
-
-> Fragrance makes products pleasant to use, but it is one of the commonest reasons skin reacts with redness, itching or stinging. If your skin is sensitive, simple fragrance-free products are usually a safer choice. A rash that keeps coming back should be assessed by a dermatologist.
-> 
-> #sensitiveskin #fragrancefree #skinallergy #gentleskincare #skincare #skincaretips #healthyskin #dermatology #dermatologist
-
-- Alt text: Skin tip carousel: Sensitive skin? Choose fragrance-free. Photograph of plain white skincare bottles.
-
-### Wed 09 Dec 2026, 14:30 — auto-20261205-11-fragrance-free-sensitive+odia
-
-_carousel × 3_
-
-<img src="queue/auto-20261205-11-fragrance-free-sensitive%2Bodia/1.jpg" width="320" alt="auto-20261205-11-fragrance-free-sensitive+odia">
-
-> ସମ୍ବେଦନଶୀଳ ଚର୍ମ ପାଇଁ ସୁଗନ୍ଧ ନ ଥିବା ପ୍ରଡକ୍ଟ ବାଛନ୍ତୁ।
-> 
-> Fragrance makes products pleasant to use, but it is one of the commonest reasons skin reacts with redness, itching or stinging. If your skin is sensitive, simple fragrance-free products are usually a safer choice. A rash that keeps coming back should be assessed by a dermatologist.
-> 
-> #sensitiveskin #fragrancefree #skinallergy #gentleskincare #skincare #skincaretips #healthyskin #dermatology #dermatologist #odia
-
-- Alt text: Skin tip carousel: Sensitive skin? Choose fragrance-free. Photograph of plain white skincare bottles. (Odia version)
-
-### Wed 09 Dec 2026, 19:00 — auto-20261205-12-high-spf-all-day
+### Wed 09 Dec 2026, 14:30 — auto-20261205-12-high-spf-all-day
 
 _carousel × 3_
 
@@ -149,7 +122,7 @@ _carousel × 3_
 
 - Alt text: Myth vs fact carousel: A high SPF means you don't need to reapply. Fact: every sunscreen wears off with sweat, water and time.
 
-### Wed 09 Dec 2026, 19:00 — auto-20261205-12-high-spf-all-day+odia
+### Wed 09 Dec 2026, 14:30 — auto-20261205-12-high-spf-all-day+odia
 
 _carousel × 3_
 
@@ -162,6 +135,32 @@ _carousel × 3_
 > #sunscreen #spf #sunprotection #skincaremyths #mythvsfact #skincare #skincaretips #healthyskin #dermatology #dermatologist #odia
 
 - Alt text: Myth vs fact carousel: A high SPF means you don't need to reapply. Fact: every sunscreen wears off with sweat, water and time. (Odia version)
+
+### Wed 09 Dec 2026, 19:00 — auto-20261205-13-dermal-fillers
+
+_carousel × 5_
+
+<img src="queue/auto-20261205-13-dermal-fillers/1.jpg" width="320" alt="auto-20261205-13-dermal-fillers">
+
+> Dermal fillers restore volume and soften deep folds. Most are made of hyaluronic acid, which the body slowly absorbs over time. Swipe through for what they are used for and what to expect. Fillers should only be given by a trained doctor after an assessment.
+> 
+> #dermalfillers #fillers #hyaluronicacid #aestheticdermatology #skincare #skincaretips #healthyskin #dermatology #dermatologist
+
+- Alt text: Five-slide explainer on dermal fillers: what they are, what they are used for, what to expect and suitability.
+
+### Wed 09 Dec 2026, 19:00 — auto-20261205-13-dermal-fillers+odia
+
+_carousel × 5_
+
+<img src="queue/auto-20261205-13-dermal-fillers%2Bodia/1.jpg" width="320" alt="auto-20261205-13-dermal-fillers+odia">
+
+> ଡର୍ମାଲ୍ ଫିଲର୍: ଏହା କ'ଣ କରେ
+> 
+> Dermal fillers restore volume and soften deep folds. Most are made of hyaluronic acid, which the body slowly absorbs over time. Swipe through for what they are used for and what to expect. Fillers should only be given by a trained doctor after an assessment.
+> 
+> #dermalfillers #fillers #hyaluronicacid #aestheticdermatology #skincare #skincaretips #healthyskin #dermatology #dermatologist #odia
+
+- Alt text: Five-slide explainer on dermal fillers: what they are, what they are used for, what to expect and suitability. (Odia version)
 
 ### Thu 10 Dec 2026, 10:30 — 2026-12-09-2000-reel-winter-skin-plate.mp4
 
@@ -177,33 +176,7 @@ _reel_
 
 - Held until 09 Dec 2026 20:00
 
-### Thu 10 Dec 2026, 14:30 — auto-20261205-13-dermal-fillers
-
-_carousel × 5_
-
-<img src="queue/auto-20261205-13-dermal-fillers/1.jpg" width="320" alt="auto-20261205-13-dermal-fillers">
-
-> Dermal fillers restore volume and soften deep folds. Most are made of hyaluronic acid, which the body slowly absorbs over time. Swipe through for what they are used for and what to expect. Fillers should only be given by a trained doctor after an assessment.
-> 
-> #dermalfillers #fillers #hyaluronicacid #aestheticdermatology #skincare #skincaretips #healthyskin #dermatology #dermatologist
-
-- Alt text: Five-slide explainer on dermal fillers: what they are, what they are used for, what to expect and suitability.
-
-### Thu 10 Dec 2026, 14:30 — auto-20261205-13-dermal-fillers+odia
-
-_carousel × 5_
-
-<img src="queue/auto-20261205-13-dermal-fillers%2Bodia/1.jpg" width="320" alt="auto-20261205-13-dermal-fillers+odia">
-
-> ଡର୍ମାଲ୍ ଫିଲର୍: ଏହା କ'ଣ କରେ
-> 
-> Dermal fillers restore volume and soften deep folds. Most are made of hyaluronic acid, which the body slowly absorbs over time. Swipe through for what they are used for and what to expect. Fillers should only be given by a trained doctor after an assessment.
-> 
-> #dermalfillers #fillers #hyaluronicacid #aestheticdermatology #skincare #skincaretips #healthyskin #dermatology #dermatologist #odia
-
-- Alt text: Five-slide explainer on dermal fillers: what they are, what they are used for, what to expect and suitability. (Odia version)
-
-### Thu 10 Dec 2026, 19:00 — auto-20261205-14-wash-after-sweating
+### Thu 10 Dec 2026, 14:30 — auto-20261205-14-wash-after-sweating
 
 _carousel × 3_
 
@@ -215,7 +188,7 @@ _carousel × 3_
 
 - Alt text: Skin tip carousel: Wash soon after sweating. Photograph of a towel and cleanser after a workout.
 
-### Thu 10 Dec 2026, 19:00 — auto-20261205-14-wash-after-sweating+odia
+### Thu 10 Dec 2026, 14:30 — auto-20261205-14-wash-after-sweating+odia
 
 _carousel × 3_
 
@@ -228,6 +201,32 @@ _carousel × 3_
 > #workoutskincare #acne #bodyacne #skincarehabits #skincare #skincaretips #healthyskin #dermatology #dermatologist #odia
 
 - Alt text: Skin tip carousel: Wash soon after sweating. Photograph of a towel and cleanser after a workout. (Odia version)
+
+### Thu 10 Dec 2026, 19:00 — auto-20261205-15-steroid-mixed-creams-ringworm
+
+_carousel × 3_
+
+<img src="queue/auto-20261205-15-steroid-mixed-creams-ringworm/1.jpg" width="320" alt="auto-20261205-15-steroid-mixed-creams-ringworm">
+
+> Fungal infections such as ringworm are common in our climate. Creams that mix an antifungal with a steroid are widely sold, but the steroid can make the infection spread and become harder to treat. An itchy, ring-shaped or spreading rash should be diagnosed and treated by a dermatologist.
+> 
+> #ringworm #fungalinfection #steroidcream #skincaremyths #mythvsfact #skincare #skincaretips #healthyskin #dermatology #dermatologist
+
+- Alt text: Myth vs fact carousel: Mixed creams from the chemist clear ringworm. Fact: many contain a steroid that can let the fungus spread.
+
+### Thu 10 Dec 2026, 19:00 — auto-20261205-15-steroid-mixed-creams-ringworm+odia
+
+_carousel × 3_
+
+<img src="queue/auto-20261205-15-steroid-mixed-creams-ringworm%2Bodia/1.jpg" width="320" alt="auto-20261205-15-steroid-mixed-creams-ringworm+odia">
+
+> ଦୋକାନର ମିଶ୍ରିତ କ୍ରିମ୍ ଦାଦକୁ ଆହୁରି ବ୍ୟାପାଇପାରେ।
+> 
+> Fungal infections such as ringworm are common in our climate. Creams that mix an antifungal with a steroid are widely sold, but the steroid can make the infection spread and become harder to treat. An itchy, ring-shaped or spreading rash should be diagnosed and treated by a dermatologist.
+> 
+> #ringworm #fungalinfection #steroidcream #skincaremyths #mythvsfact #skincare #skincaretips #healthyskin #dermatology #dermatologist #odia
+
+- Alt text: Myth vs fact carousel: Mixed creams from the chemist clear ringworm. Fact: many contain a steroid that can let the fungus spread. (Odia version)
 
 ### Fri 11 Dec 2026, 10:30 — 2026-12-10-2000-reel-diet-dark-circles.mp4
 
@@ -243,33 +242,7 @@ _reel_
 
 - Held until 10 Dec 2026 20:00
 
-### Fri 11 Dec 2026, 14:30 — auto-20261205-15-steroid-mixed-creams-ringworm
-
-_carousel × 3_
-
-<img src="queue/auto-20261205-15-steroid-mixed-creams-ringworm/1.jpg" width="320" alt="auto-20261205-15-steroid-mixed-creams-ringworm">
-
-> Fungal infections such as ringworm are common in our climate. Creams that mix an antifungal with a steroid are widely sold, but the steroid can make the infection spread and become harder to treat. An itchy, ring-shaped or spreading rash should be diagnosed and treated by a dermatologist.
-> 
-> #ringworm #fungalinfection #steroidcream #skincaremyths #mythvsfact #skincare #skincaretips #healthyskin #dermatology #dermatologist
-
-- Alt text: Myth vs fact carousel: Mixed creams from the chemist clear ringworm. Fact: many contain a steroid that can let the fungus spread.
-
-### Fri 11 Dec 2026, 14:30 — auto-20261205-15-steroid-mixed-creams-ringworm+odia
-
-_carousel × 3_
-
-<img src="queue/auto-20261205-15-steroid-mixed-creams-ringworm%2Bodia/1.jpg" width="320" alt="auto-20261205-15-steroid-mixed-creams-ringworm+odia">
-
-> ଦୋକାନର ମିଶ୍ରିତ କ୍ରିମ୍ ଦାଦକୁ ଆହୁରି ବ୍ୟାପାଇପାରେ।
-> 
-> Fungal infections such as ringworm are common in our climate. Creams that mix an antifungal with a steroid are widely sold, but the steroid can make the infection spread and become harder to treat. An itchy, ring-shaped or spreading rash should be diagnosed and treated by a dermatologist.
-> 
-> #ringworm #fungalinfection #steroidcream #skincaremyths #mythvsfact #skincare #skincaretips #healthyskin #dermatology #dermatologist #odia
-
-- Alt text: Myth vs fact carousel: Mixed creams from the chemist clear ringworm. Fact: many contain a steroid that can let the fungus spread. (Odia version)
-
-### Fri 11 Dec 2026, 19:00 — auto-20261205-16-mole-wart-skin-tag-removal
+### Fri 11 Dec 2026, 14:30 — auto-20261205-16-mole-wart-skin-tag-removal
 
 _carousel × 5_
 
@@ -281,7 +254,7 @@ _carousel × 5_
 
 - Alt text: Five-slide explainer on removing moles, warts and skin tags: what they are, removal methods, what to expect and safety.
 
-### Fri 11 Dec 2026, 19:00 — auto-20261205-16-mole-wart-skin-tag-removal+odia
+### Fri 11 Dec 2026, 14:30 — auto-20261205-16-mole-wart-skin-tag-removal+odia
 
 _carousel × 5_
 
@@ -294,6 +267,32 @@ _carousel × 5_
 > #moleremoval #wartremoval #skintagremoval #skincheck #skincare #skincaretips #healthyskin #dermatology #dermatologist #odia
 
 - Alt text: Five-slide explainer on removing moles, warts and skin tags: what they are, removal methods, what to expect and safety. (Odia version)
+
+### Fri 11 Dec 2026, 19:00 — auto-20261205-17-dont-share-towels
+
+_carousel × 3_
+
+<img src="queue/auto-20261205-17-dont-share-towels/1.jpg" width="320" alt="auto-20261205-17-dont-share-towels">
+
+> Ringworm and other skin infections pass easily from one person to another through damp, shared towels and razors. Give every family member their own towel and dry towels fully, in sunlight if possible. An itchy, spreading rash should be checked by a dermatologist rather than treated with creams bought over the counter.
+> 
+> #ringworm #fungalinfection #hygiene #skininfection #skincare #skincaretips #healthyskin #dermatology #dermatologist
+
+- Alt text: Skin tip carousel: Keep towels and razors personal. Photograph of separate folded towels on a bathroom shelf.
+
+### Fri 11 Dec 2026, 19:00 — auto-20261205-17-dont-share-towels+odia
+
+_carousel × 3_
+
+<img src="queue/auto-20261205-17-dont-share-towels%2Bodia/1.jpg" width="320" alt="auto-20261205-17-dont-share-towels+odia">
+
+> ଚର୍ମ ସଂକ୍ରମଣ ରୋକିବା ପାଇଁ ତଉଲିଆ ଓ ରେଜର ନିଜର ରଖନ୍ତୁ।
+> 
+> Ringworm and other skin infections pass easily from one person to another through damp, shared towels and razors. Give every family member their own towel and dry towels fully, in sunlight if possible. An itchy, spreading rash should be checked by a dermatologist rather than treated with creams bought over the counter.
+> 
+> #ringworm #fungalinfection #hygiene #skininfection #skincare #skincaretips #healthyskin #dermatology #dermatologist #odia
+
+- Alt text: Skin tip carousel: Keep towels and razors personal. Photograph of separate folded towels on a bathroom shelf. (Odia version)
 
 ### Sat 12 Dec 2026, 10:30 — 2026-12-11-2000-reel-diet-oily-skin.mp4
 
@@ -309,33 +308,7 @@ _reel_
 
 - Held until 11 Dec 2026 20:00
 
-### Sat 12 Dec 2026, 14:30 — auto-20261205-17-dont-share-towels
-
-_carousel × 3_
-
-<img src="queue/auto-20261205-17-dont-share-towels/1.jpg" width="320" alt="auto-20261205-17-dont-share-towels">
-
-> Ringworm and other skin infections pass easily from one person to another through damp, shared towels and razors. Give every family member their own towel and dry towels fully, in sunlight if possible. An itchy, spreading rash should be checked by a dermatologist rather than treated with creams bought over the counter.
-> 
-> #ringworm #fungalinfection #hygiene #skininfection #skincare #skincaretips #healthyskin #dermatology #dermatologist
-
-- Alt text: Skin tip carousel: Keep towels and razors personal. Photograph of separate folded towels on a bathroom shelf.
-
-### Sat 12 Dec 2026, 14:30 — auto-20261205-17-dont-share-towels+odia
-
-_carousel × 3_
-
-<img src="queue/auto-20261205-17-dont-share-towels%2Bodia/1.jpg" width="320" alt="auto-20261205-17-dont-share-towels+odia">
-
-> ଚର୍ମ ସଂକ୍ରମଣ ରୋକିବା ପାଇଁ ତଉଲିଆ ଓ ରେଜର ନିଜର ରଖନ୍ତୁ।
-> 
-> Ringworm and other skin infections pass easily from one person to another through damp, shared towels and razors. Give every family member their own towel and dry towels fully, in sunlight if possible. An itchy, spreading rash should be checked by a dermatologist rather than treated with creams bought over the counter.
-> 
-> #ringworm #fungalinfection #hygiene #skininfection #skincare #skincaretips #healthyskin #dermatology #dermatologist #odia
-
-- Alt text: Skin tip carousel: Keep towels and razors personal. Photograph of separate folded towels on a bathroom shelf. (Odia version)
-
-### Sat 12 Dec 2026, 19:00 — auto-20261205-18-laser-tattoo-removal
+### Sat 12 Dec 2026, 14:30 — auto-20261205-18-laser-tattoo-removal
 
 _carousel × 5_
 
@@ -347,7 +320,7 @@ _carousel × 5_
 
 - Alt text: Five-slide explainer on laser tattoo removal: how it works, what affects results, what to expect and suitability.
 
-### Sat 12 Dec 2026, 19:00 — auto-20261205-18-laser-tattoo-removal+odia
+### Sat 12 Dec 2026, 14:30 — auto-20261205-18-laser-tattoo-removal+odia
 
 _carousel × 5_
 
@@ -360,6 +333,32 @@ _carousel × 5_
 > #tattooremoval #lasertattooremoval #lasertreatment #tattoo #skincare #skincaretips #healthyskin #dermatology #dermatologist #odia
 
 - Alt text: Five-slide explainer on laser tattoo removal: how it works, what affects results, what to expect and suitability. (Odia version)
+
+### Sat 12 Dec 2026, 19:00 — auto-20261205-19-open-jar-symbol
+
+_carousel × 3_
+
+<img src="queue/auto-20261205-19-open-jar-symbol/1.jpg" width="320" alt="auto-20261205-19-open-jar-symbol">
+
+> Skincare does not last forever once opened. Look for the open-jar symbol on the pack, and write the opening date on the lid. If a product smells, looks or feels different, it is safer to replace it.
+> 
+> #skincareproducts #expirydate #skincarehabits #skincare #skincaretips #healthyskin #dermatology #dermatologist
+
+- Alt text: Skin tip carousel: Check the open-jar symbol. Photograph of skincare jars on a shelf.
+
+### Sat 12 Dec 2026, 19:00 — auto-20261205-19-open-jar-symbol+odia
+
+_carousel × 3_
+
+<img src="queue/auto-20261205-19-open-jar-symbol%2Bodia/1.jpg" width="320" alt="auto-20261205-19-open-jar-symbol+odia">
+
+> ପ୍ରଡକ୍ଟର ଖୋଲା ଡବା ଚିହ୍ନ ଦେଖି ପୁରୁଣା କ୍ରିମ୍ ଫିଙ୍ଗିଦିଅନ୍ତୁ।
+> 
+> Skincare does not last forever once opened. Look for the open-jar symbol on the pack, and write the opening date on the lid. If a product smells, looks or feels different, it is safer to replace it.
+> 
+> #skincareproducts #expirydate #skincarehabits #skincare #skincaretips #healthyskin #dermatology #dermatologist #odia
+
+- Alt text: Skin tip carousel: Check the open-jar symbol. Photograph of skincare jars on a shelf. (Odia version)
 
 ### Sun 13 Dec 2026, 10:30 — 2026-12-12-2000-reel-festive-season-skin.mp4
 
@@ -374,32 +373,6 @@ _reel_
 > #festiveseason #weddingseason #acne #skindiet #skincaretips #dermatology #reels
 
 - Held until 12 Dec 2026 20:00
-
-### Sun 13 Dec 2026, 14:30 — auto-20261205-19-open-jar-symbol
-
-_carousel × 3_
-
-<img src="queue/auto-20261205-19-open-jar-symbol/1.jpg" width="320" alt="auto-20261205-19-open-jar-symbol">
-
-> Skincare does not last forever once opened. Look for the open-jar symbol on the pack, and write the opening date on the lid. If a product smells, looks or feels different, it is safer to replace it.
-> 
-> #skincareproducts #expirydate #skincarehabits #skincare #skincaretips #healthyskin #dermatology #dermatologist
-
-- Alt text: Skin tip carousel: Check the open-jar symbol. Photograph of skincare jars on a shelf.
-
-### Sun 13 Dec 2026, 14:30 — auto-20261205-19-open-jar-symbol+odia
-
-_carousel × 3_
-
-<img src="queue/auto-20261205-19-open-jar-symbol%2Bodia/1.jpg" width="320" alt="auto-20261205-19-open-jar-symbol+odia">
-
-> ପ୍ରଡକ୍ଟର ଖୋଲା ଡବା ଚିହ୍ନ ଦେଖି ପୁରୁଣା କ୍ରିମ୍ ଫିଙ୍ଗିଦିଅନ୍ତୁ।
-> 
-> Skincare does not last forever once opened. Look for the open-jar symbol on the pack, and write the opening date on the lid. If a product smells, looks or feels different, it is safer to replace it.
-> 
-> #skincareproducts #expirydate #skincarehabits #skincare #skincaretips #healthyskin #dermatology #dermatologist #odia
-
-- Alt text: Skin tip carousel: Check the open-jar symbol. Photograph of skincare jars on a shelf. (Odia version)
 
 ### Mon 14 Dec 2026, 10:30 — 2026-12-13-2000-reel-diet-grey-hair.mp4
 
