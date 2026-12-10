@@ -419,6 +419,9 @@ def cmd_prepare(args, env, session) -> int:
     queue_dir = root / "queue"
     print("Checking images...")
     fixed = prepare.prepare_images(queue_dir, config)
+    stories = prepare.prepare_story_cards(root, config)
+    if stories:
+        print(f"{stories} Story picture(s) made.")
     drafted = 0
     if config["ai"]["enabled"] and not args.no_ai:
         if env.get("ANTHROPIC_API_KEY"):
@@ -550,6 +553,40 @@ def _post_for(item, account, config, root, base, index, session) -> tuple[Post, 
     return Post(item.kind, media, caption, item.alt, item.location, item.cover), comment
 
 
+STORY_RETRIES = 2
+STORY_RETRY_WAIT = 20
+
+
+def _story_url(item, root, base, fallback, session) -> str:
+    """The full-screen Story picture made by `prepare`, if there is one."""
+    from .prepare import story_card_path
+
+    card = story_card_path(root, item)
+    if not card.exists():
+        return fallback
+    url = media_url(base, root, card)
+    try:
+        check_reachable(url, session)
+    except ConfigError:
+        return fallback
+    return url
+
+
+def _share_story(client, url: str) -> None:
+    """Instagram now and then loses a freshly made Story ("media cannot be
+    found"); make it again a couple of times before giving up."""
+    for attempt in range(STORY_RETRIES + 1):
+        try:
+            client.publish(Post("story", [(url, False)]))
+            return
+        except MediaRejected:
+            raise
+        except InstagramError:
+            if attempt == STORY_RETRIES:
+                raise
+            _sleep(STORY_RETRY_WAIT)
+
+
 def _publish_item(item, clients, extra, config, env, session, root, base, index) -> dict:
     """Publish one item everywhere. Returns the log record."""
     targets = [n for n in clients if item.accounts is None or n in item.accounts]
@@ -588,7 +625,9 @@ def _publish_item(item, clients, extra, config, env, session, root, base, index)
         first_url, first_is_video = post.media[0]
         if config["stories"]["repost"] and item.kind in ("image", "carousel") and not first_is_video:
             try:
-                client.publish(Post("story", [(first_url, False)]))
+                own = variant(item.media[0], name) is not None  # its own picture: no card
+                url = first_url if own else _story_url(item, root, base, first_url, session)
+                _share_story(client, url)
                 record["accounts"][name]["story"] = True
             except InstagramError as exc:
                 warnings.append(f"story ({name}): {exc}")

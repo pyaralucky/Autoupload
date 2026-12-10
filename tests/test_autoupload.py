@@ -62,6 +62,8 @@ class FakeWeb:
         self.issues = []
         self.fail = set()  # path fragments that should return an API error
         self.not_ready = 0  # media_publish calls that answer "not ready" first
+        self.lose_story = 0  # Story publishes that answer "media cannot be found"
+        self.story_ids = set()
         self._next = 100
 
     def paths(self, method=None):
@@ -122,7 +124,13 @@ class FakeWeb:
             return FakeResponse(body={"access_token": "pagetok-" + path})
 
         if path in ("42/media", "43/media"):
-            return FakeResponse(body={"id": self._id("c")})
+            new = self._id("c")
+            if payload.get("media_type") == "STORIES":
+                self.story_ids.add(new)
+            return FakeResponse(body={"id": new})
+        if path == "42/media_publish" and self.lose_story and str(payload.get("creation_id")) in self.story_ids:
+            self.lose_story -= 1
+            return FakeResponse(400, {"error": {"message": "The media cannot be found.", "code": 24, "error_subcode": 2207006}})
         if path == "42/media_publish":
             if self.not_ready > 0:
                 self.not_ready -= 1
@@ -743,6 +751,28 @@ class PostCommandTests(TempRoot):
         self.assertTrue((self.root / "posted" / "01 first@doctor.jpg").is_file())
         self.assertTrue((self.root / "posted" / "01 first@doctor.txt").is_file())
         self.assertEqual(list(self.queue.glob("01*")), [])
+
+    def test_story_uses_full_screen_card_and_retries(self):
+        self.toml("[stories]\nrepost=true\n[notify]\nlow_queue=0\n")
+        for name in ("01 first.jpg", "02-second.jpg", "03-third.jpg"):
+            write_image(self.queue / name, (1080, 1350))
+        self.assertEqual(prepare.prepare_story_cards(self.root, self.config, log=lambda m: None), 3)
+        card = self.root / "story-cards" / "01 first.jpg"
+        self.assertEqual(jpeg_size(card), (1080, 1920))
+        waits = []
+        cli._sleep = waits.append
+        self.addCleanup(setattr, cli, "_sleep", __import__("time").sleep)
+        web = FakeWeb()
+        web.lose_story = 1
+        self.run_post(web)
+        stories = [p for m, path, p in web.calls if path == "42/media" and p.get("media_type") == "STORIES"]
+        self.assertEqual(len(stories), 2)  # lost once, made again
+        self.assertTrue(stories[-1]["image_url"].endswith("/story-cards/01%20first.jpg"))
+        self.assertEqual(waits, [20])
+        # the card of a post that has left the queue is removed
+        prepare.prepare_story_cards(self.root, self.config, log=lambda m: None)
+        self.assertFalse(card.exists())
+        self.assertTrue((self.root / "story-cards" / "02-second.jpg").exists())
 
     def test_follow_up_goes_out_after_its_post_in_the_same_run(self):
         write_jpeg(self.queue / "01 first+odia.jpg")

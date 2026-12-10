@@ -143,6 +143,67 @@ def prepare_images(queue_dir: Path, config: dict, log=print) -> int:
     return changed
 
 
+STORY_DIR = "story-cards"
+STORY_SIZE = (1080, 1920)
+
+
+def story_card_path(root: Path, item: Item) -> Path:
+    """Where the full-screen Story version of ``item`` lives."""
+    name = item.name.replace("/", "__")
+    if Path(name).suffix.lower() in (".jpg", ".jpeg", ".png", ".webp", ".heic"):
+        name = Path(name).stem
+    return root / STORY_DIR / (name + ".jpg")
+
+
+def make_story_card(source: Path, out: Path) -> Path:
+    """Fit a feed picture into a 9:16 Story frame without stretching or
+    cropping it: the whole picture sits in the middle of a blurred, darkened
+    copy of itself that fills the screen."""
+    from PIL import Image, ImageEnhance, ImageFilter, ImageOps
+
+    width, height = STORY_SIZE
+    with Image.open(source) as img:
+        img = ImageOps.exif_transpose(img).convert("RGB")
+    back = ImageOps.fit(img, STORY_SIZE, Image.LANCZOS).filter(ImageFilter.GaussianBlur(48))
+    back = ImageEnhance.Brightness(back).enhance(0.55)
+    inner_w = width - 2 * 40
+    scale = min(inner_w / img.width, (height - 2 * 280) / img.height)
+    front = img.resize((round(img.width * scale), round(img.height * scale)), Image.LANCZOS)
+    back.paste(front, ((width - front.width) // 2, (height - front.height) // 2))
+    out.parent.mkdir(parents=True, exist_ok=True)
+    back.save(out, "JPEG", quality=90, optimize=True)
+    return out
+
+
+def prepare_story_cards(root: Path, config: dict, log=print) -> int:
+    """Make a Story version of every queued feed picture that will be shared
+    to Stories, and remove those whose post has left the queue."""
+    folder = root / STORY_DIR
+    wanted = set()
+    made = 0
+    if config["stories"]["repost"]:
+        for item in load_queue(root / "queue", config):
+            if item.kind not in ("image", "carousel") or not item.media:
+                continue
+            first = item.media[0]
+            if is_video(first) or item.problems:
+                continue
+            out = story_card_path(root, item)
+            wanted.add(out.name)
+            if out.exists():
+                continue
+            try:
+                make_story_card(first, out)
+                made += 1
+            except Exception as exc:  # a bad picture only loses its Story card
+                log(f"  ! {item.name}: story card: {exc}")
+    if folder.is_dir():
+        for old in folder.glob("*.jpg"):
+            if old.name not in wanted:
+                old.unlink()
+    return made
+
+
 def wants_ai_caption(item: Item) -> bool:
     return (
         item.kind in ("image", "carousel")

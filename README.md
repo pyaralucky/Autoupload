@@ -187,6 +187,13 @@ Videos are not captioned.
 the Facebook Page and/or Threads. Threads text is cut to 500 characters. If a
 cross-post fails, the Instagram post stays up and you get an alert.
 
+**Story pictures.** With `[stories] repost = true`, `prepare` makes a
+full-screen (1080×1920) copy of each queued post's first picture in
+`story-cards/`, with the whole picture centred on a blurred background, so
+Instagram does not enlarge and crop a 4:5 picture to fill the Story. Cards of
+posts that have left the queue are removed. A Story that Instagram loses
+("media cannot be found") is made again up to twice.
+
 **A Facebook Page per account.** Give an account its own Page with
 `facebook_page_id = "..."` under `[accounts.NAME]` (and `facebook = true` under
 `[crosspost]`). That account's version of each post, with its own hashtags,
