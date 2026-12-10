@@ -1,6 +1,6 @@
 # Upcoming posts
 
-89 queued. Times are estimates in Asia/Kolkata.
+87 queued. Times are estimates in Asia/Kolkata.
 
 ## Grid
 
@@ -32,42 +32,15 @@ Newest at the top left, as the profile grid will look once everything is posted.
 <tr><td>🎬</td><td>🎬</td><td>🎬</td></tr>
 <tr><td>🎬</td><td>🎬</td><td>🎬</td></tr>
 <tr><td>🎬</td><td>🎬</td><td>🎬</td></tr>
-<tr><td><img src="queue/auto-20261205-19-open-jar-symbol%2Bodia/1.jpg" width="220" alt="auto-20261205-19-open-jar-symbol+odia"></td><td><img src="queue/auto-20261205-19-open-jar-symbol/1.jpg" width="220" alt="auto-20261205-19-open-jar-symbol"></td><td>🎬</td></tr>
-<tr><td><img src="queue/auto-20261205-18-laser-tattoo-removal%2Bodia/1.jpg" width="220" alt="auto-20261205-18-laser-tattoo-removal+odia"></td><td><img src="queue/auto-20261205-18-laser-tattoo-removal/1.jpg" width="220" alt="auto-20261205-18-laser-tattoo-removal"></td><td><img src="queue/auto-20261205-17-dont-share-towels%2Bodia/1.jpg" width="220" alt="auto-20261205-17-dont-share-towels+odia"></td></tr>
-<tr><td><img src="queue/auto-20261205-17-dont-share-towels/1.jpg" width="220" alt="auto-20261205-17-dont-share-towels"></td><td>🎬</td><td><img src="queue/auto-20261205-16-mole-wart-skin-tag-removal%2Bodia/1.jpg" width="220" alt="auto-20261205-16-mole-wart-skin-tag-removal+odia"></td></tr>
+<tr><td>🎬</td><td><img src="queue/auto-20261205-19-open-jar-symbol%2Bodia/1.jpg" width="220" alt="auto-20261205-19-open-jar-symbol+odia"></td><td><img src="queue/auto-20261205-19-open-jar-symbol/1.jpg" width="220" alt="auto-20261205-19-open-jar-symbol"></td></tr>
+<tr><td><img src="queue/auto-20261205-18-laser-tattoo-removal%2Bodia/1.jpg" width="220" alt="auto-20261205-18-laser-tattoo-removal+odia"></td><td><img src="queue/auto-20261205-18-laser-tattoo-removal/1.jpg" width="220" alt="auto-20261205-18-laser-tattoo-removal"></td><td>🎬</td></tr>
+<tr><td><img src="queue/auto-20261205-17-dont-share-towels%2Bodia/1.jpg" width="220" alt="auto-20261205-17-dont-share-towels+odia"></td><td><img src="queue/auto-20261205-17-dont-share-towels/1.jpg" width="220" alt="auto-20261205-17-dont-share-towels"></td><td><img src="queue/auto-20261205-16-mole-wart-skin-tag-removal%2Bodia/1.jpg" width="220" alt="auto-20261205-16-mole-wart-skin-tag-removal+odia"></td></tr>
 <tr><td><img src="queue/auto-20261205-16-mole-wart-skin-tag-removal/1.jpg" width="220" alt="auto-20261205-16-mole-wart-skin-tag-removal"></td><td><img src="queue/auto-20261205-15-steroid-mixed-creams-ringworm%2Bodia/1.jpg" width="220" alt="auto-20261205-15-steroid-mixed-creams-ringworm+odia"></td><td><img src="queue/auto-20261205-15-steroid-mixed-creams-ringworm/1.jpg" width="220" alt="auto-20261205-15-steroid-mixed-creams-ringworm"></td></tr>
-<tr><td><img src="queue/auto-20261205-14-wash-after-sweating%2Bodia/1.jpg" width="220" alt="auto-20261205-14-wash-after-sweating+odia"></td><td><img src="queue/auto-20261205-14-wash-after-sweating/1.jpg" width="220" alt="auto-20261205-14-wash-after-sweating"></td></tr>
 </table>
 
 ## Schedule
 
-### Thu 10 Dec 2026, 10:30 — auto-20261205-14-wash-after-sweating
-
-_carousel × 3_
-
-<img src="queue/auto-20261205-14-wash-after-sweating/1.jpg" width="320" alt="auto-20261205-14-wash-after-sweating">
-
-> Exercise is good for you and your skin, but sweat, oil and dirt left sitting on the skin can block pores. Change out of damp clothes and rinse with a mild cleanser soon after a workout. Breakouts that persist despite this should be assessed by a dermatologist.
-> 
-> #workoutskincare #acne #bodyacne #skincarehabits #skincare #skincaretips #healthyskin #dermatology #dermatologist
-
-- Alt text: Skin tip carousel: Wash soon after sweating. Photograph of a towel and cleanser after a workout.
-
-### Thu 10 Dec 2026, 10:30 — auto-20261205-14-wash-after-sweating+odia
-
-_carousel × 3_
-
-<img src="queue/auto-20261205-14-wash-after-sweating%2Bodia/1.jpg" width="320" alt="auto-20261205-14-wash-after-sweating+odia">
-
-> ବ୍ୟାୟାମ ପରେ ଶୀଘ୍ର ମୁହଁ ଓ ଦେହ ଧୁଅନ୍ତୁ।
-> 
-> Exercise is good for you and your skin, but sweat, oil and dirt left sitting on the skin can block pores. Change out of damp clothes and rinse with a mild cleanser soon after a workout. Breakouts that persist despite this should be assessed by a dermatologist.
-> 
-> #workoutskincare #acne #bodyacne #skincarehabits #skincare #skincaretips #healthyskin #dermatology #dermatologist #odia
-
-- Alt text: Skin tip carousel: Wash soon after sweating. Photograph of a towel and cleanser after a workout. (Odia version)
-
-### Thu 10 Dec 2026, 14:30 — auto-20261205-15-steroid-mixed-creams-ringworm
+### Thu 10 Dec 2026, 10:30 — auto-20261205-15-steroid-mixed-creams-ringworm
 
 _carousel × 3_
 
@@ -79,7 +52,7 @@ _carousel × 3_
 
 - Alt text: Myth vs fact carousel: Mixed creams from the chemist clear ringworm. Fact: many contain a steroid that can let the fungus spread.
 
-### Thu 10 Dec 2026, 14:30 — auto-20261205-15-steroid-mixed-creams-ringworm+odia
+### Thu 10 Dec 2026, 10:30 — auto-20261205-15-steroid-mixed-creams-ringworm+odia
 
 _carousel × 3_
 
@@ -93,7 +66,7 @@ _carousel × 3_
 
 - Alt text: Myth vs fact carousel: Mixed creams from the chemist clear ringworm. Fact: many contain a steroid that can let the fungus spread. (Odia version)
 
-### Thu 10 Dec 2026, 19:00 — auto-20261205-16-mole-wart-skin-tag-removal
+### Thu 10 Dec 2026, 14:30 — auto-20261205-16-mole-wart-skin-tag-removal
 
 _carousel × 5_
 
@@ -105,7 +78,7 @@ _carousel × 5_
 
 - Alt text: Five-slide explainer on removing moles, warts and skin tags: what they are, removal methods, what to expect and safety.
 
-### Thu 10 Dec 2026, 19:00 — auto-20261205-16-mole-wart-skin-tag-removal+odia
+### Thu 10 Dec 2026, 14:30 — auto-20261205-16-mole-wart-skin-tag-removal+odia
 
 _carousel × 5_
 
@@ -118,6 +91,32 @@ _carousel × 5_
 > #moleremoval #wartremoval #skintagremoval #skincheck #skincare #skincaretips #healthyskin #dermatology #dermatologist #odia
 
 - Alt text: Five-slide explainer on removing moles, warts and skin tags: what they are, removal methods, what to expect and safety. (Odia version)
+
+### Thu 10 Dec 2026, 19:00 — auto-20261205-17-dont-share-towels
+
+_carousel × 3_
+
+<img src="queue/auto-20261205-17-dont-share-towels/1.jpg" width="320" alt="auto-20261205-17-dont-share-towels">
+
+> Ringworm and other skin infections pass easily from one person to another through damp, shared towels and razors. Give every family member their own towel and dry towels fully, in sunlight if possible. An itchy, spreading rash should be checked by a dermatologist rather than treated with creams bought over the counter.
+> 
+> #ringworm #fungalinfection #hygiene #skininfection #skincare #skincaretips #healthyskin #dermatology #dermatologist
+
+- Alt text: Skin tip carousel: Keep towels and razors personal. Photograph of separate folded towels on a bathroom shelf.
+
+### Thu 10 Dec 2026, 19:00 — auto-20261205-17-dont-share-towels+odia
+
+_carousel × 3_
+
+<img src="queue/auto-20261205-17-dont-share-towels%2Bodia/1.jpg" width="320" alt="auto-20261205-17-dont-share-towels+odia">
+
+> ଚର୍ମ ସଂକ୍ରମଣ ରୋକିବା ପାଇଁ ତଉଲିଆ ଓ ରେଜର ନିଜର ରଖନ୍ତୁ।
+> 
+> Ringworm and other skin infections pass easily from one person to another through damp, shared towels and razors. Give every family member their own towel and dry towels fully, in sunlight if possible. An itchy, spreading rash should be checked by a dermatologist rather than treated with creams bought over the counter.
+> 
+> #ringworm #fungalinfection #hygiene #skininfection #skincare #skincaretips #healthyskin #dermatology #dermatologist #odia
+
+- Alt text: Skin tip carousel: Keep towels and razors personal. Photograph of separate folded towels on a bathroom shelf. (Odia version)
 
 ### Fri 11 Dec 2026, 10:30 — 2026-12-10-2000-reel-diet-dark-circles.mp4
 
@@ -133,33 +132,7 @@ _reel_
 
 - Held until 10 Dec 2026 20:00
 
-### Fri 11 Dec 2026, 14:30 — auto-20261205-17-dont-share-towels
-
-_carousel × 3_
-
-<img src="queue/auto-20261205-17-dont-share-towels/1.jpg" width="320" alt="auto-20261205-17-dont-share-towels">
-
-> Ringworm and other skin infections pass easily from one person to another through damp, shared towels and razors. Give every family member their own towel and dry towels fully, in sunlight if possible. An itchy, spreading rash should be checked by a dermatologist rather than treated with creams bought over the counter.
-> 
-> #ringworm #fungalinfection #hygiene #skininfection #skincare #skincaretips #healthyskin #dermatology #dermatologist
-
-- Alt text: Skin tip carousel: Keep towels and razors personal. Photograph of separate folded towels on a bathroom shelf.
-
-### Fri 11 Dec 2026, 14:30 — auto-20261205-17-dont-share-towels+odia
-
-_carousel × 3_
-
-<img src="queue/auto-20261205-17-dont-share-towels%2Bodia/1.jpg" width="320" alt="auto-20261205-17-dont-share-towels+odia">
-
-> ଚର୍ମ ସଂକ୍ରମଣ ରୋକିବା ପାଇଁ ତଉଲିଆ ଓ ରେଜର ନିଜର ରଖନ୍ତୁ।
-> 
-> Ringworm and other skin infections pass easily from one person to another through damp, shared towels and razors. Give every family member their own towel and dry towels fully, in sunlight if possible. An itchy, spreading rash should be checked by a dermatologist rather than treated with creams bought over the counter.
-> 
-> #ringworm #fungalinfection #hygiene #skininfection #skincare #skincaretips #healthyskin #dermatology #dermatologist #odia
-
-- Alt text: Skin tip carousel: Keep towels and razors personal. Photograph of separate folded towels on a bathroom shelf. (Odia version)
-
-### Fri 11 Dec 2026, 19:00 — auto-20261205-18-laser-tattoo-removal
+### Fri 11 Dec 2026, 14:30 — auto-20261205-18-laser-tattoo-removal
 
 _carousel × 5_
 
@@ -171,7 +144,7 @@ _carousel × 5_
 
 - Alt text: Five-slide explainer on laser tattoo removal: how it works, what affects results, what to expect and suitability.
 
-### Fri 11 Dec 2026, 19:00 — auto-20261205-18-laser-tattoo-removal+odia
+### Fri 11 Dec 2026, 14:30 — auto-20261205-18-laser-tattoo-removal+odia
 
 _carousel × 5_
 
@@ -184,6 +157,32 @@ _carousel × 5_
 > #tattooremoval #lasertattooremoval #lasertreatment #tattoo #skincare #skincaretips #healthyskin #dermatology #dermatologist #odia
 
 - Alt text: Five-slide explainer on laser tattoo removal: how it works, what affects results, what to expect and suitability. (Odia version)
+
+### Fri 11 Dec 2026, 19:00 — auto-20261205-19-open-jar-symbol
+
+_carousel × 3_
+
+<img src="queue/auto-20261205-19-open-jar-symbol/1.jpg" width="320" alt="auto-20261205-19-open-jar-symbol">
+
+> Skincare does not last forever once opened. Look for the open-jar symbol on the pack, and write the opening date on the lid. If a product smells, looks or feels different, it is safer to replace it.
+> 
+> #skincareproducts #expirydate #skincarehabits #skincare #skincaretips #healthyskin #dermatology #dermatologist
+
+- Alt text: Skin tip carousel: Check the open-jar symbol. Photograph of skincare jars on a shelf.
+
+### Fri 11 Dec 2026, 19:00 — auto-20261205-19-open-jar-symbol+odia
+
+_carousel × 3_
+
+<img src="queue/auto-20261205-19-open-jar-symbol%2Bodia/1.jpg" width="320" alt="auto-20261205-19-open-jar-symbol+odia">
+
+> ପ୍ରଡକ୍ଟର ଖୋଲା ଡବା ଚିହ୍ନ ଦେଖି ପୁରୁଣା କ୍ରିମ୍ ଫିଙ୍ଗିଦିଅନ୍ତୁ।
+> 
+> Skincare does not last forever once opened. Look for the open-jar symbol on the pack, and write the opening date on the lid. If a product smells, looks or feels different, it is safer to replace it.
+> 
+> #skincareproducts #expirydate #skincarehabits #skincare #skincaretips #healthyskin #dermatology #dermatologist #odia
+
+- Alt text: Skin tip carousel: Check the open-jar symbol. Photograph of skincare jars on a shelf. (Odia version)
 
 ### Sat 12 Dec 2026, 10:30 — 2026-12-11-2000-reel-diet-oily-skin.mp4
 
@@ -198,32 +197,6 @@ _reel_
 > #oilyskin #skindiet #acne #skincaretips #healthyskin #dermatology #reels
 
 - Held until 11 Dec 2026 20:00
-
-### Sat 12 Dec 2026, 14:30 — auto-20261205-19-open-jar-symbol
-
-_carousel × 3_
-
-<img src="queue/auto-20261205-19-open-jar-symbol/1.jpg" width="320" alt="auto-20261205-19-open-jar-symbol">
-
-> Skincare does not last forever once opened. Look for the open-jar symbol on the pack, and write the opening date on the lid. If a product smells, looks or feels different, it is safer to replace it.
-> 
-> #skincareproducts #expirydate #skincarehabits #skincare #skincaretips #healthyskin #dermatology #dermatologist
-
-- Alt text: Skin tip carousel: Check the open-jar symbol. Photograph of skincare jars on a shelf.
-
-### Sat 12 Dec 2026, 14:30 — auto-20261205-19-open-jar-symbol+odia
-
-_carousel × 3_
-
-<img src="queue/auto-20261205-19-open-jar-symbol%2Bodia/1.jpg" width="320" alt="auto-20261205-19-open-jar-symbol+odia">
-
-> ପ୍ରଡକ୍ଟର ଖୋଲା ଡବା ଚିହ୍ନ ଦେଖି ପୁରୁଣା କ୍ରିମ୍ ଫିଙ୍ଗିଦିଅନ୍ତୁ।
-> 
-> Skincare does not last forever once opened. Look for the open-jar symbol on the pack, and write the opening date on the lid. If a product smells, looks or feels different, it is safer to replace it.
-> 
-> #skincareproducts #expirydate #skincarehabits #skincare #skincaretips #healthyskin #dermatology #dermatologist #odia
-
-- Alt text: Skin tip carousel: Check the open-jar symbol. Photograph of skincare jars on a shelf. (Odia version)
 
 ### Sun 13 Dec 2026, 10:30 — 2026-12-12-2000-reel-festive-season-skin.mp4
 
