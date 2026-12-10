@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 # Commit and push whatever the tool changed. Usage: commit.sh "message"
 set -euo pipefail
-for path in queue posted failed reports QUEUE.md; do
+for path in queue posted failed reports story-cards QUEUE.md; do
   if [ -e "$path" ] || git ls-files --error-unmatch "$path" >/dev/null 2>&1; then
     git add -A -- "$path"
   fi
