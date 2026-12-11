@@ -64,3 +64,406 @@ Claude adds a line here for every post it creates, so topics are not repeated.
 - 2026-12-11 | Skin tip #25 | Wash make-up brushes every week
 - 2026-12-11 | Myth vs fact #18 | Washing your face many times a day controls oily skin
 - 2026-12-11 | Skin tip #26 | Keep nails short and clean
+- 2026-12-11 | Treatment explained | Getting a tattoo? Know the skin risks
+- 2026-12-11 | Skin tip #27 | Dry, static winter hair? Use conditioner
+- 2026-12-11 | Myth vs fact #19 | Does beard oil make your beard grow?
+- 2026-12-11 | Treatment explained | Cuts and grazes: care to reduce scars
+- 2026-12-11 | Skin tip #28 | Prone to dark patches? Consider a tinted sunscreen
+- 2026-12-11 | Myth vs fact #20 | Is all skincare unsafe during pregnancy?
+- 2026-12-11 | Treatment explained | Cradle cap: crusty scales on a baby's scalp
+- 2026-12-11 | Skin tip #29 | After the gym: shower soon
+- 2026-12-11 | Skin tip #30 | Sensitive skin? Fewer ingredients is often better
+- 2026-12-11 | Treatment explained | Cryotherapy: freezing warts and spots
+- 2026-12-11 | Myth vs fact #21 | Do only women get melasma?
+- 2026-12-11 | Skin tip #31 | Petroleum jelly: a simple seal for dry spots
+- 2026-12-11 | Treatment explained | Acne with irregular periods: the PCOS link
+- 2026-12-11 | Myth vs fact #22 | Do white spots on nails mean calcium deficiency?
+- 2026-12-11 | Skin tip #32 | Skin appointment? Come without make-up
+- 2026-12-11 | Treatment explained | Dark circles: causes and what treatment can do
+- 2026-12-11 | Skin tip #33 | Use your own mat and towel at the gym or yoga class
+- 2026-12-11 | Myth vs fact #23 | Are all creams from a dermatologist steroids?
+- 2026-12-11 | Treatment explained | Using more than one prescribed cream
+- 2026-12-11 | Skin tip #34 | Salicylic acid for blackheads
+- 2026-12-11 | Myth vs fact #24 | Is mustard oil the best oil for baby massage?
+- 2026-12-11 | Treatment explained | Skin and hair around menopause
+- 2026-12-11 | Skin tip #35 | Read the leaflet that comes with your medicine
+- 2026-12-11 | Skin tip #36 | Stinging aftershave? Choose a gentler one
+- 2026-12-11 | Treatment explained | Acne cleared? Why maintenance treatment matters
+- 2026-12-11 | Myth vs fact #25 | If shingles goes all around the body, is it fatal?
+- 2026-12-11 | Skin tip #37 | Tight hairstyles every day?
+- 2026-12-11 | Treatment explained | Steroid tablets for skin: why tapering matters
+- 2026-12-11 | Myth vs fact #26 | Are "herbal" or "ammonia-free" hair dyes allergy-free?
+- 2026-12-11 | Skin tip #38 | Store vitamin C serum away from light and heat
+- 2026-12-11 | Treatment explained | Comedone extraction: what happens at the clinic
+- 2026-12-11 | Skin tip #39 | Apply prescribed creams on clean, dry skin
+- 2026-12-11 | Myth vs fact #27 | Do white patches on a child's face mean worms?
+- 2026-12-11 | Treatment explained | Male pattern hair loss: what treatment involves
+- 2026-12-11 | Skin tip #40 | New year: clear out expired products
+- 2026-12-11 | Myth vs fact #28 | Is all sindoor safe to use daily?
+- 2026-12-11 | Treatment explained | Isotretinoin: what to know before you start
+- 2026-12-11 | Skin tip #41 | Replace eye make-up every few months
+- 2026-12-11 | Skin tip #42 | Niacinamide: start with a modest strength
+- 2026-12-11 | Treatment explained | Rash with fever: when to go urgently
+- 2026-12-11 | Myth vs fact #29 | Are wrinkles only caused by age?
+- 2026-12-11 | Skin tip #43 | Psoriasis: don't pick at the scales
+- 2026-12-11 | Treatment explained | Itchy, dry eyelids: eyelid dermatitis
+- 2026-12-11 | Myth vs fact #30 | Does your skin type stay the same for life?
+- 2026-12-11 | Skin tip #44 | Sitting close to a heater or fire?
+- 2026-12-11 | Treatment explained | Skin infections in bedridden or elderly people
+- 2026-12-11 | Skin tip #45 | Older skin: moisturise the shins and back
+- 2026-12-11 | Myth vs fact #31 | Is psoriasis caused by eating certain foods?
+- 2026-12-11 | Treatment explained | Itching in pregnancy: when to tell your doctor
+- 2026-12-11 | Skin tip #46 | Psoriasis in winter: extra care
+- 2026-12-11 | Myth vs fact #32 | Does scratching help an itch go away?
+- 2026-12-11 | Treatment explained | Rough "chicken skin" bumps on the arms
+- 2026-12-11 | Skin tip #47 | Keep baking soda off your face
+- 2026-12-11 | Myth vs fact #33 | Can face wipes replace washing your face?
+- 2026-12-11 | Treatment explained | Rosacea: redness that comes and goes
+- 2026-12-11 | Skin tip #48 | Give an acne cream 8 to 12 weeks
+- 2026-12-11 | Skin tip #49 | Hot water bottles and numb feet
+- 2026-12-11 | Treatment explained | Acne in pregnancy: choosing safer treatment
+- 2026-12-11 | Myth vs fact #34 | Do lice only infest dirty hair?
+- 2026-12-11 | Skin tip #50 | Starting actives? One at a time
+- 2026-12-11 | Treatment explained | Kitchen burns: first aid that helps
+- 2026-12-11 | Myth vs fact #35 | Does minoxidil make your hair dependent on it?
+- 2026-12-11 | Skin tip #51 | Pick a plain lip balm
+- 2026-12-11 | Treatment explained | Scalp psoriasis: thick scales that need care
+- 2026-12-11 | Skin tip #52 | Swelling of lips, tongue or throat: go now
+- 2026-12-11 | Myth vs fact #36 | Does sunscreen cause vitamin D deficiency?
+- 2026-12-11 | Treatment explained | Widening parting: female pattern hair thinning
+- 2026-12-11 | Skin tip #53 | Take photos when your rash flares
+- 2026-12-11 | Myth vs fact #37 | Is a blue patch on a baby's back a bruise?
+- 2026-12-11 | Treatment explained | Shingles: why early treatment matters
+- 2026-12-11 | Skin tip #54 | Using a hair straightener? Keep heat low
+- 2026-12-11 | Skin tip #55 | Long hours on the terrace? Protect your skin
+- 2026-12-11 | Treatment explained | New ear or nose piercing: aftercare
+- 2026-12-11 | Myth vs fact #38 | Are all steroid creams dangerous?
+- 2026-12-11 | Skin tip #56 | Rub moisturiser into your nails too
+- 2026-12-11 | Treatment explained | Ceramides: repairing the skin barrier
+- 2026-12-11 | Myth vs fact #39 | Can people with brown skin not get skin cancer?
+- 2026-12-11 | Skin tip #57 | After a holy dip: rinse and dry well
+- 2026-12-11 | Treatment explained | Fish-scale dry skin on the legs
+- 2026-12-11 | Skin tip #58 | Notice how much hair you lose, without panic
+- 2026-12-11 | Myth vs fact #40 | Does petroleum jelly clog pores?
+- 2026-12-11 | Treatment explained | Swollen, painful nail fold: paronychia
+- 2026-12-11 | Skin tip #59 | Gentle products around the eyes
+- 2026-12-11 | Myth vs fact #41 | Is apple cider vinegar a good toner?
+- 2026-12-11 | Treatment explained | Rash around the mouth: perioral dermatitis
+- 2026-12-11 | Skin tip #60 | Manicure or pedicure: check the tools
+- 2026-12-11 | Skin tip #61 | Help older relatives with nail care
+- 2026-12-11 | Treatment explained | A rash that starts with one big patch
+- 2026-12-11 | Myth vs fact #42 | Does gold jewellery never cause a rash?
+- 2026-12-11 | Skin tip #62 | Warts: don't pick or shave over them
+- 2026-12-11 | Treatment explained | Hand eczema in homemakers and cooks
+- 2026-12-11 | Myth vs fact #43 | Does raw garlic cure warts and ringworm?
+- 2026-12-11 | Skin tip #63 | Wash stored blankets before winter use
+- 2026-12-11 | Treatment explained | Retinol, adapalene, tretinoin: what's different
+- 2026-12-11 | Skin tip #64 | Rinse detergent out of clothes well
+- 2026-12-11 | Myth vs fact #44 | Does leprosy spread by touching or shaking hands?
+- 2026-12-11 | Treatment explained | Ashy grey-brown patches on face and neck
+- 2026-12-11 | Skin tip #65 | Acne creams go on the whole area, not just spots
+- 2026-12-11 | Myth vs fact #45 | Does hydrogen peroxide help wounds heal?
+- 2026-12-11 | Treatment explained | Pulling out your own hair: trichotillomania
+- 2026-12-11 | Skin tip #66 | Glycerin: a simple, budget moisturising ingredient
+- 2026-12-11 | Skin tip #67 | Peeling lips? Don't scrub them
+- 2026-12-11 | Treatment explained | After microneedling: what to do
+- 2026-12-11 | Myth vs fact #46 | Can't you become allergic to a product you've used for years?
+- 2026-12-11 | Skin tip #68 | Forehead pimples? Keep hair oil off your face
+- 2026-12-11 | Treatment explained | Yellow patches on the eyelids
+- 2026-12-11 | Myth vs fact #47 | Can you become addicted to lip balm?
+- 2026-12-11 | Skin tip #69 | On acne treatment? Daily sunscreen matters
+- 2026-12-11 | Treatment explained | Hair transplant: who may be suitable
+- 2026-12-11 | Skin tip #70 | Skin tags and friction areas
+- 2026-12-11 | Myth vs fact #48 | Does dandruff cause baldness?
+- 2026-12-11 | Treatment explained | Wood's lamp: the UV light test
+- 2026-12-11 | Skin tip #71 | Corn pads and diabetes don't mix
+- 2026-12-11 | Myth vs fact #49 | Can a blood test find all skin allergies?
+- 2026-12-11 | Treatment explained | Eczema in children: a care plan
+- 2026-12-11 | Skin tip #72 | Medicated dandruff shampoo: let it sit
+- 2026-12-11 | Skin tip #73 | Wear glasses? Clean the nose pads
+- 2026-12-11 | Treatment explained | Skin signs of low vitamin B12
+- 2026-12-11 | Myth vs fact #50 | Does tingling mean a product is working?
+- 2026-12-11 | Skin tip #74 | Ringworm can come from pets
+- 2026-12-11 | Treatment explained | A dark patch that returns at the same spot
+- 2026-12-11 | Myth vs fact #51 | Do hair growth serums regrow hair like medicines?
+- 2026-12-11 | Skin tip #75 | Remove make-up gently before sleeping
+- 2026-12-11 | Treatment explained | Vitiligo surgery: grafting stable patches
+- 2026-12-11 | Skin tip #76 | Choose a mild soap for winter baths
+- 2026-12-11 | Myth vs fact #52 | Does onion juice regrow lost hair?
+- 2026-12-11 | Treatment explained | Scabies treatment, step by step
+- 2026-12-11 | Skin tip #77 | Check your skin once a month
+- 2026-12-11 | Myth vs fact #53 | Do fungal infections only happen in summer?
+- 2026-12-11 | Treatment explained | Minoxidil: what to expect when you start
+- 2026-12-11 | Skin tip #78 | Write down your questions before the visit
+- 2026-12-11 | Skin tip #79 | Lice going around at school? Check weekly
+- 2026-12-11 | Treatment explained | Boils that keep coming back
+- 2026-12-11 | Myth vs fact #54 | Is brushing 100 strokes a day good for hair?
+- 2026-12-11 | Skin tip #80 | Coconut oil: good for the body, careful on acne-prone faces
+- 2026-12-11 | Treatment explained | Excess facial hair in women: causes and care
+- 2026-12-11 | Myth vs fact #55 | Are dermatologists only for cosmetic treatments?
+- 2026-12-11 | Skin tip #81 | Comb wet hair gently with a wide-tooth comb
+- 2026-12-11 | Treatment explained | Crops of itchy bumps on a child's legs
+- 2026-12-11 | Skin tip #82 | Sugar and salt scrubs on acne? Skip them
+- 2026-12-11 | Myth vs fact #56 | Does sun exposure dry out pimples?
+- 2026-12-11 | Treatment explained | Vitiligo treatment: what the options are
+- 2026-12-11 | Skin tip #83 | Alcohol and your skin
+- 2026-12-11 | Myth vs fact #57 | Should you dab spirit or aftershave on pimples to dry them?
+- 2026-12-11 | Treatment explained | Hives for more than six weeks
+- 2026-12-11 | Skin tip #84 | Painful cracks on fingertips?
+- 2026-12-11 | Skin tip #85 | Pimples under helmet straps and masks
+- 2026-12-11 | Treatment explained | Flaky red patches on scalp, brows and nose
+- 2026-12-11 | Myth vs fact #58 | Does the place of a pimple tell which organ is sick?
+- 2026-12-11 | Skin tip #86 | Itchy forehead after kumkum, sindoor or bindi?
+- 2026-12-11 | Treatment explained | Blue-grey patch around the eye
+- 2026-12-11 | Myth vs fact #59 | Does a neem water bath cure scabies and ringworm?
+- 2026-12-11 | Skin tip #87 | Pick a sunscreen texture that suits your skin
+- 2026-12-11 | Treatment explained | Cement, chemicals and your hands
+- 2026-12-11 | Myth vs fact #60 | Do salon facials cure acne?
+- 2026-12-11 | Skin tip #88 | Men's skin gets dry too
+- 2026-12-11 | Treatment explained | Skin conditions and your mood
+- 2026-12-11 | Skin tip #89 | Herbal pastes on broken skin? Be careful
+- 2026-12-11 | Myth vs fact #61 | Are fungal infections only caused by poor hygiene?
+- 2026-12-11 | Treatment explained | Hair dye allergy: swollen face after colouring
+- 2026-12-11 | Skin tip #90 | Friction blister? Leave the roof on
+- 2026-12-11 | Myth vs fact #62 | Do warts come from touching frogs?
+- 2026-12-11 | Treatment explained | Swollen leg from filaria: daily skin care
+- 2026-12-11 | Skin tip #91 | What "non-comedogenic" means on a label
+- 2026-12-11 | Skin tip #92 | Soften the beard before you shave
+- 2026-12-11 | Treatment explained | Phototherapy (light treatment) explained
+- 2026-12-11 | Myth vs fact #63 | Does aloe vera heal every skin problem?
+- 2026-12-11 | Skin tip #93 | Hair and skin supplements: ask first
+- 2026-12-11 | Treatment explained | Round bald patches: alopecia areata
+- 2026-12-11 | Myth vs fact #64 | Does waxing permanently darken the skin?
+- 2026-12-11 | Skin tip #94 | Skin problem or beauty concern? Know where to go
+- 2026-12-11 | Treatment explained | Ringworm: why you must finish the course
+- 2026-12-11 | Skin tip #95 | Gloves for washing dishes and clothes
+- 2026-12-11 | Myth vs fact #65 | Is dandruff contagious?
+- 2026-12-11 | Treatment explained | AHA and BHA: which acid for which skin
+- 2026-12-11 | Skin tip #96 | Hair removal creams: test and time them
+- 2026-12-11 | Myth vs fact #66 | Does baking soda brighten skin?
+- 2026-12-11 | Treatment explained | Strawberry mark on a baby
+- 2026-12-11 | Skin tip #97 | Shade first: cap, umbrella and sleeves
+- 2026-12-11 | Skin tip #98 | Itchy after playing with pets?
+- 2026-12-11 | Treatment explained | Hair smoothening and straightening treatments
+- 2026-12-11 | Myth vs fact #67 | Is every white patch vitiligo?
+- 2026-12-11 | Skin tip #99 | Small wounds heal better covered
+- 2026-12-11 | Treatment explained | What your nails can say about your health
+- 2026-12-11 | Myth vs fact #68 | Does conditioner cause hair fall?
+- 2026-12-11 | Skin tip #100 | Rash on the top of the foot matching your slipper?
+- 2026-12-11 | Treatment explained | Your first dermatology visit: what happens
+- 2026-12-11 | Skin tip #101 | Eczema: keep moisturising even on good days
+- 2026-12-11 | Myth vs fact #69 | Can't vitamin C and niacinamide be used together?
+- 2026-12-11 | Treatment explained | Bumps at the back of the neck after haircuts
+- 2026-12-11 | Skin tip #102 | Children's school shoes need to dry out
+- 2026-12-11 | Myth vs fact #70 | Is losing hair every day a sign of baldness?
+- 2026-12-11 | Treatment explained | After laser hair reduction: aftercare
+- 2026-12-11 | Skin tip #103 | Choose nickel-free jewellery
+- 2026-12-11 | Skin tip #104 | Teen boys: shaving for the first time
+- 2026-12-11 | Treatment explained | Thick, itchy patch that won't go: the itch-scratch cycle
+- 2026-12-11 | Myth vs fact #71 | Does antifungal powder alone cure ringworm?
+- 2026-12-11 | Skin tip #105 | Shared bathrooms? Wear slippers
+- 2026-12-11 | Treatment explained | Newborn skin: what's normal in the first weeks
+- 2026-12-11 | Myth vs fact #72 | Does scabies only happen to dirty people?
+- 2026-12-11 | Skin tip #106 | Dry between your toes after every bath
+- 2026-12-11 | Treatment explained | Excess sweating: treatment options
+- 2026-12-11 | Skin tip #107 | A pea-sized amount is enough for the whole face
+- 2026-12-11 | Myth vs fact #73 | Does cutting hair make it grow faster?
+- 2026-12-11 | Treatment explained | Itchy groin rash: what helps
+- 2026-12-11 | Skin tip #108 | Keep moving for healthy leg skin
+- 2026-12-11 | Myth vs fact #74 | Are skin diseases caused by "impure blood"?
+- 2026-12-11 | Treatment explained | Skin biopsy: what happens and why
+- 2026-12-11 | Skin tip #109 | Never tape raw garlic or onion on the skin
+- 2026-12-11 | Skin tip #110 | Wash your beard, not just your face
+- 2026-12-11 | Treatment explained | Tiny white bumps that aren't pimples: milia
+- 2026-12-11 | Myth vs fact #75 | Does retinol thin your skin?
+- 2026-12-11 | Skin tip #111 | Clean your watch strap and jewellery
+- 2026-12-11 | Treatment explained | Face damaged by steroid creams: the way back
+- 2026-12-11 | Myth vs fact #76 | Do cucumber slices cure dark circles?
+- 2026-12-11 | Skin tip #112 | Reading an ingredient list: order matters
+- 2026-12-11 | Treatment explained | Rash after a new medicine: when it's serious
+- 2026-12-11 | Skin tip #113 | Hives keep coming? Keep a simple diary
+- 2026-12-11 | Myth vs fact #77 | Can sheet masks treat skin problems?
+- 2026-12-11 | Treatment explained | Nail fungus: why treatment takes months
+- 2026-12-11 | Skin tip #114 | Spray perfume on clothes, not your neck
+- 2026-12-11 | Myth vs fact #78 | Should you rub ice on sunburn?
+- 2026-12-11 | Treatment explained | Blisters that keep coming: see a dermatologist
+- 2026-12-11 | Skin tip #115 | Oily by noon? Blot instead of washing again
+- 2026-12-11 | Skin tip #116 | Dandruff? Go easy on heavy overnight oiling
+- 2026-12-11 | Treatment explained | Painful bumps on the scalp
+- 2026-12-11 | Myth vs fact #79 | Should you leave your skin bare so it can "breathe"?
+- 2026-12-11 | Skin tip #117 | Sunscreen goes on before make-up
+- 2026-12-11 | Treatment explained | Electrocautery: removing small growths
+- 2026-12-11 | Myth vs fact #80 | Do nails need to "breathe"?
+- 2026-12-11 | Skin tip #118 | Pimple patches: help for a single spot
+- 2026-12-11 | Treatment explained | Sores or rash in private parts: see a dermatologist
+- 2026-12-11 | Skin tip #119 | Check the date on last year's sunscreen
+- 2026-12-11 | Myth vs fact #81 | Does putting oil in the navel cure skin problems?
+- 2026-12-11 | Treatment explained | Red, hot, spreading swelling: cellulitis
+- 2026-12-11 | Skin tip #120 | Give your nails a polish break
+- 2026-12-11 | Myth vs fact #82 | Are hives always caused by food?
+- 2026-12-11 | Treatment explained | Fractional CO2 laser: downtime explained
+- 2026-12-11 | Skin tip #121 | Outdoor games: protect children's skin
+- 2026-12-11 | Skin tip #122 | Riding a two-wheeler daily? Cover your hands
+- 2026-12-11 | Treatment explained | How much cream? The fingertip unit
+- 2026-12-11 | Myth vs fact #83 | Are glutathione injections a safe way to get fairer?
+- 2026-12-11 | Skin tip #123 | Plan around the strongest sun
+- 2026-12-11 | Treatment explained | Painful warts on the sole
+- 2026-12-11 | Myth vs fact #84 | Do people get scabies from their pets?
+- 2026-12-11 | Skin tip #124 | "Hypoallergenic" doesn't mean allergy-proof
+- 2026-12-11 | Treatment explained | Dark, itchy skin on the lower legs
+- 2026-12-11 | Skin tip #125 | Rubbing and friction darken the skin
+- 2026-12-11 | Myth vs fact #85 | Are antihistamines harmful if taken for long?
+- 2026-12-11 | Treatment explained | Scaly bald patch on a child's scalp
+- 2026-12-11 | Skin tip #126 | Spot fragrance on a label
+- 2026-12-11 | Myth vs fact #86 | Is ringworm caused by a worm?
+- 2026-12-11 | Treatment explained | Psoriasis treatment: matched to severity
+- 2026-12-11 | Skin tip #127 | Change your razor blade often
+- 2026-12-11 | Myth vs fact #87 | Is moisturiser unnecessary in summer?
+- 2026-12-11 | Treatment explained | Painful lumps in armpits and groin that recur
+- 2026-12-11 | Skin tip #128 | With a fungal infection, keep a separate towel
+- 2026-12-11 | Skin tip #129 | Apply antiperspirant at night
+- 2026-12-11 | Treatment explained | Tiny itchy blisters on palms and soles
+- 2026-12-11 | Myth vs fact #88 | Does sweating detox your skin?
+- 2026-12-11 | Skin tip #130 | Using retinoids or had a peel? Holi precautions
+- 2026-12-11 | Treatment explained | Painful ingrown toenail: care and treatment
+- 2026-12-11 | Myth vs fact #89 | Does kerosene or petrol take off Holi colour?
+- 2026-12-11 | Skin tip #131 | Keep skin folds dry in summer
+- 2026-12-11 | Treatment explained | Why the clinic may take photos of your skin
+- 2026-12-11 | Skin tip #132 | Protect new scars from the sun
+- 2026-12-11 | Myth vs fact #90 | Will acne go away on its own after marriage?
+- 2026-12-11 | Treatment explained | Itchy purple bumps: lichen planus
+- 2026-12-11 | Skin tip #133 | Keep a list of medicines that gave you a rash
+- 2026-12-11 | Myth vs fact #91 | Does a skin biopsy spread cancer?
+- 2026-12-11 | Treatment explained | Light or dark patches that return each summer
+- 2026-12-11 | Skin tip #134 | Preventing groin itch in summer
+- 2026-12-11 | Skin tip #135 | Prevent chafing on long hot days
+- 2026-12-11 | Treatment explained | Diabetes and your skin: signs to notice
+- 2026-12-11 | Myth vs fact #92 | Is make-up with SPF enough sun protection?
+- 2026-12-11 | Skin tip #136 | Eczema itch worse at night? A bedtime routine
+- 2026-12-11 | Treatment explained | A lump under the skin with a dot
+- 2026-12-11 | Myth vs fact #93 | Are hives contagious?
+- 2026-12-11 | Skin tip #137 | Cut toenails straight across
+- 2026-12-11 | Treatment explained | Leprosy: early signs and free treatment
+- 2026-12-11 | Skin tip #138 | Bring your creams to the appointment
+- 2026-12-11 | Myth vs fact #94 | Does eating saffron or drinking milk in pregnancy make the baby fair?
+- 2026-12-11 | Treatment explained | Itching all over without a rash
+- 2026-12-11 | Skin tip #139 | Hot nights: keep your skin cool while you sleep
+- 2026-12-11 | Myth vs fact #95 | Can sunbathing cure psoriasis or vitiligo?
+- 2026-12-11 | Treatment explained | Antibiotic tablets for acne: why the plan matters
+- 2026-12-11 | Skin tip #140 | Loose cotton underwear in hot weather
+- 2026-12-11 | Skin tip #141 | Riding daily? Use a clean helmet liner
+- 2026-12-11 | Treatment explained | Numbing cream before procedures
+- 2026-12-11 | Myth vs fact #96 | Is eczema contagious?
+- 2026-12-11 | Skin tip #142 | Don't reuse an old prescription for a new rash
+- 2026-12-11 | Treatment explained | Molluscum in children: treatment choices
+- 2026-12-11 | Myth vs fact #97 | Is every itch an allergy?
+- 2026-12-11 | Skin tip #143 | Rough heels in summer too
+- 2026-12-11 | Treatment explained | The skin scraping test for fungus
+- 2026-12-11 | Skin tip #144 | Test a baby's bath water with your elbow
+- 2026-12-11 | Myth vs fact #98 | Will using more cream make it work faster?
+- 2026-12-11 | Treatment explained | Bedsores: prevention for bedridden family members
+- 2026-12-11 | Skin tip #145 | Travelling? Pack your skin medicines
+- 2026-12-11 | Myth vs fact #99 | Should you avoid bathing during chickenpox?
+- 2026-12-11 | Treatment explained | Rash after Holi: what to do
+- 2026-12-11 | Skin tip #146 | Bathing older adults gently
+- 2026-12-11 | Skin tip #147 | Baby bath: short, lukewarm and simple
+- 2026-12-11 | Treatment explained | Brownish patches in skin folds: erythrasma
+- 2026-12-11 | Myth vs fact #100 | Do sour or white foods worsen vitiligo?
+- 2026-12-11 | Skin tip #148 | Rash from new clothes? Wash before wearing
+- 2026-12-11 | Treatment explained | Thyroid problems and your skin, hair and nails
+- 2026-12-11 | Myth vs fact #101 | Can you stop treatment as soon as skin looks better?
+- 2026-12-11 | Skin tip #149 | Let your hair dry before tying it up
+- 2026-12-11 | Treatment explained | A rash on the cheeks that worsens in sun
+- 2026-12-11 | Skin tip #150 | Track your acne with your cycle
+- 2026-12-11 | Myth vs fact #102 | Do sweets cause fungal infections?
+- 2026-12-11 | Treatment explained | Rash from Congress grass (parthenium)
+- 2026-12-11 | Skin tip #151 | Antihistamines and driving
+- 2026-12-11 | Myth vs fact #103 | Do pimples come from "body heat"?
+- 2026-12-11 | Treatment explained | Hand, foot and mouth disease in children
+- 2026-12-11 | Skin tip #152 | Smoking shows on your skin
+- 2026-12-11 | Skin tip #153 | Calamine lotion: soothing, not a cure
+- 2026-12-11 | Treatment explained | Mineral or chemical sunscreen: which suits you
+- 2026-12-11 | Myth vs fact #104 | Is a mole with hair in it dangerous?
+- 2026-12-11 | Skin tip #154 | Shampoo for the scalp, conditioner for the ends
+- 2026-12-11 | Treatment explained | Skin cancer in Indian skin: signs to check
+- 2026-12-11 | Myth vs fact #105 | Is expired sunscreen still fine to use?
+- 2026-12-11 | Skin tip #155 | Intimate hygiene: simpler is better
+- 2026-12-11 | Treatment explained | Stuck-on brown growths with age
+- 2026-12-11 | Skin tip #156 | Using glycolic or lactic acid? Be careful in the sun
+- 2026-12-11 | Myth vs fact #106 | Does washing hair daily cause hair fall?
+- 2026-12-11 | Treatment explained | Injections into the skin: what they treat
+- 2026-12-11 | Skin tip #157 | Fresh aloe from the plant? Test first
+- 2026-12-11 | Myth vs fact #107 | Is facial pigmentation always due to a liver problem?
+- 2026-12-11 | Treatment explained | Why follow-up visits matter
+- 2026-12-11 | Skin tip #158 | Hyaluronic acid: hydration, not a cure-all
+- 2026-12-11 | Skin tip #159 | Sunglasses protect the skin around your eyes
+- 2026-12-11 | Treatment explained | Greying in your 20s: what the doctor may check
+- 2026-12-11 | Myth vs fact #108 | Does sea water heal skin problems?
+- 2026-12-11 | Skin tip #160 | Babies under six months: shade, not sunscreen
+- 2026-12-11 | Treatment explained | Itchy bumps on chest and back: fungal folliculitis
+- 2026-12-11 | Myth vs fact #109 | Does more foam mean better cleaning?
+- 2026-12-11 | Skin tip #161 | Forgotten spots: ears, scalp parting and feet
+- 2026-12-11 | Treatment explained | Burning streak overnight? A blister beetle
+- 2026-12-11 | Skin tip #162 | Keep powder away from a baby's face
+- 2026-12-11 | Myth vs fact #110 | Is a summer sweat rash an allergy?
+- 2026-12-11 | Treatment explained | Dark marks after pimples: will they fade?
+- 2026-12-11 | Skin tip #163 | After swimming: rinse and moisturise
+- 2026-12-11 | Myth vs fact #111 | Do skin tags turn into cancer?
+- 2026-12-11 | Treatment explained | Before any skin procedure: questions to ask
+- 2026-12-11 | Skin tip #164 | Your lips need sun protection too
+- 2026-12-11 | Skin tip #165 | Festival days out in the sun? Plan ahead
+- 2026-12-11 | Treatment explained | Prickly heat in babies: cooling, not powder
+- 2026-12-11 | Myth vs fact #112 | Does tea tree oil cure all skin problems?
+- 2026-12-11 | Skin tip #166 | Steroid cream prescribed? Use only where and as long as told
+- 2026-12-11 | Treatment explained | Diabetic feet: daily care
+- 2026-12-11 | Myth vs fact #113 | Does baby acne need creams?
+- 2026-12-11 | Skin tip #167 | Resting your chin on your hand?
+- 2026-12-11 | Treatment explained | Allergy patch test: finding the cause of a rash
+- 2026-12-11 | Myth vs fact #114 | Does vitamin E oil fade scars?
+- 2026-12-11 | Skin tip #168 | Sore, cracked nipples while breastfeeding
+- 2026-12-11 | Treatment explained | Psoriasis and joint pain: don't ignore it
+- 2026-12-11 | Skin tip #169 | Threading and waxing: check hygiene
+- 2026-12-11 | Myth vs fact #115 | Does every rash need an antibiotic?
+- 2026-12-11 | Treatment explained | Microneedling explained
+- 2026-12-11 | Skin tip #170 | Don't share make-up and lip products
+- 2026-12-11 | Myth vs fact #116 | Does a corn have a root that must be dug out?
+- 2026-12-11 | Treatment explained | Dermoscopy: why the doctor uses a lit lens
+- 2026-12-11 | Skin tip #171 | Big event coming? Don't try new treatments last minute
+- 2026-12-11 | Skin tip #172 | Hours in AC can dry your skin
+- 2026-12-11 | Treatment explained | Small dark bumps on the cheeks
+- 2026-12-11 | Myth vs fact #117 | After a hair transplant, are medicines unnecessary?
+- 2026-12-11 | Skin tip #173 | Itchy? Try a cool compress
+- 2026-12-11 | Treatment explained | Azelaic acid: a gentle multitasker
+- 2026-12-11 | Myth vs fact #118 | Do children never get acne?
+- 2026-12-11 | Skin tip #174 | Blot sweat, don't rub it
+- 2026-12-11 | Treatment explained | Itchy, peeling skin between the toes
+- 2026-12-11 | Skin tip #175 | Thin hair or a parting? Your scalp can burn
+- 2026-12-11 | Myth vs fact #119 | Does eating mangoes cause boils?
+- 2026-12-11 | Treatment explained | Torn or stretched earlobe repair
+- 2026-12-11 | Skin tip #176 | Benzoyl peroxide can bleach your towels
+- 2026-12-11 | Myth vs fact #120 | Is adding antiseptic liquid to bath water healthier?
+- 2026-12-11 | Treatment explained | Keloids: raised scars that grow
+- 2026-12-11 | Skin tip #177 | Never wear damp clothes
+- 2026-12-11 | Skin tip #178 | Make-up on acne-prone skin: choose wisely
+- 2026-12-11 | Treatment explained | Flat brown sun spots: what a dermatologist may do
+- 2026-12-11 | Myth vs fact #121 | Does a tan protect you from the sun?
+- 2026-12-11 | Skin tip #179 | Eczema in the heat: soft cotton, less sweat
+- 2026-12-11 | Treatment explained | Hydroquinone: why only under supervision
+- 2026-12-11 | Myth vs fact #122 | Will a keloid go away on its own?
+- 2026-12-11 | Skin tip #180 | Psoriasis and smoking
+- 2026-12-11 | Treatment explained | Head lice: how treatment actually works
+- 2026-12-11 | Skin tip #181 | Haldi ceremony with sensitive skin?
+- 2026-12-11 | Myth vs fact #123 | Is coconut oil a natural sunscreen?
+- 2026-12-11 | Treatment explained | Dark underarms: causes and treatment
+- 2026-12-11 | Skin tip #182 | Heat and your skin: drink water outdoors
+- 2026-12-11 | Myth vs fact #124 | Does a peeling newborn need oil all the time?
+- 2026-12-11 | Treatment explained | Nail psoriasis: pits, lifting and care
+- 2026-12-11 | Skin tip #183 | Change socks every day
+- 2026-12-11 | Skin tip #184 | Squeeze hair dry, don't rub
+- 2026-12-11 | Treatment explained | Velvety dark neck: what the doctor checks
+- 2026-12-11 | Myth vs fact #125 | Is nail fungus just a cosmetic problem?
+- 2026-12-11 | Skin tip #185 | Stress can trigger skin flares
+- 2026-12-11 | Treatment explained | Easy bruising on the forearms in older adults
+- 2026-12-11 | Myth vs fact #126 | Does rubbing a baby with gram flour remove hair and lighten skin?
+- 2026-12-11 | Skin tip #186 | Long drives? Sun comes through the side window
+- 2026-12-11 | Treatment explained | An itchy, wavy line moving under the skin
