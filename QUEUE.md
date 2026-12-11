@@ -49,52 +49,26 @@ Newest at the top left, as the profile grid will look once everything is posted.
 <tr><td>🎬</td><td>🎬</td><td>🎬</td></tr>
 <tr><td>🎬</td><td>🎬</td><td>🎬</td></tr>
 <tr><td>🎬</td><td>🎬</td><td>🎬</td></tr>
-<tr><td><img src="queue/auto-20261211-19-keep-nails-short%2Bodia/1.jpg" width="220" alt="auto-20261211-19-keep-nails-short+odia"></td><td><img src="queue/auto-20261211-19-keep-nails-short/1.jpg" width="220" alt="auto-20261211-19-keep-nails-short"></td><td>🎬</td></tr>
-<tr><td><img src="queue/auto-20261211-18-washing-oily-skin%2Bodia/1.jpg" width="220" alt="auto-20261211-18-washing-oily-skin+odia"></td><td><img src="queue/auto-20261211-18-washing-oily-skin/1.jpg" width="220" alt="auto-20261211-18-washing-oily-skin"></td><td><img src="queue/auto-20261211-17-wash-makeup-brushes%2Bodia/1.jpg" width="220" alt="auto-20261211-17-wash-makeup-brushes+odia"></td></tr>
-<tr><td><img src="queue/auto-20261211-17-wash-makeup-brushes/1.jpg" width="220" alt="auto-20261211-17-wash-makeup-brushes"></td><td>🎬</td><td><img src="queue/auto-20261211-16-laser-on-indian-skin%2Bodia/1.jpg" width="220" alt="auto-20261211-16-laser-on-indian-skin+odia"></td></tr>
-<tr><td><img src="queue/auto-20261211-16-laser-on-indian-skin/1.jpg" width="220" alt="auto-20261211-16-laser-on-indian-skin"></td><td><img src="queue/auto-20261211-15-psoriasis-not-contagious%2Bodia/1.jpg" width="220" alt="auto-20261211-15-psoriasis-not-contagious+odia"></td><td><img src="queue/auto-20261211-15-psoriasis-not-contagious/1.jpg" width="220" alt="auto-20261211-15-psoriasis-not-contagious"></td></tr>
-<tr><td>🎬</td><td><img src="queue/auto-20261211-14-sunscreen-15-minutes%2Bodia/1.jpg" width="220" alt="auto-20261211-14-sunscreen-15-minutes+odia"></td><td><img src="queue/auto-20261211-14-sunscreen-15-minutes/1.jpg" width="220" alt="auto-20261211-14-sunscreen-15-minutes"></td></tr>
-<tr><td><img src="queue/auto-20261211-13-adult-acne-treatment%2Bodia/1.jpg" width="220" alt="auto-20261211-13-adult-acne-treatment+odia"></td><td><img src="queue/auto-20261211-13-adult-acne-treatment/1.jpg" width="220" alt="auto-20261211-13-adult-acne-treatment"></td><td>🎬</td></tr>
-<tr><td><img src="queue/auto-20261211-12-expensive-is-better%2Bodia/1.jpg" width="220" alt="auto-20261211-12-expensive-is-better+odia"></td><td><img src="queue/auto-20261211-12-expensive-is-better/1.jpg" width="220" alt="auto-20261211-12-expensive-is-better"></td><td><img src="queue/auto-20261211-11-sleep-is-skincare%2Bodia/1.jpg" width="220" alt="auto-20261211-11-sleep-is-skincare+odia"></td></tr>
-<tr><td><img src="queue/auto-20261211-11-sleep-is-skincare/1.jpg" width="220" alt="auto-20261211-11-sleep-is-skincare"></td><td>🎬</td><td><img src="queue/auto-20261211-10-hair-scalp-check%2Bodia/1.jpg" width="220" alt="auto-20261211-10-hair-scalp-check+odia"></td></tr>
-<tr><td><img src="queue/auto-20261211-10-hair-scalp-check/1.jpg" width="220" alt="auto-20261211-10-hair-scalp-check"></td><td><img src="queue/auto-20261211-09-pores-open-close%2Bodia/1.jpg" width="220" alt="auto-20261211-09-pores-open-close+odia"></td><td><img src="queue/auto-20261211-09-pores-open-close/1.jpg" width="220" alt="auto-20261211-09-pores-open-close"></td></tr>
-<tr><td>🎬</td><td><img src="queue/auto-20261211-08-clean-phone-screen%2Bodia/1.jpg" width="220" alt="auto-20261211-08-clean-phone-screen+odia"></td><td><img src="queue/auto-20261211-08-clean-phone-screen/1.jpg" width="220" alt="auto-20261211-08-clean-phone-screen"></td></tr>
-<tr><td><img src="queue/auto-20261211-07-melasma-treatment%2Bodia/1.jpg" width="220" alt="auto-20261211-07-melasma-treatment+odia"></td><td><img src="queue/auto-20261211-07-melasma-treatment/1.jpg" width="220" alt="auto-20261211-07-melasma-treatment"></td><td>🎬</td></tr>
-<tr><td><img src="queue/auto-20261211-06-stretch-mark-creams%2Bodia/1.jpg" width="220" alt="auto-20261211-06-stretch-mark-creams+odia"></td><td><img src="queue/auto-20261211-06-stretch-mark-creams/1.jpg" width="220" alt="auto-20261211-06-stretch-mark-creams"></td><td><img src="queue/auto-20261211-05-pat-dry-dont-rub%2Bodia/1.jpg" width="220" alt="auto-20261211-05-pat-dry-dont-rub+odia"></td></tr>
-<tr><td><img src="queue/auto-20261211-05-pat-dry-dont-rub/1.jpg" width="220" alt="auto-20261211-05-pat-dry-dont-rub"></td><td>🎬</td><td><img src="queue/auto-20261211-04-laser-hair-reduction-prep%2Bodia/1.jpg" width="220" alt="auto-20261211-04-laser-hair-reduction-prep+odia"></td></tr>
-<tr><td><img src="queue/auto-20261211-04-laser-hair-reduction-prep/1.jpg" width="220" alt="auto-20261211-04-laser-hair-reduction-prep"></td><td><img src="queue/auto-20261211-03-plucking-grey-hair%2Bodia/1.jpg" width="220" alt="auto-20261211-03-plucking-grey-hair+odia"></td><td><img src="queue/auto-20261211-03-plucking-grey-hair/1.jpg" width="220" alt="auto-20261211-03-plucking-grey-hair"></td></tr>
-<tr><td>🎬</td><td><img src="queue/auto-20261211-02-cotton-under-woollens%2Bodia/1.jpg" width="220" alt="auto-20261211-02-cotton-under-woollens+odia"></td><td><img src="queue/auto-20261211-02-cotton-under-woollens/1.jpg" width="220" alt="auto-20261211-02-cotton-under-woollens"></td></tr>
-<tr><td><img src="queue/auto-20261211-01-chemical-peel-aftercare%2Bodia/1.jpg" width="220" alt="auto-20261211-01-chemical-peel-aftercare+odia"></td><td><img src="queue/auto-20261211-01-chemical-peel-aftercare/1.jpg" width="220" alt="auto-20261211-01-chemical-peel-aftercare"></td><td>🎬</td></tr>
-<tr><td><img src="queue/auto-20261205-19-open-jar-symbol%2Bodia/1.jpg" width="220" alt="auto-20261205-19-open-jar-symbol+odia"></td><td><img src="queue/auto-20261205-19-open-jar-symbol/1.jpg" width="220" alt="auto-20261205-19-open-jar-symbol"></td></tr>
+<tr><td><img src="queue/auto-20261211-19-keep-nails-short%2Bodia/1.jpg" width="220" alt="auto-20261211-19-keep-nails-short+odia"></td><td><img src="queue/auto-20261211-19-keep-nails-short/1.jpg" width="220" alt="auto-20261211-19-keep-nails-short"></td><td><img src="queue/auto-20261211-18-washing-oily-skin%2Bodia/1.jpg" width="220" alt="auto-20261211-18-washing-oily-skin+odia"></td></tr>
+<tr><td><img src="queue/auto-20261211-18-washing-oily-skin/1.jpg" width="220" alt="auto-20261211-18-washing-oily-skin"></td><td>🎬</td><td><img src="queue/auto-20261211-17-wash-makeup-brushes%2Bodia/1.jpg" width="220" alt="auto-20261211-17-wash-makeup-brushes+odia"></td></tr>
+<tr><td><img src="queue/auto-20261211-17-wash-makeup-brushes/1.jpg" width="220" alt="auto-20261211-17-wash-makeup-brushes"></td><td><img src="queue/auto-20261211-16-laser-on-indian-skin%2Bodia/1.jpg" width="220" alt="auto-20261211-16-laser-on-indian-skin+odia"></td><td><img src="queue/auto-20261211-16-laser-on-indian-skin/1.jpg" width="220" alt="auto-20261211-16-laser-on-indian-skin"></td></tr>
+<tr><td>🎬</td><td><img src="queue/auto-20261211-15-psoriasis-not-contagious%2Bodia/1.jpg" width="220" alt="auto-20261211-15-psoriasis-not-contagious+odia"></td><td><img src="queue/auto-20261211-15-psoriasis-not-contagious/1.jpg" width="220" alt="auto-20261211-15-psoriasis-not-contagious"></td></tr>
+<tr><td><img src="queue/auto-20261211-14-sunscreen-15-minutes%2Bodia/1.jpg" width="220" alt="auto-20261211-14-sunscreen-15-minutes+odia"></td><td><img src="queue/auto-20261211-14-sunscreen-15-minutes/1.jpg" width="220" alt="auto-20261211-14-sunscreen-15-minutes"></td><td>🎬</td></tr>
+<tr><td><img src="queue/auto-20261211-13-adult-acne-treatment%2Bodia/1.jpg" width="220" alt="auto-20261211-13-adult-acne-treatment+odia"></td><td><img src="queue/auto-20261211-13-adult-acne-treatment/1.jpg" width="220" alt="auto-20261211-13-adult-acne-treatment"></td><td><img src="queue/auto-20261211-12-expensive-is-better%2Bodia/1.jpg" width="220" alt="auto-20261211-12-expensive-is-better+odia"></td></tr>
+<tr><td><img src="queue/auto-20261211-12-expensive-is-better/1.jpg" width="220" alt="auto-20261211-12-expensive-is-better"></td><td>🎬</td><td><img src="queue/auto-20261211-11-sleep-is-skincare%2Bodia/1.jpg" width="220" alt="auto-20261211-11-sleep-is-skincare+odia"></td></tr>
+<tr><td><img src="queue/auto-20261211-11-sleep-is-skincare/1.jpg" width="220" alt="auto-20261211-11-sleep-is-skincare"></td><td><img src="queue/auto-20261211-10-hair-scalp-check%2Bodia/1.jpg" width="220" alt="auto-20261211-10-hair-scalp-check+odia"></td><td><img src="queue/auto-20261211-10-hair-scalp-check/1.jpg" width="220" alt="auto-20261211-10-hair-scalp-check"></td></tr>
+<tr><td>🎬</td><td><img src="queue/auto-20261211-09-pores-open-close%2Bodia/1.jpg" width="220" alt="auto-20261211-09-pores-open-close+odia"></td><td><img src="queue/auto-20261211-09-pores-open-close/1.jpg" width="220" alt="auto-20261211-09-pores-open-close"></td></tr>
+<tr><td><img src="queue/auto-20261211-08-clean-phone-screen%2Bodia/1.jpg" width="220" alt="auto-20261211-08-clean-phone-screen+odia"></td><td><img src="queue/auto-20261211-08-clean-phone-screen/1.jpg" width="220" alt="auto-20261211-08-clean-phone-screen"></td><td>🎬</td></tr>
+<tr><td><img src="queue/auto-20261211-07-melasma-treatment%2Bodia/1.jpg" width="220" alt="auto-20261211-07-melasma-treatment+odia"></td><td><img src="queue/auto-20261211-07-melasma-treatment/1.jpg" width="220" alt="auto-20261211-07-melasma-treatment"></td><td><img src="queue/auto-20261211-06-stretch-mark-creams%2Bodia/1.jpg" width="220" alt="auto-20261211-06-stretch-mark-creams+odia"></td></tr>
+<tr><td><img src="queue/auto-20261211-06-stretch-mark-creams/1.jpg" width="220" alt="auto-20261211-06-stretch-mark-creams"></td><td>🎬</td><td><img src="queue/auto-20261211-05-pat-dry-dont-rub%2Bodia/1.jpg" width="220" alt="auto-20261211-05-pat-dry-dont-rub+odia"></td></tr>
+<tr><td><img src="queue/auto-20261211-05-pat-dry-dont-rub/1.jpg" width="220" alt="auto-20261211-05-pat-dry-dont-rub"></td><td><img src="queue/auto-20261211-04-laser-hair-reduction-prep%2Bodia/1.jpg" width="220" alt="auto-20261211-04-laser-hair-reduction-prep+odia"></td><td><img src="queue/auto-20261211-04-laser-hair-reduction-prep/1.jpg" width="220" alt="auto-20261211-04-laser-hair-reduction-prep"></td></tr>
+<tr><td>🎬</td><td><img src="queue/auto-20261211-03-plucking-grey-hair%2Bodia/1.jpg" width="220" alt="auto-20261211-03-plucking-grey-hair+odia"></td><td><img src="queue/auto-20261211-03-plucking-grey-hair/1.jpg" width="220" alt="auto-20261211-03-plucking-grey-hair"></td></tr>
+<tr><td><img src="queue/auto-20261211-02-cotton-under-woollens%2Bodia/1.jpg" width="220" alt="auto-20261211-02-cotton-under-woollens+odia"></td><td><img src="queue/auto-20261211-02-cotton-under-woollens/1.jpg" width="220" alt="auto-20261211-02-cotton-under-woollens"></td><td>🎬</td></tr>
+<tr><td><img src="queue/auto-20261211-01-chemical-peel-aftercare%2Bodia/1.jpg" width="220" alt="auto-20261211-01-chemical-peel-aftercare+odia"></td><td><img src="queue/auto-20261211-01-chemical-peel-aftercare/1.jpg" width="220" alt="auto-20261211-01-chemical-peel-aftercare"></td><td><img src="queue/auto-20261205-19-open-jar-symbol%2Bodia/1.jpg" width="220" alt="auto-20261205-19-open-jar-symbol+odia"></td></tr>
+<tr><td><img src="queue/auto-20261205-19-open-jar-symbol/1.jpg" width="220" alt="auto-20261205-19-open-jar-symbol"></td><td>🎬</td></tr>
 </table>
 
 ## Schedule
-
-### Fri 11 Dec 2026, 19:00 — auto-20261205-19-open-jar-symbol
-
-_carousel × 3_
-
-<img src="queue/auto-20261205-19-open-jar-symbol/1.jpg" width="320" alt="auto-20261205-19-open-jar-symbol">
-
-> Skincare does not last forever once opened. Look for the open-jar symbol on the pack, and write the opening date on the lid. If a product smells, looks or feels different, it is safer to replace it.
-> 
-> #skincareproducts #expirydate #skincarehabits #skincare #skincaretips #healthyskin #dermatology #dermatologist
-
-- Alt text: Skin tip carousel: Check the open-jar symbol. Photograph of skincare jars on a shelf.
-
-### Fri 11 Dec 2026, 19:00 — auto-20261205-19-open-jar-symbol+odia
-
-_carousel × 3_
-
-<img src="queue/auto-20261205-19-open-jar-symbol%2Bodia/1.jpg" width="320" alt="auto-20261205-19-open-jar-symbol+odia">
-
-> ପ୍ରଡକ୍ଟର ଖୋଲା ଡବା ଚିହ୍ନ ଦେଖି ପୁରୁଣା କ୍ରିମ୍ ଫିଙ୍ଗିଦିଅନ୍ତୁ।
-> 
-> Skincare does not last forever once opened. Look for the open-jar symbol on the pack, and write the opening date on the lid. If a product smells, looks or feels different, it is safer to replace it.
-> 
-> #skincareproducts #expirydate #skincarehabits #skincare #skincaretips #healthyskin #dermatology #dermatologist #odia
-
-- Alt text: Skin tip carousel: Check the open-jar symbol. Photograph of skincare jars on a shelf. (Odia version)
 
 ### Sat 12 Dec 2026, 10:30 — 2026-12-11-2000-reel-diet-oily-skin.mp4
 
@@ -110,7 +84,33 @@ _reel_
 
 - Held until 11 Dec 2026 20:00
 
-### Sat 12 Dec 2026, 14:30 — auto-20261211-01-chemical-peel-aftercare
+### Sat 12 Dec 2026, 14:30 — auto-20261205-19-open-jar-symbol
+
+_carousel × 3_
+
+<img src="queue/auto-20261205-19-open-jar-symbol/1.jpg" width="320" alt="auto-20261205-19-open-jar-symbol">
+
+> Skincare does not last forever once opened. Look for the open-jar symbol on the pack, and write the opening date on the lid. If a product smells, looks or feels different, it is safer to replace it.
+> 
+> #skincareproducts #expirydate #skincarehabits #skincare #skincaretips #healthyskin #dermatology #dermatologist
+
+- Alt text: Skin tip carousel: Check the open-jar symbol. Photograph of skincare jars on a shelf.
+
+### Sat 12 Dec 2026, 14:30 — auto-20261205-19-open-jar-symbol+odia
+
+_carousel × 3_
+
+<img src="queue/auto-20261205-19-open-jar-symbol%2Bodia/1.jpg" width="320" alt="auto-20261205-19-open-jar-symbol+odia">
+
+> ପ୍ରଡକ୍ଟର ଖୋଲା ଡବା ଚିହ୍ନ ଦେଖି ପୁରୁଣା କ୍ରିମ୍ ଫିଙ୍ଗିଦିଅନ୍ତୁ।
+> 
+> Skincare does not last forever once opened. Look for the open-jar symbol on the pack, and write the opening date on the lid. If a product smells, looks or feels different, it is safer to replace it.
+> 
+> #skincareproducts #expirydate #skincarehabits #skincare #skincaretips #healthyskin #dermatology #dermatologist #odia
+
+- Alt text: Skin tip carousel: Check the open-jar symbol. Photograph of skincare jars on a shelf. (Odia version)
+
+### Sat 12 Dec 2026, 19:00 — auto-20261211-01-chemical-peel-aftercare
 
 _carousel × 5_
 
@@ -122,7 +122,7 @@ _carousel × 5_
 
 - Alt text: Five-slide explainer on care after a chemical peel: what is normal, what helps healing, what to avoid and suitability.
 
-### Sat 12 Dec 2026, 14:30 — auto-20261211-01-chemical-peel-aftercare+odia
+### Sat 12 Dec 2026, 19:00 — auto-20261211-01-chemical-peel-aftercare+odia
 
 _carousel × 5_
 
@@ -135,32 +135,6 @@ _carousel × 5_
 > #chemicalpeel #peelaftercare #skinpeel #aftercare #skincare #skincaretips #healthyskin #dermatology #dermatologist #odia
 
 - Alt text: Five-slide explainer on care after a chemical peel: what is normal, what helps healing, what to avoid and suitability. (Odia version)
-
-### Sat 12 Dec 2026, 19:00 — auto-20261211-02-cotton-under-woollens
-
-_carousel × 3_
-
-<img src="queue/auto-20261211-02-cotton-under-woollens/1.jpg" width="320" alt="auto-20261211-02-cotton-under-woollens">
-
-> Sweaters and shawls keep us warm, but rough wool rubbing on dry winter skin often starts an itch. A thin cotton layer underneath protects the skin, especially for children and people with eczema. An itch that does not settle with simple care should be checked by a dermatologist.
-> 
-> #winterskincare #dryskin #itchyskin #eczema #skincare #skincaretips #healthyskin #dermatology #dermatologist
-
-- Alt text: Skin tip carousel: Wear cotton under wool. Photograph of a folded cotton top beside a wool sweater.
-
-### Sat 12 Dec 2026, 19:00 — auto-20261211-02-cotton-under-woollens+odia
-
-_carousel × 3_
-
-<img src="queue/auto-20261211-02-cotton-under-woollens%2Bodia/1.jpg" width="320" alt="auto-20261211-02-cotton-under-woollens+odia">
-
-> ଶୀତ ଲୁଗା ତଳେ ସୁତା ଲୁଗା ପିନ୍ଧି କୁଣ୍ଡେଇବାରୁ ରକ୍ଷା ପାଆନ୍ତୁ।
-> 
-> Sweaters and shawls keep us warm, but rough wool rubbing on dry winter skin often starts an itch. A thin cotton layer underneath protects the skin, especially for children and people with eczema. An itch that does not settle with simple care should be checked by a dermatologist.
-> 
-> #winterskincare #dryskin #itchyskin #eczema #skincare #skincaretips #healthyskin #dermatology #dermatologist #odia
-
-- Alt text: Skin tip carousel: Wear cotton under wool. Photograph of a folded cotton top beside a wool sweater. (Odia version)
 
 ### Sun 13 Dec 2026, 10:30 — 2026-12-12-2000-reel-festive-season-skin.mp4
 
@@ -176,7 +150,33 @@ _reel_
 
 - Held until 12 Dec 2026 20:00
 
-### Sun 13 Dec 2026, 14:30 — auto-20261211-03-plucking-grey-hair
+### Sun 13 Dec 2026, 14:30 — auto-20261211-02-cotton-under-woollens
+
+_carousel × 3_
+
+<img src="queue/auto-20261211-02-cotton-under-woollens/1.jpg" width="320" alt="auto-20261211-02-cotton-under-woollens">
+
+> Sweaters and shawls keep us warm, but rough wool rubbing on dry winter skin often starts an itch. A thin cotton layer underneath protects the skin, especially for children and people with eczema. An itch that does not settle with simple care should be checked by a dermatologist.
+> 
+> #winterskincare #dryskin #itchyskin #eczema #skincare #skincaretips #healthyskin #dermatology #dermatologist
+
+- Alt text: Skin tip carousel: Wear cotton under wool. Photograph of a folded cotton top beside a wool sweater.
+
+### Sun 13 Dec 2026, 14:30 — auto-20261211-02-cotton-under-woollens+odia
+
+_carousel × 3_
+
+<img src="queue/auto-20261211-02-cotton-under-woollens%2Bodia/1.jpg" width="320" alt="auto-20261211-02-cotton-under-woollens+odia">
+
+> ଶୀତ ଲୁଗା ତଳେ ସୁତା ଲୁଗା ପିନ୍ଧି କୁଣ୍ଡେଇବାରୁ ରକ୍ଷା ପାଆନ୍ତୁ।
+> 
+> Sweaters and shawls keep us warm, but rough wool rubbing on dry winter skin often starts an itch. A thin cotton layer underneath protects the skin, especially for children and people with eczema. An itch that does not settle with simple care should be checked by a dermatologist.
+> 
+> #winterskincare #dryskin #itchyskin #eczema #skincare #skincaretips #healthyskin #dermatology #dermatologist #odia
+
+- Alt text: Skin tip carousel: Wear cotton under wool. Photograph of a folded cotton top beside a wool sweater. (Odia version)
+
+### Sun 13 Dec 2026, 19:00 — auto-20261211-03-plucking-grey-hair
 
 _carousel × 3_
 
@@ -188,7 +188,7 @@ _carousel × 3_
 
 - Alt text: Myth vs fact carousel: Plucking a grey hair makes more grow back. Fact: each root grows one hair, but repeated plucking can damage it.
 
-### Sun 13 Dec 2026, 14:30 — auto-20261211-03-plucking-grey-hair+odia
+### Sun 13 Dec 2026, 19:00 — auto-20261211-03-plucking-grey-hair+odia
 
 _carousel × 3_
 
@@ -201,32 +201,6 @@ _carousel × 3_
 > #greyhair #hairmyths #haircare #mythvsfact #skincare #skincaretips #healthyskin #dermatology #dermatologist #odia
 
 - Alt text: Myth vs fact carousel: Plucking a grey hair makes more grow back. Fact: each root grows one hair, but repeated plucking can damage it. (Odia version)
-
-### Sun 13 Dec 2026, 19:00 — auto-20261211-04-laser-hair-reduction-prep
-
-_carousel × 5_
-
-<img src="queue/auto-20261211-04-laser-hair-reduction-prep/1.jpg" width="320" alt="auto-20261211-04-laser-hair-reduction-prep">
-
-> Good preparation makes laser hair reduction safer and more effective. Shaving instead of waxing, avoiding a fresh tan and telling your doctor about medicines all help. Swipe through for how to prepare. Suitability and the number of sessions are decided after an assessment by the dermatologist.
-> 
-> #laserhairreduction #laserhairremoval #hairremoval #laser #skincare #skincaretips #healthyskin #dermatology #dermatologist
-
-- Alt text: Five-slide explainer on preparing for laser hair reduction: shave don't wax, avoid a tan, tell your doctor, and suitability.
-
-### Sun 13 Dec 2026, 19:00 — auto-20261211-04-laser-hair-reduction-prep+odia
-
-_carousel × 5_
-
-<img src="queue/auto-20261211-04-laser-hair-reduction-prep%2Bodia/1.jpg" width="320" alt="auto-20261211-04-laser-hair-reduction-prep+odia">
-
-> ଲେଜର ହେୟାର ରିଡକ୍ସନ୍ ପୂର୍ବରୁ: କିପରି ପ୍ରସ୍ତୁତ ହେବେ
-> 
-> Good preparation makes laser hair reduction safer and more effective. Shaving instead of waxing, avoiding a fresh tan and telling your doctor about medicines all help. Swipe through for how to prepare. Suitability and the number of sessions are decided after an assessment by the dermatologist.
-> 
-> #laserhairreduction #laserhairremoval #hairremoval #laser #skincare #skincaretips #healthyskin #dermatology #dermatologist #odia
-
-- Alt text: Five-slide explainer on preparing for laser hair reduction: shave don't wax, avoid a tan, tell your doctor, and suitability. (Odia version)
 
 ### Mon 14 Dec 2026, 10:30 — 2026-12-13-2000-reel-diet-grey-hair.mp4
 
@@ -242,7 +216,33 @@ _reel_
 
 - Held until 13 Dec 2026 20:00
 
-### Mon 14 Dec 2026, 14:30 — auto-20261211-05-pat-dry-dont-rub
+### Mon 14 Dec 2026, 14:30 — auto-20261211-04-laser-hair-reduction-prep
+
+_carousel × 5_
+
+<img src="queue/auto-20261211-04-laser-hair-reduction-prep/1.jpg" width="320" alt="auto-20261211-04-laser-hair-reduction-prep">
+
+> Good preparation makes laser hair reduction safer and more effective. Shaving instead of waxing, avoiding a fresh tan and telling your doctor about medicines all help. Swipe through for how to prepare. Suitability and the number of sessions are decided after an assessment by the dermatologist.
+> 
+> #laserhairreduction #laserhairremoval #hairremoval #laser #skincare #skincaretips #healthyskin #dermatology #dermatologist
+
+- Alt text: Five-slide explainer on preparing for laser hair reduction: shave don't wax, avoid a tan, tell your doctor, and suitability.
+
+### Mon 14 Dec 2026, 14:30 — auto-20261211-04-laser-hair-reduction-prep+odia
+
+_carousel × 5_
+
+<img src="queue/auto-20261211-04-laser-hair-reduction-prep%2Bodia/1.jpg" width="320" alt="auto-20261211-04-laser-hair-reduction-prep+odia">
+
+> ଲେଜର ହେୟାର ରିଡକ୍ସନ୍ ପୂର୍ବରୁ: କିପରି ପ୍ରସ୍ତୁତ ହେବେ
+> 
+> Good preparation makes laser hair reduction safer and more effective. Shaving instead of waxing, avoiding a fresh tan and telling your doctor about medicines all help. Swipe through for how to prepare. Suitability and the number of sessions are decided after an assessment by the dermatologist.
+> 
+> #laserhairreduction #laserhairremoval #hairremoval #laser #skincare #skincaretips #healthyskin #dermatology #dermatologist #odia
+
+- Alt text: Five-slide explainer on preparing for laser hair reduction: shave don't wax, avoid a tan, tell your doctor, and suitability. (Odia version)
+
+### Mon 14 Dec 2026, 19:00 — auto-20261211-05-pat-dry-dont-rub
 
 _carousel × 3_
 
@@ -254,7 +254,7 @@ _carousel × 3_
 
 - Alt text: Skin tip carousel: Pat your skin dry. Photograph of a soft folded towel.
 
-### Mon 14 Dec 2026, 14:30 — auto-20261211-05-pat-dry-dont-rub+odia
+### Mon 14 Dec 2026, 19:00 — auto-20261211-05-pat-dry-dont-rub+odia
 
 _carousel × 3_
 
@@ -267,32 +267,6 @@ _carousel × 3_
 > #gentleskincare #sensitiveskin #skincarehabits #dryskin #skincare #skincaretips #healthyskin #dermatology #dermatologist #odia
 
 - Alt text: Skin tip carousel: Pat your skin dry. Photograph of a soft folded towel. (Odia version)
-
-### Mon 14 Dec 2026, 19:00 — auto-20261211-06-stretch-mark-creams
-
-_carousel × 3_
-
-<img src="queue/auto-20261211-06-stretch-mark-creams/1.jpg" width="320" alt="auto-20261211-06-stretch-mark-creams">
-
-> Stretch marks appear when the skin stretches quickly, in pregnancy, growth spurts or weight change. Creams sold as stretch-mark removers cannot erase them, though early red marks respond better than old white ones. A dermatologist can explain realistic options.
-> 
-> #stretchmarks #skinmyths #mythvsfact #bodyskincare #skincare #skincaretips #healthyskin #dermatology #dermatologist
-
-- Alt text: Myth vs fact carousel: The right cream will make stretch marks disappear. Fact: creams may help new red marks a little; old marks fade only partly.
-
-### Mon 14 Dec 2026, 19:00 — auto-20261211-06-stretch-mark-creams+odia
-
-_carousel × 3_
-
-<img src="queue/auto-20261211-06-stretch-mark-creams%2Bodia/1.jpg" width="320" alt="auto-20261211-06-stretch-mark-creams+odia">
-
-> କ୍ରିମ୍ ଷ୍ଟ୍ରେଚ୍ ମାର୍କ ପୂରା ଲିଭାଇ ପାରେ ନାହିଁ।
-> 
-> Stretch marks appear when the skin stretches quickly, in pregnancy, growth spurts or weight change. Creams sold as stretch-mark removers cannot erase them, though early red marks respond better than old white ones. A dermatologist can explain realistic options.
-> 
-> #stretchmarks #skinmyths #mythvsfact #bodyskincare #skincare #skincaretips #healthyskin #dermatology #dermatologist #odia
-
-- Alt text: Myth vs fact carousel: The right cream will make stretch marks disappear. Fact: creams may help new red marks a little; old marks fade only partly. (Odia version)
 
 ### Tue 15 Dec 2026, 10:30 — 2026-12-14-2000-reel-diet-eczema.mp4
 
@@ -308,7 +282,33 @@ _reel_
 
 - Held until 14 Dec 2026 20:00
 
-### Tue 15 Dec 2026, 14:30 — auto-20261211-07-melasma-treatment
+### Tue 15 Dec 2026, 14:30 — auto-20261211-06-stretch-mark-creams
+
+_carousel × 3_
+
+<img src="queue/auto-20261211-06-stretch-mark-creams/1.jpg" width="320" alt="auto-20261211-06-stretch-mark-creams">
+
+> Stretch marks appear when the skin stretches quickly, in pregnancy, growth spurts or weight change. Creams sold as stretch-mark removers cannot erase them, though early red marks respond better than old white ones. A dermatologist can explain realistic options.
+> 
+> #stretchmarks #skinmyths #mythvsfact #bodyskincare #skincare #skincaretips #healthyskin #dermatology #dermatologist
+
+- Alt text: Myth vs fact carousel: The right cream will make stretch marks disappear. Fact: creams may help new red marks a little; old marks fade only partly.
+
+### Tue 15 Dec 2026, 14:30 — auto-20261211-06-stretch-mark-creams+odia
+
+_carousel × 3_
+
+<img src="queue/auto-20261211-06-stretch-mark-creams%2Bodia/1.jpg" width="320" alt="auto-20261211-06-stretch-mark-creams+odia">
+
+> କ୍ରିମ୍ ଷ୍ଟ୍ରେଚ୍ ମାର୍କ ପୂରା ଲିଭାଇ ପାରେ ନାହିଁ।
+> 
+> Stretch marks appear when the skin stretches quickly, in pregnancy, growth spurts or weight change. Creams sold as stretch-mark removers cannot erase them, though early red marks respond better than old white ones. A dermatologist can explain realistic options.
+> 
+> #stretchmarks #skinmyths #mythvsfact #bodyskincare #skincare #skincaretips #healthyskin #dermatology #dermatologist #odia
+
+- Alt text: Myth vs fact carousel: The right cream will make stretch marks disappear. Fact: creams may help new red marks a little; old marks fade only partly. (Odia version)
+
+### Tue 15 Dec 2026, 19:00 — auto-20261211-07-melasma-treatment
 
 _carousel × 5_
 
@@ -320,7 +320,7 @@ _carousel × 5_
 
 - Alt text: Five-slide explainer on melasma: what it is, how it is treated, why it can return and suitability.
 
-### Tue 15 Dec 2026, 14:30 — auto-20261211-07-melasma-treatment+odia
+### Tue 15 Dec 2026, 19:00 — auto-20261211-07-melasma-treatment+odia
 
 _carousel × 5_
 
@@ -333,32 +333,6 @@ _carousel × 5_
 > #melasma #pigmentation #darkpatches #hyperpigmentation #skincare #skincaretips #healthyskin #dermatology #dermatologist #odia
 
 - Alt text: Five-slide explainer on melasma: what it is, how it is treated, why it can return and suitability. (Odia version)
-
-### Tue 15 Dec 2026, 19:00 — auto-20261211-08-clean-phone-screen
-
-_carousel × 3_
-
-<img src="queue/auto-20261211-08-clean-phone-screen/1.jpg" width="320" alt="auto-20261211-08-clean-phone-screen">
-
-> If breakouts keep appearing on the side you hold your phone, the screen may be part of the reason. Wipe it daily and use earphones or the speaker for long calls. Acne that persists should be assessed by a dermatologist.
-> 
-> #acne #pimples #acnetips #skincarehabits #skincare #skincaretips #healthyskin #dermatology #dermatologist
-
-- Alt text: Skin tip carousel: Clean your phone screen. Photograph of a phone and a cleaning cloth on a desk.
-
-### Tue 15 Dec 2026, 19:00 — auto-20261211-08-clean-phone-screen+odia
-
-_carousel × 3_
-
-<img src="queue/auto-20261211-08-clean-phone-screen%2Bodia/1.jpg" width="320" alt="auto-20261211-08-clean-phone-screen+odia">
-
-> ଗୋଟିଏ ପାଖ ଗାଲରେ ବ୍ରଣ ହେଉଥିଲେ ଫୋନ୍ ସ୍କ୍ରିନ୍ ସଫା କରନ୍ତୁ।
-> 
-> If breakouts keep appearing on the side you hold your phone, the screen may be part of the reason. Wipe it daily and use earphones or the speaker for long calls. Acne that persists should be assessed by a dermatologist.
-> 
-> #acne #pimples #acnetips #skincarehabits #skincare #skincaretips #healthyskin #dermatology #dermatologist #odia
-
-- Alt text: Skin tip carousel: Clean your phone screen. Photograph of a phone and a cleaning cloth on a desk. (Odia version)
 
 ### Wed 16 Dec 2026, 10:30 — 2026-12-15-2000-reel-chocolate-and-pimples.mp4
 
@@ -374,7 +348,33 @@ _reel_
 
 - Held until 15 Dec 2026 20:00
 
-### Wed 16 Dec 2026, 14:30 — auto-20261211-09-pores-open-close
+### Wed 16 Dec 2026, 14:30 — auto-20261211-08-clean-phone-screen
+
+_carousel × 3_
+
+<img src="queue/auto-20261211-08-clean-phone-screen/1.jpg" width="320" alt="auto-20261211-08-clean-phone-screen">
+
+> If breakouts keep appearing on the side you hold your phone, the screen may be part of the reason. Wipe it daily and use earphones or the speaker for long calls. Acne that persists should be assessed by a dermatologist.
+> 
+> #acne #pimples #acnetips #skincarehabits #skincare #skincaretips #healthyskin #dermatology #dermatologist
+
+- Alt text: Skin tip carousel: Clean your phone screen. Photograph of a phone and a cleaning cloth on a desk.
+
+### Wed 16 Dec 2026, 14:30 — auto-20261211-08-clean-phone-screen+odia
+
+_carousel × 3_
+
+<img src="queue/auto-20261211-08-clean-phone-screen%2Bodia/1.jpg" width="320" alt="auto-20261211-08-clean-phone-screen+odia">
+
+> ଗୋଟିଏ ପାଖ ଗାଲରେ ବ୍ରଣ ହେଉଥିଲେ ଫୋନ୍ ସ୍କ୍ରିନ୍ ସଫା କରନ୍ତୁ।
+> 
+> If breakouts keep appearing on the side you hold your phone, the screen may be part of the reason. Wipe it daily and use earphones or the speaker for long calls. Acne that persists should be assessed by a dermatologist.
+> 
+> #acne #pimples #acnetips #skincarehabits #skincare #skincaretips #healthyskin #dermatology #dermatologist #odia
+
+- Alt text: Skin tip carousel: Clean your phone screen. Photograph of a phone and a cleaning cloth on a desk. (Odia version)
+
+### Wed 16 Dec 2026, 19:00 — auto-20261211-09-pores-open-close
 
 _carousel × 3_
 
@@ -386,7 +386,7 @@ _carousel × 3_
 
 - Alt text: Myth vs fact carousel: Hot water opens pores and cold water closes them. Fact: pores have no muscles to open or close.
 
-### Wed 16 Dec 2026, 14:30 — auto-20261211-09-pores-open-close+odia
+### Wed 16 Dec 2026, 19:00 — auto-20261211-09-pores-open-close+odia
 
 _carousel × 3_
 
@@ -399,32 +399,6 @@ _carousel × 3_
 > #pores #openpores #skinmyths #mythvsfact #skincare #skincaretips #healthyskin #dermatology #dermatologist #odia
 
 - Alt text: Myth vs fact carousel: Hot water opens pores and cold water closes them. Fact: pores have no muscles to open or close. (Odia version)
-
-### Wed 16 Dec 2026, 19:00 — auto-20261211-10-hair-scalp-check
-
-_carousel × 5_
-
-<img src="queue/auto-20261211-10-hair-scalp-check/1.jpg" width="320" alt="auto-20261211-10-hair-scalp-check">
-
-> Hair fall has many possible causes, so a hair consultation starts with finding the reason. Expect questions about your health and habits, a close look at the scalp and sometimes blood tests. Swipe through for what happens at the clinic. Treatment is chosen only after the dermatologist has assessed you.
-> 
-> #hairfall #hairloss #scalpcare #hairtreatment #skincare #skincaretips #healthyskin #dermatology #dermatologist
-
-- Alt text: Five-slide explainer on a hair and scalp check: questions, examination, tests and suitability.
-
-### Wed 16 Dec 2026, 19:00 — auto-20261211-10-hair-scalp-check+odia
-
-_carousel × 5_
-
-<img src="queue/auto-20261211-10-hair-scalp-check%2Bodia/1.jpg" width="320" alt="auto-20261211-10-hair-scalp-check+odia">
-
-> କେଶ ଓ ମୁଣ୍ଡ ଚର୍ମ ଯାଞ୍ଚ: କ୍ଲିନିକ୍‌ରେ କ'ଣ ହୁଏ
-> 
-> Hair fall has many possible causes, so a hair consultation starts with finding the reason. Expect questions about your health and habits, a close look at the scalp and sometimes blood tests. Swipe through for what happens at the clinic. Treatment is chosen only after the dermatologist has assessed you.
-> 
-> #hairfall #hairloss #scalpcare #hairtreatment #skincare #skincaretips #healthyskin #dermatology #dermatologist #odia
-
-- Alt text: Five-slide explainer on a hair and scalp check: questions, examination, tests and suitability. (Odia version)
 
 ### Thu 17 Dec 2026, 10:30 — 2026-12-16-2000-reel-diet-psoriasis.mp4
 
@@ -440,7 +414,33 @@ _reel_
 
 - Held until 16 Dec 2026 20:00
 
-### Thu 17 Dec 2026, 14:30 — auto-20261211-11-sleep-is-skincare
+### Thu 17 Dec 2026, 14:30 — auto-20261211-10-hair-scalp-check
+
+_carousel × 5_
+
+<img src="queue/auto-20261211-10-hair-scalp-check/1.jpg" width="320" alt="auto-20261211-10-hair-scalp-check">
+
+> Hair fall has many possible causes, so a hair consultation starts with finding the reason. Expect questions about your health and habits, a close look at the scalp and sometimes blood tests. Swipe through for what happens at the clinic. Treatment is chosen only after the dermatologist has assessed you.
+> 
+> #hairfall #hairloss #scalpcare #hairtreatment #skincare #skincaretips #healthyskin #dermatology #dermatologist
+
+- Alt text: Five-slide explainer on a hair and scalp check: questions, examination, tests and suitability.
+
+### Thu 17 Dec 2026, 14:30 — auto-20261211-10-hair-scalp-check+odia
+
+_carousel × 5_
+
+<img src="queue/auto-20261211-10-hair-scalp-check%2Bodia/1.jpg" width="320" alt="auto-20261211-10-hair-scalp-check+odia">
+
+> କେଶ ଓ ମୁଣ୍ଡ ଚର୍ମ ଯାଞ୍ଚ: କ୍ଲିନିକ୍‌ରେ କ'ଣ ହୁଏ
+> 
+> Hair fall has many possible causes, so a hair consultation starts with finding the reason. Expect questions about your health and habits, a close look at the scalp and sometimes blood tests. Swipe through for what happens at the clinic. Treatment is chosen only after the dermatologist has assessed you.
+> 
+> #hairfall #hairloss #scalpcare #hairtreatment #skincare #skincaretips #healthyskin #dermatology #dermatologist #odia
+
+- Alt text: Five-slide explainer on a hair and scalp check: questions, examination, tests and suitability. (Odia version)
+
+### Thu 17 Dec 2026, 19:00 — auto-20261211-11-sleep-is-skincare
 
 _carousel × 3_
 
@@ -452,7 +452,7 @@ _carousel × 3_
 
 - Alt text: Skin tip carousel: Sleep is skincare too. Photograph of a calm bedside with a soft pillow and a glass of water.
 
-### Thu 17 Dec 2026, 14:30 — auto-20261211-11-sleep-is-skincare+odia
+### Thu 17 Dec 2026, 19:00 — auto-20261211-11-sleep-is-skincare+odia
 
 _carousel × 3_
 
@@ -465,32 +465,6 @@ _carousel × 3_
 > #sleep #beautysleep #darkcircles #healthyhabits #skincare #skincaretips #healthyskin #dermatology #dermatologist #odia
 
 - Alt text: Skin tip carousel: Sleep is skincare too. Photograph of a calm bedside with a soft pillow and a glass of water. (Odia version)
-
-### Thu 17 Dec 2026, 19:00 — auto-20261211-12-expensive-is-better
-
-_carousel × 3_
-
-<img src="queue/auto-20261211-12-expensive-is-better/1.jpg" width="320" alt="auto-20261211-12-expensive-is-better">
-
-> A higher price often pays for fragrance, packaging and advertising rather than results. Simple, affordable products with the right ingredients, used every day, work well for most skin. If you are unsure what suits you, a dermatologist can help you build a routine.
-> 
-> #skincareroutine #skinmyths #mythvsfact #simpleskincare #skincare #skincaretips #healthyskin #dermatology #dermatologist
-
-- Alt text: Myth vs fact carousel: Expensive skincare always works better. Fact: the right ingredients and regular use matter, not the price.
-
-### Thu 17 Dec 2026, 19:00 — auto-20261211-12-expensive-is-better+odia
-
-_carousel × 3_
-
-<img src="queue/auto-20261211-12-expensive-is-better%2Bodia/1.jpg" width="320" alt="auto-20261211-12-expensive-is-better+odia">
-
-> ଦାମୀ ପ୍ରଡକ୍ଟ ମାନେ ଭଲ ପ୍ରଡକ୍ଟ ନୁହେଁ।
-> 
-> A higher price often pays for fragrance, packaging and advertising rather than results. Simple, affordable products with the right ingredients, used every day, work well for most skin. If you are unsure what suits you, a dermatologist can help you build a routine.
-> 
-> #skincareroutine #skinmyths #mythvsfact #simpleskincare #skincare #skincaretips #healthyskin #dermatology #dermatologist #odia
-
-- Alt text: Myth vs fact carousel: Expensive skincare always works better. Fact: the right ingredients and regular use matter, not the price. (Odia version)
 
 ### Fri 18 Dec 2026, 10:30 — 2026-12-17-2000-reel-vitamin-c-for-skin.mp4
 
@@ -506,7 +480,33 @@ _reel_
 
 - Held until 17 Dec 2026 20:00
 
-### Fri 18 Dec 2026, 14:30 — auto-20261211-13-adult-acne-treatment
+### Fri 18 Dec 2026, 14:30 — auto-20261211-12-expensive-is-better
+
+_carousel × 3_
+
+<img src="queue/auto-20261211-12-expensive-is-better/1.jpg" width="320" alt="auto-20261211-12-expensive-is-better">
+
+> A higher price often pays for fragrance, packaging and advertising rather than results. Simple, affordable products with the right ingredients, used every day, work well for most skin. If you are unsure what suits you, a dermatologist can help you build a routine.
+> 
+> #skincareroutine #skinmyths #mythvsfact #simpleskincare #skincare #skincaretips #healthyskin #dermatology #dermatologist
+
+- Alt text: Myth vs fact carousel: Expensive skincare always works better. Fact: the right ingredients and regular use matter, not the price.
+
+### Fri 18 Dec 2026, 14:30 — auto-20261211-12-expensive-is-better+odia
+
+_carousel × 3_
+
+<img src="queue/auto-20261211-12-expensive-is-better%2Bodia/1.jpg" width="320" alt="auto-20261211-12-expensive-is-better+odia">
+
+> ଦାମୀ ପ୍ରଡକ୍ଟ ମାନେ ଭଲ ପ୍ରଡକ୍ଟ ନୁହେଁ।
+> 
+> A higher price often pays for fragrance, packaging and advertising rather than results. Simple, affordable products with the right ingredients, used every day, work well for most skin. If you are unsure what suits you, a dermatologist can help you build a routine.
+> 
+> #skincareroutine #skinmyths #mythvsfact #simpleskincare #skincare #skincaretips #healthyskin #dermatology #dermatologist #odia
+
+- Alt text: Myth vs fact carousel: Expensive skincare always works better. Fact: the right ingredients and regular use matter, not the price. (Odia version)
+
+### Fri 18 Dec 2026, 19:00 — auto-20261211-13-adult-acne-treatment
 
 _carousel × 5_
 
@@ -518,7 +518,7 @@ _carousel × 5_
 
 - Alt text: Five-slide explainer on adult acne: why it happens, how it is treated, what to expect and suitability.
 
-### Fri 18 Dec 2026, 14:30 — auto-20261211-13-adult-acne-treatment+odia
+### Fri 18 Dec 2026, 19:00 — auto-20261211-13-adult-acne-treatment+odia
 
 _carousel × 5_
 
@@ -531,32 +531,6 @@ _carousel × 5_
 > #adultacne #acne #acnetreatment #hormonalacne #skincare #skincaretips #healthyskin #dermatology #dermatologist #odia
 
 - Alt text: Five-slide explainer on adult acne: why it happens, how it is treated, what to expect and suitability. (Odia version)
-
-### Fri 18 Dec 2026, 19:00 — auto-20261211-14-sunscreen-15-minutes
-
-_carousel × 3_
-
-<img src="queue/auto-20261211-14-sunscreen-15-minutes/1.jpg" width="320" alt="auto-20261211-14-sunscreen-15-minutes">
-
-> Sunscreen works best when it has settled on the skin before you step out. Make it the last step of your morning routine, then give it about fifteen minutes before make-up or going outside. Reapply when you are out for long.
-> 
-> #sunscreen #spf #sunprotection #skincareroutine #skincare #skincaretips #healthyskin #dermatology #dermatologist
-
-- Alt text: Skin tip carousel: Apply sunscreen 15 minutes before going out. Photograph of an unbranded sunscreen tube by a sunny window.
-
-### Fri 18 Dec 2026, 19:00 — auto-20261211-14-sunscreen-15-minutes+odia
-
-_carousel × 3_
-
-<img src="queue/auto-20261211-14-sunscreen-15-minutes%2Bodia/1.jpg" width="320" alt="auto-20261211-14-sunscreen-15-minutes+odia">
-
-> ବାହାରିବାର ୧୫ ମିନିଟ୍ ପୂର୍ବରୁ ସନସ୍କ୍ରିନ୍ ଲଗାନ୍ତୁ।
-> 
-> Sunscreen works best when it has settled on the skin before you step out. Make it the last step of your morning routine, then give it about fifteen minutes before make-up or going outside. Reapply when you are out for long.
-> 
-> #sunscreen #spf #sunprotection #skincareroutine #skincare #skincaretips #healthyskin #dermatology #dermatologist #odia
-
-- Alt text: Skin tip carousel: Apply sunscreen 15 minutes before going out. Photograph of an unbranded sunscreen tube by a sunny window. (Odia version)
 
 ### Sat 19 Dec 2026, 10:30 — 2026-12-18-2000-reel-diet-hives.mp4
 
@@ -572,7 +546,33 @@ _reel_
 
 - Held until 18 Dec 2026 20:00
 
-### Sat 19 Dec 2026, 14:30 — auto-20261211-15-psoriasis-not-contagious
+### Sat 19 Dec 2026, 14:30 — auto-20261211-14-sunscreen-15-minutes
+
+_carousel × 3_
+
+<img src="queue/auto-20261211-14-sunscreen-15-minutes/1.jpg" width="320" alt="auto-20261211-14-sunscreen-15-minutes">
+
+> Sunscreen works best when it has settled on the skin before you step out. Make it the last step of your morning routine, then give it about fifteen minutes before make-up or going outside. Reapply when you are out for long.
+> 
+> #sunscreen #spf #sunprotection #skincareroutine #skincare #skincaretips #healthyskin #dermatology #dermatologist
+
+- Alt text: Skin tip carousel: Apply sunscreen 15 minutes before going out. Photograph of an unbranded sunscreen tube by a sunny window.
+
+### Sat 19 Dec 2026, 14:30 — auto-20261211-14-sunscreen-15-minutes+odia
+
+_carousel × 3_
+
+<img src="queue/auto-20261211-14-sunscreen-15-minutes%2Bodia/1.jpg" width="320" alt="auto-20261211-14-sunscreen-15-minutes+odia">
+
+> ବାହାରିବାର ୧୫ ମିନିଟ୍ ପୂର୍ବରୁ ସନସ୍କ୍ରିନ୍ ଲଗାନ୍ତୁ।
+> 
+> Sunscreen works best when it has settled on the skin before you step out. Make it the last step of your morning routine, then give it about fifteen minutes before make-up or going outside. Reapply when you are out for long.
+> 
+> #sunscreen #spf #sunprotection #skincareroutine #skincare #skincaretips #healthyskin #dermatology #dermatologist #odia
+
+- Alt text: Skin tip carousel: Apply sunscreen 15 minutes before going out. Photograph of an unbranded sunscreen tube by a sunny window. (Odia version)
+
+### Sat 19 Dec 2026, 19:00 — auto-20261211-15-psoriasis-not-contagious
 
 _carousel × 3_
 
@@ -584,7 +584,7 @@ _carousel × 3_
 
 - Alt text: Myth vs fact carousel: Psoriasis spreads by touch. Fact: psoriasis is an immune condition, not an infection.
 
-### Sat 19 Dec 2026, 14:30 — auto-20261211-15-psoriasis-not-contagious+odia
+### Sat 19 Dec 2026, 19:00 — auto-20261211-15-psoriasis-not-contagious+odia
 
 _carousel × 3_
 
@@ -597,32 +597,6 @@ _carousel × 3_
 > #psoriasis #psoriasisawareness #skinmyths #mythvsfact #skincare #skincaretips #healthyskin #dermatology #dermatologist #odia
 
 - Alt text: Myth vs fact carousel: Psoriasis spreads by touch. Fact: psoriasis is an immune condition, not an infection. (Odia version)
-
-### Sat 19 Dec 2026, 19:00 — auto-20261211-16-laser-on-indian-skin
-
-_carousel × 5_
-
-<img src="queue/auto-20261211-16-laser-on-indian-skin/1.jpg" width="320" alt="auto-20261211-16-laser-on-indian-skin">
-
-> Many people worry that lasers are not meant for Indian skin. Brown skin does need more care, because it reacts more easily with dark or light patches, but the right laser and settings make treatment possible. Swipe through for why skin type matters and what makes laser safer. A dermatologist should assess you before any laser treatment.
-> 
-> #lasertreatment #indianskin #brownskin #laserskincare #skincare #skincaretips #healthyskin #dermatology #dermatologist
-
-- Alt text: Five-slide explainer on laser treatment for Indian skin: why skin type matters, what makes it safer, your part and suitability.
-
-### Sat 19 Dec 2026, 19:00 — auto-20261211-16-laser-on-indian-skin+odia
-
-_carousel × 5_
-
-<img src="queue/auto-20261211-16-laser-on-indian-skin%2Bodia/1.jpg" width="320" alt="auto-20261211-16-laser-on-indian-skin+odia">
-
-> ଭାରତୀୟ ଚର୍ମରେ ଲେଜର: ସୁରକ୍ଷିତ କି?
-> 
-> Many people worry that lasers are not meant for Indian skin. Brown skin does need more care, because it reacts more easily with dark or light patches, but the right laser and settings make treatment possible. Swipe through for why skin type matters and what makes laser safer. A dermatologist should assess you before any laser treatment.
-> 
-> #lasertreatment #indianskin #brownskin #laserskincare #skincare #skincaretips #healthyskin #dermatology #dermatologist #odia
-
-- Alt text: Five-slide explainer on laser treatment for Indian skin: why skin type matters, what makes it safer, your part and suitability. (Odia version)
 
 ### Sun 20 Dec 2026, 10:30 — 2026-12-19-2000-reel-oily-food-oily-skin.mp4
 
@@ -638,7 +612,33 @@ _reel_
 
 - Held until 19 Dec 2026 20:00
 
-### Sun 20 Dec 2026, 14:30 — auto-20261211-17-wash-makeup-brushes
+### Sun 20 Dec 2026, 14:30 — auto-20261211-16-laser-on-indian-skin
+
+_carousel × 5_
+
+<img src="queue/auto-20261211-16-laser-on-indian-skin/1.jpg" width="320" alt="auto-20261211-16-laser-on-indian-skin">
+
+> Many people worry that lasers are not meant for Indian skin. Brown skin does need more care, because it reacts more easily with dark or light patches, but the right laser and settings make treatment possible. Swipe through for why skin type matters and what makes laser safer. A dermatologist should assess you before any laser treatment.
+> 
+> #lasertreatment #indianskin #brownskin #laserskincare #skincare #skincaretips #healthyskin #dermatology #dermatologist
+
+- Alt text: Five-slide explainer on laser treatment for Indian skin: why skin type matters, what makes it safer, your part and suitability.
+
+### Sun 20 Dec 2026, 14:30 — auto-20261211-16-laser-on-indian-skin+odia
+
+_carousel × 5_
+
+<img src="queue/auto-20261211-16-laser-on-indian-skin%2Bodia/1.jpg" width="320" alt="auto-20261211-16-laser-on-indian-skin+odia">
+
+> ଭାରତୀୟ ଚର୍ମରେ ଲେଜର: ସୁରକ୍ଷିତ କି?
+> 
+> Many people worry that lasers are not meant for Indian skin. Brown skin does need more care, because it reacts more easily with dark or light patches, but the right laser and settings make treatment possible. Swipe through for why skin type matters and what makes laser safer. A dermatologist should assess you before any laser treatment.
+> 
+> #lasertreatment #indianskin #brownskin #laserskincare #skincare #skincaretips #healthyskin #dermatology #dermatologist #odia
+
+- Alt text: Five-slide explainer on laser treatment for Indian skin: why skin type matters, what makes it safer, your part and suitability. (Odia version)
+
+### Sun 20 Dec 2026, 19:00 — auto-20261211-17-wash-makeup-brushes
 
 _carousel × 3_
 
@@ -650,7 +650,7 @@ _carousel × 3_
 
 - Alt text: Skin tip carousel: Wash make-up brushes every week. Photograph of clean make-up brushes drying on a towel.
 
-### Sun 20 Dec 2026, 14:30 — auto-20261211-17-wash-makeup-brushes+odia
+### Sun 20 Dec 2026, 19:00 — auto-20261211-17-wash-makeup-brushes+odia
 
 _carousel × 3_
 
@@ -663,32 +663,6 @@ _carousel × 3_
 > #makeupbrushes #makeuphygiene #acne #skincarehabits #skincare #skincaretips #healthyskin #dermatology #dermatologist #odia
 
 - Alt text: Skin tip carousel: Wash make-up brushes every week. Photograph of clean make-up brushes drying on a towel. (Odia version)
-
-### Sun 20 Dec 2026, 19:00 — auto-20261211-18-washing-oily-skin
-
-_carousel × 3_
-
-<img src="queue/auto-20261211-18-washing-oily-skin/1.jpg" width="320" alt="auto-20261211-18-washing-oily-skin">
-
-> Shiny skin tempts many people to wash again and again, but stripping the skin leaves it dry and irritated without reducing oil. Twice a day with a mild cleanser and a light, oil-free moisturiser works better. Persistent oiliness with acne can be assessed by a dermatologist.
-> 
-> #oilyskin #facewash #skinmyths #mythvsfact #skincare #skincaretips #healthyskin #dermatology #dermatologist
-
-- Alt text: Myth vs fact carousel: Washing your face many times a day controls oily skin. Fact: twice a day with a mild cleanser is enough.
-
-### Sun 20 Dec 2026, 19:00 — auto-20261211-18-washing-oily-skin+odia
-
-_carousel × 3_
-
-<img src="queue/auto-20261211-18-washing-oily-skin%2Bodia/1.jpg" width="320" alt="auto-20261211-18-washing-oily-skin+odia">
-
-> ବାରମ୍ବାର ମୁହଁ ଧୋଇଲେ ତେଲିଆ ଚର୍ମ ଭଲ ହୁଏ ନାହିଁ।
-> 
-> Shiny skin tempts many people to wash again and again, but stripping the skin leaves it dry and irritated without reducing oil. Twice a day with a mild cleanser and a light, oil-free moisturiser works better. Persistent oiliness with acne can be assessed by a dermatologist.
-> 
-> #oilyskin #facewash #skinmyths #mythvsfact #skincare #skincaretips #healthyskin #dermatology #dermatologist #odia
-
-- Alt text: Myth vs fact carousel: Washing your face many times a day controls oily skin. Fact: twice a day with a mild cleanser is enough. (Odia version)
 
 ### Mon 21 Dec 2026, 10:30 — 2026-12-20-2000-reel-iron-for-hair.mp4
 
@@ -704,7 +678,33 @@ _reel_
 
 - Held until 20 Dec 2026 20:00
 
-### Mon 21 Dec 2026, 14:30 — auto-20261211-19-keep-nails-short
+### Mon 21 Dec 2026, 14:30 — auto-20261211-18-washing-oily-skin
+
+_carousel × 3_
+
+<img src="queue/auto-20261211-18-washing-oily-skin/1.jpg" width="320" alt="auto-20261211-18-washing-oily-skin">
+
+> Shiny skin tempts many people to wash again and again, but stripping the skin leaves it dry and irritated without reducing oil. Twice a day with a mild cleanser and a light, oil-free moisturiser works better. Persistent oiliness with acne can be assessed by a dermatologist.
+> 
+> #oilyskin #facewash #skinmyths #mythvsfact #skincare #skincaretips #healthyskin #dermatology #dermatologist
+
+- Alt text: Myth vs fact carousel: Washing your face many times a day controls oily skin. Fact: twice a day with a mild cleanser is enough.
+
+### Mon 21 Dec 2026, 14:30 — auto-20261211-18-washing-oily-skin+odia
+
+_carousel × 3_
+
+<img src="queue/auto-20261211-18-washing-oily-skin%2Bodia/1.jpg" width="320" alt="auto-20261211-18-washing-oily-skin+odia">
+
+> ବାରମ୍ବାର ମୁହଁ ଧୋଇଲେ ତେଲିଆ ଚର୍ମ ଭଲ ହୁଏ ନାହିଁ।
+> 
+> Shiny skin tempts many people to wash again and again, but stripping the skin leaves it dry and irritated without reducing oil. Twice a day with a mild cleanser and a light, oil-free moisturiser works better. Persistent oiliness with acne can be assessed by a dermatologist.
+> 
+> #oilyskin #facewash #skinmyths #mythvsfact #skincare #skincaretips #healthyskin #dermatology #dermatologist #odia
+
+- Alt text: Myth vs fact carousel: Washing your face many times a day controls oily skin. Fact: twice a day with a mild cleanser is enough. (Odia version)
+
+### Mon 21 Dec 2026, 19:00 — auto-20261211-19-keep-nails-short
 
 _carousel × 3_
 
@@ -716,7 +716,7 @@ _carousel × 3_
 
 - Alt text: Skin tip carousel: Keep nails short and clean. Photograph of a nail clipper and nail file on a towel.
 
-### Mon 21 Dec 2026, 14:30 — auto-20261211-19-keep-nails-short+odia
+### Mon 21 Dec 2026, 19:00 — auto-20261211-19-keep-nails-short+odia
 
 _carousel × 3_
 
