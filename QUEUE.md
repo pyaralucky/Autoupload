@@ -1,6 +1,6 @@
 # Upcoming posts
 
-979 queued. Times are estimates in Asia/Kolkata.
+984 queued. Times are estimates in Asia/Kolkata.
 
 ## Grid
 
@@ -101,239 +101,240 @@ Newest at the top left, as the profile grid will look once everything is posted.
 <tr><td><img src="queue/auto-20261212-267-acne-after-marriage/1.jpg" width="220" alt="auto-20261212-267-acne-after-marriage"></td><td><img src="queue/auto-20261212-266-sunscreen-on-healed-scar%2Bodia/1.jpg" width="220" alt="auto-20261212-266-sunscreen-on-healed-scar+odia"></td><td><img src="queue/auto-20261212-266-sunscreen-on-healed-scar/1.jpg" width="220" alt="auto-20261212-266-sunscreen-on-healed-scar"></td></tr>
 <tr><td><img src="queue/auto-20261212-265-clinic-photos%2Bodia/1.jpg" width="220" alt="auto-20261212-265-clinic-photos+odia"></td><td><img src="queue/auto-20261212-265-clinic-photos/1.jpg" width="220" alt="auto-20261212-265-clinic-photos"></td><td><img src="queue/auto-20261212-264-under-breast-dry%2Bodia/1.jpg" width="220" alt="auto-20261212-264-under-breast-dry+odia"></td></tr>
 <tr><td><img src="queue/auto-20261212-264-under-breast-dry/1.jpg" width="220" alt="auto-20261212-264-under-breast-dry"></td><td><img src="queue/auto-20261212-263-holi-kerosene-removal%2Bodia/1.jpg" width="220" alt="auto-20261212-263-holi-kerosene-removal+odia"></td><td><img src="queue/auto-20261212-263-holi-kerosene-removal/1.jpg" width="220" alt="auto-20261212-263-holi-kerosene-removal"></td></tr>
-<tr><td><img src="queue/auto-20261212-262-ingrown-toenail%2Bodia/1.jpg" width="220" alt="auto-20261212-262-ingrown-toenail+odia"></td><td><img src="queue/auto-20261212-262-ingrown-toenail/1.jpg" width="220" alt="auto-20261212-262-ingrown-toenail"></td><td><img src="queue/auto-20261212-261-holi-on-treatment%2Bodia/1.jpg" width="220" alt="auto-20261212-261-holi-on-treatment+odia"></td></tr>
-<tr><td><img src="queue/auto-20261212-261-holi-on-treatment/1.jpg" width="220" alt="auto-20261212-261-holi-on-treatment"></td><td><img src="queue/auto-20261212-260-sweating-detoxes%2Bodia/1.jpg" width="220" alt="auto-20261212-260-sweating-detoxes+odia"></td><td><img src="queue/auto-20261212-260-sweating-detoxes/1.jpg" width="220" alt="auto-20261212-260-sweating-detoxes"></td></tr>
-<tr><td><img src="queue/auto-20261212-259-dyshidrotic-eczema%2Bodia/1.jpg" width="220" alt="auto-20261212-259-dyshidrotic-eczema+odia"></td><td><img src="queue/auto-20261212-259-dyshidrotic-eczema/1.jpg" width="220" alt="auto-20261212-259-dyshidrotic-eczema"></td><td><img src="queue/auto-20261212-258-antiperspirant-at-night%2Bodia/1.jpg" width="220" alt="auto-20261212-258-antiperspirant-at-night+odia"></td></tr>
+<tr><td>🎬</td><td><img src="queue/auto-20261212-262-ingrown-toenail%2Bodia/1.jpg" width="220" alt="auto-20261212-262-ingrown-toenail+odia"></td><td><img src="queue/auto-20261212-262-ingrown-toenail/1.jpg" width="220" alt="auto-20261212-262-ingrown-toenail"></td></tr>
+<tr><td><img src="queue/auto-20261212-261-holi-on-treatment%2Bodia/1.jpg" width="220" alt="auto-20261212-261-holi-on-treatment+odia"></td><td><img src="queue/auto-20261212-261-holi-on-treatment/1.jpg" width="220" alt="auto-20261212-261-holi-on-treatment"></td><td>🎬</td></tr>
+<tr><td><img src="queue/auto-20261212-260-sweating-detoxes%2Bodia/1.jpg" width="220" alt="auto-20261212-260-sweating-detoxes+odia"></td><td><img src="queue/auto-20261212-260-sweating-detoxes/1.jpg" width="220" alt="auto-20261212-260-sweating-detoxes"></td><td><img src="queue/auto-20261212-259-dyshidrotic-eczema%2Bodia/1.jpg" width="220" alt="auto-20261212-259-dyshidrotic-eczema+odia"></td></tr>
+<tr><td><img src="queue/auto-20261212-259-dyshidrotic-eczema/1.jpg" width="220" alt="auto-20261212-259-dyshidrotic-eczema"></td><td>🎬</td><td><img src="queue/auto-20261212-258-antiperspirant-at-night%2Bodia/1.jpg" width="220" alt="auto-20261212-258-antiperspirant-at-night+odia"></td></tr>
 <tr><td><img src="queue/auto-20261212-258-antiperspirant-at-night/1.jpg" width="220" alt="auto-20261212-258-antiperspirant-at-night"></td><td><img src="queue/auto-20261212-257-separate-towel-fungal%2Bodia/1.jpg" width="220" alt="auto-20261212-257-separate-towel-fungal+odia"></td><td><img src="queue/auto-20261212-257-separate-towel-fungal/1.jpg" width="220" alt="auto-20261212-257-separate-towel-fungal"></td></tr>
-<tr><td><img src="queue/auto-20261212-256-hidradenitis%2Bodia/1.jpg" width="220" alt="auto-20261212-256-hidradenitis+odia"></td><td><img src="queue/auto-20261212-256-hidradenitis/1.jpg" width="220" alt="auto-20261212-256-hidradenitis"></td><td><img src="queue/auto-20261212-255-summer-no-moisturiser%2Bodia/1.jpg" width="220" alt="auto-20261212-255-summer-no-moisturiser+odia"></td></tr>
-<tr><td><img src="queue/auto-20261212-255-summer-no-moisturiser/1.jpg" width="220" alt="auto-20261212-255-summer-no-moisturiser"></td><td><img src="queue/auto-20261212-254-razor-blade-change%2Bodia/1.jpg" width="220" alt="auto-20261212-254-razor-blade-change+odia"></td><td><img src="queue/auto-20261212-254-razor-blade-change/1.jpg" width="220" alt="auto-20261212-254-razor-blade-change"></td></tr>
-<tr><td><img src="queue/auto-20261212-253-psoriasis-treatment-options%2Bodia/1.jpg" width="220" alt="auto-20261212-253-psoriasis-treatment-options+odia"></td><td><img src="queue/auto-20261212-253-psoriasis-treatment-options/1.jpg" width="220" alt="auto-20261212-253-psoriasis-treatment-options"></td><td>🎬</td></tr>
-<tr><td><img src="queue/auto-20261212-252-ringworm-is-a-worm%2Bodia/1.jpg" width="220" alt="auto-20261212-252-ringworm-is-a-worm+odia"></td><td><img src="queue/auto-20261212-252-ringworm-is-a-worm/1.jpg" width="220" alt="auto-20261212-252-ringworm-is-a-worm"></td><td><img src="queue/auto-20261212-251-fragrance-on-label%2Bodia/1.jpg" width="220" alt="auto-20261212-251-fragrance-on-label+odia"></td></tr>
-<tr><td><img src="queue/auto-20261212-251-fragrance-on-label/1.jpg" width="220" alt="auto-20261212-251-fragrance-on-label"></td><td>🎬</td><td><img src="queue/auto-20261212-250-tinea-capitis-children%2Bodia/1.jpg" width="220" alt="auto-20261212-250-tinea-capitis-children+odia"></td></tr>
-<tr><td><img src="queue/auto-20261212-250-tinea-capitis-children/1.jpg" width="220" alt="auto-20261212-250-tinea-capitis-children"></td><td><img src="queue/auto-20261212-249-antihistamines-harmful%2Bodia/1.jpg" width="220" alt="auto-20261212-249-antihistamines-harmful+odia"></td><td><img src="queue/auto-20261212-249-antihistamines-harmful/1.jpg" width="220" alt="auto-20261212-249-antihistamines-harmful"></td></tr>
-<tr><td>🎬</td><td><img src="queue/auto-20261212-248-dont-rub-pigment%2Bodia/1.jpg" width="220" alt="auto-20261212-248-dont-rub-pigment+odia"></td><td><img src="queue/auto-20261212-248-dont-rub-pigment/1.jpg" width="220" alt="auto-20261212-248-dont-rub-pigment"></td></tr>
-<tr><td><img src="queue/auto-20261212-247-stasis-dermatitis%2Bodia/1.jpg" width="220" alt="auto-20261212-247-stasis-dermatitis+odia"></td><td><img src="queue/auto-20261212-247-stasis-dermatitis/1.jpg" width="220" alt="auto-20261212-247-stasis-dermatitis"></td><td>🎬</td></tr>
-<tr><td><img src="queue/auto-20261212-246-hypoallergenic-label%2Bodia/1.jpg" width="220" alt="auto-20261212-246-hypoallergenic-label+odia"></td><td><img src="queue/auto-20261212-246-hypoallergenic-label/1.jpg" width="220" alt="auto-20261212-246-hypoallergenic-label"></td><td><img src="queue/auto-20261212-245-scabies-from-pets%2Bodia/1.jpg" width="220" alt="auto-20261212-245-scabies-from-pets+odia"></td></tr>
-<tr><td><img src="queue/auto-20261212-245-scabies-from-pets/1.jpg" width="220" alt="auto-20261212-245-scabies-from-pets"></td><td>🎬</td><td><img src="queue/auto-20261212-244-plantar-warts%2Bodia/1.jpg" width="220" alt="auto-20261212-244-plantar-warts+odia"></td></tr>
-<tr><td><img src="queue/auto-20261212-244-plantar-warts/1.jpg" width="220" alt="auto-20261212-244-plantar-warts"></td><td><img src="queue/auto-20261212-243-midday-sun%2Bodia/1.jpg" width="220" alt="auto-20261212-243-midday-sun+odia"></td><td><img src="queue/auto-20261212-243-midday-sun/1.jpg" width="220" alt="auto-20261212-243-midday-sun"></td></tr>
-<tr><td>🎬</td><td><img src="queue/auto-20261212-242-glutathione-injections%2Bodia/1.jpg" width="220" alt="auto-20261212-242-glutathione-injections+odia"></td><td><img src="queue/auto-20261212-242-glutathione-injections/1.jpg" width="220" alt="auto-20261212-242-glutathione-injections"></td></tr>
-<tr><td><img src="queue/auto-20261212-241-fingertip-unit%2Bodia/1.jpg" width="220" alt="auto-20261212-241-fingertip-unit+odia"></td><td><img src="queue/auto-20261212-241-fingertip-unit/1.jpg" width="220" alt="auto-20261212-241-fingertip-unit"></td><td>🎬</td></tr>
-<tr><td><img src="queue/auto-20261212-240-riding-gloves-sun%2Bodia/1.jpg" width="220" alt="auto-20261212-240-riding-gloves-sun+odia"></td><td><img src="queue/auto-20261212-240-riding-gloves-sun/1.jpg" width="220" alt="auto-20261212-240-riding-gloves-sun"></td><td><img src="queue/auto-20261212-239-kids-sunscreen-play%2Bodia/1.jpg" width="220" alt="auto-20261212-239-kids-sunscreen-play+odia"></td></tr>
-<tr><td><img src="queue/auto-20261212-239-kids-sunscreen-play/1.jpg" width="220" alt="auto-20261212-239-kids-sunscreen-play"></td><td>🎬</td><td><img src="queue/auto-20261212-238-fractional-co2-laser%2Bodia/1.jpg" width="220" alt="auto-20261212-238-fractional-co2-laser+odia"></td></tr>
-<tr><td><img src="queue/auto-20261212-238-fractional-co2-laser/1.jpg" width="220" alt="auto-20261212-238-fractional-co2-laser"></td><td><img src="queue/auto-20261212-237-hives-food-always%2Bodia/1.jpg" width="220" alt="auto-20261212-237-hives-food-always+odia"></td><td><img src="queue/auto-20261212-237-hives-food-always/1.jpg" width="220" alt="auto-20261212-237-hives-food-always"></td></tr>
-<tr><td>🎬</td><td><img src="queue/auto-20261212-236-nail-polish-break%2Bodia/1.jpg" width="220" alt="auto-20261212-236-nail-polish-break+odia"></td><td><img src="queue/auto-20261212-236-nail-polish-break/1.jpg" width="220" alt="auto-20261212-236-nail-polish-break"></td></tr>
-<tr><td><img src="queue/auto-20261212-235-cellulitis-warning%2Bodia/1.jpg" width="220" alt="auto-20261212-235-cellulitis-warning+odia"></td><td><img src="queue/auto-20261212-235-cellulitis-warning/1.jpg" width="220" alt="auto-20261212-235-cellulitis-warning"></td><td>🎬</td></tr>
-<tr><td><img src="queue/auto-20261212-234-navel-oil-cure%2Bodia/1.jpg" width="220" alt="auto-20261212-234-navel-oil-cure+odia"></td><td><img src="queue/auto-20261212-234-navel-oil-cure/1.jpg" width="220" alt="auto-20261212-234-navel-oil-cure"></td><td><img src="queue/auto-20261212-233-sunscreen-expiry%2Bodia/1.jpg" width="220" alt="auto-20261212-233-sunscreen-expiry+odia"></td></tr>
-<tr><td><img src="queue/auto-20261212-233-sunscreen-expiry/1.jpg" width="220" alt="auto-20261212-233-sunscreen-expiry"></td><td>🎬</td><td><img src="queue/auto-20261212-232-sti-skin-clinic%2Bodia/1.jpg" width="220" alt="auto-20261212-232-sti-skin-clinic+odia"></td></tr>
-<tr><td><img src="queue/auto-20261212-232-sti-skin-clinic/1.jpg" width="220" alt="auto-20261212-232-sti-skin-clinic"></td><td><img src="queue/auto-20261212-231-pimple-patch-use%2Bodia/1.jpg" width="220" alt="auto-20261212-231-pimple-patch-use+odia"></td><td><img src="queue/auto-20261212-231-pimple-patch-use/1.jpg" width="220" alt="auto-20261212-231-pimple-patch-use"></td></tr>
-<tr><td>🎬</td><td><img src="queue/auto-20261212-230-nails-need-to-breathe%2Bodia/1.jpg" width="220" alt="auto-20261212-230-nails-need-to-breathe+odia"></td><td><img src="queue/auto-20261212-230-nails-need-to-breathe/1.jpg" width="220" alt="auto-20261212-230-nails-need-to-breathe"></td></tr>
-<tr><td><img src="queue/auto-20261212-229-electrocautery-explained%2Bodia/1.jpg" width="220" alt="auto-20261212-229-electrocautery-explained+odia"></td><td><img src="queue/auto-20261212-229-electrocautery-explained/1.jpg" width="220" alt="auto-20261212-229-electrocautery-explained"></td><td>🎬</td></tr>
-<tr><td><img src="queue/auto-20261212-228-sunscreen-under-makeup%2Bodia/1.jpg" width="220" alt="auto-20261212-228-sunscreen-under-makeup+odia"></td><td><img src="queue/auto-20261212-228-sunscreen-under-makeup/1.jpg" width="220" alt="auto-20261212-228-sunscreen-under-makeup"></td><td><img src="queue/auto-20261212-227-skin-needs-to-breathe%2Bodia/1.jpg" width="220" alt="auto-20261212-227-skin-needs-to-breathe+odia"></td></tr>
-<tr><td><img src="queue/auto-20261212-227-skin-needs-to-breathe/1.jpg" width="220" alt="auto-20261212-227-skin-needs-to-breathe"></td><td>🎬</td><td><img src="queue/auto-20261212-226-scalp-folliculitis%2Bodia/1.jpg" width="220" alt="auto-20261212-226-scalp-folliculitis+odia"></td></tr>
-<tr><td><img src="queue/auto-20261212-226-scalp-folliculitis/1.jpg" width="220" alt="auto-20261212-226-scalp-folliculitis"></td><td><img src="queue/auto-20261212-225-dandruff-oil-pause%2Bodia/1.jpg" width="220" alt="auto-20261212-225-dandruff-oil-pause+odia"></td><td><img src="queue/auto-20261212-225-dandruff-oil-pause/1.jpg" width="220" alt="auto-20261212-225-dandruff-oil-pause"></td></tr>
-<tr><td>🎬</td><td><img src="queue/auto-20261212-224-oil-blotting%2Bodia/1.jpg" width="220" alt="auto-20261212-224-oil-blotting+odia"></td><td><img src="queue/auto-20261212-224-oil-blotting/1.jpg" width="220" alt="auto-20261212-224-oil-blotting"></td></tr>
-<tr><td><img src="queue/auto-20261212-223-blistering-diseases%2Bodia/1.jpg" width="220" alt="auto-20261212-223-blistering-diseases+odia"></td><td><img src="queue/auto-20261212-223-blistering-diseases/1.jpg" width="220" alt="auto-20261212-223-blistering-diseases"></td><td>🎬</td></tr>
-<tr><td><img src="queue/auto-20261212-222-ice-on-sunburn%2Bodia/1.jpg" width="220" alt="auto-20261212-222-ice-on-sunburn+odia"></td><td><img src="queue/auto-20261212-222-ice-on-sunburn/1.jpg" width="220" alt="auto-20261212-222-ice-on-sunburn"></td><td><img src="queue/auto-20261212-221-perfume-on-clothes%2Bodia/1.jpg" width="220" alt="auto-20261212-221-perfume-on-clothes+odia"></td></tr>
-<tr><td><img src="queue/auto-20261212-221-perfume-on-clothes/1.jpg" width="220" alt="auto-20261212-221-perfume-on-clothes"></td><td>🎬</td><td><img src="queue/auto-20261212-220-nail-fungus-treatment-time%2Bodia/1.jpg" width="220" alt="auto-20261212-220-nail-fungus-treatment-time+odia"></td></tr>
-<tr><td><img src="queue/auto-20261212-220-nail-fungus-treatment-time/1.jpg" width="220" alt="auto-20261212-220-nail-fungus-treatment-time"></td><td><img src="queue/auto-20261212-219-sheet-masks-treatment%2Bodia/1.jpg" width="220" alt="auto-20261212-219-sheet-masks-treatment+odia"></td><td><img src="queue/auto-20261212-219-sheet-masks-treatment/1.jpg" width="220" alt="auto-20261212-219-sheet-masks-treatment"></td></tr>
-<tr><td>🎬</td><td><img src="queue/auto-20261212-218-hives-diary%2Bodia/1.jpg" width="220" alt="auto-20261212-218-hives-diary+odia"></td><td><img src="queue/auto-20261212-218-hives-diary/1.jpg" width="220" alt="auto-20261212-218-hives-diary"></td></tr>
-<tr><td><img src="queue/auto-20261212-217-serious-drug-rash%2Bodia/1.jpg" width="220" alt="auto-20261212-217-serious-drug-rash+odia"></td><td><img src="queue/auto-20261212-217-serious-drug-rash/1.jpg" width="220" alt="auto-20261212-217-serious-drug-rash"></td><td>🎬</td></tr>
-<tr><td><img src="queue/auto-20261212-216-ingredient-list-order%2Bodia/1.jpg" width="220" alt="auto-20261212-216-ingredient-list-order+odia"></td><td><img src="queue/auto-20261212-216-ingredient-list-order/1.jpg" width="220" alt="auto-20261212-216-ingredient-list-order"></td><td><img src="queue/auto-20261212-215-cucumber-dark-circles%2Bodia/1.jpg" width="220" alt="auto-20261212-215-cucumber-dark-circles+odia"></td></tr>
-<tr><td><img src="queue/auto-20261212-215-cucumber-dark-circles/1.jpg" width="220" alt="auto-20261212-215-cucumber-dark-circles"></td><td>🎬</td><td><img src="queue/auto-20261212-214-steroid-damaged-face%2Bodia/1.jpg" width="220" alt="auto-20261212-214-steroid-damaged-face+odia"></td></tr>
-<tr><td><img src="queue/auto-20261212-214-steroid-damaged-face/1.jpg" width="220" alt="auto-20261212-214-steroid-damaged-face"></td><td><img src="queue/auto-20261212-213-watch-strap-sweat%2Bodia/1.jpg" width="220" alt="auto-20261212-213-watch-strap-sweat+odia"></td><td><img src="queue/auto-20261212-213-watch-strap-sweat/1.jpg" width="220" alt="auto-20261212-213-watch-strap-sweat"></td></tr>
-<tr><td>🎬</td><td><img src="queue/auto-20261212-212-retinol-thins-skin%2Bodia/1.jpg" width="220" alt="auto-20261212-212-retinol-thins-skin+odia"></td><td><img src="queue/auto-20261212-212-retinol-thins-skin/1.jpg" width="220" alt="auto-20261212-212-retinol-thins-skin"></td></tr>
-<tr><td><img src="queue/auto-20261212-211-milia%2Bodia/1.jpg" width="220" alt="auto-20261212-211-milia+odia"></td><td><img src="queue/auto-20261212-211-milia/1.jpg" width="220" alt="auto-20261212-211-milia"></td><td>🎬</td></tr>
-<tr><td><img src="queue/auto-20261212-210-beard-wash%2Bodia/1.jpg" width="220" alt="auto-20261212-210-beard-wash+odia"></td><td><img src="queue/auto-20261212-210-beard-wash/1.jpg" width="220" alt="auto-20261212-210-beard-wash"></td><td><img src="queue/auto-20261212-209-no-raw-garlic-on-skin%2Bodia/1.jpg" width="220" alt="auto-20261212-209-no-raw-garlic-on-skin+odia"></td></tr>
-<tr><td><img src="queue/auto-20261212-209-no-raw-garlic-on-skin/1.jpg" width="220" alt="auto-20261212-209-no-raw-garlic-on-skin"></td><td>🎬</td><td><img src="queue/auto-20261212-208-skin-biopsy-explained%2Bodia/1.jpg" width="220" alt="auto-20261212-208-skin-biopsy-explained+odia"></td></tr>
-<tr><td><img src="queue/auto-20261212-208-skin-biopsy-explained/1.jpg" width="220" alt="auto-20261212-208-skin-biopsy-explained"></td><td><img src="queue/auto-20261212-207-blood-impurity-skin%2Bodia/1.jpg" width="220" alt="auto-20261212-207-blood-impurity-skin+odia"></td><td><img src="queue/auto-20261212-207-blood-impurity-skin/1.jpg" width="220" alt="auto-20261212-207-blood-impurity-skin"></td></tr>
-<tr><td>🎬</td><td><img src="queue/auto-20261212-206-walks-and-circulation%2Bodia/1.jpg" width="220" alt="auto-20261212-206-walks-and-circulation+odia"></td><td><img src="queue/auto-20261212-206-walks-and-circulation/1.jpg" width="220" alt="auto-20261212-206-walks-and-circulation"></td></tr>
-<tr><td><img src="queue/auto-20261212-205-groin-fungal-rash%2Bodia/1.jpg" width="220" alt="auto-20261212-205-groin-fungal-rash+odia"></td><td><img src="queue/auto-20261212-205-groin-fungal-rash/1.jpg" width="220" alt="auto-20261212-205-groin-fungal-rash"></td><td>🎬</td></tr>
-<tr><td><img src="queue/auto-20261212-204-cutting-hair-grows-faster%2Bodia/1.jpg" width="220" alt="auto-20261212-204-cutting-hair-grows-faster+odia"></td><td><img src="queue/auto-20261212-204-cutting-hair-grows-faster/1.jpg" width="220" alt="auto-20261212-204-cutting-hair-grows-faster"></td><td><img src="queue/auto-20261212-203-pea-sized-retinoid%2Bodia/1.jpg" width="220" alt="auto-20261212-203-pea-sized-retinoid+odia"></td></tr>
-<tr><td><img src="queue/auto-20261212-203-pea-sized-retinoid/1.jpg" width="220" alt="auto-20261212-203-pea-sized-retinoid"></td><td>🎬</td><td><img src="queue/auto-20261212-202-hyperhidrosis-treatment%2Bodia/1.jpg" width="220" alt="auto-20261212-202-hyperhidrosis-treatment+odia"></td></tr>
-<tr><td><img src="queue/auto-20261212-202-hyperhidrosis-treatment/1.jpg" width="220" alt="auto-20261212-202-hyperhidrosis-treatment"></td><td><img src="queue/auto-20261212-201-dry-between-toes%2Bodia/1.jpg" width="220" alt="auto-20261212-201-dry-between-toes+odia"></td><td><img src="queue/auto-20261212-201-dry-between-toes/1.jpg" width="220" alt="auto-20261212-201-dry-between-toes"></td></tr>
-<tr><td>🎬</td><td><img src="queue/auto-20261212-200-scabies-dirty-people%2Bodia/1.jpg" width="220" alt="auto-20261212-200-scabies-dirty-people+odia"></td><td><img src="queue/auto-20261212-200-scabies-dirty-people/1.jpg" width="220" alt="auto-20261212-200-scabies-dirty-people"></td></tr>
-<tr><td><img src="queue/auto-20261212-199-infant-skin-care-basics%2Bodia/1.jpg" width="220" alt="auto-20261212-199-infant-skin-care-basics+odia"></td><td><img src="queue/auto-20261212-199-infant-skin-care-basics/1.jpg" width="220" alt="auto-20261212-199-infant-skin-care-basics"></td><td>🎬</td></tr>
-<tr><td><img src="queue/auto-20261212-198-hostel-bathroom-slippers%2Bodia/1.jpg" width="220" alt="auto-20261212-198-hostel-bathroom-slippers+odia"></td><td><img src="queue/auto-20261212-198-hostel-bathroom-slippers/1.jpg" width="220" alt="auto-20261212-198-hostel-bathroom-slippers"></td><td><img src="queue/auto-20261212-197-antifungal-powder-cures%2Bodia/1.jpg" width="220" alt="auto-20261212-197-antifungal-powder-cures+odia"></td></tr>
-<tr><td><img src="queue/auto-20261212-197-antifungal-powder-cures/1.jpg" width="220" alt="auto-20261212-197-antifungal-powder-cures"></td><td>🎬</td><td><img src="queue/auto-20261212-196-lichen-simplex%2Bodia/1.jpg" width="220" alt="auto-20261212-196-lichen-simplex+odia"></td></tr>
-<tr><td><img src="queue/auto-20261212-196-lichen-simplex/1.jpg" width="220" alt="auto-20261212-196-lichen-simplex"></td><td><img src="queue/auto-20261212-195-teen-first-shave%2Bodia/1.jpg" width="220" alt="auto-20261212-195-teen-first-shave+odia"></td><td><img src="queue/auto-20261212-195-teen-first-shave/1.jpg" width="220" alt="auto-20261212-195-teen-first-shave"></td></tr>
-<tr><td>🎬</td><td><img src="queue/auto-20261212-194-nickel-free-jewellery%2Bodia/1.jpg" width="220" alt="auto-20261212-194-nickel-free-jewellery+odia"></td><td><img src="queue/auto-20261212-194-nickel-free-jewellery/1.jpg" width="220" alt="auto-20261212-194-nickel-free-jewellery"></td></tr>
-<tr><td><img src="queue/auto-20261212-193-laser-hair-aftercare%2Bodia/1.jpg" width="220" alt="auto-20261212-193-laser-hair-aftercare+odia"></td><td><img src="queue/auto-20261212-193-laser-hair-aftercare/1.jpg" width="220" alt="auto-20261212-193-laser-hair-aftercare"></td><td>🎬</td></tr>
-<tr><td><img src="queue/auto-20261212-192-hundred-hairs-normal%2Bodia/1.jpg" width="220" alt="auto-20261212-192-hundred-hairs-normal+odia"></td><td><img src="queue/auto-20261212-192-hundred-hairs-normal/1.jpg" width="220" alt="auto-20261212-192-hundred-hairs-normal"></td><td><img src="queue/auto-20261212-191-school-shoes-dry%2Bodia/1.jpg" width="220" alt="auto-20261212-191-school-shoes-dry+odia"></td></tr>
-<tr><td><img src="queue/auto-20261212-191-school-shoes-dry/1.jpg" width="220" alt="auto-20261212-191-school-shoes-dry"></td><td>🎬</td><td><img src="queue/auto-20261212-190-acne-keloidalis%2Bodia/1.jpg" width="220" alt="auto-20261212-190-acne-keloidalis+odia"></td></tr>
-<tr><td><img src="queue/auto-20261212-190-acne-keloidalis/1.jpg" width="220" alt="auto-20261212-190-acne-keloidalis"></td><td><img src="queue/auto-20261212-189-vitc-niacinamide-clash%2Bodia/1.jpg" width="220" alt="auto-20261212-189-vitc-niacinamide-clash+odia"></td><td><img src="queue/auto-20261212-189-vitc-niacinamide-clash/1.jpg" width="220" alt="auto-20261212-189-vitc-niacinamide-clash"></td></tr>
-<tr><td>🎬</td><td><img src="queue/auto-20261212-188-moisturise-when-clear%2Bodia/1.jpg" width="220" alt="auto-20261212-188-moisturise-when-clear+odia"></td><td><img src="queue/auto-20261212-188-moisturise-when-clear/1.jpg" width="220" alt="auto-20261212-188-moisturise-when-clear"></td></tr>
-<tr><td><img src="queue/auto-20261212-187-first-dermatology-visit%2Bodia/1.jpg" width="220" alt="auto-20261212-187-first-dermatology-visit+odia"></td><td><img src="queue/auto-20261212-187-first-dermatology-visit/1.jpg" width="220" alt="auto-20261212-187-first-dermatology-visit"></td><td>🎬</td></tr>
-<tr><td><img src="queue/auto-20261212-186-rubber-slipper-rash%2Bodia/1.jpg" width="220" alt="auto-20261212-186-rubber-slipper-rash+odia"></td><td><img src="queue/auto-20261212-186-rubber-slipper-rash/1.jpg" width="220" alt="auto-20261212-186-rubber-slipper-rash"></td><td><img src="queue/auto-20261212-185-conditioner-hair-fall%2Bodia/1.jpg" width="220" alt="auto-20261212-185-conditioner-hair-fall+odia"></td></tr>
-<tr><td><img src="queue/auto-20261212-185-conditioner-hair-fall/1.jpg" width="220" alt="auto-20261212-185-conditioner-hair-fall"></td><td>🎬</td><td><img src="queue/auto-20261212-184-nail-health-signs%2Bodia/1.jpg" width="220" alt="auto-20261212-184-nail-health-signs+odia"></td></tr>
-<tr><td><img src="queue/auto-20261212-184-nail-health-signs/1.jpg" width="220" alt="auto-20261212-184-nail-health-signs"></td><td><img src="queue/auto-20261212-183-wound-keep-moist%2Bodia/1.jpg" width="220" alt="auto-20261212-183-wound-keep-moist+odia"></td><td><img src="queue/auto-20261212-183-wound-keep-moist/1.jpg" width="220" alt="auto-20261212-183-wound-keep-moist"></td></tr>
-<tr><td>🎬</td><td><img src="queue/auto-20261212-182-every-white-patch-vitiligo%2Bodia/1.jpg" width="220" alt="auto-20261212-182-every-white-patch-vitiligo+odia"></td><td><img src="queue/auto-20261212-182-every-white-patch-vitiligo/1.jpg" width="220" alt="auto-20261212-182-every-white-patch-vitiligo"></td></tr>
-<tr><td><img src="queue/auto-20261212-181-hair-smoothening-risks%2Bodia/1.jpg" width="220" alt="auto-20261212-181-hair-smoothening-risks+odia"></td><td><img src="queue/auto-20261212-181-hair-smoothening-risks/1.jpg" width="220" alt="auto-20261212-181-hair-smoothening-risks"></td><td>🎬</td></tr>
-<tr><td><img src="queue/auto-20261212-180-pet-allergy-skin%2Bodia/1.jpg" width="220" alt="auto-20261212-180-pet-allergy-skin+odia"></td><td><img src="queue/auto-20261212-180-pet-allergy-skin/1.jpg" width="220" alt="auto-20261212-180-pet-allergy-skin"></td><td><img src="queue/auto-20261212-179-cap-and-umbrella%2Bodia/1.jpg" width="220" alt="auto-20261212-179-cap-and-umbrella+odia"></td></tr>
-<tr><td><img src="queue/auto-20261212-179-cap-and-umbrella/1.jpg" width="220" alt="auto-20261212-179-cap-and-umbrella"></td><td>🎬</td><td><img src="queue/auto-20261212-178-infantile-hemangioma%2Bodia/1.jpg" width="220" alt="auto-20261212-178-infantile-hemangioma+odia"></td></tr>
-<tr><td><img src="queue/auto-20261212-178-infantile-hemangioma/1.jpg" width="220" alt="auto-20261212-178-infantile-hemangioma"></td><td><img src="queue/auto-20261212-177-baking-soda-brightens%2Bodia/1.jpg" width="220" alt="auto-20261212-177-baking-soda-brightens+odia"></td><td><img src="queue/auto-20261212-177-baking-soda-brightens/1.jpg" width="220" alt="auto-20261212-177-baking-soda-brightens"></td></tr>
-<tr><td>🎬</td><td><img src="queue/auto-20261212-176-hair-removal-cream-test%2Bodia/1.jpg" width="220" alt="auto-20261212-176-hair-removal-cream-test+odia"></td><td><img src="queue/auto-20261212-176-hair-removal-cream-test/1.jpg" width="220" alt="auto-20261212-176-hair-removal-cream-test"></td></tr>
-<tr><td><img src="queue/auto-20261212-175-aha-bha-explained%2Bodia/1.jpg" width="220" alt="auto-20261212-175-aha-bha-explained+odia"></td><td><img src="queue/auto-20261212-175-aha-bha-explained/1.jpg" width="220" alt="auto-20261212-175-aha-bha-explained"></td><td>🎬</td></tr>
-<tr><td><img src="queue/auto-20261212-174-dandruff-contagious%2Bodia/1.jpg" width="220" alt="auto-20261212-174-dandruff-contagious+odia"></td><td><img src="queue/auto-20261212-174-dandruff-contagious/1.jpg" width="220" alt="auto-20261212-174-dandruff-contagious"></td><td><img src="queue/auto-20261212-173-gloves-for-dishes%2Bodia/1.jpg" width="220" alt="auto-20261212-173-gloves-for-dishes+odia"></td></tr>
-<tr><td><img src="queue/auto-20261212-173-gloves-for-dishes/1.jpg" width="220" alt="auto-20261212-173-gloves-for-dishes"></td><td>🎬</td><td><img src="queue/auto-20261212-172-ringworm-full-course%2Bodia/1.jpg" width="220" alt="auto-20261212-172-ringworm-full-course+odia"></td></tr>
-<tr><td><img src="queue/auto-20261212-172-ringworm-full-course/1.jpg" width="220" alt="auto-20261212-172-ringworm-full-course"></td><td><img src="queue/auto-20261212-171-dermatologist-not-salon%2Bodia/1.jpg" width="220" alt="auto-20261212-171-dermatologist-not-salon+odia"></td><td><img src="queue/auto-20261212-171-dermatologist-not-salon/1.jpg" width="220" alt="auto-20261212-171-dermatologist-not-salon"></td></tr>
-<tr><td>🎬</td><td><img src="queue/auto-20261212-170-waxing-darkens-skin%2Bodia/1.jpg" width="220" alt="auto-20261212-170-waxing-darkens-skin+odia"></td><td><img src="queue/auto-20261212-170-waxing-darkens-skin/1.jpg" width="220" alt="auto-20261212-170-waxing-darkens-skin"></td></tr>
-<tr><td><img src="queue/auto-20261212-169-alopecia-areata%2Bodia/1.jpg" width="220" alt="auto-20261212-169-alopecia-areata+odia"></td><td><img src="queue/auto-20261212-169-alopecia-areata/1.jpg" width="220" alt="auto-20261212-169-alopecia-areata"></td><td>🎬</td></tr>
-<tr><td><img src="queue/auto-20261212-168-vitamin-supplements-ask%2Bodia/1.jpg" width="220" alt="auto-20261212-168-vitamin-supplements-ask+odia"></td><td><img src="queue/auto-20261212-168-vitamin-supplements-ask/1.jpg" width="220" alt="auto-20261212-168-vitamin-supplements-ask"></td><td><img src="queue/auto-20261212-167-aloe-cures-all%2Bodia/1.jpg" width="220" alt="auto-20261212-167-aloe-cures-all+odia"></td></tr>
-<tr><td><img src="queue/auto-20261212-167-aloe-cures-all/1.jpg" width="220" alt="auto-20261212-167-aloe-cures-all"></td><td>🎬</td><td><img src="queue/auto-20261212-166-phototherapy-explained%2Bodia/1.jpg" width="220" alt="auto-20261212-166-phototherapy-explained+odia"></td></tr>
-<tr><td><img src="queue/auto-20261212-166-phototherapy-explained/1.jpg" width="220" alt="auto-20261212-166-phototherapy-explained"></td><td><img src="queue/auto-20261212-165-shaving-prep%2Bodia/1.jpg" width="220" alt="auto-20261212-165-shaving-prep+odia"></td><td><img src="queue/auto-20261212-165-shaving-prep/1.jpg" width="220" alt="auto-20261212-165-shaving-prep"></td></tr>
-<tr><td>🎬</td><td><img src="queue/auto-20261212-164-non-comedogenic-label%2Bodia/1.jpg" width="220" alt="auto-20261212-164-non-comedogenic-label+odia"></td><td><img src="queue/auto-20261212-164-non-comedogenic-label/1.jpg" width="220" alt="auto-20261212-164-non-comedogenic-label"></td></tr>
-<tr><td><img src="queue/auto-20261212-163-filaria-leg-care%2Bodia/1.jpg" width="220" alt="auto-20261212-163-filaria-leg-care+odia"></td><td><img src="queue/auto-20261212-163-filaria-leg-care/1.jpg" width="220" alt="auto-20261212-163-filaria-leg-care"></td><td>🎬</td></tr>
-<tr><td><img src="queue/auto-20261212-162-warts-from-frogs%2Bodia/1.jpg" width="220" alt="auto-20261212-162-warts-from-frogs+odia"></td><td><img src="queue/auto-20261212-162-warts-from-frogs/1.jpg" width="220" alt="auto-20261212-162-warts-from-frogs"></td><td><img src="queue/auto-20261212-161-dont-pop-blisters%2Bodia/1.jpg" width="220" alt="auto-20261212-161-dont-pop-blisters+odia"></td></tr>
-<tr><td><img src="queue/auto-20261212-161-dont-pop-blisters/1.jpg" width="220" alt="auto-20261212-161-dont-pop-blisters"></td><td>🎬</td><td><img src="queue/auto-20261212-160-hair-dye-allergy%2Bodia/1.jpg" width="220" alt="auto-20261212-160-hair-dye-allergy+odia"></td></tr>
-<tr><td><img src="queue/auto-20261212-160-hair-dye-allergy/1.jpg" width="220" alt="auto-20261212-160-hair-dye-allergy"></td><td><img src="queue/auto-20261212-159-fungal-poor-hygiene%2Bodia/1.jpg" width="220" alt="auto-20261212-159-fungal-poor-hygiene+odia"></td><td><img src="queue/auto-20261212-159-fungal-poor-hygiene/1.jpg" width="220" alt="auto-20261212-159-fungal-poor-hygiene"></td></tr>
-<tr><td>🎬</td><td><img src="queue/auto-20261212-158-neem-paste-caution%2Bodia/1.jpg" width="220" alt="auto-20261212-158-neem-paste-caution+odia"></td><td><img src="queue/auto-20261212-158-neem-paste-caution/1.jpg" width="220" alt="auto-20261212-158-neem-paste-caution"></td></tr>
-<tr><td><img src="queue/auto-20261212-157-skin-and-mind%2Bodia/1.jpg" width="220" alt="auto-20261212-157-skin-and-mind+odia"></td><td><img src="queue/auto-20261212-157-skin-and-mind/1.jpg" width="220" alt="auto-20261212-157-skin-and-mind"></td><td>🎬</td></tr>
-<tr><td><img src="queue/auto-20261212-156-men-need-moisturiser%2Bodia/1.jpg" width="220" alt="auto-20261212-156-men-need-moisturiser+odia"></td><td><img src="queue/auto-20261212-156-men-need-moisturiser/1.jpg" width="220" alt="auto-20261212-156-men-need-moisturiser"></td><td><img src="queue/auto-20261212-155-facials-cure-acne%2Bodia/1.jpg" width="220" alt="auto-20261212-155-facials-cure-acne+odia"></td></tr>
-<tr><td><img src="queue/auto-20261212-155-facials-cure-acne/1.jpg" width="220" alt="auto-20261212-155-facials-cure-acne"></td><td>🎬</td><td><img src="queue/auto-20261212-154-occupational-dermatitis%2Bodia/1.jpg" width="220" alt="auto-20261212-154-occupational-dermatitis+odia"></td></tr>
-<tr><td><img src="queue/auto-20261212-154-occupational-dermatitis/1.jpg" width="220" alt="auto-20261212-154-occupational-dermatitis"></td><td><img src="queue/auto-20261212-153-sunscreen-texture-choice%2Bodia/1.jpg" width="220" alt="auto-20261212-153-sunscreen-texture-choice+odia"></td><td><img src="queue/auto-20261212-153-sunscreen-texture-choice/1.jpg" width="220" alt="auto-20261212-153-sunscreen-texture-choice"></td></tr>
-<tr><td>🎬</td><td><img src="queue/auto-20261212-152-neem-bath-cures%2Bodia/1.jpg" width="220" alt="auto-20261212-152-neem-bath-cures+odia"></td><td><img src="queue/auto-20261212-152-neem-bath-cures/1.jpg" width="220" alt="auto-20261212-152-neem-bath-cures"></td></tr>
-<tr><td><img src="queue/auto-20261212-151-nevus-of-ota%2Bodia/1.jpg" width="220" alt="auto-20261212-151-nevus-of-ota+odia"></td><td><img src="queue/auto-20261212-151-nevus-of-ota/1.jpg" width="220" alt="auto-20261212-151-nevus-of-ota"></td><td>🎬</td></tr>
-<tr><td><img src="queue/auto-20261212-150-kumkum-sindoor-rash%2Bodia/1.jpg" width="220" alt="auto-20261212-150-kumkum-sindoor-rash+odia"></td><td><img src="queue/auto-20261212-150-kumkum-sindoor-rash/1.jpg" width="220" alt="auto-20261212-150-kumkum-sindoor-rash"></td><td><img src="queue/auto-20261212-149-acne-face-mapping%2Bodia/1.jpg" width="220" alt="auto-20261212-149-acne-face-mapping+odia"></td></tr>
-<tr><td><img src="queue/auto-20261212-149-acne-face-mapping/1.jpg" width="220" alt="auto-20261212-149-acne-face-mapping"></td><td>🎬</td><td><img src="queue/auto-20261212-148-seborrheic-dermatitis%2Bodia/1.jpg" width="220" alt="auto-20261212-148-seborrheic-dermatitis+odia"></td></tr>
-<tr><td><img src="queue/auto-20261212-148-seborrheic-dermatitis/1.jpg" width="220" alt="auto-20261212-148-seborrheic-dermatitis"></td><td><img src="queue/auto-20261212-147-mask-strap-acne%2Bodia/1.jpg" width="220" alt="auto-20261212-147-mask-strap-acne+odia"></td><td><img src="queue/auto-20261212-147-mask-strap-acne/1.jpg" width="220" alt="auto-20261212-147-mask-strap-acne"></td></tr>
-<tr><td>🎬</td><td><img src="queue/auto-20261212-146-cracked-fingertips%2Bodia/1.jpg" width="220" alt="auto-20261212-146-cracked-fingertips+odia"></td><td><img src="queue/auto-20261212-146-cracked-fingertips/1.jpg" width="220" alt="auto-20261212-146-cracked-fingertips"></td></tr>
-<tr><td><img src="queue/auto-20261212-145-chronic-urticaria%2Bodia/1.jpg" width="220" alt="auto-20261212-145-chronic-urticaria+odia"></td><td><img src="queue/auto-20261212-145-chronic-urticaria/1.jpg" width="220" alt="auto-20261212-145-chronic-urticaria"></td><td>🎬</td></tr>
-<tr><td><img src="queue/auto-20261212-144-spirit-on-pimples%2Bodia/1.jpg" width="220" alt="auto-20261212-144-spirit-on-pimples+odia"></td><td><img src="queue/auto-20261212-144-spirit-on-pimples/1.jpg" width="220" alt="auto-20261212-144-spirit-on-pimples"></td><td><img src="queue/auto-20261212-143-alcohol-flushing%2Bodia/1.jpg" width="220" alt="auto-20261212-143-alcohol-flushing+odia"></td></tr>
-<tr><td><img src="queue/auto-20261212-143-alcohol-flushing/1.jpg" width="220" alt="auto-20261212-143-alcohol-flushing"></td><td>🎬</td><td><img src="queue/auto-20261212-142-vitiligo-treatment-options%2Bodia/1.jpg" width="220" alt="auto-20261212-142-vitiligo-treatment-options+odia"></td></tr>
-<tr><td><img src="queue/auto-20261212-142-vitiligo-treatment-options/1.jpg" width="220" alt="auto-20261212-142-vitiligo-treatment-options"></td><td><img src="queue/auto-20261212-141-sun-dries-acne%2Bodia/1.jpg" width="220" alt="auto-20261212-141-sun-dries-acne+odia"></td><td><img src="queue/auto-20261212-141-sun-dries-acne/1.jpg" width="220" alt="auto-20261212-141-sun-dries-acne"></td></tr>
-<tr><td>🎬</td><td><img src="queue/auto-20261212-140-no-kitchen-scrubs-acne%2Bodia/1.jpg" width="220" alt="auto-20261212-140-no-kitchen-scrubs-acne+odia"></td><td><img src="queue/auto-20261212-140-no-kitchen-scrubs-acne/1.jpg" width="220" alt="auto-20261212-140-no-kitchen-scrubs-acne"></td></tr>
-<tr><td><img src="queue/auto-20261212-139-papular-urticaria%2Bodia/1.jpg" width="220" alt="auto-20261212-139-papular-urticaria+odia"></td><td><img src="queue/auto-20261212-139-papular-urticaria/1.jpg" width="220" alt="auto-20261212-139-papular-urticaria"></td><td>🎬</td></tr>
-<tr><td><img src="queue/auto-20261212-138-wide-tooth-comb-wet%2Bodia/1.jpg" width="220" alt="auto-20261212-138-wide-tooth-comb-wet+odia"></td><td><img src="queue/auto-20261212-138-wide-tooth-comb-wet/1.jpg" width="220" alt="auto-20261212-138-wide-tooth-comb-wet"></td><td><img src="queue/auto-20261212-137-dermatologist-only-cosmetic%2Bodia/1.jpg" width="220" alt="auto-20261212-137-dermatologist-only-cosmetic+odia"></td></tr>
-<tr><td><img src="queue/auto-20261212-137-dermatologist-only-cosmetic/1.jpg" width="220" alt="auto-20261212-137-dermatologist-only-cosmetic"></td><td>🎬</td><td><img src="queue/auto-20261212-136-hirsutism%2Bodia/1.jpg" width="220" alt="auto-20261212-136-hirsutism+odia"></td></tr>
-<tr><td><img src="queue/auto-20261212-136-hirsutism/1.jpg" width="220" alt="auto-20261212-136-hirsutism"></td><td><img src="queue/auto-20261212-135-coconut-oil-where%2Bodia/1.jpg" width="220" alt="auto-20261212-135-coconut-oil-where+odia"></td><td><img src="queue/auto-20261212-135-coconut-oil-where/1.jpg" width="220" alt="auto-20261212-135-coconut-oil-where"></td></tr>
-<tr><td>🎬</td><td><img src="queue/auto-20261212-134-hundred-brush-strokes%2Bodia/1.jpg" width="220" alt="auto-20261212-134-hundred-brush-strokes+odia"></td><td><img src="queue/auto-20261212-134-hundred-brush-strokes/1.jpg" width="220" alt="auto-20261212-134-hundred-brush-strokes"></td></tr>
-<tr><td><img src="queue/auto-20261212-133-recurring-boils%2Bodia/1.jpg" width="220" alt="auto-20261212-133-recurring-boils+odia"></td><td><img src="queue/auto-20261212-133-recurring-boils/1.jpg" width="220" alt="auto-20261212-133-recurring-boils"></td><td>🎬</td></tr>
-<tr><td><img src="queue/auto-20261212-132-check-kids-hair-lice%2Bodia/1.jpg" width="220" alt="auto-20261212-132-check-kids-hair-lice+odia"></td><td><img src="queue/auto-20261212-132-check-kids-hair-lice/1.jpg" width="220" alt="auto-20261212-132-check-kids-hair-lice"></td><td><img src="queue/auto-20261212-131-write-questions-down%2Bodia/1.jpg" width="220" alt="auto-20261212-131-write-questions-down+odia"></td></tr>
-<tr><td><img src="queue/auto-20261212-131-write-questions-down/1.jpg" width="220" alt="auto-20261212-131-write-questions-down"></td><td>🎬</td><td><img src="queue/auto-20261212-130-minoxidil-explained%2Bodia/1.jpg" width="220" alt="auto-20261212-130-minoxidil-explained+odia"></td></tr>
-<tr><td><img src="queue/auto-20261212-130-minoxidil-explained/1.jpg" width="220" alt="auto-20261212-130-minoxidil-explained"></td><td><img src="queue/auto-20261212-129-fungus-only-summer%2Bodia/1.jpg" width="220" alt="auto-20261212-129-fungus-only-summer+odia"></td><td><img src="queue/auto-20261212-129-fungus-only-summer/1.jpg" width="220" alt="auto-20261212-129-fungus-only-summer"></td></tr>
-<tr><td>🎬</td><td><img src="queue/auto-20261212-128-mole-self-check%2Bodia/1.jpg" width="220" alt="auto-20261212-128-mole-self-check+odia"></td><td><img src="queue/auto-20261212-128-mole-self-check/1.jpg" width="220" alt="auto-20261212-128-mole-self-check"></td></tr>
-<tr><td><img src="queue/auto-20261212-127-scabies-treatment-steps%2Bodia/1.jpg" width="220" alt="auto-20261212-127-scabies-treatment-steps+odia"></td><td><img src="queue/auto-20261212-127-scabies-treatment-steps/1.jpg" width="220" alt="auto-20261212-127-scabies-treatment-steps"></td><td>🎬</td></tr>
-<tr><td><img src="queue/auto-20261212-126-onion-juice-regrows%2Bodia/1.jpg" width="220" alt="auto-20261212-126-onion-juice-regrows+odia"></td><td><img src="queue/auto-20261212-126-onion-juice-regrows/1.jpg" width="220" alt="auto-20261212-126-onion-juice-regrows"></td><td><img src="queue/auto-20261212-125-mild-body-cleanser%2Bodia/1.jpg" width="220" alt="auto-20261212-125-mild-body-cleanser+odia"></td></tr>
-<tr><td><img src="queue/auto-20261212-125-mild-body-cleanser/1.jpg" width="220" alt="auto-20261212-125-mild-body-cleanser"></td><td>🎬</td><td><img src="queue/auto-20261212-124-vitiligo-grafting%2Bodia/1.jpg" width="220" alt="auto-20261212-124-vitiligo-grafting+odia"></td></tr>
-<tr><td><img src="queue/auto-20261212-124-vitiligo-grafting/1.jpg" width="220" alt="auto-20261212-124-vitiligo-grafting"></td><td><img src="queue/auto-20261212-123-remove-makeup-gently%2Bodia/1.jpg" width="220" alt="auto-20261212-123-remove-makeup-gently+odia"></td><td><img src="queue/auto-20261212-123-remove-makeup-gently/1.jpg" width="220" alt="auto-20261212-123-remove-makeup-gently"></td></tr>
-<tr><td>🎬</td><td><img src="queue/auto-20261212-122-hair-serum-regrowth%2Bodia/1.jpg" width="220" alt="auto-20261212-122-hair-serum-regrowth+odia"></td><td><img src="queue/auto-20261212-122-hair-serum-regrowth/1.jpg" width="220" alt="auto-20261212-122-hair-serum-regrowth"></td></tr>
-<tr><td><img src="queue/auto-20261212-121-fixed-drug-eruption%2Bodia/1.jpg" width="220" alt="auto-20261212-121-fixed-drug-eruption+odia"></td><td><img src="queue/auto-20261212-121-fixed-drug-eruption/1.jpg" width="220" alt="auto-20261212-121-fixed-drug-eruption"></td><td>🎬</td></tr>
-<tr><td><img src="queue/auto-20261212-120-ringworm-pets%2Bodia/1.jpg" width="220" alt="auto-20261212-120-ringworm-pets+odia"></td><td><img src="queue/auto-20261212-120-ringworm-pets/1.jpg" width="220" alt="auto-20261212-120-ringworm-pets"></td><td><img src="queue/auto-20261212-119-tingling-means-working%2Bodia/1.jpg" width="220" alt="auto-20261212-119-tingling-means-working+odia"></td></tr>
-<tr><td><img src="queue/auto-20261212-119-tingling-means-working/1.jpg" width="220" alt="auto-20261212-119-tingling-means-working"></td><td>🎬</td><td><img src="queue/auto-20261212-118-b12-deficiency-skin%2Bodia/1.jpg" width="220" alt="auto-20261212-118-b12-deficiency-skin+odia"></td></tr>
-<tr><td><img src="queue/auto-20261212-118-b12-deficiency-skin/1.jpg" width="220" alt="auto-20261212-118-b12-deficiency-skin"></td><td><img src="queue/auto-20261212-117-clean-spectacle-pads%2Bodia/1.jpg" width="220" alt="auto-20261212-117-clean-spectacle-pads+odia"></td><td><img src="queue/auto-20261212-117-clean-spectacle-pads/1.jpg" width="220" alt="auto-20261212-117-clean-spectacle-pads"></td></tr>
-<tr><td>🎬</td><td><img src="queue/auto-20261212-116-dandruff-shampoo-contact%2Bodia/1.jpg" width="220" alt="auto-20261212-116-dandruff-shampoo-contact+odia"></td><td><img src="queue/auto-20261212-116-dandruff-shampoo-contact/1.jpg" width="220" alt="auto-20261212-116-dandruff-shampoo-contact"></td></tr>
-<tr><td><img src="queue/auto-20261212-115-childhood-eczema%2Bodia/1.jpg" width="220" alt="auto-20261212-115-childhood-eczema+odia"></td><td><img src="queue/auto-20261212-115-childhood-eczema/1.jpg" width="220" alt="auto-20261212-115-childhood-eczema"></td><td>🎬</td></tr>
-<tr><td><img src="queue/auto-20261212-114-blood-test-skin-allergy%2Bodia/1.jpg" width="220" alt="auto-20261212-114-blood-test-skin-allergy+odia"></td><td><img src="queue/auto-20261212-114-blood-test-skin-allergy/1.jpg" width="220" alt="auto-20261212-114-blood-test-skin-allergy"></td><td><img src="queue/auto-20261212-113-corn-pads-caution%2Bodia/1.jpg" width="220" alt="auto-20261212-113-corn-pads-caution+odia"></td></tr>
-<tr><td><img src="queue/auto-20261212-113-corn-pads-caution/1.jpg" width="220" alt="auto-20261212-113-corn-pads-caution"></td><td>🎬</td><td><img src="queue/auto-20261212-112-woods-lamp%2Bodia/1.jpg" width="220" alt="auto-20261212-112-woods-lamp+odia"></td></tr>
-<tr><td><img src="queue/auto-20261212-112-woods-lamp/1.jpg" width="220" alt="auto-20261212-112-woods-lamp"></td><td><img src="queue/auto-20261212-111-dandruff-causes-baldness%2Bodia/1.jpg" width="220" alt="auto-20261212-111-dandruff-causes-baldness+odia"></td><td><img src="queue/auto-20261212-111-dandruff-causes-baldness/1.jpg" width="220" alt="auto-20261212-111-dandruff-causes-baldness"></td></tr>
-<tr><td>🎬</td><td><img src="queue/auto-20261212-110-skin-tags-friction%2Bodia/1.jpg" width="220" alt="auto-20261212-110-skin-tags-friction+odia"></td><td><img src="queue/auto-20261212-110-skin-tags-friction/1.jpg" width="220" alt="auto-20261212-110-skin-tags-friction"></td></tr>
-<tr><td><img src="queue/auto-20261212-109-hair-transplant-basics%2Bodia/1.jpg" width="220" alt="auto-20261212-109-hair-transplant-basics+odia"></td><td><img src="queue/auto-20261212-109-hair-transplant-basics/1.jpg" width="220" alt="auto-20261212-109-hair-transplant-basics"></td><td>🎬</td></tr>
-<tr><td><img src="queue/auto-20261212-108-sunscreen-and-acne-meds%2Bodia/1.jpg" width="220" alt="auto-20261212-108-sunscreen-and-acne-meds+odia"></td><td><img src="queue/auto-20261212-108-sunscreen-and-acne-meds/1.jpg" width="220" alt="auto-20261212-108-sunscreen-and-acne-meds"></td><td><img src="queue/auto-20261212-107-lip-balm-addiction%2Bodia/1.jpg" width="220" alt="auto-20261212-107-lip-balm-addiction+odia"></td></tr>
-<tr><td><img src="queue/auto-20261212-107-lip-balm-addiction/1.jpg" width="220" alt="auto-20261212-107-lip-balm-addiction"></td><td>🎬</td><td><img src="queue/auto-20261212-106-xanthelasma%2Bodia/1.jpg" width="220" alt="auto-20261212-106-xanthelasma+odia"></td></tr>
-<tr><td><img src="queue/auto-20261212-106-xanthelasma/1.jpg" width="220" alt="auto-20261212-106-xanthelasma"></td><td><img src="queue/auto-20261212-105-hair-oil-off-forehead%2Bodia/1.jpg" width="220" alt="auto-20261212-105-hair-oil-off-forehead+odia"></td><td><img src="queue/auto-20261212-105-hair-oil-off-forehead/1.jpg" width="220" alt="auto-20261212-105-hair-oil-off-forehead"></td></tr>
-<tr><td>🎬</td><td><img src="queue/auto-20261212-104-allergy-after-years%2Bodia/1.jpg" width="220" alt="auto-20261212-104-allergy-after-years+odia"></td><td><img src="queue/auto-20261212-104-allergy-after-years/1.jpg" width="220" alt="auto-20261212-104-allergy-after-years"></td></tr>
-<tr><td><img src="queue/auto-20261212-103-microneedling-aftercare%2Bodia/1.jpg" width="220" alt="auto-20261212-103-microneedling-aftercare+odia"></td><td><img src="queue/auto-20261212-103-microneedling-aftercare/1.jpg" width="220" alt="auto-20261212-103-microneedling-aftercare"></td><td>🎬</td></tr>
-<tr><td><img src="queue/auto-20261212-102-lip-scrub-skip%2Bodia/1.jpg" width="220" alt="auto-20261212-102-lip-scrub-skip+odia"></td><td><img src="queue/auto-20261212-102-lip-scrub-skip/1.jpg" width="220" alt="auto-20261212-102-lip-scrub-skip"></td><td><img src="queue/auto-20261212-101-glycerin-budget%2Bodia/1.jpg" width="220" alt="auto-20261212-101-glycerin-budget+odia"></td></tr>
-<tr><td><img src="queue/auto-20261212-101-glycerin-budget/1.jpg" width="220" alt="auto-20261212-101-glycerin-budget"></td><td>🎬</td><td><img src="queue/auto-20261212-100-hair-pulling-habit%2Bodia/1.jpg" width="220" alt="auto-20261212-100-hair-pulling-habit+odia"></td></tr>
-<tr><td><img src="queue/auto-20261212-100-hair-pulling-habit/1.jpg" width="220" alt="auto-20261212-100-hair-pulling-habit"></td><td><img src="queue/auto-20261212-099-hydrogen-peroxide-wounds%2Bodia/1.jpg" width="220" alt="auto-20261212-099-hydrogen-peroxide-wounds+odia"></td><td><img src="queue/auto-20261212-099-hydrogen-peroxide-wounds/1.jpg" width="220" alt="auto-20261212-099-hydrogen-peroxide-wounds"></td></tr>
-<tr><td>🎬</td><td><img src="queue/auto-20261212-098-treat-whole-area-acne%2Bodia/1.jpg" width="220" alt="auto-20261212-098-treat-whole-area-acne+odia"></td><td><img src="queue/auto-20261212-098-treat-whole-area-acne/1.jpg" width="220" alt="auto-20261212-098-treat-whole-area-acne"></td></tr>
-<tr><td><img src="queue/auto-20261212-097-lichen-planus-pigmentosus%2Bodia/1.jpg" width="220" alt="auto-20261212-097-lichen-planus-pigmentosus+odia"></td><td><img src="queue/auto-20261212-097-lichen-planus-pigmentosus/1.jpg" width="220" alt="auto-20261212-097-lichen-planus-pigmentosus"></td><td>🎬</td></tr>
-<tr><td><img src="queue/auto-20261212-096-leprosy-spreads-by-touch%2Bodia/1.jpg" width="220" alt="auto-20261212-096-leprosy-spreads-by-touch+odia"></td><td><img src="queue/auto-20261212-096-leprosy-spreads-by-touch/1.jpg" width="220" alt="auto-20261212-096-leprosy-spreads-by-touch"></td><td><img src="queue/auto-20261212-095-rinse-detergent-well%2Bodia/1.jpg" width="220" alt="auto-20261212-095-rinse-detergent-well+odia"></td></tr>
-<tr><td><img src="queue/auto-20261212-095-rinse-detergent-well/1.jpg" width="220" alt="auto-20261212-095-rinse-detergent-well"></td><td>🎬</td><td><img src="queue/auto-20261212-094-retinoid-types%2Bodia/1.jpg" width="220" alt="auto-20261212-094-retinoid-types+odia"></td></tr>
-<tr><td><img src="queue/auto-20261212-094-retinoid-types/1.jpg" width="220" alt="auto-20261212-094-retinoid-types"></td><td><img src="queue/auto-20261212-093-wash-stored-blankets%2Bodia/1.jpg" width="220" alt="auto-20261212-093-wash-stored-blankets+odia"></td><td><img src="queue/auto-20261212-093-wash-stored-blankets/1.jpg" width="220" alt="auto-20261212-093-wash-stored-blankets"></td></tr>
-<tr><td>🎬</td><td><img src="queue/auto-20261212-092-raw-garlic-cures%2Bodia/1.jpg" width="220" alt="auto-20261212-092-raw-garlic-cures+odia"></td><td><img src="queue/auto-20261212-092-raw-garlic-cures/1.jpg" width="220" alt="auto-20261212-092-raw-garlic-cures"></td></tr>
-<tr><td><img src="queue/auto-20261212-091-hand-eczema%2Bodia/1.jpg" width="220" alt="auto-20261212-091-hand-eczema+odia"></td><td><img src="queue/auto-20261212-091-hand-eczema/1.jpg" width="220" alt="auto-20261212-091-hand-eczema"></td><td>🎬</td></tr>
-<tr><td><img src="queue/auto-20261212-090-dont-scratch-warts%2Bodia/1.jpg" width="220" alt="auto-20261212-090-dont-scratch-warts+odia"></td><td><img src="queue/auto-20261212-090-dont-scratch-warts/1.jpg" width="220" alt="auto-20261212-090-dont-scratch-warts"></td><td><img src="queue/auto-20261212-089-pure-gold-no-rash%2Bodia/1.jpg" width="220" alt="auto-20261212-089-pure-gold-no-rash+odia"></td></tr>
-<tr><td><img src="queue/auto-20261212-089-pure-gold-no-rash/1.jpg" width="220" alt="auto-20261212-089-pure-gold-no-rash"></td><td>🎬</td><td><img src="queue/auto-20261212-088-pityriasis-rosea%2Bodia/1.jpg" width="220" alt="auto-20261212-088-pityriasis-rosea+odia"></td></tr>
-<tr><td><img src="queue/auto-20261212-088-pityriasis-rosea/1.jpg" width="220" alt="auto-20261212-088-pityriasis-rosea"></td><td><img src="queue/auto-20261212-087-elderly-nail-help%2Bodia/1.jpg" width="220" alt="auto-20261212-087-elderly-nail-help+odia"></td><td><img src="queue/auto-20261212-087-elderly-nail-help/1.jpg" width="220" alt="auto-20261212-087-elderly-nail-help"></td></tr>
-<tr><td>🎬</td><td><img src="queue/auto-20261212-086-salon-tool-hygiene%2Bodia/1.jpg" width="220" alt="auto-20261212-086-salon-tool-hygiene+odia"></td><td><img src="queue/auto-20261212-086-salon-tool-hygiene/1.jpg" width="220" alt="auto-20261212-086-salon-tool-hygiene"></td></tr>
-<tr><td><img src="queue/auto-20261212-085-perioral-dermatitis%2Bodia/1.jpg" width="220" alt="auto-20261212-085-perioral-dermatitis+odia"></td><td><img src="queue/auto-20261212-085-perioral-dermatitis/1.jpg" width="220" alt="auto-20261212-085-perioral-dermatitis"></td><td>🎬</td></tr>
-<tr><td><img src="queue/auto-20261212-084-apple-cider-vinegar-toner%2Bodia/1.jpg" width="220" alt="auto-20261212-084-apple-cider-vinegar-toner+odia"></td><td><img src="queue/auto-20261212-084-apple-cider-vinegar-toner/1.jpg" width="220" alt="auto-20261212-084-apple-cider-vinegar-toner"></td><td><img src="queue/auto-20261212-083-eyelid-gentle-products%2Bodia/1.jpg" width="220" alt="auto-20261212-083-eyelid-gentle-products+odia"></td></tr>
-<tr><td><img src="queue/auto-20261212-083-eyelid-gentle-products/1.jpg" width="220" alt="auto-20261212-083-eyelid-gentle-products"></td><td>🎬</td><td><img src="queue/auto-20261212-082-paronychia%2Bodia/1.jpg" width="220" alt="auto-20261212-082-paronychia+odia"></td></tr>
-<tr><td><img src="queue/auto-20261212-082-paronychia/1.jpg" width="220" alt="auto-20261212-082-paronychia"></td><td><img src="queue/auto-20261212-081-petroleum-jelly-clogs%2Bodia/1.jpg" width="220" alt="auto-20261212-081-petroleum-jelly-clogs+odia"></td><td><img src="queue/auto-20261212-081-petroleum-jelly-clogs/1.jpg" width="220" alt="auto-20261212-081-petroleum-jelly-clogs"></td></tr>
-<tr><td>🎬</td><td><img src="queue/auto-20261212-080-count-not-panic-shedding%2Bodia/1.jpg" width="220" alt="auto-20261212-080-count-not-panic-shedding+odia"></td><td><img src="queue/auto-20261212-080-count-not-panic-shedding/1.jpg" width="220" alt="auto-20261212-080-count-not-panic-shedding"></td></tr>
-<tr><td><img src="queue/auto-20261212-079-ichthyosis%2Bodia/1.jpg" width="220" alt="auto-20261212-079-ichthyosis+odia"></td><td><img src="queue/auto-20261212-079-ichthyosis/1.jpg" width="220" alt="auto-20261212-079-ichthyosis"></td><td>🎬</td></tr>
-<tr><td><img src="queue/auto-20261212-078-holy-dip-skin-care%2Bodia/1.jpg" width="220" alt="auto-20261212-078-holy-dip-skin-care+odia"></td><td><img src="queue/auto-20261212-078-holy-dip-skin-care/1.jpg" width="220" alt="auto-20261212-078-holy-dip-skin-care"></td><td><img src="queue/auto-20261212-077-dark-skin-no-cancer%2Bodia/1.jpg" width="220" alt="auto-20261212-077-dark-skin-no-cancer+odia"></td></tr>
-<tr><td><img src="queue/auto-20261212-077-dark-skin-no-cancer/1.jpg" width="220" alt="auto-20261212-077-dark-skin-no-cancer"></td><td>🎬</td><td><img src="queue/auto-20261212-076-ceramides-barrier%2Bodia/1.jpg" width="220" alt="auto-20261212-076-ceramides-barrier+odia"></td></tr>
-<tr><td><img src="queue/auto-20261212-076-ceramides-barrier/1.jpg" width="220" alt="auto-20261212-076-ceramides-barrier"></td><td><img src="queue/auto-20261212-075-moisturise-nails%2Bodia/1.jpg" width="220" alt="auto-20261212-075-moisturise-nails+odia"></td><td><img src="queue/auto-20261212-075-moisturise-nails/1.jpg" width="220" alt="auto-20261212-075-moisturise-nails"></td></tr>
-<tr><td>🎬</td><td><img src="queue/auto-20261212-074-steroid-phobia%2Bodia/1.jpg" width="220" alt="auto-20261212-074-steroid-phobia+odia"></td><td><img src="queue/auto-20261212-074-steroid-phobia/1.jpg" width="220" alt="auto-20261212-074-steroid-phobia"></td></tr>
-<tr><td><img src="queue/auto-20261212-073-piercing-aftercare%2Bodia/1.jpg" width="220" alt="auto-20261212-073-piercing-aftercare+odia"></td><td><img src="queue/auto-20261212-073-piercing-aftercare/1.jpg" width="220" alt="auto-20261212-073-piercing-aftercare"></td><td>🎬</td></tr>
-<tr><td><img src="queue/auto-20261212-072-kite-flying-sun%2Bodia/1.jpg" width="220" alt="auto-20261212-072-kite-flying-sun+odia"></td><td><img src="queue/auto-20261212-072-kite-flying-sun/1.jpg" width="220" alt="auto-20261212-072-kite-flying-sun"></td><td><img src="queue/auto-20261212-071-heat-tool-lowest%2Bodia/1.jpg" width="220" alt="auto-20261212-071-heat-tool-lowest+odia"></td></tr>
-<tr><td><img src="queue/auto-20261212-071-heat-tool-lowest/1.jpg" width="220" alt="auto-20261212-071-heat-tool-lowest"></td><td>🎬</td><td><img src="queue/auto-20261212-070-shingles%2Bodia/1.jpg" width="220" alt="auto-20261212-070-shingles+odia"></td></tr>
-<tr><td><img src="queue/auto-20261212-070-shingles/1.jpg" width="220" alt="auto-20261212-070-shingles"></td><td><img src="queue/auto-20261212-069-blue-spot-baby%2Bodia/1.jpg" width="220" alt="auto-20261212-069-blue-spot-baby+odia"></td><td><img src="queue/auto-20261212-069-blue-spot-baby/1.jpg" width="220" alt="auto-20261212-069-blue-spot-baby"></td></tr>
-<tr><td>🎬</td><td><img src="queue/auto-20261212-068-photos-of-flares%2Bodia/1.jpg" width="220" alt="auto-20261212-068-photos-of-flares+odia"></td><td><img src="queue/auto-20261212-068-photos-of-flares/1.jpg" width="220" alt="auto-20261212-068-photos-of-flares"></td></tr>
-<tr><td><img src="queue/auto-20261212-067-female-pattern-hair-loss%2Bodia/1.jpg" width="220" alt="auto-20261212-067-female-pattern-hair-loss+odia"></td><td><img src="queue/auto-20261212-067-female-pattern-hair-loss/1.jpg" width="220" alt="auto-20261212-067-female-pattern-hair-loss"></td><td>🎬</td></tr>
-<tr><td><img src="queue/auto-20261212-066-sunscreen-vitamin-d%2Bodia/1.jpg" width="220" alt="auto-20261212-066-sunscreen-vitamin-d+odia"></td><td><img src="queue/auto-20261212-066-sunscreen-vitamin-d/1.jpg" width="220" alt="auto-20261212-066-sunscreen-vitamin-d"></td><td><img src="queue/auto-20261212-065-urgent-swelling-sign%2Bodia/1.jpg" width="220" alt="auto-20261212-065-urgent-swelling-sign+odia"></td></tr>
-<tr><td><img src="queue/auto-20261212-065-urgent-swelling-sign/1.jpg" width="220" alt="auto-20261212-065-urgent-swelling-sign"></td><td>🎬</td><td><img src="queue/auto-20261212-064-scalp-psoriasis%2Bodia/1.jpg" width="220" alt="auto-20261212-064-scalp-psoriasis+odia"></td></tr>
-<tr><td><img src="queue/auto-20261212-064-scalp-psoriasis/1.jpg" width="220" alt="auto-20261212-064-scalp-psoriasis"></td><td><img src="queue/auto-20261212-063-lip-balm-plain%2Bodia/1.jpg" width="220" alt="auto-20261212-063-lip-balm-plain+odia"></td><td><img src="queue/auto-20261212-063-lip-balm-plain/1.jpg" width="220" alt="auto-20261212-063-lip-balm-plain"></td></tr>
-<tr><td>🎬</td><td><img src="queue/auto-20261212-062-minoxidil-dependence%2Bodia/1.jpg" width="220" alt="auto-20261212-062-minoxidil-dependence+odia"></td><td><img src="queue/auto-20261212-062-minoxidil-dependence/1.jpg" width="220" alt="auto-20261212-062-minoxidil-dependence"></td></tr>
-<tr><td><img src="queue/auto-20261212-061-burns-first-aid%2Bodia/1.jpg" width="220" alt="auto-20261212-061-burns-first-aid+odia"></td><td><img src="queue/auto-20261212-061-burns-first-aid/1.jpg" width="220" alt="auto-20261212-061-burns-first-aid"></td><td>🎬</td></tr>
-<tr><td><img src="queue/auto-20261212-060-dont-mix-actives-start%2Bodia/1.jpg" width="220" alt="auto-20261212-060-dont-mix-actives-start+odia"></td><td><img src="queue/auto-20261212-060-dont-mix-actives-start/1.jpg" width="220" alt="auto-20261212-060-dont-mix-actives-start"></td><td><img src="queue/auto-20261212-059-lice-dirty-hair%2Bodia/1.jpg" width="220" alt="auto-20261212-059-lice-dirty-hair+odia"></td></tr>
-<tr><td><img src="queue/auto-20261212-059-lice-dirty-hair/1.jpg" width="220" alt="auto-20261212-059-lice-dirty-hair"></td><td>🎬</td><td><img src="queue/auto-20261212-058-acne-in-pregnancy%2Bodia/1.jpg" width="220" alt="auto-20261212-058-acne-in-pregnancy+odia"></td></tr>
-<tr><td><img src="queue/auto-20261212-058-acne-in-pregnancy/1.jpg" width="220" alt="auto-20261212-058-acne-in-pregnancy"></td><td><img src="queue/auto-20261212-057-hot-water-bottle-care%2Bodia/1.jpg" width="220" alt="auto-20261212-057-hot-water-bottle-care+odia"></td><td><img src="queue/auto-20261212-057-hot-water-bottle-care/1.jpg" width="220" alt="auto-20261212-057-hot-water-bottle-care"></td></tr>
-<tr><td>🎬</td><td><img src="queue/auto-20261212-056-wait-for-acne-cream%2Bodia/1.jpg" width="220" alt="auto-20261212-056-wait-for-acne-cream+odia"></td><td><img src="queue/auto-20261212-056-wait-for-acne-cream/1.jpg" width="220" alt="auto-20261212-056-wait-for-acne-cream"></td></tr>
-<tr><td><img src="queue/auto-20261212-055-rosacea%2Bodia/1.jpg" width="220" alt="auto-20261212-055-rosacea+odia"></td><td><img src="queue/auto-20261212-055-rosacea/1.jpg" width="220" alt="auto-20261212-055-rosacea"></td><td>🎬</td></tr>
-<tr><td><img src="queue/auto-20261212-054-wipes-replace-washing%2Bodia/1.jpg" width="220" alt="auto-20261212-054-wipes-replace-washing+odia"></td><td><img src="queue/auto-20261212-054-wipes-replace-washing/1.jpg" width="220" alt="auto-20261212-054-wipes-replace-washing"></td><td><img src="queue/auto-20261212-053-no-baking-soda-face%2Bodia/1.jpg" width="220" alt="auto-20261212-053-no-baking-soda-face+odia"></td></tr>
-<tr><td><img src="queue/auto-20261212-053-no-baking-soda-face/1.jpg" width="220" alt="auto-20261212-053-no-baking-soda-face"></td><td>🎬</td><td><img src="queue/auto-20261212-052-keratosis-pilaris%2Bodia/1.jpg" width="220" alt="auto-20261212-052-keratosis-pilaris+odia"></td></tr>
-<tr><td><img src="queue/auto-20261212-052-keratosis-pilaris/1.jpg" width="220" alt="auto-20261212-052-keratosis-pilaris"></td><td><img src="queue/auto-20261212-051-scratching-helps-itch%2Bodia/1.jpg" width="220" alt="auto-20261212-051-scratching-helps-itch+odia"></td><td><img src="queue/auto-20261212-051-scratching-helps-itch/1.jpg" width="220" alt="auto-20261212-051-scratching-helps-itch"></td></tr>
-<tr><td>🎬</td><td><img src="queue/auto-20261212-050-psoriasis-winter-care%2Bodia/1.jpg" width="220" alt="auto-20261212-050-psoriasis-winter-care+odia"></td><td><img src="queue/auto-20261212-050-psoriasis-winter-care/1.jpg" width="220" alt="auto-20261212-050-psoriasis-winter-care"></td></tr>
-<tr><td><img src="queue/auto-20261212-049-pregnancy-itching%2Bodia/1.jpg" width="220" alt="auto-20261212-049-pregnancy-itching+odia"></td><td><img src="queue/auto-20261212-049-pregnancy-itching/1.jpg" width="220" alt="auto-20261212-049-pregnancy-itching"></td><td>🎬</td></tr>
-<tr><td><img src="queue/auto-20261212-048-psoriasis-from-diet%2Bodia/1.jpg" width="220" alt="auto-20261212-048-psoriasis-from-diet+odia"></td><td><img src="queue/auto-20261212-048-psoriasis-from-diet/1.jpg" width="220" alt="auto-20261212-048-psoriasis-from-diet"></td><td><img src="queue/auto-20261212-047-moisturise-shins-elderly%2Bodia/1.jpg" width="220" alt="auto-20261212-047-moisturise-shins-elderly+odia"></td></tr>
-<tr><td><img src="queue/auto-20261212-047-moisturise-shins-elderly/1.jpg" width="220" alt="auto-20261212-047-moisturise-shins-elderly"></td><td>🎬</td><td><img src="queue/auto-20261212-046-elderly-skin-infections%2Bodia/1.jpg" width="220" alt="auto-20261212-046-elderly-skin-infections+odia"></td></tr>
-<tr><td><img src="queue/auto-20261212-046-elderly-skin-infections/1.jpg" width="220" alt="auto-20261212-046-elderly-skin-infections"></td><td><img src="queue/auto-20261212-045-erythema-ab-igne%2Bodia/1.jpg" width="220" alt="auto-20261212-045-erythema-ab-igne+odia"></td><td><img src="queue/auto-20261212-045-erythema-ab-igne/1.jpg" width="220" alt="auto-20261212-045-erythema-ab-igne"></td></tr>
-<tr><td>🎬</td><td><img src="queue/auto-20261212-044-skin-type-never-changes%2Bodia/1.jpg" width="220" alt="auto-20261212-044-skin-type-never-changes+odia"></td><td><img src="queue/auto-20261212-044-skin-type-never-changes/1.jpg" width="220" alt="auto-20261212-044-skin-type-never-changes"></td></tr>
-<tr><td><img src="queue/auto-20261212-043-eyelid-dermatitis%2Bodia/1.jpg" width="220" alt="auto-20261212-043-eyelid-dermatitis+odia"></td><td><img src="queue/auto-20261212-043-eyelid-dermatitis/1.jpg" width="220" alt="auto-20261212-043-eyelid-dermatitis"></td><td>🎬</td></tr>
-<tr><td><img src="queue/auto-20261212-042-psoriasis-dont-pick-scales%2Bodia/1.jpg" width="220" alt="auto-20261212-042-psoriasis-dont-pick-scales+odia"></td><td><img src="queue/auto-20261212-042-psoriasis-dont-pick-scales/1.jpg" width="220" alt="auto-20261212-042-psoriasis-dont-pick-scales"></td><td><img src="queue/auto-20261212-041-wrinkles-only-age%2Bodia/1.jpg" width="220" alt="auto-20261212-041-wrinkles-only-age+odia"></td></tr>
-<tr><td><img src="queue/auto-20261212-041-wrinkles-only-age/1.jpg" width="220" alt="auto-20261212-041-wrinkles-only-age"></td><td>🎬</td><td><img src="queue/auto-20261212-040-rash-with-fever%2Bodia/1.jpg" width="220" alt="auto-20261212-040-rash-with-fever+odia"></td></tr>
-<tr><td><img src="queue/auto-20261212-040-rash-with-fever/1.jpg" width="220" alt="auto-20261212-040-rash-with-fever"></td><td><img src="queue/auto-20261212-039-niacinamide-gentle-start%2Bodia/1.jpg" width="220" alt="auto-20261212-039-niacinamide-gentle-start+odia"></td><td><img src="queue/auto-20261212-039-niacinamide-gentle-start/1.jpg" width="220" alt="auto-20261212-039-niacinamide-gentle-start"></td></tr>
-<tr><td>🎬</td><td><img src="queue/auto-20261212-038-replace-eye-makeup%2Bodia/1.jpg" width="220" alt="auto-20261212-038-replace-eye-makeup+odia"></td><td><img src="queue/auto-20261212-038-replace-eye-makeup/1.jpg" width="220" alt="auto-20261212-038-replace-eye-makeup"></td></tr>
-<tr><td><img src="queue/auto-20261212-037-isotretinoin-explained%2Bodia/1.jpg" width="220" alt="auto-20261212-037-isotretinoin-explained+odia"></td><td><img src="queue/auto-20261212-037-isotretinoin-explained/1.jpg" width="220" alt="auto-20261212-037-isotretinoin-explained"></td><td>🎬</td></tr>
-<tr><td><img src="queue/auto-20261212-036-sindoor-safe-always%2Bodia/1.jpg" width="220" alt="auto-20261212-036-sindoor-safe-always+odia"></td><td><img src="queue/auto-20261212-036-sindoor-safe-always/1.jpg" width="220" alt="auto-20261212-036-sindoor-safe-always"></td><td><img src="queue/auto-20261212-035-new-year-expired-products%2Bodia/1.jpg" width="220" alt="auto-20261212-035-new-year-expired-products+odia"></td></tr>
-<tr><td><img src="queue/auto-20261212-035-new-year-expired-products/1.jpg" width="220" alt="auto-20261212-035-new-year-expired-products"></td><td>🎬</td><td><img src="queue/auto-20261212-034-male-pattern-hair-loss%2Bodia/1.jpg" width="220" alt="auto-20261212-034-male-pattern-hair-loss+odia"></td></tr>
-<tr><td><img src="queue/auto-20261212-034-male-pattern-hair-loss/1.jpg" width="220" alt="auto-20261212-034-male-pattern-hair-loss"></td><td><img src="queue/auto-20261212-033-white-patch-worms%2Bodia/1.jpg" width="220" alt="auto-20261212-033-white-patch-worms+odia"></td><td><img src="queue/auto-20261212-033-white-patch-worms/1.jpg" width="220" alt="auto-20261212-033-white-patch-worms"></td></tr>
-<tr><td>🎬</td><td><img src="queue/auto-20261212-032-cream-on-clean-dry-skin%2Bodia/1.jpg" width="220" alt="auto-20261212-032-cream-on-clean-dry-skin+odia"></td><td><img src="queue/auto-20261212-032-cream-on-clean-dry-skin/1.jpg" width="220" alt="auto-20261212-032-cream-on-clean-dry-skin"></td></tr>
-<tr><td><img src="queue/auto-20261212-031-comedone-extraction%2Bodia/1.jpg" width="220" alt="auto-20261212-031-comedone-extraction+odia"></td><td><img src="queue/auto-20261212-031-comedone-extraction/1.jpg" width="220" alt="auto-20261212-031-comedone-extraction"></td><td>🎬</td></tr>
-<tr><td><img src="queue/auto-20261212-030-vitamin-c-storage%2Bodia/1.jpg" width="220" alt="auto-20261212-030-vitamin-c-storage+odia"></td><td><img src="queue/auto-20261212-030-vitamin-c-storage/1.jpg" width="220" alt="auto-20261212-030-vitamin-c-storage"></td><td><img src="queue/auto-20261212-029-herbal-hair-dye-safe%2Bodia/1.jpg" width="220" alt="auto-20261212-029-herbal-hair-dye-safe+odia"></td></tr>
-<tr><td><img src="queue/auto-20261212-029-herbal-hair-dye-safe/1.jpg" width="220" alt="auto-20261212-029-herbal-hair-dye-safe"></td><td>🎬</td><td><img src="queue/auto-20261212-028-oral-steroid-course%2Bodia/1.jpg" width="220" alt="auto-20261212-028-oral-steroid-course+odia"></td></tr>
-<tr><td><img src="queue/auto-20261212-028-oral-steroid-course/1.jpg" width="220" alt="auto-20261212-028-oral-steroid-course"></td><td><img src="queue/auto-20261212-027-loose-hairstyles%2Bodia/1.jpg" width="220" alt="auto-20261212-027-loose-hairstyles+odia"></td><td><img src="queue/auto-20261212-027-loose-hairstyles/1.jpg" width="220" alt="auto-20261212-027-loose-hairstyles"></td></tr>
-<tr><td>🎬</td><td><img src="queue/auto-20261212-026-shingles-circle-belief%2Bodia/1.jpg" width="220" alt="auto-20261212-026-shingles-circle-belief+odia"></td><td><img src="queue/auto-20261212-026-shingles-circle-belief/1.jpg" width="220" alt="auto-20261212-026-shingles-circle-belief"></td></tr>
-<tr><td><img src="queue/auto-20261212-025-acne-maintenance%2Bodia/1.jpg" width="220" alt="auto-20261212-025-acne-maintenance+odia"></td><td><img src="queue/auto-20261212-025-acne-maintenance/1.jpg" width="220" alt="auto-20261212-025-acne-maintenance"></td><td>🎬</td></tr>
-<tr><td><img src="queue/auto-20261212-024-alcohol-aftershave%2Bodia/1.jpg" width="220" alt="auto-20261212-024-alcohol-aftershave+odia"></td><td><img src="queue/auto-20261212-024-alcohol-aftershave/1.jpg" width="220" alt="auto-20261212-024-alcohol-aftershave"></td><td><img src="queue/auto-20261212-023-read-the-leaflet%2Bodia/1.jpg" width="220" alt="auto-20261212-023-read-the-leaflet+odia"></td></tr>
-<tr><td><img src="queue/auto-20261212-023-read-the-leaflet/1.jpg" width="220" alt="auto-20261212-023-read-the-leaflet"></td><td>🎬</td><td><img src="queue/auto-20261212-022-menopause-skin%2Bodia/1.jpg" width="220" alt="auto-20261212-022-menopause-skin+odia"></td></tr>
-<tr><td><img src="queue/auto-20261212-022-menopause-skin/1.jpg" width="220" alt="auto-20261212-022-menopause-skin"></td><td><img src="queue/auto-20261212-021-mustard-oil-baby%2Bodia/1.jpg" width="220" alt="auto-20261212-021-mustard-oil-baby+odia"></td><td><img src="queue/auto-20261212-021-mustard-oil-baby/1.jpg" width="220" alt="auto-20261212-021-mustard-oil-baby"></td></tr>
-<tr><td>🎬</td><td><img src="queue/auto-20261212-020-salicylic-blackheads%2Bodia/1.jpg" width="220" alt="auto-20261212-020-salicylic-blackheads+odia"></td><td><img src="queue/auto-20261212-020-salicylic-blackheads/1.jpg" width="220" alt="auto-20261212-020-salicylic-blackheads"></td></tr>
-<tr><td><img src="queue/auto-20261212-019-applying-several-creams%2Bodia/1.jpg" width="220" alt="auto-20261212-019-applying-several-creams+odia"></td><td><img src="queue/auto-20261212-019-applying-several-creams/1.jpg" width="220" alt="auto-20261212-019-applying-several-creams"></td><td>🎬</td></tr>
-<tr><td><img src="queue/auto-20261212-018-dermatologist-creams-steroids%2Bodia/1.jpg" width="220" alt="auto-20261212-018-dermatologist-creams-steroids+odia"></td><td><img src="queue/auto-20261212-018-dermatologist-creams-steroids/1.jpg" width="220" alt="auto-20261212-018-dermatologist-creams-steroids"></td><td><img src="queue/auto-20261212-017-gym-mat-own%2Bodia/1.jpg" width="220" alt="auto-20261212-017-gym-mat-own+odia"></td></tr>
-<tr><td><img src="queue/auto-20261212-017-gym-mat-own/1.jpg" width="220" alt="auto-20261212-017-gym-mat-own"></td><td>🎬</td><td><img src="queue/auto-20261212-016-dark-circles-treatment%2Bodia/1.jpg" width="220" alt="auto-20261212-016-dark-circles-treatment+odia"></td></tr>
-<tr><td><img src="queue/auto-20261212-016-dark-circles-treatment/1.jpg" width="220" alt="auto-20261212-016-dark-circles-treatment"></td><td><img src="queue/auto-20261212-015-no-makeup-before-visit%2Bodia/1.jpg" width="220" alt="auto-20261212-015-no-makeup-before-visit+odia"></td><td><img src="queue/auto-20261212-015-no-makeup-before-visit/1.jpg" width="220" alt="auto-20261212-015-no-makeup-before-visit"></td></tr>
-<tr><td>🎬</td><td><img src="queue/auto-20261212-014-white-spots-nails-calcium%2Bodia/1.jpg" width="220" alt="auto-20261212-014-white-spots-nails-calcium+odia"></td><td><img src="queue/auto-20261212-014-white-spots-nails-calcium/1.jpg" width="220" alt="auto-20261212-014-white-spots-nails-calcium"></td></tr>
-<tr><td><img src="queue/auto-20261212-013-pcos-acne%2Bodia/1.jpg" width="220" alt="auto-20261212-013-pcos-acne+odia"></td><td><img src="queue/auto-20261212-013-pcos-acne/1.jpg" width="220" alt="auto-20261212-013-pcos-acne"></td><td>🎬</td></tr>
-<tr><td><img src="queue/auto-20261212-012-petroleum-jelly-uses%2Bodia/1.jpg" width="220" alt="auto-20261212-012-petroleum-jelly-uses+odia"></td><td><img src="queue/auto-20261212-012-petroleum-jelly-uses/1.jpg" width="220" alt="auto-20261212-012-petroleum-jelly-uses"></td><td><img src="queue/auto-20261212-011-melasma-only-women%2Bodia/1.jpg" width="220" alt="auto-20261212-011-melasma-only-women+odia"></td></tr>
-<tr><td><img src="queue/auto-20261212-011-melasma-only-women/1.jpg" width="220" alt="auto-20261212-011-melasma-only-women"></td><td>🎬</td><td><img src="queue/auto-20261212-010-cryotherapy-explained%2Bodia/1.jpg" width="220" alt="auto-20261212-010-cryotherapy-explained+odia"></td></tr>
-<tr><td><img src="queue/auto-20261212-010-cryotherapy-explained/1.jpg" width="220" alt="auto-20261212-010-cryotherapy-explained"></td><td><img src="queue/auto-20261212-009-short-ingredient-list%2Bodia/1.jpg" width="220" alt="auto-20261212-009-short-ingredient-list+odia"></td><td><img src="queue/auto-20261212-009-short-ingredient-list/1.jpg" width="220" alt="auto-20261212-009-short-ingredient-list"></td></tr>
-<tr><td>🎬</td><td><img src="queue/auto-20261212-008-exercise-shower%2Bodia/1.jpg" width="220" alt="auto-20261212-008-exercise-shower+odia"></td><td><img src="queue/auto-20261212-008-exercise-shower/1.jpg" width="220" alt="auto-20261212-008-exercise-shower"></td></tr>
-<tr><td><img src="queue/auto-20261212-007-cradle-cap%2Bodia/1.jpg" width="220" alt="auto-20261212-007-cradle-cap+odia"></td><td><img src="queue/auto-20261212-007-cradle-cap/1.jpg" width="220" alt="auto-20261212-007-cradle-cap"></td><td>🎬</td></tr>
-<tr><td><img src="queue/auto-20261212-006-pregnancy-all-skincare-unsafe%2Bodia/1.jpg" width="220" alt="auto-20261212-006-pregnancy-all-skincare-unsafe+odia"></td><td><img src="queue/auto-20261212-006-pregnancy-all-skincare-unsafe/1.jpg" width="220" alt="auto-20261212-006-pregnancy-all-skincare-unsafe"></td><td><img src="queue/auto-20261212-005-tinted-sunscreen%2Bodia/1.jpg" width="220" alt="auto-20261212-005-tinted-sunscreen+odia"></td></tr>
-<tr><td><img src="queue/auto-20261212-005-tinted-sunscreen/1.jpg" width="220" alt="auto-20261212-005-tinted-sunscreen"></td><td>🎬</td><td><img src="queue/auto-20261212-004-wound-care-scars%2Bodia/1.jpg" width="220" alt="auto-20261212-004-wound-care-scars+odia"></td></tr>
-<tr><td><img src="queue/auto-20261212-004-wound-care-scars/1.jpg" width="220" alt="auto-20261212-004-wound-care-scars"></td><td><img src="queue/auto-20261212-003-beard-oil-grows%2Bodia/1.jpg" width="220" alt="auto-20261212-003-beard-oil-grows+odia"></td><td><img src="queue/auto-20261212-003-beard-oil-grows/1.jpg" width="220" alt="auto-20261212-003-beard-oil-grows"></td></tr>
-<tr><td>🎬</td><td><img src="queue/auto-20261212-002-conditioner-winter-hair%2Bodia/1.jpg" width="220" alt="auto-20261212-002-conditioner-winter-hair+odia"></td><td><img src="queue/auto-20261212-002-conditioner-winter-hair/1.jpg" width="220" alt="auto-20261212-002-conditioner-winter-hair"></td></tr>
-<tr><td><img src="queue/auto-20261212-001-tattoo-safety%2Bodia/1.jpg" width="220" alt="auto-20261212-001-tattoo-safety+odia"></td><td><img src="queue/auto-20261212-001-tattoo-safety/1.jpg" width="220" alt="auto-20261212-001-tattoo-safety"></td><td>🎬</td></tr>
-<tr><td><img src="queue/auto-20261211-19-keep-nails-short%2Bodia/1.jpg" width="220" alt="auto-20261211-19-keep-nails-short+odia"></td><td><img src="queue/auto-20261211-19-keep-nails-short/1.jpg" width="220" alt="auto-20261211-19-keep-nails-short"></td><td><img src="queue/auto-20261211-18-washing-oily-skin%2Bodia/1.jpg" width="220" alt="auto-20261211-18-washing-oily-skin+odia"></td></tr>
-<tr><td><img src="queue/auto-20261211-18-washing-oily-skin/1.jpg" width="220" alt="auto-20261211-18-washing-oily-skin"></td><td>🎬</td><td><img src="queue/auto-20261211-17-wash-makeup-brushes%2Bodia/1.jpg" width="220" alt="auto-20261211-17-wash-makeup-brushes+odia"></td></tr>
-<tr><td><img src="queue/auto-20261211-17-wash-makeup-brushes/1.jpg" width="220" alt="auto-20261211-17-wash-makeup-brushes"></td><td><img src="queue/auto-20261211-16-laser-on-indian-skin%2Bodia/1.jpg" width="220" alt="auto-20261211-16-laser-on-indian-skin+odia"></td><td><img src="queue/auto-20261211-16-laser-on-indian-skin/1.jpg" width="220" alt="auto-20261211-16-laser-on-indian-skin"></td></tr>
-<tr><td>🎬</td><td><img src="queue/auto-20261211-15-psoriasis-not-contagious%2Bodia/1.jpg" width="220" alt="auto-20261211-15-psoriasis-not-contagious+odia"></td><td><img src="queue/auto-20261211-15-psoriasis-not-contagious/1.jpg" width="220" alt="auto-20261211-15-psoriasis-not-contagious"></td></tr>
-<tr><td><img src="queue/auto-20261211-14-sunscreen-15-minutes%2Bodia/1.jpg" width="220" alt="auto-20261211-14-sunscreen-15-minutes+odia"></td><td><img src="queue/auto-20261211-14-sunscreen-15-minutes/1.jpg" width="220" alt="auto-20261211-14-sunscreen-15-minutes"></td><td>🎬</td></tr>
-<tr><td><img src="queue/auto-20261211-13-adult-acne-treatment%2Bodia/1.jpg" width="220" alt="auto-20261211-13-adult-acne-treatment+odia"></td><td><img src="queue/auto-20261211-13-adult-acne-treatment/1.jpg" width="220" alt="auto-20261211-13-adult-acne-treatment"></td><td><img src="queue/auto-20261211-12-expensive-is-better%2Bodia/1.jpg" width="220" alt="auto-20261211-12-expensive-is-better+odia"></td></tr>
-<tr><td><img src="queue/auto-20261211-12-expensive-is-better/1.jpg" width="220" alt="auto-20261211-12-expensive-is-better"></td><td>🎬</td><td><img src="queue/auto-20261211-11-sleep-is-skincare%2Bodia/1.jpg" width="220" alt="auto-20261211-11-sleep-is-skincare+odia"></td></tr>
-<tr><td><img src="queue/auto-20261211-11-sleep-is-skincare/1.jpg" width="220" alt="auto-20261211-11-sleep-is-skincare"></td><td><img src="queue/auto-20261211-10-hair-scalp-check%2Bodia/1.jpg" width="220" alt="auto-20261211-10-hair-scalp-check+odia"></td><td><img src="queue/auto-20261211-10-hair-scalp-check/1.jpg" width="220" alt="auto-20261211-10-hair-scalp-check"></td></tr>
-<tr><td>🎬</td><td><img src="queue/auto-20261211-09-pores-open-close%2Bodia/1.jpg" width="220" alt="auto-20261211-09-pores-open-close+odia"></td><td><img src="queue/auto-20261211-09-pores-open-close/1.jpg" width="220" alt="auto-20261211-09-pores-open-close"></td></tr>
-<tr><td><img src="queue/auto-20261211-08-clean-phone-screen%2Bodia/1.jpg" width="220" alt="auto-20261211-08-clean-phone-screen+odia"></td><td><img src="queue/auto-20261211-08-clean-phone-screen/1.jpg" width="220" alt="auto-20261211-08-clean-phone-screen"></td><td>🎬</td></tr>
-<tr><td><img src="queue/auto-20261211-07-melasma-treatment%2Bodia/1.jpg" width="220" alt="auto-20261211-07-melasma-treatment+odia"></td><td><img src="queue/auto-20261211-07-melasma-treatment/1.jpg" width="220" alt="auto-20261211-07-melasma-treatment"></td><td><img src="queue/auto-20261211-06-stretch-mark-creams%2Bodia/1.jpg" width="220" alt="auto-20261211-06-stretch-mark-creams+odia"></td></tr>
-<tr><td><img src="queue/auto-20261211-06-stretch-mark-creams/1.jpg" width="220" alt="auto-20261211-06-stretch-mark-creams"></td><td>🎬</td><td><img src="queue/auto-20261211-05-pat-dry-dont-rub%2Bodia/1.jpg" width="220" alt="auto-20261211-05-pat-dry-dont-rub+odia"></td></tr>
-<tr><td><img src="queue/auto-20261211-05-pat-dry-dont-rub/1.jpg" width="220" alt="auto-20261211-05-pat-dry-dont-rub"></td><td><img src="queue/auto-20261211-04-laser-hair-reduction-prep%2Bodia/1.jpg" width="220" alt="auto-20261211-04-laser-hair-reduction-prep+odia"></td><td><img src="queue/auto-20261211-04-laser-hair-reduction-prep/1.jpg" width="220" alt="auto-20261211-04-laser-hair-reduction-prep"></td></tr>
-<tr><td>🎬</td><td><img src="queue/auto-20261211-03-plucking-grey-hair%2Bodia/1.jpg" width="220" alt="auto-20261211-03-plucking-grey-hair+odia"></td><td><img src="queue/auto-20261211-03-plucking-grey-hair/1.jpg" width="220" alt="auto-20261211-03-plucking-grey-hair"></td></tr>
-<tr><td><img src="queue/auto-20261211-02-cotton-under-woollens%2Bodia/1.jpg" width="220" alt="auto-20261211-02-cotton-under-woollens+odia"></td><td><img src="queue/auto-20261211-02-cotton-under-woollens/1.jpg" width="220" alt="auto-20261211-02-cotton-under-woollens"></td><td><img src="queue/auto-20261211-01-chemical-peel-aftercare%2Bodia/1.jpg" width="220" alt="auto-20261211-01-chemical-peel-aftercare+odia"></td></tr>
-<tr><td><img src="queue/auto-20261211-01-chemical-peel-aftercare/1.jpg" width="220" alt="auto-20261211-01-chemical-peel-aftercare"></td></tr>
+<tr><td>🎬</td><td><img src="queue/auto-20261212-256-hidradenitis%2Bodia/1.jpg" width="220" alt="auto-20261212-256-hidradenitis+odia"></td><td><img src="queue/auto-20261212-256-hidradenitis/1.jpg" width="220" alt="auto-20261212-256-hidradenitis"></td></tr>
+<tr><td><img src="queue/auto-20261212-255-summer-no-moisturiser%2Bodia/1.jpg" width="220" alt="auto-20261212-255-summer-no-moisturiser+odia"></td><td><img src="queue/auto-20261212-255-summer-no-moisturiser/1.jpg" width="220" alt="auto-20261212-255-summer-no-moisturiser"></td><td>🎬</td></tr>
+<tr><td><img src="queue/auto-20261212-254-razor-blade-change%2Bodia/1.jpg" width="220" alt="auto-20261212-254-razor-blade-change+odia"></td><td><img src="queue/auto-20261212-254-razor-blade-change/1.jpg" width="220" alt="auto-20261212-254-razor-blade-change"></td><td><img src="queue/auto-20261212-253-psoriasis-treatment-options%2Bodia/1.jpg" width="220" alt="auto-20261212-253-psoriasis-treatment-options+odia"></td></tr>
+<tr><td><img src="queue/auto-20261212-253-psoriasis-treatment-options/1.jpg" width="220" alt="auto-20261212-253-psoriasis-treatment-options"></td><td>🎬</td><td><img src="queue/auto-20261212-252-ringworm-is-a-worm%2Bodia/1.jpg" width="220" alt="auto-20261212-252-ringworm-is-a-worm+odia"></td></tr>
+<tr><td><img src="queue/auto-20261212-252-ringworm-is-a-worm/1.jpg" width="220" alt="auto-20261212-252-ringworm-is-a-worm"></td><td><img src="queue/auto-20261212-251-fragrance-on-label%2Bodia/1.jpg" width="220" alt="auto-20261212-251-fragrance-on-label+odia"></td><td><img src="queue/auto-20261212-251-fragrance-on-label/1.jpg" width="220" alt="auto-20261212-251-fragrance-on-label"></td></tr>
+<tr><td>🎬</td><td><img src="queue/auto-20261212-250-tinea-capitis-children%2Bodia/1.jpg" width="220" alt="auto-20261212-250-tinea-capitis-children+odia"></td><td><img src="queue/auto-20261212-250-tinea-capitis-children/1.jpg" width="220" alt="auto-20261212-250-tinea-capitis-children"></td></tr>
+<tr><td><img src="queue/auto-20261212-249-antihistamines-harmful%2Bodia/1.jpg" width="220" alt="auto-20261212-249-antihistamines-harmful+odia"></td><td><img src="queue/auto-20261212-249-antihistamines-harmful/1.jpg" width="220" alt="auto-20261212-249-antihistamines-harmful"></td><td>🎬</td></tr>
+<tr><td><img src="queue/auto-20261212-248-dont-rub-pigment%2Bodia/1.jpg" width="220" alt="auto-20261212-248-dont-rub-pigment+odia"></td><td><img src="queue/auto-20261212-248-dont-rub-pigment/1.jpg" width="220" alt="auto-20261212-248-dont-rub-pigment"></td><td><img src="queue/auto-20261212-247-stasis-dermatitis%2Bodia/1.jpg" width="220" alt="auto-20261212-247-stasis-dermatitis+odia"></td></tr>
+<tr><td><img src="queue/auto-20261212-247-stasis-dermatitis/1.jpg" width="220" alt="auto-20261212-247-stasis-dermatitis"></td><td>🎬</td><td><img src="queue/auto-20261212-246-hypoallergenic-label%2Bodia/1.jpg" width="220" alt="auto-20261212-246-hypoallergenic-label+odia"></td></tr>
+<tr><td><img src="queue/auto-20261212-246-hypoallergenic-label/1.jpg" width="220" alt="auto-20261212-246-hypoallergenic-label"></td><td><img src="queue/auto-20261212-245-scabies-from-pets%2Bodia/1.jpg" width="220" alt="auto-20261212-245-scabies-from-pets+odia"></td><td><img src="queue/auto-20261212-245-scabies-from-pets/1.jpg" width="220" alt="auto-20261212-245-scabies-from-pets"></td></tr>
+<tr><td>🎬</td><td><img src="queue/auto-20261212-244-plantar-warts%2Bodia/1.jpg" width="220" alt="auto-20261212-244-plantar-warts+odia"></td><td><img src="queue/auto-20261212-244-plantar-warts/1.jpg" width="220" alt="auto-20261212-244-plantar-warts"></td></tr>
+<tr><td><img src="queue/auto-20261212-243-midday-sun%2Bodia/1.jpg" width="220" alt="auto-20261212-243-midday-sun+odia"></td><td><img src="queue/auto-20261212-243-midday-sun/1.jpg" width="220" alt="auto-20261212-243-midday-sun"></td><td>🎬</td></tr>
+<tr><td><img src="queue/auto-20261212-242-glutathione-injections%2Bodia/1.jpg" width="220" alt="auto-20261212-242-glutathione-injections+odia"></td><td><img src="queue/auto-20261212-242-glutathione-injections/1.jpg" width="220" alt="auto-20261212-242-glutathione-injections"></td><td><img src="queue/auto-20261212-241-fingertip-unit%2Bodia/1.jpg" width="220" alt="auto-20261212-241-fingertip-unit+odia"></td></tr>
+<tr><td><img src="queue/auto-20261212-241-fingertip-unit/1.jpg" width="220" alt="auto-20261212-241-fingertip-unit"></td><td>🎬</td><td><img src="queue/auto-20261212-240-riding-gloves-sun%2Bodia/1.jpg" width="220" alt="auto-20261212-240-riding-gloves-sun+odia"></td></tr>
+<tr><td><img src="queue/auto-20261212-240-riding-gloves-sun/1.jpg" width="220" alt="auto-20261212-240-riding-gloves-sun"></td><td><img src="queue/auto-20261212-239-kids-sunscreen-play%2Bodia/1.jpg" width="220" alt="auto-20261212-239-kids-sunscreen-play+odia"></td><td><img src="queue/auto-20261212-239-kids-sunscreen-play/1.jpg" width="220" alt="auto-20261212-239-kids-sunscreen-play"></td></tr>
+<tr><td>🎬</td><td><img src="queue/auto-20261212-238-fractional-co2-laser%2Bodia/1.jpg" width="220" alt="auto-20261212-238-fractional-co2-laser+odia"></td><td><img src="queue/auto-20261212-238-fractional-co2-laser/1.jpg" width="220" alt="auto-20261212-238-fractional-co2-laser"></td></tr>
+<tr><td><img src="queue/auto-20261212-237-hives-food-always%2Bodia/1.jpg" width="220" alt="auto-20261212-237-hives-food-always+odia"></td><td><img src="queue/auto-20261212-237-hives-food-always/1.jpg" width="220" alt="auto-20261212-237-hives-food-always"></td><td>🎬</td></tr>
+<tr><td><img src="queue/auto-20261212-236-nail-polish-break%2Bodia/1.jpg" width="220" alt="auto-20261212-236-nail-polish-break+odia"></td><td><img src="queue/auto-20261212-236-nail-polish-break/1.jpg" width="220" alt="auto-20261212-236-nail-polish-break"></td><td><img src="queue/auto-20261212-235-cellulitis-warning%2Bodia/1.jpg" width="220" alt="auto-20261212-235-cellulitis-warning+odia"></td></tr>
+<tr><td><img src="queue/auto-20261212-235-cellulitis-warning/1.jpg" width="220" alt="auto-20261212-235-cellulitis-warning"></td><td>🎬</td><td><img src="queue/auto-20261212-234-navel-oil-cure%2Bodia/1.jpg" width="220" alt="auto-20261212-234-navel-oil-cure+odia"></td></tr>
+<tr><td><img src="queue/auto-20261212-234-navel-oil-cure/1.jpg" width="220" alt="auto-20261212-234-navel-oil-cure"></td><td><img src="queue/auto-20261212-233-sunscreen-expiry%2Bodia/1.jpg" width="220" alt="auto-20261212-233-sunscreen-expiry+odia"></td><td><img src="queue/auto-20261212-233-sunscreen-expiry/1.jpg" width="220" alt="auto-20261212-233-sunscreen-expiry"></td></tr>
+<tr><td>🎬</td><td><img src="queue/auto-20261212-232-sti-skin-clinic%2Bodia/1.jpg" width="220" alt="auto-20261212-232-sti-skin-clinic+odia"></td><td><img src="queue/auto-20261212-232-sti-skin-clinic/1.jpg" width="220" alt="auto-20261212-232-sti-skin-clinic"></td></tr>
+<tr><td><img src="queue/auto-20261212-231-pimple-patch-use%2Bodia/1.jpg" width="220" alt="auto-20261212-231-pimple-patch-use+odia"></td><td><img src="queue/auto-20261212-231-pimple-patch-use/1.jpg" width="220" alt="auto-20261212-231-pimple-patch-use"></td><td>🎬</td></tr>
+<tr><td><img src="queue/auto-20261212-230-nails-need-to-breathe%2Bodia/1.jpg" width="220" alt="auto-20261212-230-nails-need-to-breathe+odia"></td><td><img src="queue/auto-20261212-230-nails-need-to-breathe/1.jpg" width="220" alt="auto-20261212-230-nails-need-to-breathe"></td><td><img src="queue/auto-20261212-229-electrocautery-explained%2Bodia/1.jpg" width="220" alt="auto-20261212-229-electrocautery-explained+odia"></td></tr>
+<tr><td><img src="queue/auto-20261212-229-electrocautery-explained/1.jpg" width="220" alt="auto-20261212-229-electrocautery-explained"></td><td>🎬</td><td><img src="queue/auto-20261212-228-sunscreen-under-makeup%2Bodia/1.jpg" width="220" alt="auto-20261212-228-sunscreen-under-makeup+odia"></td></tr>
+<tr><td><img src="queue/auto-20261212-228-sunscreen-under-makeup/1.jpg" width="220" alt="auto-20261212-228-sunscreen-under-makeup"></td><td><img src="queue/auto-20261212-227-skin-needs-to-breathe%2Bodia/1.jpg" width="220" alt="auto-20261212-227-skin-needs-to-breathe+odia"></td><td><img src="queue/auto-20261212-227-skin-needs-to-breathe/1.jpg" width="220" alt="auto-20261212-227-skin-needs-to-breathe"></td></tr>
+<tr><td>🎬</td><td><img src="queue/auto-20261212-226-scalp-folliculitis%2Bodia/1.jpg" width="220" alt="auto-20261212-226-scalp-folliculitis+odia"></td><td><img src="queue/auto-20261212-226-scalp-folliculitis/1.jpg" width="220" alt="auto-20261212-226-scalp-folliculitis"></td></tr>
+<tr><td><img src="queue/auto-20261212-225-dandruff-oil-pause%2Bodia/1.jpg" width="220" alt="auto-20261212-225-dandruff-oil-pause+odia"></td><td><img src="queue/auto-20261212-225-dandruff-oil-pause/1.jpg" width="220" alt="auto-20261212-225-dandruff-oil-pause"></td><td>🎬</td></tr>
+<tr><td><img src="queue/auto-20261212-224-oil-blotting%2Bodia/1.jpg" width="220" alt="auto-20261212-224-oil-blotting+odia"></td><td><img src="queue/auto-20261212-224-oil-blotting/1.jpg" width="220" alt="auto-20261212-224-oil-blotting"></td><td><img src="queue/auto-20261212-223-blistering-diseases%2Bodia/1.jpg" width="220" alt="auto-20261212-223-blistering-diseases+odia"></td></tr>
+<tr><td><img src="queue/auto-20261212-223-blistering-diseases/1.jpg" width="220" alt="auto-20261212-223-blistering-diseases"></td><td>🎬</td><td><img src="queue/auto-20261212-222-ice-on-sunburn%2Bodia/1.jpg" width="220" alt="auto-20261212-222-ice-on-sunburn+odia"></td></tr>
+<tr><td><img src="queue/auto-20261212-222-ice-on-sunburn/1.jpg" width="220" alt="auto-20261212-222-ice-on-sunburn"></td><td><img src="queue/auto-20261212-221-perfume-on-clothes%2Bodia/1.jpg" width="220" alt="auto-20261212-221-perfume-on-clothes+odia"></td><td><img src="queue/auto-20261212-221-perfume-on-clothes/1.jpg" width="220" alt="auto-20261212-221-perfume-on-clothes"></td></tr>
+<tr><td>🎬</td><td><img src="queue/auto-20261212-220-nail-fungus-treatment-time%2Bodia/1.jpg" width="220" alt="auto-20261212-220-nail-fungus-treatment-time+odia"></td><td><img src="queue/auto-20261212-220-nail-fungus-treatment-time/1.jpg" width="220" alt="auto-20261212-220-nail-fungus-treatment-time"></td></tr>
+<tr><td><img src="queue/auto-20261212-219-sheet-masks-treatment%2Bodia/1.jpg" width="220" alt="auto-20261212-219-sheet-masks-treatment+odia"></td><td><img src="queue/auto-20261212-219-sheet-masks-treatment/1.jpg" width="220" alt="auto-20261212-219-sheet-masks-treatment"></td><td>🎬</td></tr>
+<tr><td><img src="queue/auto-20261212-218-hives-diary%2Bodia/1.jpg" width="220" alt="auto-20261212-218-hives-diary+odia"></td><td><img src="queue/auto-20261212-218-hives-diary/1.jpg" width="220" alt="auto-20261212-218-hives-diary"></td><td><img src="queue/auto-20261212-217-serious-drug-rash%2Bodia/1.jpg" width="220" alt="auto-20261212-217-serious-drug-rash+odia"></td></tr>
+<tr><td><img src="queue/auto-20261212-217-serious-drug-rash/1.jpg" width="220" alt="auto-20261212-217-serious-drug-rash"></td><td>🎬</td><td><img src="queue/auto-20261212-216-ingredient-list-order%2Bodia/1.jpg" width="220" alt="auto-20261212-216-ingredient-list-order+odia"></td></tr>
+<tr><td><img src="queue/auto-20261212-216-ingredient-list-order/1.jpg" width="220" alt="auto-20261212-216-ingredient-list-order"></td><td><img src="queue/auto-20261212-215-cucumber-dark-circles%2Bodia/1.jpg" width="220" alt="auto-20261212-215-cucumber-dark-circles+odia"></td><td><img src="queue/auto-20261212-215-cucumber-dark-circles/1.jpg" width="220" alt="auto-20261212-215-cucumber-dark-circles"></td></tr>
+<tr><td>🎬</td><td><img src="queue/auto-20261212-214-steroid-damaged-face%2Bodia/1.jpg" width="220" alt="auto-20261212-214-steroid-damaged-face+odia"></td><td><img src="queue/auto-20261212-214-steroid-damaged-face/1.jpg" width="220" alt="auto-20261212-214-steroid-damaged-face"></td></tr>
+<tr><td><img src="queue/auto-20261212-213-watch-strap-sweat%2Bodia/1.jpg" width="220" alt="auto-20261212-213-watch-strap-sweat+odia"></td><td><img src="queue/auto-20261212-213-watch-strap-sweat/1.jpg" width="220" alt="auto-20261212-213-watch-strap-sweat"></td><td>🎬</td></tr>
+<tr><td><img src="queue/auto-20261212-212-retinol-thins-skin%2Bodia/1.jpg" width="220" alt="auto-20261212-212-retinol-thins-skin+odia"></td><td><img src="queue/auto-20261212-212-retinol-thins-skin/1.jpg" width="220" alt="auto-20261212-212-retinol-thins-skin"></td><td><img src="queue/auto-20261212-211-milia%2Bodia/1.jpg" width="220" alt="auto-20261212-211-milia+odia"></td></tr>
+<tr><td><img src="queue/auto-20261212-211-milia/1.jpg" width="220" alt="auto-20261212-211-milia"></td><td>🎬</td><td><img src="queue/auto-20261212-210-beard-wash%2Bodia/1.jpg" width="220" alt="auto-20261212-210-beard-wash+odia"></td></tr>
+<tr><td><img src="queue/auto-20261212-210-beard-wash/1.jpg" width="220" alt="auto-20261212-210-beard-wash"></td><td><img src="queue/auto-20261212-209-no-raw-garlic-on-skin%2Bodia/1.jpg" width="220" alt="auto-20261212-209-no-raw-garlic-on-skin+odia"></td><td><img src="queue/auto-20261212-209-no-raw-garlic-on-skin/1.jpg" width="220" alt="auto-20261212-209-no-raw-garlic-on-skin"></td></tr>
+<tr><td>🎬</td><td><img src="queue/auto-20261212-208-skin-biopsy-explained%2Bodia/1.jpg" width="220" alt="auto-20261212-208-skin-biopsy-explained+odia"></td><td><img src="queue/auto-20261212-208-skin-biopsy-explained/1.jpg" width="220" alt="auto-20261212-208-skin-biopsy-explained"></td></tr>
+<tr><td><img src="queue/auto-20261212-207-blood-impurity-skin%2Bodia/1.jpg" width="220" alt="auto-20261212-207-blood-impurity-skin+odia"></td><td><img src="queue/auto-20261212-207-blood-impurity-skin/1.jpg" width="220" alt="auto-20261212-207-blood-impurity-skin"></td><td>🎬</td></tr>
+<tr><td><img src="queue/auto-20261212-206-walks-and-circulation%2Bodia/1.jpg" width="220" alt="auto-20261212-206-walks-and-circulation+odia"></td><td><img src="queue/auto-20261212-206-walks-and-circulation/1.jpg" width="220" alt="auto-20261212-206-walks-and-circulation"></td><td><img src="queue/auto-20261212-205-groin-fungal-rash%2Bodia/1.jpg" width="220" alt="auto-20261212-205-groin-fungal-rash+odia"></td></tr>
+<tr><td><img src="queue/auto-20261212-205-groin-fungal-rash/1.jpg" width="220" alt="auto-20261212-205-groin-fungal-rash"></td><td>🎬</td><td><img src="queue/auto-20261212-204-cutting-hair-grows-faster%2Bodia/1.jpg" width="220" alt="auto-20261212-204-cutting-hair-grows-faster+odia"></td></tr>
+<tr><td><img src="queue/auto-20261212-204-cutting-hair-grows-faster/1.jpg" width="220" alt="auto-20261212-204-cutting-hair-grows-faster"></td><td><img src="queue/auto-20261212-203-pea-sized-retinoid%2Bodia/1.jpg" width="220" alt="auto-20261212-203-pea-sized-retinoid+odia"></td><td><img src="queue/auto-20261212-203-pea-sized-retinoid/1.jpg" width="220" alt="auto-20261212-203-pea-sized-retinoid"></td></tr>
+<tr><td>🎬</td><td><img src="queue/auto-20261212-202-hyperhidrosis-treatment%2Bodia/1.jpg" width="220" alt="auto-20261212-202-hyperhidrosis-treatment+odia"></td><td><img src="queue/auto-20261212-202-hyperhidrosis-treatment/1.jpg" width="220" alt="auto-20261212-202-hyperhidrosis-treatment"></td></tr>
+<tr><td><img src="queue/auto-20261212-201-dry-between-toes%2Bodia/1.jpg" width="220" alt="auto-20261212-201-dry-between-toes+odia"></td><td><img src="queue/auto-20261212-201-dry-between-toes/1.jpg" width="220" alt="auto-20261212-201-dry-between-toes"></td><td>🎬</td></tr>
+<tr><td><img src="queue/auto-20261212-200-scabies-dirty-people%2Bodia/1.jpg" width="220" alt="auto-20261212-200-scabies-dirty-people+odia"></td><td><img src="queue/auto-20261212-200-scabies-dirty-people/1.jpg" width="220" alt="auto-20261212-200-scabies-dirty-people"></td><td><img src="queue/auto-20261212-199-infant-skin-care-basics%2Bodia/1.jpg" width="220" alt="auto-20261212-199-infant-skin-care-basics+odia"></td></tr>
+<tr><td><img src="queue/auto-20261212-199-infant-skin-care-basics/1.jpg" width="220" alt="auto-20261212-199-infant-skin-care-basics"></td><td>🎬</td><td><img src="queue/auto-20261212-198-hostel-bathroom-slippers%2Bodia/1.jpg" width="220" alt="auto-20261212-198-hostel-bathroom-slippers+odia"></td></tr>
+<tr><td><img src="queue/auto-20261212-198-hostel-bathroom-slippers/1.jpg" width="220" alt="auto-20261212-198-hostel-bathroom-slippers"></td><td><img src="queue/auto-20261212-197-antifungal-powder-cures%2Bodia/1.jpg" width="220" alt="auto-20261212-197-antifungal-powder-cures+odia"></td><td><img src="queue/auto-20261212-197-antifungal-powder-cures/1.jpg" width="220" alt="auto-20261212-197-antifungal-powder-cures"></td></tr>
+<tr><td>🎬</td><td><img src="queue/auto-20261212-196-lichen-simplex%2Bodia/1.jpg" width="220" alt="auto-20261212-196-lichen-simplex+odia"></td><td><img src="queue/auto-20261212-196-lichen-simplex/1.jpg" width="220" alt="auto-20261212-196-lichen-simplex"></td></tr>
+<tr><td><img src="queue/auto-20261212-195-teen-first-shave%2Bodia/1.jpg" width="220" alt="auto-20261212-195-teen-first-shave+odia"></td><td><img src="queue/auto-20261212-195-teen-first-shave/1.jpg" width="220" alt="auto-20261212-195-teen-first-shave"></td><td>🎬</td></tr>
+<tr><td><img src="queue/auto-20261212-194-nickel-free-jewellery%2Bodia/1.jpg" width="220" alt="auto-20261212-194-nickel-free-jewellery+odia"></td><td><img src="queue/auto-20261212-194-nickel-free-jewellery/1.jpg" width="220" alt="auto-20261212-194-nickel-free-jewellery"></td><td><img src="queue/auto-20261212-193-laser-hair-aftercare%2Bodia/1.jpg" width="220" alt="auto-20261212-193-laser-hair-aftercare+odia"></td></tr>
+<tr><td><img src="queue/auto-20261212-193-laser-hair-aftercare/1.jpg" width="220" alt="auto-20261212-193-laser-hair-aftercare"></td><td>🎬</td><td><img src="queue/auto-20261212-192-hundred-hairs-normal%2Bodia/1.jpg" width="220" alt="auto-20261212-192-hundred-hairs-normal+odia"></td></tr>
+<tr><td><img src="queue/auto-20261212-192-hundred-hairs-normal/1.jpg" width="220" alt="auto-20261212-192-hundred-hairs-normal"></td><td><img src="queue/auto-20261212-191-school-shoes-dry%2Bodia/1.jpg" width="220" alt="auto-20261212-191-school-shoes-dry+odia"></td><td><img src="queue/auto-20261212-191-school-shoes-dry/1.jpg" width="220" alt="auto-20261212-191-school-shoes-dry"></td></tr>
+<tr><td>🎬</td><td><img src="queue/auto-20261212-190-acne-keloidalis%2Bodia/1.jpg" width="220" alt="auto-20261212-190-acne-keloidalis+odia"></td><td><img src="queue/auto-20261212-190-acne-keloidalis/1.jpg" width="220" alt="auto-20261212-190-acne-keloidalis"></td></tr>
+<tr><td><img src="queue/auto-20261212-189-vitc-niacinamide-clash%2Bodia/1.jpg" width="220" alt="auto-20261212-189-vitc-niacinamide-clash+odia"></td><td><img src="queue/auto-20261212-189-vitc-niacinamide-clash/1.jpg" width="220" alt="auto-20261212-189-vitc-niacinamide-clash"></td><td>🎬</td></tr>
+<tr><td><img src="queue/auto-20261212-188-moisturise-when-clear%2Bodia/1.jpg" width="220" alt="auto-20261212-188-moisturise-when-clear+odia"></td><td><img src="queue/auto-20261212-188-moisturise-when-clear/1.jpg" width="220" alt="auto-20261212-188-moisturise-when-clear"></td><td><img src="queue/auto-20261212-187-first-dermatology-visit%2Bodia/1.jpg" width="220" alt="auto-20261212-187-first-dermatology-visit+odia"></td></tr>
+<tr><td><img src="queue/auto-20261212-187-first-dermatology-visit/1.jpg" width="220" alt="auto-20261212-187-first-dermatology-visit"></td><td>🎬</td><td><img src="queue/auto-20261212-186-rubber-slipper-rash%2Bodia/1.jpg" width="220" alt="auto-20261212-186-rubber-slipper-rash+odia"></td></tr>
+<tr><td><img src="queue/auto-20261212-186-rubber-slipper-rash/1.jpg" width="220" alt="auto-20261212-186-rubber-slipper-rash"></td><td><img src="queue/auto-20261212-185-conditioner-hair-fall%2Bodia/1.jpg" width="220" alt="auto-20261212-185-conditioner-hair-fall+odia"></td><td><img src="queue/auto-20261212-185-conditioner-hair-fall/1.jpg" width="220" alt="auto-20261212-185-conditioner-hair-fall"></td></tr>
+<tr><td>🎬</td><td><img src="queue/auto-20261212-184-nail-health-signs%2Bodia/1.jpg" width="220" alt="auto-20261212-184-nail-health-signs+odia"></td><td><img src="queue/auto-20261212-184-nail-health-signs/1.jpg" width="220" alt="auto-20261212-184-nail-health-signs"></td></tr>
+<tr><td><img src="queue/auto-20261212-183-wound-keep-moist%2Bodia/1.jpg" width="220" alt="auto-20261212-183-wound-keep-moist+odia"></td><td><img src="queue/auto-20261212-183-wound-keep-moist/1.jpg" width="220" alt="auto-20261212-183-wound-keep-moist"></td><td>🎬</td></tr>
+<tr><td><img src="queue/auto-20261212-182-every-white-patch-vitiligo%2Bodia/1.jpg" width="220" alt="auto-20261212-182-every-white-patch-vitiligo+odia"></td><td><img src="queue/auto-20261212-182-every-white-patch-vitiligo/1.jpg" width="220" alt="auto-20261212-182-every-white-patch-vitiligo"></td><td><img src="queue/auto-20261212-181-hair-smoothening-risks%2Bodia/1.jpg" width="220" alt="auto-20261212-181-hair-smoothening-risks+odia"></td></tr>
+<tr><td><img src="queue/auto-20261212-181-hair-smoothening-risks/1.jpg" width="220" alt="auto-20261212-181-hair-smoothening-risks"></td><td>🎬</td><td><img src="queue/auto-20261212-180-pet-allergy-skin%2Bodia/1.jpg" width="220" alt="auto-20261212-180-pet-allergy-skin+odia"></td></tr>
+<tr><td><img src="queue/auto-20261212-180-pet-allergy-skin/1.jpg" width="220" alt="auto-20261212-180-pet-allergy-skin"></td><td><img src="queue/auto-20261212-179-cap-and-umbrella%2Bodia/1.jpg" width="220" alt="auto-20261212-179-cap-and-umbrella+odia"></td><td><img src="queue/auto-20261212-179-cap-and-umbrella/1.jpg" width="220" alt="auto-20261212-179-cap-and-umbrella"></td></tr>
+<tr><td>🎬</td><td><img src="queue/auto-20261212-178-infantile-hemangioma%2Bodia/1.jpg" width="220" alt="auto-20261212-178-infantile-hemangioma+odia"></td><td><img src="queue/auto-20261212-178-infantile-hemangioma/1.jpg" width="220" alt="auto-20261212-178-infantile-hemangioma"></td></tr>
+<tr><td><img src="queue/auto-20261212-177-baking-soda-brightens%2Bodia/1.jpg" width="220" alt="auto-20261212-177-baking-soda-brightens+odia"></td><td><img src="queue/auto-20261212-177-baking-soda-brightens/1.jpg" width="220" alt="auto-20261212-177-baking-soda-brightens"></td><td>🎬</td></tr>
+<tr><td><img src="queue/auto-20261212-176-hair-removal-cream-test%2Bodia/1.jpg" width="220" alt="auto-20261212-176-hair-removal-cream-test+odia"></td><td><img src="queue/auto-20261212-176-hair-removal-cream-test/1.jpg" width="220" alt="auto-20261212-176-hair-removal-cream-test"></td><td><img src="queue/auto-20261212-175-aha-bha-explained%2Bodia/1.jpg" width="220" alt="auto-20261212-175-aha-bha-explained+odia"></td></tr>
+<tr><td><img src="queue/auto-20261212-175-aha-bha-explained/1.jpg" width="220" alt="auto-20261212-175-aha-bha-explained"></td><td>🎬</td><td><img src="queue/auto-20261212-174-dandruff-contagious%2Bodia/1.jpg" width="220" alt="auto-20261212-174-dandruff-contagious+odia"></td></tr>
+<tr><td><img src="queue/auto-20261212-174-dandruff-contagious/1.jpg" width="220" alt="auto-20261212-174-dandruff-contagious"></td><td><img src="queue/auto-20261212-173-gloves-for-dishes%2Bodia/1.jpg" width="220" alt="auto-20261212-173-gloves-for-dishes+odia"></td><td><img src="queue/auto-20261212-173-gloves-for-dishes/1.jpg" width="220" alt="auto-20261212-173-gloves-for-dishes"></td></tr>
+<tr><td>🎬</td><td><img src="queue/auto-20261212-172-ringworm-full-course%2Bodia/1.jpg" width="220" alt="auto-20261212-172-ringworm-full-course+odia"></td><td><img src="queue/auto-20261212-172-ringworm-full-course/1.jpg" width="220" alt="auto-20261212-172-ringworm-full-course"></td></tr>
+<tr><td><img src="queue/auto-20261212-171-dermatologist-not-salon%2Bodia/1.jpg" width="220" alt="auto-20261212-171-dermatologist-not-salon+odia"></td><td><img src="queue/auto-20261212-171-dermatologist-not-salon/1.jpg" width="220" alt="auto-20261212-171-dermatologist-not-salon"></td><td>🎬</td></tr>
+<tr><td><img src="queue/auto-20261212-170-waxing-darkens-skin%2Bodia/1.jpg" width="220" alt="auto-20261212-170-waxing-darkens-skin+odia"></td><td><img src="queue/auto-20261212-170-waxing-darkens-skin/1.jpg" width="220" alt="auto-20261212-170-waxing-darkens-skin"></td><td><img src="queue/auto-20261212-169-alopecia-areata%2Bodia/1.jpg" width="220" alt="auto-20261212-169-alopecia-areata+odia"></td></tr>
+<tr><td><img src="queue/auto-20261212-169-alopecia-areata/1.jpg" width="220" alt="auto-20261212-169-alopecia-areata"></td><td>🎬</td><td><img src="queue/auto-20261212-168-vitamin-supplements-ask%2Bodia/1.jpg" width="220" alt="auto-20261212-168-vitamin-supplements-ask+odia"></td></tr>
+<tr><td><img src="queue/auto-20261212-168-vitamin-supplements-ask/1.jpg" width="220" alt="auto-20261212-168-vitamin-supplements-ask"></td><td><img src="queue/auto-20261212-167-aloe-cures-all%2Bodia/1.jpg" width="220" alt="auto-20261212-167-aloe-cures-all+odia"></td><td><img src="queue/auto-20261212-167-aloe-cures-all/1.jpg" width="220" alt="auto-20261212-167-aloe-cures-all"></td></tr>
+<tr><td>🎬</td><td><img src="queue/auto-20261212-166-phototherapy-explained%2Bodia/1.jpg" width="220" alt="auto-20261212-166-phototherapy-explained+odia"></td><td><img src="queue/auto-20261212-166-phototherapy-explained/1.jpg" width="220" alt="auto-20261212-166-phototherapy-explained"></td></tr>
+<tr><td><img src="queue/auto-20261212-165-shaving-prep%2Bodia/1.jpg" width="220" alt="auto-20261212-165-shaving-prep+odia"></td><td><img src="queue/auto-20261212-165-shaving-prep/1.jpg" width="220" alt="auto-20261212-165-shaving-prep"></td><td>🎬</td></tr>
+<tr><td><img src="queue/auto-20261212-164-non-comedogenic-label%2Bodia/1.jpg" width="220" alt="auto-20261212-164-non-comedogenic-label+odia"></td><td><img src="queue/auto-20261212-164-non-comedogenic-label/1.jpg" width="220" alt="auto-20261212-164-non-comedogenic-label"></td><td><img src="queue/auto-20261212-163-filaria-leg-care%2Bodia/1.jpg" width="220" alt="auto-20261212-163-filaria-leg-care+odia"></td></tr>
+<tr><td><img src="queue/auto-20261212-163-filaria-leg-care/1.jpg" width="220" alt="auto-20261212-163-filaria-leg-care"></td><td>🎬</td><td><img src="queue/auto-20261212-162-warts-from-frogs%2Bodia/1.jpg" width="220" alt="auto-20261212-162-warts-from-frogs+odia"></td></tr>
+<tr><td><img src="queue/auto-20261212-162-warts-from-frogs/1.jpg" width="220" alt="auto-20261212-162-warts-from-frogs"></td><td><img src="queue/auto-20261212-161-dont-pop-blisters%2Bodia/1.jpg" width="220" alt="auto-20261212-161-dont-pop-blisters+odia"></td><td><img src="queue/auto-20261212-161-dont-pop-blisters/1.jpg" width="220" alt="auto-20261212-161-dont-pop-blisters"></td></tr>
+<tr><td>🎬</td><td><img src="queue/auto-20261212-160-hair-dye-allergy%2Bodia/1.jpg" width="220" alt="auto-20261212-160-hair-dye-allergy+odia"></td><td><img src="queue/auto-20261212-160-hair-dye-allergy/1.jpg" width="220" alt="auto-20261212-160-hair-dye-allergy"></td></tr>
+<tr><td><img src="queue/auto-20261212-159-fungal-poor-hygiene%2Bodia/1.jpg" width="220" alt="auto-20261212-159-fungal-poor-hygiene+odia"></td><td><img src="queue/auto-20261212-159-fungal-poor-hygiene/1.jpg" width="220" alt="auto-20261212-159-fungal-poor-hygiene"></td><td>🎬</td></tr>
+<tr><td><img src="queue/auto-20261212-158-neem-paste-caution%2Bodia/1.jpg" width="220" alt="auto-20261212-158-neem-paste-caution+odia"></td><td><img src="queue/auto-20261212-158-neem-paste-caution/1.jpg" width="220" alt="auto-20261212-158-neem-paste-caution"></td><td><img src="queue/auto-20261212-157-skin-and-mind%2Bodia/1.jpg" width="220" alt="auto-20261212-157-skin-and-mind+odia"></td></tr>
+<tr><td><img src="queue/auto-20261212-157-skin-and-mind/1.jpg" width="220" alt="auto-20261212-157-skin-and-mind"></td><td>🎬</td><td><img src="queue/auto-20261212-156-men-need-moisturiser%2Bodia/1.jpg" width="220" alt="auto-20261212-156-men-need-moisturiser+odia"></td></tr>
+<tr><td><img src="queue/auto-20261212-156-men-need-moisturiser/1.jpg" width="220" alt="auto-20261212-156-men-need-moisturiser"></td><td><img src="queue/auto-20261212-155-facials-cure-acne%2Bodia/1.jpg" width="220" alt="auto-20261212-155-facials-cure-acne+odia"></td><td><img src="queue/auto-20261212-155-facials-cure-acne/1.jpg" width="220" alt="auto-20261212-155-facials-cure-acne"></td></tr>
+<tr><td>🎬</td><td><img src="queue/auto-20261212-154-occupational-dermatitis%2Bodia/1.jpg" width="220" alt="auto-20261212-154-occupational-dermatitis+odia"></td><td><img src="queue/auto-20261212-154-occupational-dermatitis/1.jpg" width="220" alt="auto-20261212-154-occupational-dermatitis"></td></tr>
+<tr><td><img src="queue/auto-20261212-153-sunscreen-texture-choice%2Bodia/1.jpg" width="220" alt="auto-20261212-153-sunscreen-texture-choice+odia"></td><td><img src="queue/auto-20261212-153-sunscreen-texture-choice/1.jpg" width="220" alt="auto-20261212-153-sunscreen-texture-choice"></td><td>🎬</td></tr>
+<tr><td><img src="queue/auto-20261212-152-neem-bath-cures%2Bodia/1.jpg" width="220" alt="auto-20261212-152-neem-bath-cures+odia"></td><td><img src="queue/auto-20261212-152-neem-bath-cures/1.jpg" width="220" alt="auto-20261212-152-neem-bath-cures"></td><td><img src="queue/auto-20261212-151-nevus-of-ota%2Bodia/1.jpg" width="220" alt="auto-20261212-151-nevus-of-ota+odia"></td></tr>
+<tr><td><img src="queue/auto-20261212-151-nevus-of-ota/1.jpg" width="220" alt="auto-20261212-151-nevus-of-ota"></td><td>🎬</td><td><img src="queue/auto-20261212-150-kumkum-sindoor-rash%2Bodia/1.jpg" width="220" alt="auto-20261212-150-kumkum-sindoor-rash+odia"></td></tr>
+<tr><td><img src="queue/auto-20261212-150-kumkum-sindoor-rash/1.jpg" width="220" alt="auto-20261212-150-kumkum-sindoor-rash"></td><td><img src="queue/auto-20261212-149-acne-face-mapping%2Bodia/1.jpg" width="220" alt="auto-20261212-149-acne-face-mapping+odia"></td><td><img src="queue/auto-20261212-149-acne-face-mapping/1.jpg" width="220" alt="auto-20261212-149-acne-face-mapping"></td></tr>
+<tr><td>🎬</td><td><img src="queue/auto-20261212-148-seborrheic-dermatitis%2Bodia/1.jpg" width="220" alt="auto-20261212-148-seborrheic-dermatitis+odia"></td><td><img src="queue/auto-20261212-148-seborrheic-dermatitis/1.jpg" width="220" alt="auto-20261212-148-seborrheic-dermatitis"></td></tr>
+<tr><td><img src="queue/auto-20261212-147-mask-strap-acne%2Bodia/1.jpg" width="220" alt="auto-20261212-147-mask-strap-acne+odia"></td><td><img src="queue/auto-20261212-147-mask-strap-acne/1.jpg" width="220" alt="auto-20261212-147-mask-strap-acne"></td><td>🎬</td></tr>
+<tr><td><img src="queue/auto-20261212-146-cracked-fingertips%2Bodia/1.jpg" width="220" alt="auto-20261212-146-cracked-fingertips+odia"></td><td><img src="queue/auto-20261212-146-cracked-fingertips/1.jpg" width="220" alt="auto-20261212-146-cracked-fingertips"></td><td><img src="queue/auto-20261212-145-chronic-urticaria%2Bodia/1.jpg" width="220" alt="auto-20261212-145-chronic-urticaria+odia"></td></tr>
+<tr><td><img src="queue/auto-20261212-145-chronic-urticaria/1.jpg" width="220" alt="auto-20261212-145-chronic-urticaria"></td><td>🎬</td><td><img src="queue/auto-20261212-144-spirit-on-pimples%2Bodia/1.jpg" width="220" alt="auto-20261212-144-spirit-on-pimples+odia"></td></tr>
+<tr><td><img src="queue/auto-20261212-144-spirit-on-pimples/1.jpg" width="220" alt="auto-20261212-144-spirit-on-pimples"></td><td><img src="queue/auto-20261212-143-alcohol-flushing%2Bodia/1.jpg" width="220" alt="auto-20261212-143-alcohol-flushing+odia"></td><td><img src="queue/auto-20261212-143-alcohol-flushing/1.jpg" width="220" alt="auto-20261212-143-alcohol-flushing"></td></tr>
+<tr><td>🎬</td><td><img src="queue/auto-20261212-142-vitiligo-treatment-options%2Bodia/1.jpg" width="220" alt="auto-20261212-142-vitiligo-treatment-options+odia"></td><td><img src="queue/auto-20261212-142-vitiligo-treatment-options/1.jpg" width="220" alt="auto-20261212-142-vitiligo-treatment-options"></td></tr>
+<tr><td><img src="queue/auto-20261212-141-sun-dries-acne%2Bodia/1.jpg" width="220" alt="auto-20261212-141-sun-dries-acne+odia"></td><td><img src="queue/auto-20261212-141-sun-dries-acne/1.jpg" width="220" alt="auto-20261212-141-sun-dries-acne"></td><td>🎬</td></tr>
+<tr><td><img src="queue/auto-20261212-140-no-kitchen-scrubs-acne%2Bodia/1.jpg" width="220" alt="auto-20261212-140-no-kitchen-scrubs-acne+odia"></td><td><img src="queue/auto-20261212-140-no-kitchen-scrubs-acne/1.jpg" width="220" alt="auto-20261212-140-no-kitchen-scrubs-acne"></td><td><img src="queue/auto-20261212-139-papular-urticaria%2Bodia/1.jpg" width="220" alt="auto-20261212-139-papular-urticaria+odia"></td></tr>
+<tr><td><img src="queue/auto-20261212-139-papular-urticaria/1.jpg" width="220" alt="auto-20261212-139-papular-urticaria"></td><td>🎬</td><td><img src="queue/auto-20261212-138-wide-tooth-comb-wet%2Bodia/1.jpg" width="220" alt="auto-20261212-138-wide-tooth-comb-wet+odia"></td></tr>
+<tr><td><img src="queue/auto-20261212-138-wide-tooth-comb-wet/1.jpg" width="220" alt="auto-20261212-138-wide-tooth-comb-wet"></td><td><img src="queue/auto-20261212-137-dermatologist-only-cosmetic%2Bodia/1.jpg" width="220" alt="auto-20261212-137-dermatologist-only-cosmetic+odia"></td><td><img src="queue/auto-20261212-137-dermatologist-only-cosmetic/1.jpg" width="220" alt="auto-20261212-137-dermatologist-only-cosmetic"></td></tr>
+<tr><td>🎬</td><td><img src="queue/auto-20261212-136-hirsutism%2Bodia/1.jpg" width="220" alt="auto-20261212-136-hirsutism+odia"></td><td><img src="queue/auto-20261212-136-hirsutism/1.jpg" width="220" alt="auto-20261212-136-hirsutism"></td></tr>
+<tr><td><img src="queue/auto-20261212-135-coconut-oil-where%2Bodia/1.jpg" width="220" alt="auto-20261212-135-coconut-oil-where+odia"></td><td><img src="queue/auto-20261212-135-coconut-oil-where/1.jpg" width="220" alt="auto-20261212-135-coconut-oil-where"></td><td>🎬</td></tr>
+<tr><td><img src="queue/auto-20261212-134-hundred-brush-strokes%2Bodia/1.jpg" width="220" alt="auto-20261212-134-hundred-brush-strokes+odia"></td><td><img src="queue/auto-20261212-134-hundred-brush-strokes/1.jpg" width="220" alt="auto-20261212-134-hundred-brush-strokes"></td><td><img src="queue/auto-20261212-133-recurring-boils%2Bodia/1.jpg" width="220" alt="auto-20261212-133-recurring-boils+odia"></td></tr>
+<tr><td><img src="queue/auto-20261212-133-recurring-boils/1.jpg" width="220" alt="auto-20261212-133-recurring-boils"></td><td>🎬</td><td><img src="queue/auto-20261212-132-check-kids-hair-lice%2Bodia/1.jpg" width="220" alt="auto-20261212-132-check-kids-hair-lice+odia"></td></tr>
+<tr><td><img src="queue/auto-20261212-132-check-kids-hair-lice/1.jpg" width="220" alt="auto-20261212-132-check-kids-hair-lice"></td><td><img src="queue/auto-20261212-131-write-questions-down%2Bodia/1.jpg" width="220" alt="auto-20261212-131-write-questions-down+odia"></td><td><img src="queue/auto-20261212-131-write-questions-down/1.jpg" width="220" alt="auto-20261212-131-write-questions-down"></td></tr>
+<tr><td>🎬</td><td><img src="queue/auto-20261212-130-minoxidil-explained%2Bodia/1.jpg" width="220" alt="auto-20261212-130-minoxidil-explained+odia"></td><td><img src="queue/auto-20261212-130-minoxidil-explained/1.jpg" width="220" alt="auto-20261212-130-minoxidil-explained"></td></tr>
+<tr><td><img src="queue/auto-20261212-129-fungus-only-summer%2Bodia/1.jpg" width="220" alt="auto-20261212-129-fungus-only-summer+odia"></td><td><img src="queue/auto-20261212-129-fungus-only-summer/1.jpg" width="220" alt="auto-20261212-129-fungus-only-summer"></td><td>🎬</td></tr>
+<tr><td><img src="queue/auto-20261212-128-mole-self-check%2Bodia/1.jpg" width="220" alt="auto-20261212-128-mole-self-check+odia"></td><td><img src="queue/auto-20261212-128-mole-self-check/1.jpg" width="220" alt="auto-20261212-128-mole-self-check"></td><td><img src="queue/auto-20261212-127-scabies-treatment-steps%2Bodia/1.jpg" width="220" alt="auto-20261212-127-scabies-treatment-steps+odia"></td></tr>
+<tr><td><img src="queue/auto-20261212-127-scabies-treatment-steps/1.jpg" width="220" alt="auto-20261212-127-scabies-treatment-steps"></td><td>🎬</td><td><img src="queue/auto-20261212-126-onion-juice-regrows%2Bodia/1.jpg" width="220" alt="auto-20261212-126-onion-juice-regrows+odia"></td></tr>
+<tr><td><img src="queue/auto-20261212-126-onion-juice-regrows/1.jpg" width="220" alt="auto-20261212-126-onion-juice-regrows"></td><td><img src="queue/auto-20261212-125-mild-body-cleanser%2Bodia/1.jpg" width="220" alt="auto-20261212-125-mild-body-cleanser+odia"></td><td><img src="queue/auto-20261212-125-mild-body-cleanser/1.jpg" width="220" alt="auto-20261212-125-mild-body-cleanser"></td></tr>
+<tr><td>🎬</td><td><img src="queue/auto-20261212-124-vitiligo-grafting%2Bodia/1.jpg" width="220" alt="auto-20261212-124-vitiligo-grafting+odia"></td><td><img src="queue/auto-20261212-124-vitiligo-grafting/1.jpg" width="220" alt="auto-20261212-124-vitiligo-grafting"></td></tr>
+<tr><td><img src="queue/auto-20261212-123-remove-makeup-gently%2Bodia/1.jpg" width="220" alt="auto-20261212-123-remove-makeup-gently+odia"></td><td><img src="queue/auto-20261212-123-remove-makeup-gently/1.jpg" width="220" alt="auto-20261212-123-remove-makeup-gently"></td><td>🎬</td></tr>
+<tr><td><img src="queue/auto-20261212-122-hair-serum-regrowth%2Bodia/1.jpg" width="220" alt="auto-20261212-122-hair-serum-regrowth+odia"></td><td><img src="queue/auto-20261212-122-hair-serum-regrowth/1.jpg" width="220" alt="auto-20261212-122-hair-serum-regrowth"></td><td><img src="queue/auto-20261212-121-fixed-drug-eruption%2Bodia/1.jpg" width="220" alt="auto-20261212-121-fixed-drug-eruption+odia"></td></tr>
+<tr><td><img src="queue/auto-20261212-121-fixed-drug-eruption/1.jpg" width="220" alt="auto-20261212-121-fixed-drug-eruption"></td><td>🎬</td><td><img src="queue/auto-20261212-120-ringworm-pets%2Bodia/1.jpg" width="220" alt="auto-20261212-120-ringworm-pets+odia"></td></tr>
+<tr><td><img src="queue/auto-20261212-120-ringworm-pets/1.jpg" width="220" alt="auto-20261212-120-ringworm-pets"></td><td><img src="queue/auto-20261212-119-tingling-means-working%2Bodia/1.jpg" width="220" alt="auto-20261212-119-tingling-means-working+odia"></td><td><img src="queue/auto-20261212-119-tingling-means-working/1.jpg" width="220" alt="auto-20261212-119-tingling-means-working"></td></tr>
+<tr><td>🎬</td><td><img src="queue/auto-20261212-118-b12-deficiency-skin%2Bodia/1.jpg" width="220" alt="auto-20261212-118-b12-deficiency-skin+odia"></td><td><img src="queue/auto-20261212-118-b12-deficiency-skin/1.jpg" width="220" alt="auto-20261212-118-b12-deficiency-skin"></td></tr>
+<tr><td><img src="queue/auto-20261212-117-clean-spectacle-pads%2Bodia/1.jpg" width="220" alt="auto-20261212-117-clean-spectacle-pads+odia"></td><td><img src="queue/auto-20261212-117-clean-spectacle-pads/1.jpg" width="220" alt="auto-20261212-117-clean-spectacle-pads"></td><td>🎬</td></tr>
+<tr><td><img src="queue/auto-20261212-116-dandruff-shampoo-contact%2Bodia/1.jpg" width="220" alt="auto-20261212-116-dandruff-shampoo-contact+odia"></td><td><img src="queue/auto-20261212-116-dandruff-shampoo-contact/1.jpg" width="220" alt="auto-20261212-116-dandruff-shampoo-contact"></td><td><img src="queue/auto-20261212-115-childhood-eczema%2Bodia/1.jpg" width="220" alt="auto-20261212-115-childhood-eczema+odia"></td></tr>
+<tr><td><img src="queue/auto-20261212-115-childhood-eczema/1.jpg" width="220" alt="auto-20261212-115-childhood-eczema"></td><td>🎬</td><td><img src="queue/auto-20261212-114-blood-test-skin-allergy%2Bodia/1.jpg" width="220" alt="auto-20261212-114-blood-test-skin-allergy+odia"></td></tr>
+<tr><td><img src="queue/auto-20261212-114-blood-test-skin-allergy/1.jpg" width="220" alt="auto-20261212-114-blood-test-skin-allergy"></td><td><img src="queue/auto-20261212-113-corn-pads-caution%2Bodia/1.jpg" width="220" alt="auto-20261212-113-corn-pads-caution+odia"></td><td><img src="queue/auto-20261212-113-corn-pads-caution/1.jpg" width="220" alt="auto-20261212-113-corn-pads-caution"></td></tr>
+<tr><td>🎬</td><td><img src="queue/auto-20261212-112-woods-lamp%2Bodia/1.jpg" width="220" alt="auto-20261212-112-woods-lamp+odia"></td><td><img src="queue/auto-20261212-112-woods-lamp/1.jpg" width="220" alt="auto-20261212-112-woods-lamp"></td></tr>
+<tr><td><img src="queue/auto-20261212-111-dandruff-causes-baldness%2Bodia/1.jpg" width="220" alt="auto-20261212-111-dandruff-causes-baldness+odia"></td><td><img src="queue/auto-20261212-111-dandruff-causes-baldness/1.jpg" width="220" alt="auto-20261212-111-dandruff-causes-baldness"></td><td>🎬</td></tr>
+<tr><td><img src="queue/auto-20261212-110-skin-tags-friction%2Bodia/1.jpg" width="220" alt="auto-20261212-110-skin-tags-friction+odia"></td><td><img src="queue/auto-20261212-110-skin-tags-friction/1.jpg" width="220" alt="auto-20261212-110-skin-tags-friction"></td><td><img src="queue/auto-20261212-109-hair-transplant-basics%2Bodia/1.jpg" width="220" alt="auto-20261212-109-hair-transplant-basics+odia"></td></tr>
+<tr><td><img src="queue/auto-20261212-109-hair-transplant-basics/1.jpg" width="220" alt="auto-20261212-109-hair-transplant-basics"></td><td>🎬</td><td><img src="queue/auto-20261212-108-sunscreen-and-acne-meds%2Bodia/1.jpg" width="220" alt="auto-20261212-108-sunscreen-and-acne-meds+odia"></td></tr>
+<tr><td><img src="queue/auto-20261212-108-sunscreen-and-acne-meds/1.jpg" width="220" alt="auto-20261212-108-sunscreen-and-acne-meds"></td><td><img src="queue/auto-20261212-107-lip-balm-addiction%2Bodia/1.jpg" width="220" alt="auto-20261212-107-lip-balm-addiction+odia"></td><td><img src="queue/auto-20261212-107-lip-balm-addiction/1.jpg" width="220" alt="auto-20261212-107-lip-balm-addiction"></td></tr>
+<tr><td>🎬</td><td><img src="queue/auto-20261212-106-xanthelasma%2Bodia/1.jpg" width="220" alt="auto-20261212-106-xanthelasma+odia"></td><td><img src="queue/auto-20261212-106-xanthelasma/1.jpg" width="220" alt="auto-20261212-106-xanthelasma"></td></tr>
+<tr><td><img src="queue/auto-20261212-105-hair-oil-off-forehead%2Bodia/1.jpg" width="220" alt="auto-20261212-105-hair-oil-off-forehead+odia"></td><td><img src="queue/auto-20261212-105-hair-oil-off-forehead/1.jpg" width="220" alt="auto-20261212-105-hair-oil-off-forehead"></td><td>🎬</td></tr>
+<tr><td><img src="queue/auto-20261212-104-allergy-after-years%2Bodia/1.jpg" width="220" alt="auto-20261212-104-allergy-after-years+odia"></td><td><img src="queue/auto-20261212-104-allergy-after-years/1.jpg" width="220" alt="auto-20261212-104-allergy-after-years"></td><td><img src="queue/auto-20261212-103-microneedling-aftercare%2Bodia/1.jpg" width="220" alt="auto-20261212-103-microneedling-aftercare+odia"></td></tr>
+<tr><td><img src="queue/auto-20261212-103-microneedling-aftercare/1.jpg" width="220" alt="auto-20261212-103-microneedling-aftercare"></td><td>🎬</td><td><img src="queue/auto-20261212-102-lip-scrub-skip%2Bodia/1.jpg" width="220" alt="auto-20261212-102-lip-scrub-skip+odia"></td></tr>
+<tr><td><img src="queue/auto-20261212-102-lip-scrub-skip/1.jpg" width="220" alt="auto-20261212-102-lip-scrub-skip"></td><td><img src="queue/auto-20261212-101-glycerin-budget%2Bodia/1.jpg" width="220" alt="auto-20261212-101-glycerin-budget+odia"></td><td><img src="queue/auto-20261212-101-glycerin-budget/1.jpg" width="220" alt="auto-20261212-101-glycerin-budget"></td></tr>
+<tr><td>🎬</td><td><img src="queue/auto-20261212-100-hair-pulling-habit%2Bodia/1.jpg" width="220" alt="auto-20261212-100-hair-pulling-habit+odia"></td><td><img src="queue/auto-20261212-100-hair-pulling-habit/1.jpg" width="220" alt="auto-20261212-100-hair-pulling-habit"></td></tr>
+<tr><td><img src="queue/auto-20261212-099-hydrogen-peroxide-wounds%2Bodia/1.jpg" width="220" alt="auto-20261212-099-hydrogen-peroxide-wounds+odia"></td><td><img src="queue/auto-20261212-099-hydrogen-peroxide-wounds/1.jpg" width="220" alt="auto-20261212-099-hydrogen-peroxide-wounds"></td><td>🎬</td></tr>
+<tr><td><img src="queue/auto-20261212-098-treat-whole-area-acne%2Bodia/1.jpg" width="220" alt="auto-20261212-098-treat-whole-area-acne+odia"></td><td><img src="queue/auto-20261212-098-treat-whole-area-acne/1.jpg" width="220" alt="auto-20261212-098-treat-whole-area-acne"></td><td><img src="queue/auto-20261212-097-lichen-planus-pigmentosus%2Bodia/1.jpg" width="220" alt="auto-20261212-097-lichen-planus-pigmentosus+odia"></td></tr>
+<tr><td><img src="queue/auto-20261212-097-lichen-planus-pigmentosus/1.jpg" width="220" alt="auto-20261212-097-lichen-planus-pigmentosus"></td><td>🎬</td><td><img src="queue/auto-20261212-096-leprosy-spreads-by-touch%2Bodia/1.jpg" width="220" alt="auto-20261212-096-leprosy-spreads-by-touch+odia"></td></tr>
+<tr><td><img src="queue/auto-20261212-096-leprosy-spreads-by-touch/1.jpg" width="220" alt="auto-20261212-096-leprosy-spreads-by-touch"></td><td><img src="queue/auto-20261212-095-rinse-detergent-well%2Bodia/1.jpg" width="220" alt="auto-20261212-095-rinse-detergent-well+odia"></td><td><img src="queue/auto-20261212-095-rinse-detergent-well/1.jpg" width="220" alt="auto-20261212-095-rinse-detergent-well"></td></tr>
+<tr><td>🎬</td><td><img src="queue/auto-20261212-094-retinoid-types%2Bodia/1.jpg" width="220" alt="auto-20261212-094-retinoid-types+odia"></td><td><img src="queue/auto-20261212-094-retinoid-types/1.jpg" width="220" alt="auto-20261212-094-retinoid-types"></td></tr>
+<tr><td><img src="queue/auto-20261212-093-wash-stored-blankets%2Bodia/1.jpg" width="220" alt="auto-20261212-093-wash-stored-blankets+odia"></td><td><img src="queue/auto-20261212-093-wash-stored-blankets/1.jpg" width="220" alt="auto-20261212-093-wash-stored-blankets"></td><td>🎬</td></tr>
+<tr><td><img src="queue/auto-20261212-092-raw-garlic-cures%2Bodia/1.jpg" width="220" alt="auto-20261212-092-raw-garlic-cures+odia"></td><td><img src="queue/auto-20261212-092-raw-garlic-cures/1.jpg" width="220" alt="auto-20261212-092-raw-garlic-cures"></td><td><img src="queue/auto-20261212-091-hand-eczema%2Bodia/1.jpg" width="220" alt="auto-20261212-091-hand-eczema+odia"></td></tr>
+<tr><td><img src="queue/auto-20261212-091-hand-eczema/1.jpg" width="220" alt="auto-20261212-091-hand-eczema"></td><td>🎬</td><td><img src="queue/auto-20261212-090-dont-scratch-warts%2Bodia/1.jpg" width="220" alt="auto-20261212-090-dont-scratch-warts+odia"></td></tr>
+<tr><td><img src="queue/auto-20261212-090-dont-scratch-warts/1.jpg" width="220" alt="auto-20261212-090-dont-scratch-warts"></td><td><img src="queue/auto-20261212-089-pure-gold-no-rash%2Bodia/1.jpg" width="220" alt="auto-20261212-089-pure-gold-no-rash+odia"></td><td><img src="queue/auto-20261212-089-pure-gold-no-rash/1.jpg" width="220" alt="auto-20261212-089-pure-gold-no-rash"></td></tr>
+<tr><td>🎬</td><td><img src="queue/auto-20261212-088-pityriasis-rosea%2Bodia/1.jpg" width="220" alt="auto-20261212-088-pityriasis-rosea+odia"></td><td><img src="queue/auto-20261212-088-pityriasis-rosea/1.jpg" width="220" alt="auto-20261212-088-pityriasis-rosea"></td></tr>
+<tr><td><img src="queue/auto-20261212-087-elderly-nail-help%2Bodia/1.jpg" width="220" alt="auto-20261212-087-elderly-nail-help+odia"></td><td><img src="queue/auto-20261212-087-elderly-nail-help/1.jpg" width="220" alt="auto-20261212-087-elderly-nail-help"></td><td>🎬</td></tr>
+<tr><td><img src="queue/auto-20261212-086-salon-tool-hygiene%2Bodia/1.jpg" width="220" alt="auto-20261212-086-salon-tool-hygiene+odia"></td><td><img src="queue/auto-20261212-086-salon-tool-hygiene/1.jpg" width="220" alt="auto-20261212-086-salon-tool-hygiene"></td><td><img src="queue/auto-20261212-085-perioral-dermatitis%2Bodia/1.jpg" width="220" alt="auto-20261212-085-perioral-dermatitis+odia"></td></tr>
+<tr><td><img src="queue/auto-20261212-085-perioral-dermatitis/1.jpg" width="220" alt="auto-20261212-085-perioral-dermatitis"></td><td>🎬</td><td><img src="queue/auto-20261212-084-apple-cider-vinegar-toner%2Bodia/1.jpg" width="220" alt="auto-20261212-084-apple-cider-vinegar-toner+odia"></td></tr>
+<tr><td><img src="queue/auto-20261212-084-apple-cider-vinegar-toner/1.jpg" width="220" alt="auto-20261212-084-apple-cider-vinegar-toner"></td><td><img src="queue/auto-20261212-083-eyelid-gentle-products%2Bodia/1.jpg" width="220" alt="auto-20261212-083-eyelid-gentle-products+odia"></td><td><img src="queue/auto-20261212-083-eyelid-gentle-products/1.jpg" width="220" alt="auto-20261212-083-eyelid-gentle-products"></td></tr>
+<tr><td>🎬</td><td><img src="queue/auto-20261212-082-paronychia%2Bodia/1.jpg" width="220" alt="auto-20261212-082-paronychia+odia"></td><td><img src="queue/auto-20261212-082-paronychia/1.jpg" width="220" alt="auto-20261212-082-paronychia"></td></tr>
+<tr><td><img src="queue/auto-20261212-081-petroleum-jelly-clogs%2Bodia/1.jpg" width="220" alt="auto-20261212-081-petroleum-jelly-clogs+odia"></td><td><img src="queue/auto-20261212-081-petroleum-jelly-clogs/1.jpg" width="220" alt="auto-20261212-081-petroleum-jelly-clogs"></td><td>🎬</td></tr>
+<tr><td><img src="queue/auto-20261212-080-count-not-panic-shedding%2Bodia/1.jpg" width="220" alt="auto-20261212-080-count-not-panic-shedding+odia"></td><td><img src="queue/auto-20261212-080-count-not-panic-shedding/1.jpg" width="220" alt="auto-20261212-080-count-not-panic-shedding"></td><td><img src="queue/auto-20261212-079-ichthyosis%2Bodia/1.jpg" width="220" alt="auto-20261212-079-ichthyosis+odia"></td></tr>
+<tr><td><img src="queue/auto-20261212-079-ichthyosis/1.jpg" width="220" alt="auto-20261212-079-ichthyosis"></td><td>🎬</td><td><img src="queue/auto-20261212-078-holy-dip-skin-care%2Bodia/1.jpg" width="220" alt="auto-20261212-078-holy-dip-skin-care+odia"></td></tr>
+<tr><td><img src="queue/auto-20261212-078-holy-dip-skin-care/1.jpg" width="220" alt="auto-20261212-078-holy-dip-skin-care"></td><td><img src="queue/auto-20261212-077-dark-skin-no-cancer%2Bodia/1.jpg" width="220" alt="auto-20261212-077-dark-skin-no-cancer+odia"></td><td><img src="queue/auto-20261212-077-dark-skin-no-cancer/1.jpg" width="220" alt="auto-20261212-077-dark-skin-no-cancer"></td></tr>
+<tr><td>🎬</td><td><img src="queue/auto-20261212-076-ceramides-barrier%2Bodia/1.jpg" width="220" alt="auto-20261212-076-ceramides-barrier+odia"></td><td><img src="queue/auto-20261212-076-ceramides-barrier/1.jpg" width="220" alt="auto-20261212-076-ceramides-barrier"></td></tr>
+<tr><td><img src="queue/auto-20261212-075-moisturise-nails%2Bodia/1.jpg" width="220" alt="auto-20261212-075-moisturise-nails+odia"></td><td><img src="queue/auto-20261212-075-moisturise-nails/1.jpg" width="220" alt="auto-20261212-075-moisturise-nails"></td><td>🎬</td></tr>
+<tr><td><img src="queue/auto-20261212-074-steroid-phobia%2Bodia/1.jpg" width="220" alt="auto-20261212-074-steroid-phobia+odia"></td><td><img src="queue/auto-20261212-074-steroid-phobia/1.jpg" width="220" alt="auto-20261212-074-steroid-phobia"></td><td><img src="queue/auto-20261212-073-piercing-aftercare%2Bodia/1.jpg" width="220" alt="auto-20261212-073-piercing-aftercare+odia"></td></tr>
+<tr><td><img src="queue/auto-20261212-073-piercing-aftercare/1.jpg" width="220" alt="auto-20261212-073-piercing-aftercare"></td><td>🎬</td><td><img src="queue/auto-20261212-072-kite-flying-sun%2Bodia/1.jpg" width="220" alt="auto-20261212-072-kite-flying-sun+odia"></td></tr>
+<tr><td><img src="queue/auto-20261212-072-kite-flying-sun/1.jpg" width="220" alt="auto-20261212-072-kite-flying-sun"></td><td><img src="queue/auto-20261212-071-heat-tool-lowest%2Bodia/1.jpg" width="220" alt="auto-20261212-071-heat-tool-lowest+odia"></td><td><img src="queue/auto-20261212-071-heat-tool-lowest/1.jpg" width="220" alt="auto-20261212-071-heat-tool-lowest"></td></tr>
+<tr><td>🎬</td><td><img src="queue/auto-20261212-070-shingles%2Bodia/1.jpg" width="220" alt="auto-20261212-070-shingles+odia"></td><td><img src="queue/auto-20261212-070-shingles/1.jpg" width="220" alt="auto-20261212-070-shingles"></td></tr>
+<tr><td><img src="queue/auto-20261212-069-blue-spot-baby%2Bodia/1.jpg" width="220" alt="auto-20261212-069-blue-spot-baby+odia"></td><td><img src="queue/auto-20261212-069-blue-spot-baby/1.jpg" width="220" alt="auto-20261212-069-blue-spot-baby"></td><td>🎬</td></tr>
+<tr><td><img src="queue/auto-20261212-068-photos-of-flares%2Bodia/1.jpg" width="220" alt="auto-20261212-068-photos-of-flares+odia"></td><td><img src="queue/auto-20261212-068-photos-of-flares/1.jpg" width="220" alt="auto-20261212-068-photos-of-flares"></td><td><img src="queue/auto-20261212-067-female-pattern-hair-loss%2Bodia/1.jpg" width="220" alt="auto-20261212-067-female-pattern-hair-loss+odia"></td></tr>
+<tr><td><img src="queue/auto-20261212-067-female-pattern-hair-loss/1.jpg" width="220" alt="auto-20261212-067-female-pattern-hair-loss"></td><td>🎬</td><td><img src="queue/auto-20261212-066-sunscreen-vitamin-d%2Bodia/1.jpg" width="220" alt="auto-20261212-066-sunscreen-vitamin-d+odia"></td></tr>
+<tr><td><img src="queue/auto-20261212-066-sunscreen-vitamin-d/1.jpg" width="220" alt="auto-20261212-066-sunscreen-vitamin-d"></td><td><img src="queue/auto-20261212-065-urgent-swelling-sign%2Bodia/1.jpg" width="220" alt="auto-20261212-065-urgent-swelling-sign+odia"></td><td><img src="queue/auto-20261212-065-urgent-swelling-sign/1.jpg" width="220" alt="auto-20261212-065-urgent-swelling-sign"></td></tr>
+<tr><td>🎬</td><td><img src="queue/auto-20261212-064-scalp-psoriasis%2Bodia/1.jpg" width="220" alt="auto-20261212-064-scalp-psoriasis+odia"></td><td><img src="queue/auto-20261212-064-scalp-psoriasis/1.jpg" width="220" alt="auto-20261212-064-scalp-psoriasis"></td></tr>
+<tr><td><img src="queue/auto-20261212-063-lip-balm-plain%2Bodia/1.jpg" width="220" alt="auto-20261212-063-lip-balm-plain+odia"></td><td><img src="queue/auto-20261212-063-lip-balm-plain/1.jpg" width="220" alt="auto-20261212-063-lip-balm-plain"></td><td>🎬</td></tr>
+<tr><td><img src="queue/auto-20261212-062-minoxidil-dependence%2Bodia/1.jpg" width="220" alt="auto-20261212-062-minoxidil-dependence+odia"></td><td><img src="queue/auto-20261212-062-minoxidil-dependence/1.jpg" width="220" alt="auto-20261212-062-minoxidil-dependence"></td><td><img src="queue/auto-20261212-061-burns-first-aid%2Bodia/1.jpg" width="220" alt="auto-20261212-061-burns-first-aid+odia"></td></tr>
+<tr><td><img src="queue/auto-20261212-061-burns-first-aid/1.jpg" width="220" alt="auto-20261212-061-burns-first-aid"></td><td>🎬</td><td><img src="queue/auto-20261212-060-dont-mix-actives-start%2Bodia/1.jpg" width="220" alt="auto-20261212-060-dont-mix-actives-start+odia"></td></tr>
+<tr><td><img src="queue/auto-20261212-060-dont-mix-actives-start/1.jpg" width="220" alt="auto-20261212-060-dont-mix-actives-start"></td><td><img src="queue/auto-20261212-059-lice-dirty-hair%2Bodia/1.jpg" width="220" alt="auto-20261212-059-lice-dirty-hair+odia"></td><td><img src="queue/auto-20261212-059-lice-dirty-hair/1.jpg" width="220" alt="auto-20261212-059-lice-dirty-hair"></td></tr>
+<tr><td>🎬</td><td><img src="queue/auto-20261212-058-acne-in-pregnancy%2Bodia/1.jpg" width="220" alt="auto-20261212-058-acne-in-pregnancy+odia"></td><td><img src="queue/auto-20261212-058-acne-in-pregnancy/1.jpg" width="220" alt="auto-20261212-058-acne-in-pregnancy"></td></tr>
+<tr><td><img src="queue/auto-20261212-057-hot-water-bottle-care%2Bodia/1.jpg" width="220" alt="auto-20261212-057-hot-water-bottle-care+odia"></td><td><img src="queue/auto-20261212-057-hot-water-bottle-care/1.jpg" width="220" alt="auto-20261212-057-hot-water-bottle-care"></td><td>🎬</td></tr>
+<tr><td><img src="queue/auto-20261212-056-wait-for-acne-cream%2Bodia/1.jpg" width="220" alt="auto-20261212-056-wait-for-acne-cream+odia"></td><td><img src="queue/auto-20261212-056-wait-for-acne-cream/1.jpg" width="220" alt="auto-20261212-056-wait-for-acne-cream"></td><td><img src="queue/auto-20261212-055-rosacea%2Bodia/1.jpg" width="220" alt="auto-20261212-055-rosacea+odia"></td></tr>
+<tr><td><img src="queue/auto-20261212-055-rosacea/1.jpg" width="220" alt="auto-20261212-055-rosacea"></td><td>🎬</td><td><img src="queue/auto-20261212-054-wipes-replace-washing%2Bodia/1.jpg" width="220" alt="auto-20261212-054-wipes-replace-washing+odia"></td></tr>
+<tr><td><img src="queue/auto-20261212-054-wipes-replace-washing/1.jpg" width="220" alt="auto-20261212-054-wipes-replace-washing"></td><td><img src="queue/auto-20261212-053-no-baking-soda-face%2Bodia/1.jpg" width="220" alt="auto-20261212-053-no-baking-soda-face+odia"></td><td><img src="queue/auto-20261212-053-no-baking-soda-face/1.jpg" width="220" alt="auto-20261212-053-no-baking-soda-face"></td></tr>
+<tr><td>🎬</td><td><img src="queue/auto-20261212-052-keratosis-pilaris%2Bodia/1.jpg" width="220" alt="auto-20261212-052-keratosis-pilaris+odia"></td><td><img src="queue/auto-20261212-052-keratosis-pilaris/1.jpg" width="220" alt="auto-20261212-052-keratosis-pilaris"></td></tr>
+<tr><td><img src="queue/auto-20261212-051-scratching-helps-itch%2Bodia/1.jpg" width="220" alt="auto-20261212-051-scratching-helps-itch+odia"></td><td><img src="queue/auto-20261212-051-scratching-helps-itch/1.jpg" width="220" alt="auto-20261212-051-scratching-helps-itch"></td><td>🎬</td></tr>
+<tr><td><img src="queue/auto-20261212-050-psoriasis-winter-care%2Bodia/1.jpg" width="220" alt="auto-20261212-050-psoriasis-winter-care+odia"></td><td><img src="queue/auto-20261212-050-psoriasis-winter-care/1.jpg" width="220" alt="auto-20261212-050-psoriasis-winter-care"></td><td><img src="queue/auto-20261212-049-pregnancy-itching%2Bodia/1.jpg" width="220" alt="auto-20261212-049-pregnancy-itching+odia"></td></tr>
+<tr><td><img src="queue/auto-20261212-049-pregnancy-itching/1.jpg" width="220" alt="auto-20261212-049-pregnancy-itching"></td><td>🎬</td><td><img src="queue/auto-20261212-048-psoriasis-from-diet%2Bodia/1.jpg" width="220" alt="auto-20261212-048-psoriasis-from-diet+odia"></td></tr>
+<tr><td><img src="queue/auto-20261212-048-psoriasis-from-diet/1.jpg" width="220" alt="auto-20261212-048-psoriasis-from-diet"></td><td><img src="queue/auto-20261212-047-moisturise-shins-elderly%2Bodia/1.jpg" width="220" alt="auto-20261212-047-moisturise-shins-elderly+odia"></td><td><img src="queue/auto-20261212-047-moisturise-shins-elderly/1.jpg" width="220" alt="auto-20261212-047-moisturise-shins-elderly"></td></tr>
+<tr><td>🎬</td><td><img src="queue/auto-20261212-046-elderly-skin-infections%2Bodia/1.jpg" width="220" alt="auto-20261212-046-elderly-skin-infections+odia"></td><td><img src="queue/auto-20261212-046-elderly-skin-infections/1.jpg" width="220" alt="auto-20261212-046-elderly-skin-infections"></td></tr>
+<tr><td><img src="queue/auto-20261212-045-erythema-ab-igne%2Bodia/1.jpg" width="220" alt="auto-20261212-045-erythema-ab-igne+odia"></td><td><img src="queue/auto-20261212-045-erythema-ab-igne/1.jpg" width="220" alt="auto-20261212-045-erythema-ab-igne"></td><td>🎬</td></tr>
+<tr><td><img src="queue/auto-20261212-044-skin-type-never-changes%2Bodia/1.jpg" width="220" alt="auto-20261212-044-skin-type-never-changes+odia"></td><td><img src="queue/auto-20261212-044-skin-type-never-changes/1.jpg" width="220" alt="auto-20261212-044-skin-type-never-changes"></td><td><img src="queue/auto-20261212-043-eyelid-dermatitis%2Bodia/1.jpg" width="220" alt="auto-20261212-043-eyelid-dermatitis+odia"></td></tr>
+<tr><td><img src="queue/auto-20261212-043-eyelid-dermatitis/1.jpg" width="220" alt="auto-20261212-043-eyelid-dermatitis"></td><td>🎬</td><td><img src="queue/auto-20261212-042-psoriasis-dont-pick-scales%2Bodia/1.jpg" width="220" alt="auto-20261212-042-psoriasis-dont-pick-scales+odia"></td></tr>
+<tr><td><img src="queue/auto-20261212-042-psoriasis-dont-pick-scales/1.jpg" width="220" alt="auto-20261212-042-psoriasis-dont-pick-scales"></td><td><img src="queue/auto-20261212-041-wrinkles-only-age%2Bodia/1.jpg" width="220" alt="auto-20261212-041-wrinkles-only-age+odia"></td><td><img src="queue/auto-20261212-041-wrinkles-only-age/1.jpg" width="220" alt="auto-20261212-041-wrinkles-only-age"></td></tr>
+<tr><td>🎬</td><td><img src="queue/auto-20261212-040-rash-with-fever%2Bodia/1.jpg" width="220" alt="auto-20261212-040-rash-with-fever+odia"></td><td><img src="queue/auto-20261212-040-rash-with-fever/1.jpg" width="220" alt="auto-20261212-040-rash-with-fever"></td></tr>
+<tr><td><img src="queue/auto-20261212-039-niacinamide-gentle-start%2Bodia/1.jpg" width="220" alt="auto-20261212-039-niacinamide-gentle-start+odia"></td><td><img src="queue/auto-20261212-039-niacinamide-gentle-start/1.jpg" width="220" alt="auto-20261212-039-niacinamide-gentle-start"></td><td>🎬</td></tr>
+<tr><td><img src="queue/auto-20261212-038-replace-eye-makeup%2Bodia/1.jpg" width="220" alt="auto-20261212-038-replace-eye-makeup+odia"></td><td><img src="queue/auto-20261212-038-replace-eye-makeup/1.jpg" width="220" alt="auto-20261212-038-replace-eye-makeup"></td><td><img src="queue/auto-20261212-037-isotretinoin-explained%2Bodia/1.jpg" width="220" alt="auto-20261212-037-isotretinoin-explained+odia"></td></tr>
+<tr><td><img src="queue/auto-20261212-037-isotretinoin-explained/1.jpg" width="220" alt="auto-20261212-037-isotretinoin-explained"></td><td>🎬</td><td><img src="queue/auto-20261212-036-sindoor-safe-always%2Bodia/1.jpg" width="220" alt="auto-20261212-036-sindoor-safe-always+odia"></td></tr>
+<tr><td><img src="queue/auto-20261212-036-sindoor-safe-always/1.jpg" width="220" alt="auto-20261212-036-sindoor-safe-always"></td><td><img src="queue/auto-20261212-035-new-year-expired-products%2Bodia/1.jpg" width="220" alt="auto-20261212-035-new-year-expired-products+odia"></td><td><img src="queue/auto-20261212-035-new-year-expired-products/1.jpg" width="220" alt="auto-20261212-035-new-year-expired-products"></td></tr>
+<tr><td>🎬</td><td><img src="queue/auto-20261212-034-male-pattern-hair-loss%2Bodia/1.jpg" width="220" alt="auto-20261212-034-male-pattern-hair-loss+odia"></td><td><img src="queue/auto-20261212-034-male-pattern-hair-loss/1.jpg" width="220" alt="auto-20261212-034-male-pattern-hair-loss"></td></tr>
+<tr><td><img src="queue/auto-20261212-033-white-patch-worms%2Bodia/1.jpg" width="220" alt="auto-20261212-033-white-patch-worms+odia"></td><td><img src="queue/auto-20261212-033-white-patch-worms/1.jpg" width="220" alt="auto-20261212-033-white-patch-worms"></td><td>🎬</td></tr>
+<tr><td><img src="queue/auto-20261212-032-cream-on-clean-dry-skin%2Bodia/1.jpg" width="220" alt="auto-20261212-032-cream-on-clean-dry-skin+odia"></td><td><img src="queue/auto-20261212-032-cream-on-clean-dry-skin/1.jpg" width="220" alt="auto-20261212-032-cream-on-clean-dry-skin"></td><td><img src="queue/auto-20261212-031-comedone-extraction%2Bodia/1.jpg" width="220" alt="auto-20261212-031-comedone-extraction+odia"></td></tr>
+<tr><td><img src="queue/auto-20261212-031-comedone-extraction/1.jpg" width="220" alt="auto-20261212-031-comedone-extraction"></td><td>🎬</td><td><img src="queue/auto-20261212-030-vitamin-c-storage%2Bodia/1.jpg" width="220" alt="auto-20261212-030-vitamin-c-storage+odia"></td></tr>
+<tr><td><img src="queue/auto-20261212-030-vitamin-c-storage/1.jpg" width="220" alt="auto-20261212-030-vitamin-c-storage"></td><td><img src="queue/auto-20261212-029-herbal-hair-dye-safe%2Bodia/1.jpg" width="220" alt="auto-20261212-029-herbal-hair-dye-safe+odia"></td><td><img src="queue/auto-20261212-029-herbal-hair-dye-safe/1.jpg" width="220" alt="auto-20261212-029-herbal-hair-dye-safe"></td></tr>
+<tr><td>🎬</td><td><img src="queue/auto-20261212-028-oral-steroid-course%2Bodia/1.jpg" width="220" alt="auto-20261212-028-oral-steroid-course+odia"></td><td><img src="queue/auto-20261212-028-oral-steroid-course/1.jpg" width="220" alt="auto-20261212-028-oral-steroid-course"></td></tr>
+<tr><td><img src="queue/auto-20261212-027-loose-hairstyles%2Bodia/1.jpg" width="220" alt="auto-20261212-027-loose-hairstyles+odia"></td><td><img src="queue/auto-20261212-027-loose-hairstyles/1.jpg" width="220" alt="auto-20261212-027-loose-hairstyles"></td><td>🎬</td></tr>
+<tr><td><img src="queue/auto-20261212-026-shingles-circle-belief%2Bodia/1.jpg" width="220" alt="auto-20261212-026-shingles-circle-belief+odia"></td><td><img src="queue/auto-20261212-026-shingles-circle-belief/1.jpg" width="220" alt="auto-20261212-026-shingles-circle-belief"></td><td><img src="queue/auto-20261212-025-acne-maintenance%2Bodia/1.jpg" width="220" alt="auto-20261212-025-acne-maintenance+odia"></td></tr>
+<tr><td><img src="queue/auto-20261212-025-acne-maintenance/1.jpg" width="220" alt="auto-20261212-025-acne-maintenance"></td><td>🎬</td><td><img src="queue/auto-20261212-024-alcohol-aftershave%2Bodia/1.jpg" width="220" alt="auto-20261212-024-alcohol-aftershave+odia"></td></tr>
+<tr><td><img src="queue/auto-20261212-024-alcohol-aftershave/1.jpg" width="220" alt="auto-20261212-024-alcohol-aftershave"></td><td><img src="queue/auto-20261212-023-read-the-leaflet%2Bodia/1.jpg" width="220" alt="auto-20261212-023-read-the-leaflet+odia"></td><td><img src="queue/auto-20261212-023-read-the-leaflet/1.jpg" width="220" alt="auto-20261212-023-read-the-leaflet"></td></tr>
+<tr><td>🎬</td><td><img src="queue/auto-20261212-022-menopause-skin%2Bodia/1.jpg" width="220" alt="auto-20261212-022-menopause-skin+odia"></td><td><img src="queue/auto-20261212-022-menopause-skin/1.jpg" width="220" alt="auto-20261212-022-menopause-skin"></td></tr>
+<tr><td><img src="queue/auto-20261212-021-mustard-oil-baby%2Bodia/1.jpg" width="220" alt="auto-20261212-021-mustard-oil-baby+odia"></td><td><img src="queue/auto-20261212-021-mustard-oil-baby/1.jpg" width="220" alt="auto-20261212-021-mustard-oil-baby"></td><td>🎬</td></tr>
+<tr><td><img src="queue/auto-20261212-020-salicylic-blackheads%2Bodia/1.jpg" width="220" alt="auto-20261212-020-salicylic-blackheads+odia"></td><td><img src="queue/auto-20261212-020-salicylic-blackheads/1.jpg" width="220" alt="auto-20261212-020-salicylic-blackheads"></td><td><img src="queue/auto-20261212-019-applying-several-creams%2Bodia/1.jpg" width="220" alt="auto-20261212-019-applying-several-creams+odia"></td></tr>
+<tr><td><img src="queue/auto-20261212-019-applying-several-creams/1.jpg" width="220" alt="auto-20261212-019-applying-several-creams"></td><td>🎬</td><td><img src="queue/auto-20261212-018-dermatologist-creams-steroids%2Bodia/1.jpg" width="220" alt="auto-20261212-018-dermatologist-creams-steroids+odia"></td></tr>
+<tr><td><img src="queue/auto-20261212-018-dermatologist-creams-steroids/1.jpg" width="220" alt="auto-20261212-018-dermatologist-creams-steroids"></td><td><img src="queue/auto-20261212-017-gym-mat-own%2Bodia/1.jpg" width="220" alt="auto-20261212-017-gym-mat-own+odia"></td><td><img src="queue/auto-20261212-017-gym-mat-own/1.jpg" width="220" alt="auto-20261212-017-gym-mat-own"></td></tr>
+<tr><td>🎬</td><td><img src="queue/auto-20261212-016-dark-circles-treatment%2Bodia/1.jpg" width="220" alt="auto-20261212-016-dark-circles-treatment+odia"></td><td><img src="queue/auto-20261212-016-dark-circles-treatment/1.jpg" width="220" alt="auto-20261212-016-dark-circles-treatment"></td></tr>
+<tr><td><img src="queue/auto-20261212-015-no-makeup-before-visit%2Bodia/1.jpg" width="220" alt="auto-20261212-015-no-makeup-before-visit+odia"></td><td><img src="queue/auto-20261212-015-no-makeup-before-visit/1.jpg" width="220" alt="auto-20261212-015-no-makeup-before-visit"></td><td>🎬</td></tr>
+<tr><td><img src="queue/auto-20261212-014-white-spots-nails-calcium%2Bodia/1.jpg" width="220" alt="auto-20261212-014-white-spots-nails-calcium+odia"></td><td><img src="queue/auto-20261212-014-white-spots-nails-calcium/1.jpg" width="220" alt="auto-20261212-014-white-spots-nails-calcium"></td><td><img src="queue/auto-20261212-013-pcos-acne%2Bodia/1.jpg" width="220" alt="auto-20261212-013-pcos-acne+odia"></td></tr>
+<tr><td><img src="queue/auto-20261212-013-pcos-acne/1.jpg" width="220" alt="auto-20261212-013-pcos-acne"></td><td>🎬</td><td><img src="queue/auto-20261212-012-petroleum-jelly-uses%2Bodia/1.jpg" width="220" alt="auto-20261212-012-petroleum-jelly-uses+odia"></td></tr>
+<tr><td><img src="queue/auto-20261212-012-petroleum-jelly-uses/1.jpg" width="220" alt="auto-20261212-012-petroleum-jelly-uses"></td><td><img src="queue/auto-20261212-011-melasma-only-women%2Bodia/1.jpg" width="220" alt="auto-20261212-011-melasma-only-women+odia"></td><td><img src="queue/auto-20261212-011-melasma-only-women/1.jpg" width="220" alt="auto-20261212-011-melasma-only-women"></td></tr>
+<tr><td>🎬</td><td><img src="queue/auto-20261212-010-cryotherapy-explained%2Bodia/1.jpg" width="220" alt="auto-20261212-010-cryotherapy-explained+odia"></td><td><img src="queue/auto-20261212-010-cryotherapy-explained/1.jpg" width="220" alt="auto-20261212-010-cryotherapy-explained"></td></tr>
+<tr><td><img src="queue/auto-20261212-009-short-ingredient-list%2Bodia/1.jpg" width="220" alt="auto-20261212-009-short-ingredient-list+odia"></td><td><img src="queue/auto-20261212-009-short-ingredient-list/1.jpg" width="220" alt="auto-20261212-009-short-ingredient-list"></td><td>🎬</td></tr>
+<tr><td><img src="queue/auto-20261212-008-exercise-shower%2Bodia/1.jpg" width="220" alt="auto-20261212-008-exercise-shower+odia"></td><td><img src="queue/auto-20261212-008-exercise-shower/1.jpg" width="220" alt="auto-20261212-008-exercise-shower"></td><td><img src="queue/auto-20261212-007-cradle-cap%2Bodia/1.jpg" width="220" alt="auto-20261212-007-cradle-cap+odia"></td></tr>
+<tr><td><img src="queue/auto-20261212-007-cradle-cap/1.jpg" width="220" alt="auto-20261212-007-cradle-cap"></td><td>🎬</td><td><img src="queue/auto-20261212-006-pregnancy-all-skincare-unsafe%2Bodia/1.jpg" width="220" alt="auto-20261212-006-pregnancy-all-skincare-unsafe+odia"></td></tr>
+<tr><td><img src="queue/auto-20261212-006-pregnancy-all-skincare-unsafe/1.jpg" width="220" alt="auto-20261212-006-pregnancy-all-skincare-unsafe"></td><td><img src="queue/auto-20261212-005-tinted-sunscreen%2Bodia/1.jpg" width="220" alt="auto-20261212-005-tinted-sunscreen+odia"></td><td><img src="queue/auto-20261212-005-tinted-sunscreen/1.jpg" width="220" alt="auto-20261212-005-tinted-sunscreen"></td></tr>
+<tr><td>🎬</td><td><img src="queue/auto-20261212-004-wound-care-scars%2Bodia/1.jpg" width="220" alt="auto-20261212-004-wound-care-scars+odia"></td><td><img src="queue/auto-20261212-004-wound-care-scars/1.jpg" width="220" alt="auto-20261212-004-wound-care-scars"></td></tr>
+<tr><td><img src="queue/auto-20261212-003-beard-oil-grows%2Bodia/1.jpg" width="220" alt="auto-20261212-003-beard-oil-grows+odia"></td><td><img src="queue/auto-20261212-003-beard-oil-grows/1.jpg" width="220" alt="auto-20261212-003-beard-oil-grows"></td><td>🎬</td></tr>
+<tr><td><img src="queue/auto-20261212-002-conditioner-winter-hair%2Bodia/1.jpg" width="220" alt="auto-20261212-002-conditioner-winter-hair+odia"></td><td><img src="queue/auto-20261212-002-conditioner-winter-hair/1.jpg" width="220" alt="auto-20261212-002-conditioner-winter-hair"></td><td><img src="queue/auto-20261212-001-tattoo-safety%2Bodia/1.jpg" width="220" alt="auto-20261212-001-tattoo-safety+odia"></td></tr>
+<tr><td><img src="queue/auto-20261212-001-tattoo-safety/1.jpg" width="220" alt="auto-20261212-001-tattoo-safety"></td><td>🎬</td><td><img src="queue/auto-20261211-19-keep-nails-short%2Bodia/1.jpg" width="220" alt="auto-20261211-19-keep-nails-short+odia"></td></tr>
+<tr><td><img src="queue/auto-20261211-19-keep-nails-short/1.jpg" width="220" alt="auto-20261211-19-keep-nails-short"></td><td><img src="queue/auto-20261211-18-washing-oily-skin%2Bodia/1.jpg" width="220" alt="auto-20261211-18-washing-oily-skin+odia"></td><td><img src="queue/auto-20261211-18-washing-oily-skin/1.jpg" width="220" alt="auto-20261211-18-washing-oily-skin"></td></tr>
+<tr><td>🎬</td><td><img src="queue/auto-20261211-17-wash-makeup-brushes%2Bodia/1.jpg" width="220" alt="auto-20261211-17-wash-makeup-brushes+odia"></td><td><img src="queue/auto-20261211-17-wash-makeup-brushes/1.jpg" width="220" alt="auto-20261211-17-wash-makeup-brushes"></td></tr>
+<tr><td><img src="queue/auto-20261211-16-laser-on-indian-skin%2Bodia/1.jpg" width="220" alt="auto-20261211-16-laser-on-indian-skin+odia"></td><td><img src="queue/auto-20261211-16-laser-on-indian-skin/1.jpg" width="220" alt="auto-20261211-16-laser-on-indian-skin"></td><td>🎬</td></tr>
+<tr><td><img src="queue/auto-20261211-15-psoriasis-not-contagious%2Bodia/1.jpg" width="220" alt="auto-20261211-15-psoriasis-not-contagious+odia"></td><td><img src="queue/auto-20261211-15-psoriasis-not-contagious/1.jpg" width="220" alt="auto-20261211-15-psoriasis-not-contagious"></td><td><img src="queue/auto-20261211-14-sunscreen-15-minutes%2Bodia/1.jpg" width="220" alt="auto-20261211-14-sunscreen-15-minutes+odia"></td></tr>
+<tr><td><img src="queue/auto-20261211-14-sunscreen-15-minutes/1.jpg" width="220" alt="auto-20261211-14-sunscreen-15-minutes"></td><td>🎬</td><td><img src="queue/auto-20261211-13-adult-acne-treatment%2Bodia/1.jpg" width="220" alt="auto-20261211-13-adult-acne-treatment+odia"></td></tr>
+<tr><td><img src="queue/auto-20261211-13-adult-acne-treatment/1.jpg" width="220" alt="auto-20261211-13-adult-acne-treatment"></td><td><img src="queue/auto-20261211-12-expensive-is-better%2Bodia/1.jpg" width="220" alt="auto-20261211-12-expensive-is-better+odia"></td><td><img src="queue/auto-20261211-12-expensive-is-better/1.jpg" width="220" alt="auto-20261211-12-expensive-is-better"></td></tr>
+<tr><td>🎬</td><td><img src="queue/auto-20261211-11-sleep-is-skincare%2Bodia/1.jpg" width="220" alt="auto-20261211-11-sleep-is-skincare+odia"></td><td><img src="queue/auto-20261211-11-sleep-is-skincare/1.jpg" width="220" alt="auto-20261211-11-sleep-is-skincare"></td></tr>
+<tr><td><img src="queue/auto-20261211-10-hair-scalp-check%2Bodia/1.jpg" width="220" alt="auto-20261211-10-hair-scalp-check+odia"></td><td><img src="queue/auto-20261211-10-hair-scalp-check/1.jpg" width="220" alt="auto-20261211-10-hair-scalp-check"></td><td>🎬</td></tr>
+<tr><td><img src="queue/auto-20261211-09-pores-open-close%2Bodia/1.jpg" width="220" alt="auto-20261211-09-pores-open-close+odia"></td><td><img src="queue/auto-20261211-09-pores-open-close/1.jpg" width="220" alt="auto-20261211-09-pores-open-close"></td><td><img src="queue/auto-20261211-08-clean-phone-screen%2Bodia/1.jpg" width="220" alt="auto-20261211-08-clean-phone-screen+odia"></td></tr>
+<tr><td><img src="queue/auto-20261211-08-clean-phone-screen/1.jpg" width="220" alt="auto-20261211-08-clean-phone-screen"></td><td>🎬</td><td><img src="queue/auto-20261211-07-melasma-treatment%2Bodia/1.jpg" width="220" alt="auto-20261211-07-melasma-treatment+odia"></td></tr>
+<tr><td><img src="queue/auto-20261211-07-melasma-treatment/1.jpg" width="220" alt="auto-20261211-07-melasma-treatment"></td><td><img src="queue/auto-20261211-06-stretch-mark-creams%2Bodia/1.jpg" width="220" alt="auto-20261211-06-stretch-mark-creams+odia"></td><td><img src="queue/auto-20261211-06-stretch-mark-creams/1.jpg" width="220" alt="auto-20261211-06-stretch-mark-creams"></td></tr>
+<tr><td>🎬</td><td><img src="queue/auto-20261211-05-pat-dry-dont-rub%2Bodia/1.jpg" width="220" alt="auto-20261211-05-pat-dry-dont-rub+odia"></td><td><img src="queue/auto-20261211-05-pat-dry-dont-rub/1.jpg" width="220" alt="auto-20261211-05-pat-dry-dont-rub"></td></tr>
+<tr><td><img src="queue/auto-20261211-04-laser-hair-reduction-prep%2Bodia/1.jpg" width="220" alt="auto-20261211-04-laser-hair-reduction-prep+odia"></td><td><img src="queue/auto-20261211-04-laser-hair-reduction-prep/1.jpg" width="220" alt="auto-20261211-04-laser-hair-reduction-prep"></td><td>🎬</td></tr>
+<tr><td><img src="queue/auto-20261211-03-plucking-grey-hair%2Bodia/1.jpg" width="220" alt="auto-20261211-03-plucking-grey-hair+odia"></td><td><img src="queue/auto-20261211-03-plucking-grey-hair/1.jpg" width="220" alt="auto-20261211-03-plucking-grey-hair"></td><td><img src="queue/auto-20261211-02-cotton-under-woollens%2Bodia/1.jpg" width="220" alt="auto-20261211-02-cotton-under-woollens+odia"></td></tr>
+<tr><td><img src="queue/auto-20261211-02-cotton-under-woollens/1.jpg" width="220" alt="auto-20261211-02-cotton-under-woollens"></td><td><img src="queue/auto-20261211-01-chemical-peel-aftercare%2Bodia/1.jpg" width="220" alt="auto-20261211-01-chemical-peel-aftercare+odia"></td><td><img src="queue/auto-20261211-01-chemical-peel-aftercare/1.jpg" width="220" alt="auto-20261211-01-chemical-peel-aftercare"></td></tr>
 </table>
 
 ## Schedule
@@ -9810,7 +9811,25 @@ _carousel × 3_
 
 - Alt text: Skin tip carousel: Change your razor blade often. Photograph of a razor and fresh blades beside a white sink. (Odia version)
 
-### Tue 27 Apr 2027, 10:30 — auto-20261212-255-summer-no-moisturiser
+### Tue 27 Apr 2027, 10:30 — 2027-04-26-2000-reel-mango-mouth-rash.mp4
+
+_reel_
+
+🎬
+
+> Itchy rash around your mouth after mangoes?
+> 
+> • The peel sap: can irritate skin near the lips
+> • Peel and slice it: instead of biting the skin
+> • Rinse after eating: mouth and hands
+> 
+> If your lips or face swell, or breathing is hard, get help at once.
+> 
+> #mangoseason #summerskin #lipcare #skincaretips #dermatology #reels
+
+- Held until 26 Apr 2027 20:00
+
+### Tue 27 Apr 2027, 14:30 — auto-20261212-255-summer-no-moisturiser
 
 _carousel × 3_
 
@@ -9822,7 +9841,7 @@ _carousel × 3_
 
 - Alt text: Myth vs fact carousel: You don't need moisturiser in summer. Fact: many people still need a light moisturiser.
 
-### Tue 27 Apr 2027, 10:30 — auto-20261212-255-summer-no-moisturiser+odia
+### Tue 27 Apr 2027, 14:30 — auto-20261212-255-summer-no-moisturiser+odia
 
 _carousel × 3_
 
@@ -9836,7 +9855,7 @@ _carousel × 3_
 
 - Alt text: Myth vs fact carousel: You don't need moisturiser in summer. Fact: many people still need a light moisturiser. (Odia version)
 
-### Tue 27 Apr 2027, 14:30 — auto-20261212-256-hidradenitis
+### Tue 27 Apr 2027, 19:00 — auto-20261212-256-hidradenitis
 
 _carousel × 5_
 
@@ -9848,7 +9867,7 @@ _carousel × 5_
 
 - Alt text: Five-slide explainer on hidradenitis suppurativa: what it is, what it is not, what helps and when to see a dermatologist.
 
-### Tue 27 Apr 2027, 14:30 — auto-20261212-256-hidradenitis+odia
+### Tue 27 Apr 2027, 19:00 — auto-20261212-256-hidradenitis+odia
 
 _carousel × 5_
 
@@ -9862,7 +9881,25 @@ _carousel × 5_
 
 - Alt text: Five-slide explainer on hidradenitis suppurativa: what it is, what it is not, what helps and when to see a dermatologist. (Odia version)
 
-### Tue 27 Apr 2027, 19:00 — auto-20261212-257-separate-towel-fungal
+### Wed 28 Apr 2027, 10:30 — 2027-04-27-2000-reel-ac-dry-skin.mp4
+
+_reel_
+
+🎬
+
+> Sitting in air conditioning all day?
+> 
+> • Cool air is dry air: it pulls moisture from skin
+> • Moisturise twice a day: a light lotion is enough
+> • Sip water: even if you don't feel thirsty
+> 
+> If your skin stays itchy or flaky, see a dermatologist.
+> 
+> #airconditioning #dryskin #moisturiser #skincaretips #dermatology #reels
+
+- Held until 27 Apr 2027 20:00
+
+### Wed 28 Apr 2027, 14:30 — auto-20261212-257-separate-towel-fungal
 
 _carousel × 3_
 
@@ -9874,7 +9911,7 @@ _carousel × 3_
 
 - Alt text: Skin tip carousel: Use a separate towel. Photograph of two towels drying on a sunny clothesline.
 
-### Tue 27 Apr 2027, 19:00 — auto-20261212-257-separate-towel-fungal+odia
+### Wed 28 Apr 2027, 14:30 — auto-20261212-257-separate-towel-fungal+odia
 
 _carousel × 3_
 
@@ -9888,7 +9925,7 @@ _carousel × 3_
 
 - Alt text: Skin tip carousel: Use a separate towel. Photograph of two towels drying on a sunny clothesline. (Odia version)
 
-### Wed 28 Apr 2027, 10:30 — auto-20261212-258-antiperspirant-at-night
+### Wed 28 Apr 2027, 19:00 — auto-20261212-258-antiperspirant-at-night
 
 _carousel × 3_
 
@@ -9900,7 +9937,7 @@ _carousel × 3_
 
 - Alt text: Skin tip carousel: Apply antiperspirant at night. Photograph of a roll-on bottle on a bedside table by a dim lamp.
 
-### Wed 28 Apr 2027, 10:30 — auto-20261212-258-antiperspirant-at-night+odia
+### Wed 28 Apr 2027, 19:00 — auto-20261212-258-antiperspirant-at-night+odia
 
 _carousel × 3_
 
@@ -9914,7 +9951,25 @@ _carousel × 3_
 
 - Alt text: Skin tip carousel: Apply antiperspirant at night. Photograph of a roll-on bottle on a bedside table by a dim lamp. (Odia version)
 
-### Wed 28 Apr 2027, 14:30 — auto-20261212-259-dyshidrotic-eczema
+### Thu 29 Apr 2027, 10:30 — 2027-04-28-2000-reel-ice-facial-myth.mp4
+
+_reel_
+
+🎬
+
+> Can rubbing ice on your face shrink your pores?
+> 
+> • Only for a moment: pores look smaller, then return
+> • Never directly on skin: wrap ice in a soft cloth
+> • Short and gentle: a few seconds at a time
+> 
+> If your skin is sensitive or turns red easily, it is better to skip the ice.
+> 
+> #icefacial #pores #skincaremyths #skincaretips #dermatology #reels
+
+- Held until 28 Apr 2027 20:00
+
+### Thu 29 Apr 2027, 14:30 — auto-20261212-259-dyshidrotic-eczema
 
 _carousel × 5_
 
@@ -9926,7 +9981,7 @@ _carousel × 5_
 
 - Alt text: Five-slide explainer on dyshidrotic eczema: what it looks like, why a check matters, what helps and when to see a dermatologist.
 
-### Wed 28 Apr 2027, 14:30 — auto-20261212-259-dyshidrotic-eczema+odia
+### Thu 29 Apr 2027, 14:30 — auto-20261212-259-dyshidrotic-eczema+odia
 
 _carousel × 5_
 
@@ -9940,7 +9995,7 @@ _carousel × 5_
 
 - Alt text: Five-slide explainer on dyshidrotic eczema: what it looks like, why a check matters, what helps and when to see a dermatologist. (Odia version)
 
-### Wed 28 Apr 2027, 19:00 — auto-20261212-260-sweating-detoxes
+### Thu 29 Apr 2027, 19:00 — auto-20261212-260-sweating-detoxes
 
 _carousel × 3_
 
@@ -9952,7 +10007,7 @@ _carousel × 3_
 
 - Alt text: Myth vs fact carousel: Sweating detoxes your skin. Fact: sweat mainly cools the body; the liver and kidneys remove toxins.
 
-### Wed 28 Apr 2027, 19:00 — auto-20261212-260-sweating-detoxes+odia
+### Thu 29 Apr 2027, 19:00 — auto-20261212-260-sweating-detoxes+odia
 
 _carousel × 3_
 
@@ -9966,7 +10021,25 @@ _carousel × 3_
 
 - Alt text: Myth vs fact carousel: Sweating detoxes your skin. Fact: sweat mainly cools the body; the liver and kidneys remove toxins. (Odia version)
 
-### Thu 29 Apr 2027, 10:30 — auto-20261212-261-holi-on-treatment
+### Fri 30 Apr 2027, 10:30 — 2027-04-29-2000-reel-outdoor-work-heat.mp4
+
+_reel_
+
+🎬
+
+> Working outdoors all day in this heat?
+> 
+> • Cover up: wide hat, loose full sleeves
+> • Reapply sunscreen: every two to three hours
+> • Take shade breaks: and drink water often
+> 
+> If you get blisters or a burn that does not settle, see a dermatologist.
+> 
+> #outdoorwork #sunprotection #heatwave #skincaretips #dermatology #reels
+
+- Held until 29 Apr 2027 20:00
+
+### Fri 30 Apr 2027, 14:30 — auto-20261212-261-holi-on-treatment
 
 _carousel × 3_
 
@@ -9978,7 +10051,7 @@ _carousel × 3_
 
 - Alt text: Skin tip carousel: Treated skin needs extra care at Holi. Photograph of bowls of Holi colour beside a cream tube.
 
-### Thu 29 Apr 2027, 10:30 — auto-20261212-261-holi-on-treatment+odia
+### Fri 30 Apr 2027, 14:30 — auto-20261212-261-holi-on-treatment+odia
 
 _carousel × 3_
 
@@ -9992,7 +10065,7 @@ _carousel × 3_
 
 - Alt text: Skin tip carousel: Treated skin needs extra care at Holi. Photograph of bowls of Holi colour beside a cream tube. (Odia version)
 
-### Thu 29 Apr 2027, 14:30 — auto-20261212-262-ingrown-toenail
+### Fri 30 Apr 2027, 19:00 — auto-20261212-262-ingrown-toenail
 
 _carousel × 5_
 
@@ -10004,7 +10077,7 @@ _carousel × 5_
 
 - Alt text: Five-slide explainer on ingrown toenails: what happens, care for mild cases, treatment when it returns and when to see a dermatologist.
 
-### Thu 29 Apr 2027, 14:30 — auto-20261212-262-ingrown-toenail+odia
+### Fri 30 Apr 2027, 19:00 — auto-20261212-262-ingrown-toenail+odia
 
 _carousel × 5_
 
@@ -10018,7 +10091,25 @@ _carousel × 5_
 
 - Alt text: Five-slide explainer on ingrown toenails: what happens, care for mild cases, treatment when it returns and when to see a dermatologist. (Odia version)
 
-### Thu 29 Apr 2027, 19:00 — auto-20261212-263-holi-kerosene-removal
+### Sat 01 May 2027, 10:30 — 2027-04-30-2000-reel-medicines-sun-sensitive.mp4
+
+_reel_
+
+🎬
+
+> Started a new tablet and burning easily in the sun?
+> 
+> • Some medicines: can make skin sun-sensitive
+> • Burning on exposed skin: face, neck, arms, hands
+> • Don't stop on your own: ask your doctor first
+> 
+> When you start a new medicine, ask whether you need extra sun care.
+> 
+> #sunsensitivity #medicines #sunsafety #skincaretips #dermatology #reels
+
+- Held until 30 Apr 2027 20:00
+
+### Sat 01 May 2027, 14:30 — auto-20261212-263-holi-kerosene-removal
 
 _carousel × 3_
 
@@ -10030,7 +10121,7 @@ _carousel × 3_
 
 - Alt text: Myth vs fact carousel: Kerosene or petrol is the best way to remove Holi colour. Fact: they strip the skin barrier and can cause burns and rashes.
 
-### Thu 29 Apr 2027, 19:00 — auto-20261212-263-holi-kerosene-removal+odia
+### Sat 01 May 2027, 14:30 — auto-20261212-263-holi-kerosene-removal+odia
 
 _carousel × 3_
 
@@ -10044,7 +10135,7 @@ _carousel × 3_
 
 - Alt text: Myth vs fact carousel: Kerosene or petrol is the best way to remove Holi colour. Fact: they strip the skin barrier and can cause burns and rashes. (Odia version)
 
-### Fri 30 Apr 2027, 10:30 — auto-20261212-264-under-breast-dry
+### Sat 01 May 2027, 19:00 — auto-20261212-264-under-breast-dry
 
 _carousel × 3_
 
@@ -10056,7 +10147,7 @@ _carousel × 3_
 
 - Alt text: Skin tip carousel: Keep skin folds dry. Photograph of folded cotton innerwear and a towel on a shelf.
 
-### Fri 30 Apr 2027, 10:30 — auto-20261212-264-under-breast-dry+odia
+### Sat 01 May 2027, 19:00 — auto-20261212-264-under-breast-dry+odia
 
 _carousel × 3_
 
@@ -10070,7 +10161,7 @@ _carousel × 3_
 
 - Alt text: Skin tip carousel: Keep skin folds dry. Photograph of folded cotton innerwear and a towel on a shelf. (Odia version)
 
-### Fri 30 Apr 2027, 14:30 — auto-20261212-265-clinic-photos
+### Sun 02 May 2027, 10:30 — auto-20261212-265-clinic-photos
 
 _carousel × 5_
 
@@ -10082,7 +10173,7 @@ _carousel × 5_
 
 - Alt text: Five-slide explainer on clinic skin photos: why they help, consent, your choices and follow-up with the dermatologist.
 
-### Fri 30 Apr 2027, 14:30 — auto-20261212-265-clinic-photos+odia
+### Sun 02 May 2027, 10:30 — auto-20261212-265-clinic-photos+odia
 
 _carousel × 5_
 
@@ -10096,7 +10187,7 @@ _carousel × 5_
 
 - Alt text: Five-slide explainer on clinic skin photos: why they help, consent, your choices and follow-up with the dermatologist. (Odia version)
 
-### Fri 30 Apr 2027, 19:00 — auto-20261212-266-sunscreen-on-healed-scar
+### Sun 02 May 2027, 14:30 — auto-20261212-266-sunscreen-on-healed-scar
 
 _carousel × 3_
 
@@ -10108,7 +10199,7 @@ _carousel × 3_
 
 - Alt text: Skin tip carousel: Protect new scars from the sun. Photograph of a sunscreen tube, soft tape and a cotton scarf on a sunny table.
 
-### Fri 30 Apr 2027, 19:00 — auto-20261212-266-sunscreen-on-healed-scar+odia
+### Sun 02 May 2027, 14:30 — auto-20261212-266-sunscreen-on-healed-scar+odia
 
 _carousel × 3_
 
@@ -10122,7 +10213,7 @@ _carousel × 3_
 
 - Alt text: Skin tip carousel: Protect new scars from the sun. Photograph of a sunscreen tube, soft tape and a cotton scarf on a sunny table. (Odia version)
 
-### Sat 01 May 2027, 10:30 — auto-20261212-267-acne-after-marriage
+### Sun 02 May 2027, 19:00 — auto-20261212-267-acne-after-marriage
 
 _carousel × 3_
 
@@ -10134,7 +10225,7 @@ _carousel × 3_
 
 - Alt text: Myth vs fact carousel: Acne goes away on its own after marriage. Fact: marriage has no effect on acne, and treatment works at any age.
 
-### Sat 01 May 2027, 10:30 — auto-20261212-267-acne-after-marriage+odia
+### Sun 02 May 2027, 19:00 — auto-20261212-267-acne-after-marriage+odia
 
 _carousel × 3_
 
@@ -10148,7 +10239,7 @@ _carousel × 3_
 
 - Alt text: Myth vs fact carousel: Acne goes away on its own after marriage. Fact: marriage has no effect on acne, and treatment works at any age. (Odia version)
 
-### Sat 01 May 2027, 14:30 — auto-20261212-268-lichen-planus
+### Mon 03 May 2027, 10:30 — auto-20261212-268-lichen-planus
 
 _carousel × 5_
 
@@ -10160,7 +10251,7 @@ _carousel × 5_
 
 - Alt text: Five-slide explainer on lichen planus: what it looks like, whether it is contagious, treatment and when to see a dermatologist.
 
-### Sat 01 May 2027, 14:30 — auto-20261212-268-lichen-planus+odia
+### Mon 03 May 2027, 10:30 — auto-20261212-268-lichen-planus+odia
 
 _carousel × 5_
 
@@ -10174,7 +10265,7 @@ _carousel × 5_
 
 - Alt text: Five-slide explainer on lichen planus: what it looks like, whether it is contagious, treatment and when to see a dermatologist. (Odia version)
 
-### Sat 01 May 2027, 19:00 — auto-20261212-269-medicine-list-card
+### Mon 03 May 2027, 14:30 — auto-20261212-269-medicine-list-card
 
 _carousel × 3_
 
@@ -10186,7 +10277,7 @@ _carousel × 3_
 
 - Alt text: Skin tip carousel: Keep a medicine reaction list. Photograph of a blank card in a wallet beside a phone and tablets.
 
-### Sat 01 May 2027, 19:00 — auto-20261212-269-medicine-list-card+odia
+### Mon 03 May 2027, 14:30 — auto-20261212-269-medicine-list-card+odia
 
 _carousel × 3_
 
@@ -10200,7 +10291,7 @@ _carousel × 3_
 
 - Alt text: Skin tip carousel: Keep a medicine reaction list. Photograph of a blank card in a wallet beside a phone and tablets. (Odia version)
 
-### Sun 02 May 2027, 10:30 — auto-20261212-270-skin-biopsy-spreads
+### Mon 03 May 2027, 19:00 — auto-20261212-270-skin-biopsy-spreads
 
 _carousel × 3_
 
@@ -10212,7 +10303,7 @@ _carousel × 3_
 
 - Alt text: Myth vs fact carousel: A skin biopsy makes cancer spread. Fact: a biopsy does not spread cancer and is the most reliable way to diagnose it.
 
-### Sun 02 May 2027, 10:30 — auto-20261212-270-skin-biopsy-spreads+odia
+### Mon 03 May 2027, 19:00 — auto-20261212-270-skin-biopsy-spreads+odia
 
 _carousel × 3_
 
@@ -10226,7 +10317,7 @@ _carousel × 3_
 
 - Alt text: Myth vs fact carousel: A skin biopsy makes cancer spread. Fact: a biopsy does not spread cancer and is the most reliable way to diagnose it. (Odia version)
 
-### Sun 02 May 2027, 14:30 — auto-20261212-271-pityriasis-versicolor
+### Tue 04 May 2027, 10:30 — auto-20261212-271-pityriasis-versicolor
 
 _carousel × 5_
 
@@ -10238,7 +10329,7 @@ _carousel × 5_
 
 - Alt text: Five-slide explainer on pityriasis versicolor: what it looks like, what causes it, why colour takes time and when to see a dermatologist.
 
-### Sun 02 May 2027, 14:30 — auto-20261212-271-pityriasis-versicolor+odia
+### Tue 04 May 2027, 10:30 — auto-20261212-271-pityriasis-versicolor+odia
 
 _carousel × 5_
 
@@ -10252,7 +10343,7 @@ _carousel × 5_
 
 - Alt text: Five-slide explainer on pityriasis versicolor: what it looks like, what causes it, why colour takes time and when to see a dermatologist. (Odia version)
 
-### Sun 02 May 2027, 19:00 — auto-20261212-272-jock-itch-prevention
+### Tue 04 May 2027, 14:30 — auto-20261212-272-jock-itch-prevention
 
 _carousel × 3_
 
@@ -10264,7 +10355,7 @@ _carousel × 3_
 
 - Alt text: Skin tip carousel: Keep the groin dry. Photograph of folded cotton shorts and a towel on a bathroom stool.
 
-### Sun 02 May 2027, 19:00 — auto-20261212-272-jock-itch-prevention+odia
+### Tue 04 May 2027, 14:30 — auto-20261212-272-jock-itch-prevention+odia
 
 _carousel × 3_
 
@@ -10278,7 +10369,7 @@ _carousel × 3_
 
 - Alt text: Skin tip carousel: Keep the groin dry. Photograph of folded cotton shorts and a towel on a bathroom stool. (Odia version)
 
-### Mon 03 May 2027, 10:30 — auto-20261212-273-anti-chafing-thighs
+### Tue 04 May 2027, 19:00 — auto-20261212-273-anti-chafing-thighs
 
 _carousel × 3_
 
@@ -10290,7 +10381,7 @@ _carousel × 3_
 
 - Alt text: Skin tip carousel: Stop chafing before it starts. Photograph of cotton shorts, a tub of petroleum jelly and a water bottle.
 
-### Mon 03 May 2027, 10:30 — auto-20261212-273-anti-chafing-thighs+odia
+### Tue 04 May 2027, 19:00 — auto-20261212-273-anti-chafing-thighs+odia
 
 _carousel × 3_
 
@@ -10304,7 +10395,7 @@ _carousel × 3_
 
 - Alt text: Skin tip carousel: Stop chafing before it starts. Photograph of cotton shorts, a tub of petroleum jelly and a water bottle. (Odia version)
 
-### Mon 03 May 2027, 14:30 — auto-20261212-274-diabetes-skin-signs
+### Wed 05 May 2027, 10:30 — auto-20261212-274-diabetes-skin-signs
 
 _carousel × 5_
 
@@ -10316,7 +10407,7 @@ _carousel × 5_
 
 - Alt text: Five-slide explainer on diabetes and the skin: infections and itching, skin changes, slow-healing cuts and when to see a dermatologist.
 
-### Mon 03 May 2027, 14:30 — auto-20261212-274-diabetes-skin-signs+odia
+### Wed 05 May 2027, 10:30 — auto-20261212-274-diabetes-skin-signs+odia
 
 _carousel × 5_
 
@@ -10330,7 +10421,7 @@ _carousel × 5_
 
 - Alt text: Five-slide explainer on diabetes and the skin: infections and itching, skin changes, slow-healing cuts and when to see a dermatologist. (Odia version)
 
-### Mon 03 May 2027, 19:00 — auto-20261212-275-spf-makeup-enough
+### Wed 05 May 2027, 14:30 — auto-20261212-275-spf-makeup-enough
 
 _carousel × 3_
 
@@ -10342,7 +10433,7 @@ _carousel × 3_
 
 - Alt text: Myth vs fact carousel: Make-up with SPF is all the sun protection you need. Fact: you would need far more make-up than anyone wears to reach the label SPF.
 
-### Mon 03 May 2027, 19:00 — auto-20261212-275-spf-makeup-enough+odia
+### Wed 05 May 2027, 14:30 — auto-20261212-275-spf-makeup-enough+odia
 
 _carousel × 3_
 
@@ -10356,7 +10447,7 @@ _carousel × 3_
 
 - Alt text: Myth vs fact carousel: Make-up with SPF is all the sun protection you need. Fact: you would need far more make-up than anyone wears to reach the label SPF. (Odia version)
 
-### Tue 04 May 2027, 10:30 — auto-20261212-276-eczema-night-itch
+### Wed 05 May 2027, 19:00 — auto-20261212-276-eczema-night-itch
 
 _carousel × 3_
 
@@ -10368,7 +10459,7 @@ _carousel × 3_
 
 - Alt text: Skin tip carousel: A bedtime routine for eczema itch. Photograph of cotton pyjamas and a moisturiser jar on a neat bed.
 
-### Tue 04 May 2027, 10:30 — auto-20261212-276-eczema-night-itch+odia
+### Wed 05 May 2027, 19:00 — auto-20261212-276-eczema-night-itch+odia
 
 _carousel × 3_
 
@@ -10382,7 +10473,7 @@ _carousel × 3_
 
 - Alt text: Skin tip carousel: A bedtime routine for eczema itch. Photograph of cotton pyjamas and a moisturiser jar on a neat bed. (Odia version)
 
-### Tue 04 May 2027, 14:30 — auto-20261212-277-epidermal-cyst
+### Thu 06 May 2027, 10:30 — auto-20261212-277-epidermal-cyst
 
 _carousel × 5_
 
@@ -10394,7 +10485,7 @@ _carousel × 5_
 
 - Alt text: Five-slide explainer on epidermal cysts: what they are, why not to squeeze them, how they are removed and when to see a dermatologist.
 
-### Tue 04 May 2027, 14:30 — auto-20261212-277-epidermal-cyst+odia
+### Thu 06 May 2027, 10:30 — auto-20261212-277-epidermal-cyst+odia
 
 _carousel × 5_
 
@@ -10408,7 +10499,7 @@ _carousel × 5_
 
 - Alt text: Five-slide explainer on epidermal cysts: what they are, why not to squeeze them, how they are removed and when to see a dermatologist. (Odia version)
 
-### Tue 04 May 2027, 19:00 — auto-20261212-278-hives-contagious
+### Thu 06 May 2027, 14:30 — auto-20261212-278-hives-contagious
 
 _carousel × 3_
 
@@ -10420,7 +10511,7 @@ _carousel × 3_
 
 - Alt text: Myth vs fact carousel: Hives spread from person to person. Fact: hives come from the skin's own immune cells and cannot be passed on.
 
-### Tue 04 May 2027, 19:00 — auto-20261212-278-hives-contagious+odia
+### Thu 06 May 2027, 14:30 — auto-20261212-278-hives-contagious+odia
 
 _carousel × 3_
 
@@ -10434,7 +10525,7 @@ _carousel × 3_
 
 - Alt text: Myth vs fact carousel: Hives spread from person to person. Fact: hives come from the skin's own immune cells and cannot be passed on. (Odia version)
 
-### Wed 05 May 2027, 10:30 — auto-20261212-279-cut-toenails-straight
+### Thu 06 May 2027, 19:00 — auto-20261212-279-cut-toenails-straight
 
 _carousel × 3_
 
@@ -10446,7 +10537,7 @@ _carousel × 3_
 
 - Alt text: Skin tip carousel: Cut toenails straight across. Photograph of a toenail clipper, a towel and a bowl of water.
 
-### Wed 05 May 2027, 10:30 — auto-20261212-279-cut-toenails-straight+odia
+### Thu 06 May 2027, 19:00 — auto-20261212-279-cut-toenails-straight+odia
 
 _carousel × 3_
 
@@ -10460,7 +10551,7 @@ _carousel × 3_
 
 - Alt text: Skin tip carousel: Cut toenails straight across. Photograph of a toenail clipper, a towel and a bowl of water. (Odia version)
 
-### Wed 05 May 2027, 14:30 — auto-20261212-280-leprosy-early-signs
+### Fri 07 May 2027, 10:30 — auto-20261212-280-leprosy-early-signs
 
 _carousel × 5_
 
@@ -10472,7 +10563,7 @@ _carousel × 5_
 
 - Alt text: Five-slide explainer on leprosy: early signs, free curative treatment, living normally and when to get checked.
 
-### Wed 05 May 2027, 14:30 — auto-20261212-280-leprosy-early-signs+odia
+### Fri 07 May 2027, 10:30 — auto-20261212-280-leprosy-early-signs+odia
 
 _carousel × 5_
 
@@ -10486,7 +10577,7 @@ _carousel × 5_
 
 - Alt text: Five-slide explainer on leprosy: early signs, free curative treatment, living normally and when to get checked. (Odia version)
 
-### Wed 05 May 2027, 19:00 — auto-20261212-281-bring-products-to-visit
+### Fri 07 May 2027, 14:30 — auto-20261212-281-bring-products-to-visit
 
 _carousel × 3_
 
@@ -10498,7 +10589,7 @@ _carousel × 3_
 
 - Alt text: Skin tip carousel: Bring what you use to the appointment. Photograph of a cloth bag with cream tubes and tablets beside a phone.
 
-### Wed 05 May 2027, 19:00 — auto-20261212-281-bring-products-to-visit+odia
+### Fri 07 May 2027, 14:30 — auto-20261212-281-bring-products-to-visit+odia
 
 _carousel × 3_
 
@@ -10512,7 +10603,7 @@ _carousel × 3_
 
 - Alt text: Skin tip carousel: Bring what you use to the appointment. Photograph of a cloth bag with cream tubes and tablets beside a phone. (Odia version)
 
-### Thu 06 May 2027, 10:30 — auto-20261212-282-fair-baby-foods
+### Fri 07 May 2027, 19:00 — auto-20261212-282-fair-baby-foods
 
 _carousel × 3_
 
@@ -10524,7 +10615,7 @@ _carousel × 3_
 
 - Alt text: Myth vs fact carousel: Saffron or milk in pregnancy makes the baby fair. Fact: a baby's skin colour is decided by genes, not food.
 
-### Thu 06 May 2027, 10:30 — auto-20261212-282-fair-baby-foods+odia
+### Fri 07 May 2027, 19:00 — auto-20261212-282-fair-baby-foods+odia
 
 _carousel × 3_
 
@@ -10538,7 +10629,7 @@ _carousel × 3_
 
 - Alt text: Myth vs fact carousel: Saffron or milk in pregnancy makes the baby fair. Fact: a baby's skin colour is decided by genes, not food. (Odia version)
 
-### Thu 06 May 2027, 14:30 — auto-20261212-283-itch-without-rash
+### Sat 08 May 2027, 10:30 — auto-20261212-283-itch-without-rash
 
 _carousel × 5_
 
@@ -10550,7 +10641,7 @@ _carousel × 5_
 
 - Alt text: Five-slide explainer on itching without a rash: the common cause, other causes, finding the cause and when to see a dermatologist.
 
-### Thu 06 May 2027, 14:30 — auto-20261212-283-itch-without-rash+odia
+### Sat 08 May 2027, 10:30 — auto-20261212-283-itch-without-rash+odia
 
 _carousel × 5_
 
@@ -10564,7 +10655,7 @@ _carousel × 5_
 
 - Alt text: Five-slide explainer on itching without a rash: the common cause, other causes, finding the cause and when to see a dermatologist. (Odia version)
 
-### Thu 06 May 2027, 19:00 — auto-20261212-284-cool-sleep-summer
+### Sat 08 May 2027, 14:30 — auto-20261212-284-cool-sleep-summer
 
 _carousel × 3_
 
@@ -10576,7 +10667,7 @@ _carousel × 3_
 
 - Alt text: Skin tip carousel: Keep cool at night. Photograph of a bed with white cotton sheets under an open window with a fan.
 
-### Thu 06 May 2027, 19:00 — auto-20261212-284-cool-sleep-summer+odia
+### Sat 08 May 2027, 14:30 — auto-20261212-284-cool-sleep-summer+odia
 
 _carousel × 3_
 
@@ -10590,7 +10681,7 @@ _carousel × 3_
 
 - Alt text: Skin tip carousel: Keep cool at night. Photograph of a bed with white cotton sheets under an open window with a fan. (Odia version)
 
-### Fri 07 May 2027, 10:30 — auto-20261212-285-sunlight-cures-psoriasis-vitiligo
+### Sat 08 May 2027, 19:00 — auto-20261212-285-sunlight-cures-psoriasis-vitiligo
 
 _carousel × 3_
 
@@ -10602,7 +10693,7 @@ _carousel × 3_
 
 - Alt text: Myth vs fact carousel: Sunbathing cures psoriasis or vitiligo. Fact: clinic light therapy uses measured doses, while sunburn can trigger new patches.
 
-### Fri 07 May 2027, 10:30 — auto-20261212-285-sunlight-cures-psoriasis-vitiligo+odia
+### Sat 08 May 2027, 19:00 — auto-20261212-285-sunlight-cures-psoriasis-vitiligo+odia
 
 _carousel × 3_
 
@@ -10616,7 +10707,7 @@ _carousel × 3_
 
 - Alt text: Myth vs fact carousel: Sunbathing cures psoriasis or vitiligo. Fact: clinic light therapy uses measured doses, while sunburn can trigger new patches. (Odia version)
 
-### Fri 07 May 2027, 14:30 — auto-20261212-286-acne-antibiotic-tablets
+### Sun 09 May 2027, 10:30 — auto-20261212-286-acne-antibiotic-tablets
 
 _carousel × 5_
 
@@ -10628,7 +10719,7 @@ _carousel × 5_
 
 - Alt text: Five-slide explainer on antibiotic tablets for acne: when they are used, why creams go with them, safe use and suitability.
 
-### Fri 07 May 2027, 14:30 — auto-20261212-286-acne-antibiotic-tablets+odia
+### Sun 09 May 2027, 10:30 — auto-20261212-286-acne-antibiotic-tablets+odia
 
 _carousel × 5_
 
@@ -10642,7 +10733,7 @@ _carousel × 5_
 
 - Alt text: Five-slide explainer on antibiotic tablets for acne: when they are used, why creams go with them, safe use and suitability. (Odia version)
 
-### Fri 07 May 2027, 19:00 — auto-20261212-287-loose-cotton-underwear
+### Sun 09 May 2027, 14:30 — auto-20261212-287-loose-cotton-underwear
 
 _carousel × 3_
 
@@ -10654,7 +10745,7 @@ _carousel × 3_
 
 - Alt text: Skin tip carousel: Choose loose cotton underwear. Photograph of folded cotton underwear on a wooden shelf.
 
-### Fri 07 May 2027, 19:00 — auto-20261212-287-loose-cotton-underwear+odia
+### Sun 09 May 2027, 14:30 — auto-20261212-287-loose-cotton-underwear+odia
 
 _carousel × 3_
 
@@ -10668,7 +10759,7 @@ _carousel × 3_
 
 - Alt text: Skin tip carousel: Choose loose cotton underwear. Photograph of folded cotton underwear on a wooden shelf. (Odia version)
 
-### Sat 08 May 2027, 10:30 — auto-20261212-288-helmet-liner
+### Sun 09 May 2027, 19:00 — auto-20261212-288-helmet-liner
 
 _carousel × 3_
 
@@ -10680,7 +10771,7 @@ _carousel × 3_
 
 - Alt text: Skin tip carousel: Use a clean helmet liner. Photograph of a motorcycle helmet beside a folded cotton cloth.
 
-### Sat 08 May 2027, 10:30 — auto-20261212-288-helmet-liner+odia
+### Sun 09 May 2027, 19:00 — auto-20261212-288-helmet-liner+odia
 
 _carousel × 3_
 
@@ -10694,7 +10785,7 @@ _carousel × 3_
 
 - Alt text: Skin tip carousel: Use a clean helmet liner. Photograph of a motorcycle helmet beside a folded cotton cloth. (Odia version)
 
-### Sat 08 May 2027, 14:30 — auto-20261212-289-numbing-cream
+### Mon 10 May 2027, 10:30 — auto-20261212-289-numbing-cream
 
 _carousel × 5_
 
@@ -10706,7 +10797,7 @@ _carousel × 5_
 
 - Alt text: Five-slide explainer on numbing cream before procedures: what it does, how it is used, why not to overuse it and suitability.
 
-### Sat 08 May 2027, 14:30 — auto-20261212-289-numbing-cream+odia
+### Mon 10 May 2027, 10:30 — auto-20261212-289-numbing-cream+odia
 
 _carousel × 5_
 
@@ -10720,7 +10811,7 @@ _carousel × 5_
 
 - Alt text: Five-slide explainer on numbing cream before procedures: what it does, how it is used, why not to overuse it and suitability. (Odia version)
 
-### Sat 08 May 2027, 19:00 — auto-20261212-290-eczema-contagious
+### Mon 10 May 2027, 14:30 — auto-20261212-290-eczema-contagious
 
 _carousel × 3_
 
@@ -10732,7 +10823,7 @@ _carousel × 3_
 
 - Alt text: Myth vs fact carousel: You can catch eczema from someone who has it. Fact: eczema comes from a sensitive skin barrier and cannot be caught.
 
-### Sat 08 May 2027, 19:00 — auto-20261212-290-eczema-contagious+odia
+### Mon 10 May 2027, 14:30 — auto-20261212-290-eczema-contagious+odia
 
 _carousel × 3_
 
@@ -10746,7 +10837,7 @@ _carousel × 3_
 
 - Alt text: Myth vs fact carousel: You can catch eczema from someone who has it. Fact: eczema comes from a sensitive skin barrier and cannot be caught. (Odia version)
 
-### Sun 09 May 2027, 10:30 — auto-20261212-291-dont-reuse-prescription
+### Mon 10 May 2027, 19:00 — auto-20261212-291-dont-reuse-prescription
 
 _carousel × 3_
 
@@ -10758,7 +10849,7 @@ _carousel × 3_
 
 - Alt text: Skin tip carousel: Get a new rash examined. Photograph of a half-used cream tube in an open drawer.
 
-### Sun 09 May 2027, 10:30 — auto-20261212-291-dont-reuse-prescription+odia
+### Mon 10 May 2027, 19:00 — auto-20261212-291-dont-reuse-prescription+odia
 
 _carousel × 3_
 
@@ -10772,7 +10863,7 @@ _carousel × 3_
 
 - Alt text: Skin tip carousel: Get a new rash examined. Photograph of a half-used cream tube in an open drawer. (Odia version)
 
-### Sun 09 May 2027, 14:30 — auto-20261212-292-molluscum-treatment
+### Tue 11 May 2027, 10:30 — auto-20261212-292-molluscum-treatment
 
 _carousel × 5_
 
@@ -10784,7 +10875,7 @@ _carousel × 5_
 
 - Alt text: Five-slide explainer on molluscum in children: what it is, whether it needs treatment, care at home and when to see a dermatologist.
 
-### Sun 09 May 2027, 14:30 — auto-20261212-292-molluscum-treatment+odia
+### Tue 11 May 2027, 10:30 — auto-20261212-292-molluscum-treatment+odia
 
 _carousel × 5_
 
@@ -10798,7 +10889,7 @@ _carousel × 5_
 
 - Alt text: Five-slide explainer on molluscum in children: what it is, whether it needs treatment, care at home and when to see a dermatologist. (Odia version)
 
-### Sun 09 May 2027, 19:00 — auto-20261212-293-itching-means-allergy
+### Tue 11 May 2027, 14:30 — auto-20261212-293-itching-means-allergy
 
 _carousel × 3_
 
@@ -10810,7 +10901,7 @@ _carousel × 3_
 
 - Alt text: Myth vs fact carousel: Every itch is an allergy. Fact: itching can come from dry skin, scabies, fungus, eczema, hives and other causes.
 
-### Sun 09 May 2027, 19:00 — auto-20261212-293-itching-means-allergy+odia
+### Tue 11 May 2027, 14:30 — auto-20261212-293-itching-means-allergy+odia
 
 _carousel × 3_
 
@@ -10824,7 +10915,7 @@ _carousel × 3_
 
 - Alt text: Myth vs fact carousel: Every itch is an allergy. Fact: itching can come from dry skin, scabies, fungus, eczema, hives and other causes. (Odia version)
 
-### Mon 10 May 2027, 10:30 — auto-20261212-294-heel-care-summer
+### Tue 11 May 2027, 19:00 — auto-20261212-294-heel-care-summer
 
 _carousel × 3_
 
@@ -10836,7 +10927,7 @@ _carousel × 3_
 
 - Alt text: Skin tip carousel: Care for summer heels. Photograph of strapped sandals beside a foot cream jar.
 
-### Mon 10 May 2027, 10:30 — auto-20261212-294-heel-care-summer+odia
+### Tue 11 May 2027, 19:00 — auto-20261212-294-heel-care-summer+odia
 
 _carousel × 3_
 
@@ -10850,7 +10941,7 @@ _carousel × 3_
 
 - Alt text: Skin tip carousel: Care for summer heels. Photograph of strapped sandals beside a foot cream jar. (Odia version)
 
-### Mon 10 May 2027, 14:30 — auto-20261212-295-koh-test
+### Wed 12 May 2027, 10:30 — auto-20261212-295-koh-test
 
 _carousel × 5_
 
@@ -10862,7 +10953,7 @@ _carousel × 5_
 
 - Alt text: Five-slide explainer on the skin scraping test for fungus: what is done, whether it hurts, how to prepare and when to see a dermatologist.
 
-### Mon 10 May 2027, 14:30 — auto-20261212-295-koh-test+odia
+### Wed 12 May 2027, 10:30 — auto-20261212-295-koh-test+odia
 
 _carousel × 5_
 
@@ -10876,7 +10967,7 @@ _carousel × 5_
 
 - Alt text: Five-slide explainer on the skin scraping test for fungus: what is done, whether it hurts, how to prepare and when to see a dermatologist. (Odia version)
 
-### Mon 10 May 2027, 19:00 — auto-20261212-296-bath-water-elbow-test
+### Wed 12 May 2027, 14:30 — auto-20261212-296-bath-water-elbow-test
 
 _carousel × 3_
 
@@ -10888,7 +10979,7 @@ _carousel × 3_
 
 - Alt text: Skin tip carousel: Test baby's bath water with your elbow or wrist. Photograph of a baby bathtub with a towel and a rubber duck.
 
-### Mon 10 May 2027, 19:00 — auto-20261212-296-bath-water-elbow-test+odia
+### Wed 12 May 2027, 14:30 — auto-20261212-296-bath-water-elbow-test+odia
 
 _carousel × 3_
 
@@ -10902,7 +10993,7 @@ _carousel × 3_
 
 - Alt text: Skin tip carousel: Test baby's bath water with your elbow or wrist. Photograph of a baby bathtub with a towel and a rubber duck. (Odia version)
 
-### Tue 11 May 2027, 10:30 — auto-20261212-297-more-cream-faster
+### Wed 12 May 2027, 19:00 — auto-20261212-297-more-cream-faster
 
 _carousel × 3_
 
@@ -10914,7 +11005,7 @@ _carousel × 3_
 
 - Alt text: Myth vs fact carousel: A thicker layer or more frequent use makes a cream work faster. Fact: it raises side effects without speeding healing.
 
-### Tue 11 May 2027, 10:30 — auto-20261212-297-more-cream-faster+odia
+### Wed 12 May 2027, 19:00 — auto-20261212-297-more-cream-faster+odia
 
 _carousel × 3_
 
@@ -10928,7 +11019,7 @@ _carousel × 3_
 
 - Alt text: Myth vs fact carousel: A thicker layer or more frequent use makes a cream work faster. Fact: it raises side effects without speeding healing. (Odia version)
 
-### Tue 11 May 2027, 14:30 — auto-20261212-298-pressure-sores
+### Thu 13 May 2027, 10:30 — auto-20261212-298-pressure-sores
 
 _carousel × 5_
 
@@ -10940,7 +11031,7 @@ _carousel × 5_
 
 - Alt text: Five-slide explainer on preventing bedsores: who is at risk, prevention, daily checks and when to get medical care.
 
-### Tue 11 May 2027, 14:30 — auto-20261212-298-pressure-sores+odia
+### Thu 13 May 2027, 10:30 — auto-20261212-298-pressure-sores+odia
 
 _carousel × 5_
 
@@ -10954,7 +11045,7 @@ _carousel × 5_
 
 - Alt text: Five-slide explainer on preventing bedsores: who is at risk, prevention, daily checks and when to get medical care. (Odia version)
 
-### Tue 11 May 2027, 19:00 — auto-20261212-299-travel-skin-kit
+### Thu 13 May 2027, 14:30 — auto-20261212-299-travel-skin-kit
 
 _carousel × 3_
 
@@ -10966,7 +11057,7 @@ _carousel × 3_
 
 - Alt text: Skin tip carousel: Carry enough for the trip. Photograph of a travel pouch with cream tubes and sunscreen in a suitcase.
 
-### Tue 11 May 2027, 19:00 — auto-20261212-299-travel-skin-kit+odia
+### Thu 13 May 2027, 14:30 — auto-20261212-299-travel-skin-kit+odia
 
 _carousel × 3_
 
@@ -10980,7 +11071,7 @@ _carousel × 3_
 
 - Alt text: Skin tip carousel: Carry enough for the trip. Photograph of a travel pouch with cream tubes and sunscreen in a suitcase. (Odia version)
 
-### Wed 12 May 2027, 10:30 — auto-20261212-300-chickenpox-no-bath
+### Thu 13 May 2027, 19:00 — auto-20261212-300-chickenpox-no-bath
 
 _carousel × 3_
 
@@ -10992,7 +11083,7 @@ _carousel × 3_
 
 - Alt text: Myth vs fact carousel: You should not bathe during chickenpox. Fact: gentle lukewarm baths keep the skin clean and ease itching.
 
-### Wed 12 May 2027, 10:30 — auto-20261212-300-chickenpox-no-bath+odia
+### Thu 13 May 2027, 19:00 — auto-20261212-300-chickenpox-no-bath+odia
 
 _carousel × 3_
 
@@ -11006,7 +11097,7 @@ _carousel × 3_
 
 - Alt text: Myth vs fact carousel: You should not bathe during chickenpox. Fact: gentle lukewarm baths keep the skin clean and ease itching. (Odia version)
 
-### Wed 12 May 2027, 14:30 — auto-20261212-301-holi-rash
+### Fri 14 May 2027, 10:30 — auto-20261212-301-holi-rash
 
 _carousel × 5_
 
@@ -11018,7 +11109,7 @@ _carousel × 5_
 
 - Alt text: Five-slide explainer on rashes after Holi: why they happen, what helps, what to avoid and when to see a dermatologist.
 
-### Wed 12 May 2027, 14:30 — auto-20261212-301-holi-rash+odia
+### Fri 14 May 2027, 10:30 — auto-20261212-301-holi-rash+odia
 
 _carousel × 5_
 
@@ -11032,7 +11123,7 @@ _carousel × 5_
 
 - Alt text: Five-slide explainer on rashes after Holi: why they happen, what helps, what to avoid and when to see a dermatologist. (Odia version)
 
-### Wed 12 May 2027, 19:00 — auto-20261212-302-bath-safety-elderly
+### Fri 14 May 2027, 14:30 — auto-20261212-302-bath-safety-elderly
 
 _carousel × 3_
 
@@ -11044,7 +11135,7 @@ _carousel × 3_
 
 - Alt text: Skin tip carousel: Gentle bathing for older skin. Photograph of a shower stool, a soft towel and a mild cleanser bottle.
 
-### Wed 12 May 2027, 19:00 — auto-20261212-302-bath-safety-elderly+odia
+### Fri 14 May 2027, 14:30 — auto-20261212-302-bath-safety-elderly+odia
 
 _carousel × 3_
 
@@ -11058,7 +11149,7 @@ _carousel × 3_
 
 - Alt text: Skin tip carousel: Gentle bathing for older skin. Photograph of a shower stool, a soft towel and a mild cleanser bottle. (Odia version)
 
-### Thu 13 May 2027, 10:30 — auto-20261212-303-baby-bath-basics
+### Fri 14 May 2027, 19:00 — auto-20261212-303-baby-bath-basics
 
 _carousel × 3_
 
@@ -11070,7 +11161,7 @@ _carousel × 3_
 
 - Alt text: Skin tip carousel: Short, lukewarm and simple baby baths. Photograph of baby towels, a pump bottle and a washcloth on a changing table.
 
-### Thu 13 May 2027, 10:30 — auto-20261212-303-baby-bath-basics+odia
+### Fri 14 May 2027, 19:00 — auto-20261212-303-baby-bath-basics+odia
 
 _carousel × 3_
 
@@ -11084,7 +11175,7 @@ _carousel × 3_
 
 - Alt text: Skin tip carousel: Short, lukewarm and simple baby baths. Photograph of baby towels, a pump bottle and a washcloth on a changing table. (Odia version)
 
-### Thu 13 May 2027, 14:30 — auto-20261212-304-erythrasma
+### Sat 15 May 2027, 10:30 — auto-20261212-304-erythrasma
 
 _carousel × 5_
 
@@ -11096,7 +11187,7 @@ _carousel × 5_
 
 - Alt text: Five-slide explainer on erythrasma: what it is, who gets it, how it is diagnosed and when to see a dermatologist.
 
-### Thu 13 May 2027, 14:30 — auto-20261212-304-erythrasma+odia
+### Sat 15 May 2027, 10:30 — auto-20261212-304-erythrasma+odia
 
 _carousel × 5_
 
@@ -11110,7 +11201,7 @@ _carousel × 5_
 
 - Alt text: Five-slide explainer on erythrasma: what it is, who gets it, how it is diagnosed and when to see a dermatologist. (Odia version)
 
-### Thu 13 May 2027, 19:00 — auto-20261212-305-vitiligo-from-white-food
+### Sat 15 May 2027, 14:30 — auto-20261212-305-vitiligo-from-white-food
 
 _carousel × 3_
 
@@ -11122,7 +11213,7 @@ _carousel × 3_
 
 - Alt text: Myth vs fact carousel: Sour, citrus or white foods cause or worsen vitiligo. Fact: there is no good evidence for this.
 
-### Thu 13 May 2027, 19:00 — auto-20261212-305-vitiligo-from-white-food+odia
+### Sat 15 May 2027, 14:30 — auto-20261212-305-vitiligo-from-white-food+odia
 
 _carousel × 3_
 
@@ -11136,7 +11227,7 @@ _carousel × 3_
 
 - Alt text: Myth vs fact carousel: Sour, citrus or white foods cause or worsen vitiligo. Fact: there is no good evidence for this. (Odia version)
 
-### Fri 14 May 2027, 10:30 — auto-20261212-306-new-clothes-dye
+### Sat 15 May 2027, 19:00 — auto-20261212-306-new-clothes-dye
 
 _carousel × 3_
 
@@ -11148,7 +11239,7 @@ _carousel × 3_
 
 - Alt text: Skin tip carousel: Wash new clothes before wearing. Photograph of new folded dark shirts beside a laundry basin.
 
-### Fri 14 May 2027, 10:30 — auto-20261212-306-new-clothes-dye+odia
+### Sat 15 May 2027, 19:00 — auto-20261212-306-new-clothes-dye+odia
 
 _carousel × 3_
 
@@ -11162,7 +11253,7 @@ _carousel × 3_
 
 - Alt text: Skin tip carousel: Wash new clothes before wearing. Photograph of new folded dark shirts beside a laundry basin. (Odia version)
 
-### Fri 14 May 2027, 14:30 — auto-20261212-307-thyroid-and-skin
+### Sun 16 May 2027, 10:30 — auto-20261212-307-thyroid-and-skin
 
 _carousel × 5_
 
@@ -11174,7 +11265,7 @@ _carousel × 5_
 
 - Alt text: Five-slide explainer on thyroid problems and the skin: underactive thyroid, overactive thyroid, recovery and when to see a dermatologist.
 
-### Fri 14 May 2027, 14:30 — auto-20261212-307-thyroid-and-skin+odia
+### Sun 16 May 2027, 10:30 — auto-20261212-307-thyroid-and-skin+odia
 
 _carousel × 5_
 
@@ -11188,7 +11279,7 @@ _carousel × 5_
 
 - Alt text: Five-slide explainer on thyroid problems and the skin: underactive thyroid, overactive thyroid, recovery and when to see a dermatologist. (Odia version)
 
-### Fri 14 May 2027, 19:00 — auto-20261212-308-stop-when-better
+### Sun 16 May 2027, 14:30 — auto-20261212-308-stop-when-better
 
 _carousel × 3_
 
@@ -11200,7 +11291,7 @@ _carousel × 3_
 
 - Alt text: Myth vs fact carousel: You can stop treatment as soon as the skin looks better. Fact: many conditions look better before they are controlled, and stopping early can bring them back.
 
-### Fri 14 May 2027, 19:00 — auto-20261212-308-stop-when-better+odia
+### Sun 16 May 2027, 14:30 — auto-20261212-308-stop-when-better+odia
 
 _carousel × 3_
 
@@ -11214,7 +11305,7 @@ _carousel × 3_
 
 - Alt text: Myth vs fact carousel: You can stop treatment as soon as the skin looks better. Fact: many conditions look better before they are controlled, and stopping early can bring them back. (Odia version)
 
-### Sat 15 May 2027, 10:30 — auto-20261212-309-dry-hair-before-tying
+### Sun 16 May 2027, 19:00 — auto-20261212-309-dry-hair-before-tying
 
 _carousel × 3_
 
@@ -11226,7 +11317,7 @@ _carousel × 3_
 
 - Alt text: Skin tip carousel: Let hair dry before tying. Photograph of a wooden comb, a hair tie and a towel on a sunny windowsill.
 
-### Sat 15 May 2027, 10:30 — auto-20261212-309-dry-hair-before-tying+odia
+### Sun 16 May 2027, 19:00 — auto-20261212-309-dry-hair-before-tying+odia
 
 _carousel × 3_
 
@@ -11240,7 +11331,7 @@ _carousel × 3_
 
 - Alt text: Skin tip carousel: Let hair dry before tying. Photograph of a wooden comb, a hair tie and a towel on a sunny windowsill. (Odia version)
 
-### Sat 15 May 2027, 14:30 — auto-20261212-310-lupus-skin
+### Mon 17 May 2027, 10:30 — auto-20261212-310-lupus-skin
 
 _carousel × 5_
 
@@ -11252,7 +11343,7 @@ _carousel × 5_
 
 - Alt text: Five-slide explainer on a sun-sensitive cheek rash and lupus: appearance, warning signs, how it is checked and when to see a dermatologist.
 
-### Sat 15 May 2027, 14:30 — auto-20261212-310-lupus-skin+odia
+### Mon 17 May 2027, 10:30 — auto-20261212-310-lupus-skin+odia
 
 _carousel × 5_
 
@@ -11266,7 +11357,7 @@ _carousel × 5_
 
 - Alt text: Five-slide explainer on a sun-sensitive cheek rash and lupus: appearance, warning signs, how it is checked and when to see a dermatologist. (Odia version)
 
-### Sat 15 May 2027, 19:00 — auto-20261212-311-period-acne-tracking
+### Mon 17 May 2027, 14:30 — auto-20261212-311-period-acne-tracking
 
 _carousel × 3_
 
@@ -11278,7 +11369,7 @@ _carousel × 3_
 
 - Alt text: Skin tip carousel: Track breakouts with your cycle. Photograph of a closed notebook, a pen and a flower on a pink cloth.
 
-### Sat 15 May 2027, 19:00 — auto-20261212-311-period-acne-tracking+odia
+### Mon 17 May 2027, 14:30 — auto-20261212-311-period-acne-tracking+odia
 
 _carousel × 3_
 
@@ -11292,7 +11383,7 @@ _carousel × 3_
 
 - Alt text: Skin tip carousel: Track breakouts with your cycle. Photograph of a closed notebook, a pen and a flower on a pink cloth. (Odia version)
 
-### Sun 16 May 2027, 10:30 — auto-20261212-312-sweets-cause-fungal
+### Mon 17 May 2027, 19:00 — auto-20261212-312-sweets-cause-fungal
 
 _carousel × 3_
 
@@ -11304,7 +11395,7 @@ _carousel × 3_
 
 - Alt text: Myth vs fact carousel: Eating sweets causes fungal skin infections. Fact: heat, sweat and damp clothes cause them for most people, though diabetes raises the risk.
 
-### Sun 16 May 2027, 10:30 — auto-20261212-312-sweets-cause-fungal+odia
+### Mon 17 May 2027, 19:00 — auto-20261212-312-sweets-cause-fungal+odia
 
 _carousel × 3_
 
@@ -11318,7 +11409,7 @@ _carousel × 3_
 
 - Alt text: Myth vs fact carousel: Eating sweets causes fungal skin infections. Fact: heat, sweat and damp clothes cause them for most people, though diabetes raises the risk. (Odia version)
 
-### Sun 16 May 2027, 14:30 — auto-20261212-313-parthenium-dermatitis
+### Tue 18 May 2027, 10:30 — auto-20261212-313-parthenium-dermatitis
 
 _carousel × 5_
 
@@ -11330,7 +11421,7 @@ _carousel × 5_
 
 - Alt text: Five-slide explainer on parthenium (Congress grass) dermatitis: appearance, cause, management and when to see a dermatologist.
 
-### Sun 16 May 2027, 14:30 — auto-20261212-313-parthenium-dermatitis+odia
+### Tue 18 May 2027, 10:30 — auto-20261212-313-parthenium-dermatitis+odia
 
 _carousel × 5_
 
@@ -11344,7 +11435,7 @@ _carousel × 5_
 
 - Alt text: Five-slide explainer on parthenium (Congress grass) dermatitis: appearance, cause, management and when to see a dermatologist. (Odia version)
 
-### Sun 16 May 2027, 19:00 — auto-20261212-314-antihistamine-drowsy
+### Tue 18 May 2027, 14:30 — auto-20261212-314-antihistamine-drowsy
 
 _carousel × 3_
 
@@ -11356,7 +11447,7 @@ _carousel × 3_
 
 - Alt text: Skin tip carousel: Some antihistamines cause drowsiness. Photograph of a blister pack of tablets and car keys on a table.
 
-### Sun 16 May 2027, 19:00 — auto-20261212-314-antihistamine-drowsy+odia
+### Tue 18 May 2027, 14:30 — auto-20261212-314-antihistamine-drowsy+odia
 
 _carousel × 3_
 
@@ -11370,7 +11461,7 @@ _carousel × 3_
 
 - Alt text: Skin tip carousel: Some antihistamines cause drowsiness. Photograph of a blister pack of tablets and car keys on a table. (Odia version)
 
-### Mon 17 May 2027, 10:30 — auto-20261212-315-body-heat-pimples
+### Tue 18 May 2027, 19:00 — auto-20261212-315-body-heat-pimples
 
 _carousel × 3_
 
@@ -11382,7 +11473,7 @@ _carousel × 3_
 
 - Alt text: Myth vs fact carousel: Pimples come from body heat. Fact: acne comes from oil, clogged pores, bacteria, inflammation and hormones.
 
-### Mon 17 May 2027, 10:30 — auto-20261212-315-body-heat-pimples+odia
+### Tue 18 May 2027, 19:00 — auto-20261212-315-body-heat-pimples+odia
 
 _carousel × 3_
 
@@ -11396,7 +11487,7 @@ _carousel × 3_
 
 - Alt text: Myth vs fact carousel: Pimples come from body heat. Fact: acne comes from oil, clogged pores, bacteria, inflammation and hormones. (Odia version)
 
-### Mon 17 May 2027, 14:30 — auto-20261212-316-hand-foot-mouth
+### Wed 19 May 2027, 10:30 — auto-20261212-316-hand-foot-mouth
 
 _carousel × 5_
 
@@ -11408,7 +11499,7 @@ _carousel × 5_
 
 - Alt text: Five-slide explainer on hand, foot and mouth disease: signs, duration, preventing spread and when to seek care.
 
-### Mon 17 May 2027, 14:30 — auto-20261212-316-hand-foot-mouth+odia
+### Wed 19 May 2027, 10:30 — auto-20261212-316-hand-foot-mouth+odia
 
 _carousel × 5_
 
@@ -11422,7 +11513,7 @@ _carousel × 5_
 
 - Alt text: Five-slide explainer on hand, foot and mouth disease: signs, duration, preventing spread and when to seek care. (Odia version)
 
-### Mon 17 May 2027, 19:00 — auto-20261212-317-smoking-and-skin
+### Wed 19 May 2027, 14:30 — auto-20261212-317-smoking-and-skin
 
 _carousel × 3_
 
@@ -11434,7 +11525,7 @@ _carousel × 3_
 
 - Alt text: Skin tip carousel: Quitting smoking helps your skin. Photograph of a snapped cigarette, a glass of water and a green leaf.
 
-### Mon 17 May 2027, 19:00 — auto-20261212-317-smoking-and-skin+odia
+### Wed 19 May 2027, 14:30 — auto-20261212-317-smoking-and-skin+odia
 
 _carousel × 3_
 
@@ -11448,7 +11539,7 @@ _carousel × 3_
 
 - Alt text: Skin tip carousel: Quitting smoking helps your skin. Photograph of a snapped cigarette, a glass of water and a green leaf. (Odia version)
 
-### Tue 18 May 2027, 10:30 — auto-20261212-318-calamine-for-itch
+### Wed 19 May 2027, 19:00 — auto-20261212-318-calamine-for-itch
 
 _carousel × 3_
 
@@ -11460,7 +11551,7 @@ _carousel × 3_
 
 - Alt text: Skin tip carousel: Use calamine for mild itch. Photograph of a bottle of pink lotion and a cotton ball on a towel.
 
-### Tue 18 May 2027, 10:30 — auto-20261212-318-calamine-for-itch+odia
+### Wed 19 May 2027, 19:00 — auto-20261212-318-calamine-for-itch+odia
 
 _carousel × 3_
 
@@ -11474,7 +11565,7 @@ _carousel × 3_
 
 - Alt text: Skin tip carousel: Use calamine for mild itch. Photograph of a bottle of pink lotion and a cotton ball on a towel. (Odia version)
 
-### Tue 18 May 2027, 14:30 — auto-20261212-319-sunscreen-filters
+### Thu 20 May 2027, 10:30 — auto-20261212-319-sunscreen-filters
 
 _carousel × 5_
 
@@ -11486,7 +11577,7 @@ _carousel × 5_
 
 - Alt text: Five-slide explainer comparing mineral and chemical sunscreens: mineral filters, chemical filters, what matters most and when to see a dermatologist.
 
-### Tue 18 May 2027, 14:30 — auto-20261212-319-sunscreen-filters+odia
+### Thu 20 May 2027, 10:30 — auto-20261212-319-sunscreen-filters+odia
 
 _carousel × 5_
 
@@ -11500,7 +11591,7 @@ _carousel × 5_
 
 - Alt text: Five-slide explainer comparing mineral and chemical sunscreens: mineral filters, chemical filters, what matters most and when to see a dermatologist. (Odia version)
 
-### Tue 18 May 2027, 19:00 — auto-20261212-320-moles-with-hair
+### Thu 20 May 2027, 14:30 — auto-20261212-320-moles-with-hair
 
 _carousel × 3_
 
@@ -11512,7 +11603,7 @@ _carousel × 3_
 
 - Alt text: Myth vs fact carousel: A mole with hair growing from it is dangerous. Fact: hair has nothing to do with danger; what matters is change.
 
-### Tue 18 May 2027, 19:00 — auto-20261212-320-moles-with-hair+odia
+### Thu 20 May 2027, 14:30 — auto-20261212-320-moles-with-hair+odia
 
 _carousel × 3_
 
@@ -11526,7 +11617,7 @@ _carousel × 3_
 
 - Alt text: Myth vs fact carousel: A mole with hair growing from it is dangerous. Fact: hair has nothing to do with danger; what matters is change. (Odia version)
 
-### Wed 19 May 2027, 10:30 — auto-20261212-321-shampoo-scalp-conditioner-ends
+### Thu 20 May 2027, 19:00 — auto-20261212-321-shampoo-scalp-conditioner-ends
 
 _carousel × 3_
 
@@ -11538,7 +11629,7 @@ _carousel × 3_
 
 - Alt text: Skin tip carousel: Shampoo the scalp, condition the ends. Photograph of two plain bottles and a wooden comb on a bathroom shelf.
 
-### Wed 19 May 2027, 10:30 — auto-20261212-321-shampoo-scalp-conditioner-ends+odia
+### Thu 20 May 2027, 19:00 — auto-20261212-321-shampoo-scalp-conditioner-ends+odia
 
 _carousel × 3_
 
@@ -11552,7 +11643,7 @@ _carousel × 3_
 
 - Alt text: Skin tip carousel: Shampoo the scalp, condition the ends. Photograph of two plain bottles and a wooden comb on a bathroom shelf. (Odia version)
 
-### Wed 19 May 2027, 14:30 — auto-20261212-322-skin-cancer-signs
+### Fri 21 May 2027, 10:30 — auto-20261212-322-skin-cancer-signs
 
 _carousel × 5_
 
@@ -11564,7 +11655,7 @@ _carousel × 5_
 
 - Alt text: Five-slide explainer on skin cancer in Indian skin: how common it is, signs to look for, hidden places and when to see a dermatologist.
 
-### Wed 19 May 2027, 14:30 — auto-20261212-322-skin-cancer-signs+odia
+### Fri 21 May 2027, 10:30 — auto-20261212-322-skin-cancer-signs+odia
 
 _carousel × 5_
 
@@ -11578,7 +11669,7 @@ _carousel × 5_
 
 - Alt text: Five-slide explainer on skin cancer in Indian skin: how common it is, signs to look for, hidden places and when to see a dermatologist. (Odia version)
 
-### Wed 19 May 2027, 19:00 — auto-20261212-323-expired-sunscreen-fine
+### Fri 21 May 2027, 14:30 — auto-20261212-323-expired-sunscreen-fine
 
 _carousel × 3_
 
@@ -11590,7 +11681,7 @@ _carousel × 3_
 
 - Alt text: Myth vs fact carousel: Expired sunscreen still protects just as well. Fact: sunscreen filters can break down after expiry or with heat.
 
-### Wed 19 May 2027, 19:00 — auto-20261212-323-expired-sunscreen-fine+odia
+### Fri 21 May 2027, 14:30 — auto-20261212-323-expired-sunscreen-fine+odia
 
 _carousel × 3_
 
@@ -11604,7 +11695,7 @@ _carousel × 3_
 
 - Alt text: Myth vs fact carousel: Expired sunscreen still protects just as well. Fact: sunscreen filters can break down after expiry or with heat. (Odia version)
 
-### Thu 20 May 2027, 10:30 — auto-20261212-324-intimate-hygiene
+### Fri 21 May 2027, 19:00 — auto-20261212-324-intimate-hygiene
 
 _carousel × 3_
 
@@ -11616,7 +11707,7 @@ _carousel × 3_
 
 - Alt text: Skin tip carousel: Wash gently, outside only. Photograph of a cotton towel, a plain bar of soap and a jug of water.
 
-### Thu 20 May 2027, 10:30 — auto-20261212-324-intimate-hygiene+odia
+### Fri 21 May 2027, 19:00 — auto-20261212-324-intimate-hygiene+odia
 
 _carousel × 3_
 
@@ -11630,7 +11721,7 @@ _carousel × 3_
 
 - Alt text: Skin tip carousel: Wash gently, outside only. Photograph of a cotton towel, a plain bar of soap and a jug of water. (Odia version)
 
-### Thu 20 May 2027, 14:30 — auto-20261212-325-seborrheic-keratosis
+### Sat 22 May 2027, 10:30 — auto-20261212-325-seborrheic-keratosis
 
 _carousel × 5_
 
@@ -11642,7 +11733,7 @@ _carousel × 5_
 
 - Alt text: Five-slide explainer on seborrheic keratosis: what the growths are, whether they are harmful, removal options and when to see a dermatologist.
 
-### Thu 20 May 2027, 14:30 — auto-20261212-325-seborrheic-keratosis+odia
+### Sat 22 May 2027, 10:30 — auto-20261212-325-seborrheic-keratosis+odia
 
 _carousel × 5_
 
@@ -11656,7 +11747,7 @@ _carousel × 5_
 
 - Alt text: Five-slide explainer on seborrheic keratosis: what the growths are, whether they are harmful, removal options and when to see a dermatologist. (Odia version)
 
-### Thu 20 May 2027, 19:00 — auto-20261212-326-aha-sun-sensitivity
+### Sat 22 May 2027, 14:30 — auto-20261212-326-aha-sun-sensitivity
 
 _carousel × 3_
 
@@ -11668,7 +11759,7 @@ _carousel × 3_
 
 - Alt text: Skin tip carousel: Use AHAs at night. Photograph of a glass dropper bottle and sunglasses on a bedside table.
 
-### Thu 20 May 2027, 19:00 — auto-20261212-326-aha-sun-sensitivity+odia
+### Sat 22 May 2027, 14:30 — auto-20261212-326-aha-sun-sensitivity+odia
 
 _carousel × 3_
 
@@ -11682,7 +11773,7 @@ _carousel × 3_
 
 - Alt text: Skin tip carousel: Use AHAs at night. Photograph of a glass dropper bottle and sunglasses on a bedside table. (Odia version)
 
-### Fri 21 May 2027, 10:30 — auto-20261212-327-daily-wash-hair-fall
+### Sat 22 May 2027, 19:00 — auto-20261212-327-daily-wash-hair-fall
 
 _carousel × 3_
 
@@ -11694,7 +11785,7 @@ _carousel × 3_
 
 - Alt text: Myth vs fact carousel: Washing hair daily causes hair fall. Fact: hairs that fall while washing were already loose.
 
-### Fri 21 May 2027, 10:30 — auto-20261212-327-daily-wash-hair-fall+odia
+### Sat 22 May 2027, 19:00 — auto-20261212-327-daily-wash-hair-fall+odia
 
 _carousel × 3_
 
@@ -11708,7 +11799,7 @@ _carousel × 3_
 
 - Alt text: Myth vs fact carousel: Washing hair daily causes hair fall. Fact: hairs that fall while washing were already loose. (Odia version)
 
-### Fri 21 May 2027, 14:30 — auto-20261212-328-intralesional-injections
+### Sun 23 May 2027, 10:30 — auto-20261212-328-intralesional-injections
 
 _carousel × 5_
 
@@ -11720,7 +11811,7 @@ _carousel × 5_
 
 - Alt text: Five-slide explainer on injections into the skin: what they treat, why they are used, what to expect and suitability.
 
-### Fri 21 May 2027, 14:30 — auto-20261212-328-intralesional-injections+odia
+### Sun 23 May 2027, 10:30 — auto-20261212-328-intralesional-injections+odia
 
 _carousel × 5_
 
@@ -11734,7 +11825,7 @@ _carousel × 5_
 
 - Alt text: Five-slide explainer on injections into the skin: what they treat, why they are used, what to expect and suitability. (Odia version)
 
-### Fri 21 May 2027, 19:00 — auto-20261212-329-aloe-plant-test
+### Sun 23 May 2027, 14:30 — auto-20261212-329-aloe-plant-test
 
 _carousel × 3_
 
@@ -11746,7 +11837,7 @@ _carousel × 3_
 
 - Alt text: Skin tip carousel: Use only the clear inner gel of aloe. Photograph of a cut aloe vera leaf on a white plate.
 
-### Fri 21 May 2027, 19:00 — auto-20261212-329-aloe-plant-test+odia
+### Sun 23 May 2027, 14:30 — auto-20261212-329-aloe-plant-test+odia
 
 _carousel × 3_
 
@@ -11760,7 +11851,7 @@ _carousel × 3_
 
 - Alt text: Skin tip carousel: Use only the clear inner gel of aloe. Photograph of a cut aloe vera leaf on a white plate. (Odia version)
 
-### Sat 22 May 2027, 10:30 — auto-20261212-330-pigment-from-liver
+### Sun 23 May 2027, 19:00 — auto-20261212-330-pigment-from-liver
 
 _carousel × 3_
 
@@ -11772,7 +11863,7 @@ _carousel × 3_
 
 - Alt text: Myth vs fact carousel: Facial pigmentation is always due to a liver problem. Fact: most comes from melasma, sun, acne marks or friction.
 
-### Sat 22 May 2027, 10:30 — auto-20261212-330-pigment-from-liver+odia
+### Sun 23 May 2027, 19:00 — auto-20261212-330-pigment-from-liver+odia
 
 _carousel × 3_
 
@@ -11786,7 +11877,7 @@ _carousel × 3_
 
 - Alt text: Myth vs fact carousel: Facial pigmentation is always due to a liver problem. Fact: most comes from melasma, sun, acne marks or friction. (Odia version)
 
-### Sat 22 May 2027, 14:30 — auto-20261212-331-follow-up-visits
+### Mon 24 May 2027, 10:30 — auto-20261212-331-follow-up-visits
 
 _carousel × 5_
 
@@ -11798,7 +11889,7 @@ _carousel × 5_
 
 - Alt text: Five-slide explainer on follow-up visits: checking progress, watching for side effects, not changing treatment yourself and what to bring.
 
-### Sat 22 May 2027, 14:30 — auto-20261212-331-follow-up-visits+odia
+### Mon 24 May 2027, 10:30 — auto-20261212-331-follow-up-visits+odia
 
 _carousel × 5_
 
@@ -11812,7 +11903,7 @@ _carousel × 5_
 
 - Alt text: Five-slide explainer on follow-up visits: checking progress, watching for side effects, not changing treatment yourself and what to bring. (Odia version)
 
-### Sat 22 May 2027, 19:00 — auto-20261212-332-hyaluronic-acid-basics
+### Mon 24 May 2027, 14:30 — auto-20261212-332-hyaluronic-acid-basics
 
 _carousel × 3_
 
@@ -11824,7 +11915,7 @@ _carousel × 3_
 
 - Alt text: Skin tip carousel: Hyaluronic acid hydrates. Photograph of a glass dropper bottle with a drop of serum on a wet stone.
 
-### Sat 22 May 2027, 19:00 — auto-20261212-332-hyaluronic-acid-basics+odia
+### Mon 24 May 2027, 14:30 — auto-20261212-332-hyaluronic-acid-basics+odia
 
 _carousel × 3_
 
@@ -11838,7 +11929,7 @@ _carousel × 3_
 
 - Alt text: Skin tip carousel: Hyaluronic acid hydrates. Photograph of a glass dropper bottle with a drop of serum on a wet stone. (Odia version)
 
-### Sun 23 May 2027, 10:30 — auto-20261212-333-sunglasses-uv
+### Mon 24 May 2027, 19:00 — auto-20261212-333-sunglasses-uv
 
 _carousel × 3_
 
@@ -11850,7 +11941,7 @@ _carousel × 3_
 
 - Alt text: Skin tip carousel: Wear UV-blocking sunglasses. Photograph of wraparound sunglasses on a sunny wooden table.
 
-### Sun 23 May 2027, 10:30 — auto-20261212-333-sunglasses-uv+odia
+### Mon 24 May 2027, 19:00 — auto-20261212-333-sunglasses-uv+odia
 
 _carousel × 3_
 
@@ -11864,7 +11955,7 @@ _carousel × 3_
 
 - Alt text: Skin tip carousel: Wear UV-blocking sunglasses. Photograph of wraparound sunglasses on a sunny wooden table. (Odia version)
 
-### Sun 23 May 2027, 14:30 — auto-20261212-334-premature-greying
+### Tue 25 May 2027, 10:30 — auto-20261212-334-premature-greying
 
 _carousel × 5_
 
@@ -11876,7 +11967,7 @@ _carousel × 5_
 
 - Alt text: Five-slide explainer on premature greying: causes, tests, whether it can be reversed and when to see a dermatologist.
 
-### Sun 23 May 2027, 14:30 — auto-20261212-334-premature-greying+odia
+### Tue 25 May 2027, 10:30 — auto-20261212-334-premature-greying+odia
 
 _carousel × 5_
 
@@ -11890,7 +11981,7 @@ _carousel × 5_
 
 - Alt text: Five-slide explainer on premature greying: causes, tests, whether it can be reversed and when to see a dermatologist. (Odia version)
 
-### Sun 23 May 2027, 19:00 — auto-20261212-335-sea-water-heals
+### Tue 25 May 2027, 14:30 — auto-20261212-335-sea-water-heals
 
 _carousel × 3_
 
@@ -11902,7 +11993,7 @@ _carousel × 3_
 
 - Alt text: Myth vs fact carousel: A dip in sea water cures skin problems. Fact: sea water does not cure eczema, psoriasis or infections.
 
-### Sun 23 May 2027, 19:00 — auto-20261212-335-sea-water-heals+odia
+### Tue 25 May 2027, 14:30 — auto-20261212-335-sea-water-heals+odia
 
 _carousel × 3_
 
@@ -11916,7 +12007,7 @@ _carousel × 3_
 
 - Alt text: Myth vs fact carousel: A dip in sea water cures skin problems. Fact: sea water does not cure eczema, psoriasis or infections. (Odia version)
 
-### Mon 24 May 2027, 10:30 — auto-20261212-336-babies-under-six-months
+### Tue 25 May 2027, 19:00 — auto-20261212-336-babies-under-six-months
 
 _carousel × 3_
 
@@ -11928,7 +12019,7 @@ _carousel × 3_
 
 - Alt text: Skin tip carousel: Shade, not sunscreen, for young babies. Photograph of a baby hat and a muslin cloth on a pram in the shade.
 
-### Mon 24 May 2027, 10:30 — auto-20261212-336-babies-under-six-months+odia
+### Tue 25 May 2027, 19:00 — auto-20261212-336-babies-under-six-months+odia
 
 _carousel × 3_
 
@@ -11942,7 +12033,7 @@ _carousel × 3_
 
 - Alt text: Skin tip carousel: Shade, not sunscreen, for young babies. Photograph of a baby hat and a muslin cloth on a pram in the shade. (Odia version)
 
-### Mon 24 May 2027, 14:30 — auto-20261212-337-fungal-acne
+### Wed 26 May 2027, 10:30 — auto-20261212-337-fungal-acne
 
 _carousel × 5_
 
@@ -11954,7 +12045,7 @@ _carousel × 5_
 
 - Alt text: Five-slide explainer on fungal folliculitis: how it looks, how it differs from acne, treatment and prevention, and when to see a dermatologist.
 
-### Mon 24 May 2027, 14:30 — auto-20261212-337-fungal-acne+odia
+### Wed 26 May 2027, 10:30 — auto-20261212-337-fungal-acne+odia
 
 _carousel × 5_
 
@@ -11968,7 +12059,7 @@ _carousel × 5_
 
 - Alt text: Five-slide explainer on fungal folliculitis: how it looks, how it differs from acne, treatment and prevention, and when to see a dermatologist. (Odia version)
 
-### Mon 24 May 2027, 19:00 — auto-20261212-338-more-foam-cleaner
+### Wed 26 May 2027, 14:30 — auto-20261212-338-more-foam-cleaner
 
 _carousel × 3_
 
@@ -11980,7 +12071,7 @@ _carousel × 3_
 
 - Alt text: Myth vs fact carousel: More foam means better cleaning. Fact: foam does not show how well a product cleans, and very foamy products can be harsher.
 
-### Mon 24 May 2027, 19:00 — auto-20261212-338-more-foam-cleaner+odia
+### Wed 26 May 2027, 14:30 — auto-20261212-338-more-foam-cleaner+odia
 
 _carousel × 3_
 
@@ -11994,7 +12085,7 @@ _carousel × 3_
 
 - Alt text: Myth vs fact carousel: More foam means better cleaning. Fact: foam does not show how well a product cleans, and very foamy products can be harsher. (Odia version)
 
-### Tue 25 May 2027, 10:30 — auto-20261212-339-ears-scalp-sun
+### Wed 26 May 2027, 19:00 — auto-20261212-339-ears-scalp-sun
 
 _carousel × 3_
 
@@ -12006,7 +12097,7 @@ _carousel × 3_
 
 - Alt text: Skin tip carousel: Cover the forgotten spots. Photograph of a straw cap, sandals and a sunscreen tube on a sunny terrace.
 
-### Tue 25 May 2027, 10:30 — auto-20261212-339-ears-scalp-sun+odia
+### Wed 26 May 2027, 19:00 — auto-20261212-339-ears-scalp-sun+odia
 
 _carousel × 3_
 
@@ -12020,7 +12111,7 @@ _carousel × 3_
 
 - Alt text: Skin tip carousel: Cover the forgotten spots. Photograph of a straw cap, sandals and a sunscreen tube on a sunny terrace. (Odia version)
 
-### Tue 25 May 2027, 14:30 — auto-20261212-340-paederus-dermatitis
+### Thu 27 May 2027, 10:30 — auto-20261212-340-paederus-dermatitis
 
 _carousel × 5_
 
@@ -12032,7 +12123,7 @@ _carousel × 5_
 
 - Alt text: Five-slide explainer on blister beetle dermatitis: cause, what to do if one lands on you, prevention and when to see a dermatologist.
 
-### Tue 25 May 2027, 14:30 — auto-20261212-340-paederus-dermatitis+odia
+### Thu 27 May 2027, 10:30 — auto-20261212-340-paederus-dermatitis+odia
 
 _carousel × 5_
 
@@ -12046,7 +12137,7 @@ _carousel × 5_
 
 - Alt text: Five-slide explainer on blister beetle dermatitis: cause, what to do if one lands on you, prevention and when to see a dermatologist. (Odia version)
 
-### Tue 25 May 2027, 19:00 — auto-20261212-341-no-powder-near-face
+### Thu 27 May 2027, 14:30 — auto-20261212-341-no-powder-near-face
 
 _carousel × 3_
 
@@ -12058,7 +12149,7 @@ _carousel × 3_
 
 - Alt text: Skin tip carousel: Keep powder away from the baby's face. Photograph of a soft baby towel and a small powder container.
 
-### Tue 25 May 2027, 19:00 — auto-20261212-341-no-powder-near-face+odia
+### Thu 27 May 2027, 14:30 — auto-20261212-341-no-powder-near-face+odia
 
 _carousel × 3_
 
@@ -12072,7 +12163,7 @@ _carousel × 3_
 
 - Alt text: Skin tip carousel: Keep powder away from the baby's face. Photograph of a soft baby towel and a small powder container. (Odia version)
 
-### Wed 26 May 2027, 10:30 — auto-20261212-342-sweat-rash-allergy
+### Thu 27 May 2027, 19:00 — auto-20261212-342-sweat-rash-allergy
 
 _carousel × 3_
 
@@ -12084,7 +12175,7 @@ _carousel × 3_
 
 - Alt text: Myth vs fact carousel: An itchy summer sweat rash is an allergy. Fact: it is usually prickly heat from blocked sweat ducts.
 
-### Wed 26 May 2027, 10:30 — auto-20261212-342-sweat-rash-allergy+odia
+### Thu 27 May 2027, 19:00 — auto-20261212-342-sweat-rash-allergy+odia
 
 _carousel × 3_
 
@@ -12098,7 +12189,7 @@ _carousel × 3_
 
 - Alt text: Myth vs fact carousel: An itchy summer sweat rash is an allergy. Fact: it is usually prickly heat from blocked sweat ducts. (Odia version)
 
-### Wed 26 May 2027, 14:30 — auto-20261212-343-post-acne-marks
+### Fri 28 May 2027, 10:30 — auto-20261212-343-post-acne-marks
 
 _carousel × 5_
 
@@ -12110,7 +12201,7 @@ _carousel × 5_
 
 - Alt text: Five-slide explainer on dark marks after pimples: marks versus scars, what slows fading, what helps and suitability.
 
-### Wed 26 May 2027, 14:30 — auto-20261212-343-post-acne-marks+odia
+### Fri 28 May 2027, 10:30 — auto-20261212-343-post-acne-marks+odia
 
 _carousel × 5_
 
@@ -12124,7 +12215,7 @@ _carousel × 5_
 
 - Alt text: Five-slide explainer on dark marks after pimples: marks versus scars, what slows fading, what helps and suitability. (Odia version)
 
-### Wed 26 May 2027, 19:00 — auto-20261212-344-swim-rinse-moisturise
+### Fri 28 May 2027, 14:30 — auto-20261212-344-swim-rinse-moisturise
 
 _carousel × 3_
 
@@ -12136,7 +12227,7 @@ _carousel × 3_
 
 - Alt text: Skin tip carousel: Rinse and moisturise after swimming. Photograph of a towel, goggles and a moisturiser bottle by a pool.
 
-### Wed 26 May 2027, 19:00 — auto-20261212-344-swim-rinse-moisturise+odia
+### Fri 28 May 2027, 14:30 — auto-20261212-344-swim-rinse-moisturise+odia
 
 _carousel × 3_
 
@@ -12150,7 +12241,7 @@ _carousel × 3_
 
 - Alt text: Skin tip carousel: Rinse and moisturise after swimming. Photograph of a towel, goggles and a moisturiser bottle by a pool. (Odia version)
 
-### Thu 27 May 2027, 10:30 — auto-20261212-345-skin-tags-cancer
+### Fri 28 May 2027, 19:00 — auto-20261212-345-skin-tags-cancer
 
 _carousel × 3_
 
@@ -12162,7 +12253,7 @@ _carousel × 3_
 
 - Alt text: Myth vs fact carousel: Skin tags can turn into cancer. Fact: skin tags are harmless and do not turn into cancer.
 
-### Thu 27 May 2027, 10:30 — auto-20261212-345-skin-tags-cancer+odia
+### Fri 28 May 2027, 19:00 — auto-20261212-345-skin-tags-cancer+odia
 
 _carousel × 3_
 
@@ -12176,7 +12267,7 @@ _carousel × 3_
 
 - Alt text: Myth vs fact carousel: Skin tags can turn into cancer. Fact: skin tags are harmless and do not turn into cancer. (Odia version)
 
-### Thu 27 May 2027, 14:30 — auto-20261212-346-questions-before-procedure
+### Sat 29 May 2027, 10:30 — auto-20261212-346-questions-before-procedure
 
 _carousel × 5_
 
@@ -12188,7 +12279,7 @@ _carousel × 5_
 
 - Alt text: Five-slide explainer on questions to ask before a skin procedure: what and who, sessions and downtime, cost and choices, and suitability.
 
-### Thu 27 May 2027, 14:30 — auto-20261212-346-questions-before-procedure+odia
+### Sat 29 May 2027, 10:30 — auto-20261212-346-questions-before-procedure+odia
 
 _carousel × 5_
 
@@ -12202,7 +12293,7 @@ _carousel × 5_
 
 - Alt text: Five-slide explainer on questions to ask before a skin procedure: what and who, sessions and downtime, cost and choices, and suitability. (Odia version)
 
-### Thu 27 May 2027, 19:00 — auto-20261212-347-lip-spf
+### Sat 29 May 2027, 14:30 — auto-20261212-347-lip-spf
 
 _carousel × 3_
 
@@ -12214,7 +12305,7 @@ _carousel × 3_
 
 - Alt text: Skin tip carousel: Use a lip balm with SPF. Photograph of a lip balm and sunglasses in sunlight.
 
-### Thu 27 May 2027, 19:00 — auto-20261212-347-lip-spf+odia
+### Sat 29 May 2027, 14:30 — auto-20261212-347-lip-spf+odia
 
 _carousel × 3_
 
@@ -12228,7 +12319,7 @@ _carousel × 3_
 
 - Alt text: Skin tip carousel: Use a lip balm with SPF. Photograph of a lip balm and sunglasses in sunlight. (Odia version)
 
-### Fri 28 May 2027, 10:30 — auto-20261212-348-festival-outdoor-sun
+### Sat 29 May 2027, 19:00 — auto-20261212-348-festival-outdoor-sun
 
 _carousel × 3_
 
@@ -12240,7 +12331,7 @@ _carousel × 3_
 
 - Alt text: Skin tip carousel: Protect your skin at outdoor festivals. Photograph of an umbrella, cap, water bottle and sunscreen.
 
-### Fri 28 May 2027, 10:30 — auto-20261212-348-festival-outdoor-sun+odia
+### Sat 29 May 2027, 19:00 — auto-20261212-348-festival-outdoor-sun+odia
 
 _carousel × 3_
 
@@ -12254,7 +12345,7 @@ _carousel × 3_
 
 - Alt text: Skin tip carousel: Protect your skin at outdoor festivals. Photograph of an umbrella, cap, water bottle and sunscreen. (Odia version)
 
-### Fri 28 May 2027, 14:30 — auto-20261212-349-miliaria-babies
+### Sun 30 May 2027, 10:30 — auto-20261212-349-miliaria-babies
 
 _carousel × 5_
 
@@ -12266,7 +12357,7 @@ _carousel × 5_
 
 - Alt text: Five-slide explainer on prickly heat in babies: what it is, keeping the baby cool, what to avoid and when to see a doctor.
 
-### Fri 28 May 2027, 14:30 — auto-20261212-349-miliaria-babies+odia
+### Sun 30 May 2027, 10:30 — auto-20261212-349-miliaria-babies+odia
 
 _carousel × 5_
 
@@ -12280,7 +12371,7 @@ _carousel × 5_
 
 - Alt text: Five-slide explainer on prickly heat in babies: what it is, keeping the baby cool, what to avoid and when to see a doctor. (Odia version)
 
-### Fri 28 May 2027, 19:00 — auto-20261212-350-tea-tree-cures
+### Sun 30 May 2027, 14:30 — auto-20261212-350-tea-tree-cures
 
 _carousel × 3_
 
@@ -12292,7 +12383,7 @@ _carousel × 3_
 
 - Alt text: Myth vs fact carousel: Tea tree oil cures all skin problems. Fact: it may help mild acne in formulated products but is not a cure-all.
 
-### Fri 28 May 2027, 19:00 — auto-20261212-350-tea-tree-cures+odia
+### Sun 30 May 2027, 14:30 — auto-20261212-350-tea-tree-cures+odia
 
 _carousel × 3_
 
@@ -12306,7 +12397,7 @@ _carousel × 3_
 
 - Alt text: Myth vs fact carousel: Tea tree oil cures all skin problems. Fact: it may help mild acne in formulated products but is not a cure-all. (Odia version)
 
-### Sat 29 May 2027, 10:30 — auto-20261212-351-prescribed-cream-face-only
+### Sun 30 May 2027, 19:00 — auto-20261212-351-prescribed-cream-face-only
 
 _carousel × 3_
 
@@ -12318,7 +12409,7 @@ _carousel × 3_
 
 - Alt text: Skin tip carousel: Use steroid cream only as advised. Photograph of a plain ointment tube on a table.
 
-### Sat 29 May 2027, 10:30 — auto-20261212-351-prescribed-cream-face-only+odia
+### Sun 30 May 2027, 19:00 — auto-20261212-351-prescribed-cream-face-only+odia
 
 _carousel × 3_
 
@@ -12332,7 +12423,7 @@ _carousel × 3_
 
 - Alt text: Skin tip carousel: Use steroid cream only as advised. Photograph of a plain ointment tube on a table. (Odia version)
 
-### Sat 29 May 2027, 14:30 — auto-20261212-352-diabetic-foot-care
+### Mon 31 May 2027, 10:30 — auto-20261212-352-diabetic-foot-care
 
 _carousel × 5_
 
@@ -12344,7 +12435,7 @@ _carousel × 5_
 
 - Alt text: Five-slide explainer on diabetic foot care: daily checks, washing and moisturising, protecting the feet and when to see a doctor.
 
-### Sat 29 May 2027, 14:30 — auto-20261212-352-diabetic-foot-care+odia
+### Mon 31 May 2027, 10:30 — auto-20261212-352-diabetic-foot-care+odia
 
 _carousel × 5_
 
@@ -12358,7 +12449,7 @@ _carousel × 5_
 
 - Alt text: Five-slide explainer on diabetic foot care: daily checks, washing and moisturising, protecting the feet and when to see a doctor. (Odia version)
 
-### Sat 29 May 2027, 19:00 — auto-20261212-353-baby-acne-creams
+### Mon 31 May 2027, 14:30 — auto-20261212-353-baby-acne-creams
 
 _carousel × 3_
 
@@ -12370,7 +12461,7 @@ _carousel × 3_
 
 - Alt text: Myth vs fact carousel: Baby acne needs creams to clear. Fact: it usually clears on its own with gentle washing.
 
-### Sat 29 May 2027, 19:00 — auto-20261212-353-baby-acne-creams+odia
+### Mon 31 May 2027, 14:30 — auto-20261212-353-baby-acne-creams+odia
 
 _carousel × 3_
 
@@ -12384,7 +12475,7 @@ _carousel × 3_
 
 - Alt text: Myth vs fact carousel: Baby acne needs creams to clear. Fact: it usually clears on its own with gentle washing. (Odia version)
 
-### Sun 30 May 2027, 10:30 — auto-20261212-354-hands-off-chin
+### Mon 31 May 2027, 19:00 — auto-20261212-354-hands-off-chin
 
 _carousel × 3_
 
@@ -12396,7 +12487,7 @@ _carousel × 3_
 
 - Alt text: Skin tip carousel: Keep your hands off your face. Photograph of a study desk with a notebook and phone.
 
-### Sun 30 May 2027, 10:30 — auto-20261212-354-hands-off-chin+odia
+### Mon 31 May 2027, 19:00 — auto-20261212-354-hands-off-chin+odia
 
 _carousel × 3_
 
@@ -12410,7 +12501,7 @@ _carousel × 3_
 
 - Alt text: Skin tip carousel: Keep your hands off your face. Photograph of a study desk with a notebook and phone. (Odia version)
 
-### Sun 30 May 2027, 14:30 — auto-20261212-355-allergy-patch-testing
+### Tue 01 Jun 2027, 10:30 — auto-20261212-355-allergy-patch-testing
 
 _carousel × 5_
 
@@ -12422,7 +12513,7 @@ _carousel × 5_
 
 - Alt text: Five-slide explainer on allergy patch testing: who may need it, how it is done, care during the test and suitability.
 
-### Sun 30 May 2027, 14:30 — auto-20261212-355-allergy-patch-testing+odia
+### Tue 01 Jun 2027, 10:30 — auto-20261212-355-allergy-patch-testing+odia
 
 _carousel × 5_
 
@@ -12436,7 +12527,7 @@ _carousel × 5_
 
 - Alt text: Five-slide explainer on allergy patch testing: who may need it, how it is done, care during the test and suitability. (Odia version)
 
-### Sun 30 May 2027, 19:00 — auto-20261212-356-vitamin-e-scars
+### Tue 01 Jun 2027, 14:30 — auto-20261212-356-vitamin-e-scars
 
 _carousel × 3_
 
@@ -12448,7 +12539,7 @@ _carousel × 3_
 
 - Alt text: Myth vs fact carousel: Vitamin E oil makes scars fade. Fact: studies have not shown a clear benefit, and it can cause allergy.
 
-### Sun 30 May 2027, 19:00 — auto-20261212-356-vitamin-e-scars+odia
+### Tue 01 Jun 2027, 14:30 — auto-20261212-356-vitamin-e-scars+odia
 
 _carousel × 3_
 
@@ -12462,7 +12553,7 @@ _carousel × 3_
 
 - Alt text: Myth vs fact carousel: Vitamin E oil makes scars fade. Fact: studies have not shown a clear benefit, and it can cause allergy. (Odia version)
 
-### Mon 31 May 2027, 10:30 — auto-20261212-357-breastfeeding-nipple-care
+### Tue 01 Jun 2027, 19:00 — auto-20261212-357-breastfeeding-nipple-care
 
 _carousel × 3_
 
@@ -12474,7 +12565,7 @@ _carousel × 3_
 
 - Alt text: Skin tip carousel: Get the breastfeeding latch checked. Photograph of a nursing pillow and muslin cloth on an armchair.
 
-### Mon 31 May 2027, 10:30 — auto-20261212-357-breastfeeding-nipple-care+odia
+### Tue 01 Jun 2027, 19:00 — auto-20261212-357-breastfeeding-nipple-care+odia
 
 _carousel × 3_
 
@@ -12488,7 +12579,7 @@ _carousel × 3_
 
 - Alt text: Skin tip carousel: Get the breastfeeding latch checked. Photograph of a nursing pillow and muslin cloth on an armchair. (Odia version)
 
-### Mon 31 May 2027, 14:30 — auto-20261212-358-psoriatic-arthritis
+### Wed 02 Jun 2027, 10:30 — auto-20261212-358-psoriatic-arthritis
 
 _carousel × 5_
 
@@ -12500,7 +12591,7 @@ _carousel × 5_
 
 - Alt text: Five-slide explainer on psoriasis and joint pain: the link, signs to notice, nail clues and when to tell your dermatologist.
 
-### Mon 31 May 2027, 14:30 — auto-20261212-358-psoriatic-arthritis+odia
+### Wed 02 Jun 2027, 10:30 — auto-20261212-358-psoriatic-arthritis+odia
 
 _carousel × 5_
 
@@ -12514,7 +12605,7 @@ _carousel × 5_
 
 - Alt text: Five-slide explainer on psoriasis and joint pain: the link, signs to notice, nail clues and when to tell your dermatologist. (Odia version)
 
-### Mon 31 May 2027, 19:00 — auto-20261212-359-threading-hygiene
+### Wed 02 Jun 2027, 14:30 — auto-20261212-359-threading-hygiene
 
 _carousel × 3_
 
@@ -12526,7 +12617,7 @@ _carousel × 3_
 
 - Alt text: Skin tip carousel: Insist on fresh thread and clean tools. Photograph of a thread spool, tweezers and towel on a tray.
 
-### Mon 31 May 2027, 19:00 — auto-20261212-359-threading-hygiene+odia
+### Wed 02 Jun 2027, 14:30 — auto-20261212-359-threading-hygiene+odia
 
 _carousel × 3_
 
@@ -12540,7 +12631,7 @@ _carousel × 3_
 
 - Alt text: Skin tip carousel: Insist on fresh thread and clean tools. Photograph of a thread spool, tweezers and towel on a tray. (Odia version)
 
-### Tue 01 Jun 2027, 10:30 — auto-20261212-360-antibiotics-for-every-rash
+### Wed 02 Jun 2027, 19:00 — auto-20261212-360-antibiotics-for-every-rash
 
 _carousel × 3_
 
@@ -12552,7 +12643,7 @@ _carousel × 3_
 
 - Alt text: Myth vs fact carousel: Every skin rash needs an antibiotic. Fact: most rashes are not bacterial infections and do not need antibiotics.
 
-### Tue 01 Jun 2027, 10:30 — auto-20261212-360-antibiotics-for-every-rash+odia
+### Wed 02 Jun 2027, 19:00 — auto-20261212-360-antibiotics-for-every-rash+odia
 
 _carousel × 3_
 
@@ -12566,7 +12657,7 @@ _carousel × 3_
 
 - Alt text: Myth vs fact carousel: Every skin rash needs an antibiotic. Fact: most rashes are not bacterial infections and do not need antibiotics. (Odia version)
 
-### Tue 01 Jun 2027, 14:30 — auto-20261212-361-microneedling-explained
+### Thu 03 Jun 2027, 10:30 — auto-20261212-361-microneedling-explained
 
 _carousel × 5_
 
@@ -12578,7 +12669,7 @@ _carousel × 5_
 
 - Alt text: Five-slide explainer on microneedling: what it is, what it may help, what to expect and suitability.
 
-### Tue 01 Jun 2027, 14:30 — auto-20261212-361-microneedling-explained+odia
+### Thu 03 Jun 2027, 10:30 — auto-20261212-361-microneedling-explained+odia
 
 _carousel × 5_
 
@@ -12592,7 +12683,7 @@ _carousel × 5_
 
 - Alt text: Five-slide explainer on microneedling: what it is, what it may help, what to expect and suitability. (Odia version)
 
-### Tue 01 Jun 2027, 19:00 — auto-20261212-362-dont-share-cosmetics
+### Thu 03 Jun 2027, 14:30 — auto-20261212-362-dont-share-cosmetics
 
 _carousel × 3_
 
@@ -12604,7 +12695,7 @@ _carousel × 3_
 
 - Alt text: Skin tip carousel: Don't share make-up and lip products. Photograph of lipsticks, an eye pencil and a brush in a pouch.
 
-### Tue 01 Jun 2027, 19:00 — auto-20261212-362-dont-share-cosmetics+odia
+### Thu 03 Jun 2027, 14:30 — auto-20261212-362-dont-share-cosmetics+odia
 
 _carousel × 3_
 
@@ -12618,7 +12709,7 @@ _carousel × 3_
 
 - Alt text: Skin tip carousel: Don't share make-up and lip products. Photograph of lipsticks, an eye pencil and a brush in a pouch. (Odia version)
 
-### Wed 02 Jun 2027, 10:30 — auto-20261212-363-corn-has-root
+### Thu 03 Jun 2027, 19:00 — auto-20261212-363-corn-has-root
 
 _carousel × 3_
 
@@ -12630,7 +12721,7 @@ _carousel × 3_
 
 - Alt text: Myth vs fact carousel: A corn has a root that must be dug out. Fact: a corn has a hard core from pressure, not a root.
 
-### Wed 02 Jun 2027, 10:30 — auto-20261212-363-corn-has-root+odia
+### Thu 03 Jun 2027, 19:00 — auto-20261212-363-corn-has-root+odia
 
 _carousel × 3_
 
@@ -12644,7 +12735,7 @@ _carousel × 3_
 
 - Alt text: Myth vs fact carousel: A corn has a root that must be dug out. Fact: a corn has a hard core from pressure, not a root. (Odia version)
 
-### Wed 02 Jun 2027, 14:30 — auto-20261212-364-dermoscopy
+### Fri 04 Jun 2027, 10:30 — auto-20261212-364-dermoscopy
 
 _carousel × 5_
 
@@ -12656,7 +12747,7 @@ _carousel × 5_
 
 - Alt text: Five-slide explainer on dermoscopy: what it is, what it checks, whether it hurts and when to see a dermatologist.
 
-### Wed 02 Jun 2027, 14:30 — auto-20261212-364-dermoscopy+odia
+### Fri 04 Jun 2027, 10:30 — auto-20261212-364-dermoscopy+odia
 
 _carousel × 5_
 
@@ -12670,7 +12761,7 @@ _carousel × 5_
 
 - Alt text: Five-slide explainer on dermoscopy: what it is, what it checks, whether it hurts and when to see a dermatologist. (Odia version)
 
-### Wed 02 Jun 2027, 19:00 — auto-20261212-365-wedding-no-new-treatment
+### Fri 04 Jun 2027, 14:30 — auto-20261212-365-wedding-no-new-treatment
 
 _carousel × 3_
 
@@ -12682,7 +12773,7 @@ _carousel × 3_
 
 - Alt text: Skin tip carousel: No new treatments right before an event. Photograph of a folded saree, flowers and bangles.
 
-### Wed 02 Jun 2027, 19:00 — auto-20261212-365-wedding-no-new-treatment+odia
+### Fri 04 Jun 2027, 14:30 — auto-20261212-365-wedding-no-new-treatment+odia
 
 _carousel × 3_
 
@@ -12696,7 +12787,7 @@ _carousel × 3_
 
 - Alt text: Skin tip carousel: No new treatments right before an event. Photograph of a folded saree, flowers and bangles. (Odia version)
 
-### Thu 03 Jun 2027, 10:30 — auto-20261212-366-ac-dry-skin
+### Fri 04 Jun 2027, 19:00 — auto-20261212-366-ac-dry-skin
 
 _carousel × 3_
 
@@ -12708,7 +12799,7 @@ _carousel × 3_
 
 - Alt text: Skin tip carousel: Moisturise even in summer AC. Photograph of a moisturiser jar and water on a desk under an air conditioner.
 
-### Thu 03 Jun 2027, 10:30 — auto-20261212-366-ac-dry-skin+odia
+### Fri 04 Jun 2027, 19:00 — auto-20261212-366-ac-dry-skin+odia
 
 _carousel × 3_
 
@@ -12722,7 +12813,7 @@ _carousel × 3_
 
 - Alt text: Skin tip carousel: Moisturise even in summer AC. Photograph of a moisturiser jar and water on a desk under an air conditioner. (Odia version)
 
-### Thu 03 Jun 2027, 14:30 — auto-20261212-367-dpn-dark-bumps
+### Sat 05 Jun 2027, 10:30 — auto-20261212-367-dpn-dark-bumps
 
 _carousel × 5_
 
@@ -12734,7 +12825,7 @@ _carousel × 5_
 
 - Alt text: Five-slide explainer on small dark bumps on the cheeks: what they are, whether they are harmful, removal and suitability.
 
-### Thu 03 Jun 2027, 14:30 — auto-20261212-367-dpn-dark-bumps+odia
+### Sat 05 Jun 2027, 10:30 — auto-20261212-367-dpn-dark-bumps+odia
 
 _carousel × 5_
 
@@ -12748,7 +12839,7 @@ _carousel × 5_
 
 - Alt text: Five-slide explainer on small dark bumps on the cheeks: what they are, whether they are harmful, removal and suitability. (Odia version)
 
-### Thu 03 Jun 2027, 19:00 — auto-20261212-368-hair-transplant-no-meds
+### Sat 05 Jun 2027, 14:30 — auto-20261212-368-hair-transplant-no-meds
 
 _carousel × 3_
 
@@ -12760,7 +12851,7 @@ _carousel × 3_
 
 - Alt text: Myth vs fact carousel: After a hair transplant, you no longer need medicines. Fact: native hair can keep thinning, so treatment is often continued.
 
-### Thu 03 Jun 2027, 19:00 — auto-20261212-368-hair-transplant-no-meds+odia
+### Sat 05 Jun 2027, 14:30 — auto-20261212-368-hair-transplant-no-meds+odia
 
 _carousel × 3_
 
@@ -12774,7 +12865,7 @@ _carousel × 3_
 
 - Alt text: Myth vs fact carousel: After a hair transplant, you no longer need medicines. Fact: native hair can keep thinning, so treatment is often continued. (Odia version)
 
-### Fri 04 Jun 2027, 10:30 — auto-20261212-369-cold-compress-itch
+### Sat 05 Jun 2027, 19:00 — auto-20261212-369-cold-compress-itch
 
 _carousel × 3_
 
@@ -12786,7 +12877,7 @@ _carousel × 3_
 
 - Alt text: Skin tip carousel: A cool compress calms itching. Photograph of a folded cloth in a bowl of cool water.
 
-### Fri 04 Jun 2027, 10:30 — auto-20261212-369-cold-compress-itch+odia
+### Sat 05 Jun 2027, 19:00 — auto-20261212-369-cold-compress-itch+odia
 
 _carousel × 3_
 
@@ -12800,7 +12891,7 @@ _carousel × 3_
 
 - Alt text: Skin tip carousel: A cool compress calms itching. Photograph of a folded cloth in a bowl of cool water. (Odia version)
 
-### Fri 04 Jun 2027, 14:30 — auto-20261212-370-azelaic-acid
+### Sun 06 Jun 2027, 10:30 — auto-20261212-370-azelaic-acid
 
 _carousel × 5_
 
@@ -12812,7 +12903,7 @@ _carousel × 5_
 
 - Alt text: Five-slide explainer on azelaic acid: what it can help, how gentle it is, how to use it and suitability.
 
-### Fri 04 Jun 2027, 14:30 — auto-20261212-370-azelaic-acid+odia
+### Sun 06 Jun 2027, 10:30 — auto-20261212-370-azelaic-acid+odia
 
 _carousel × 5_
 
@@ -12826,7 +12917,7 @@ _carousel × 5_
 
 - Alt text: Five-slide explainer on azelaic acid: what it can help, how gentle it is, how to use it and suitability. (Odia version)
 
-### Fri 04 Jun 2027, 19:00 — auto-20261212-371-kids-dont-get-acne
+### Sun 06 Jun 2027, 14:30 — auto-20261212-371-kids-dont-get-acne
 
 _carousel × 3_
 
@@ -12838,7 +12929,7 @@ _carousel × 3_
 
 - Alt text: Myth vs fact carousel: Children never get acne. Fact: acne can start as early as 8 to 10 years.
 
-### Fri 04 Jun 2027, 19:00 — auto-20261212-371-kids-dont-get-acne+odia
+### Sun 06 Jun 2027, 14:30 — auto-20261212-371-kids-dont-get-acne+odia
 
 _carousel × 3_
 
@@ -12852,7 +12943,7 @@ _carousel × 3_
 
 - Alt text: Myth vs fact carousel: Children never get acne. Fact: acne can start as early as 8 to 10 years. (Odia version)
 
-### Sat 05 Jun 2027, 10:30 — auto-20261212-372-blot-dont-wipe-sweat
+### Sun 06 Jun 2027, 19:00 — auto-20261212-372-blot-dont-wipe-sweat
 
 _carousel × 3_
 
@@ -12864,7 +12955,7 @@ _carousel × 3_
 
 - Alt text: Skin tip carousel: Blot sweat, don't rub it. Photograph of a folded cotton handkerchief.
 
-### Sat 05 Jun 2027, 10:30 — auto-20261212-372-blot-dont-wipe-sweat+odia
+### Sun 06 Jun 2027, 19:00 — auto-20261212-372-blot-dont-wipe-sweat+odia
 
 _carousel × 3_
 
@@ -12878,7 +12969,7 @@ _carousel × 3_
 
 - Alt text: Skin tip carousel: Blot sweat, don't rub it. Photograph of a folded cotton handkerchief. (Odia version)
 
-### Sat 05 Jun 2027, 14:30 — auto-20261212-373-athletes-foot
+### Mon 07 Jun 2027, 10:30 — auto-20261212-373-athletes-foot
 
 _carousel × 5_
 
@@ -12890,7 +12981,7 @@ _carousel × 5_
 
 - Alt text: Five-slide explainer on athlete's foot: what it is, who gets it, what helps and when to see a doctor.
 
-### Sat 05 Jun 2027, 14:30 — auto-20261212-373-athletes-foot+odia
+### Mon 07 Jun 2027, 10:30 — auto-20261212-373-athletes-foot+odia
 
 _carousel × 5_
 
@@ -12904,7 +12995,7 @@ _carousel × 5_
 
 - Alt text: Five-slide explainer on athlete's foot: what it is, who gets it, what helps and when to see a doctor. (Odia version)
 
-### Sat 05 Jun 2027, 19:00 — auto-20261212-374-scalp-sunburn
+### Mon 07 Jun 2027, 14:30 — auto-20261212-374-scalp-sunburn
 
 _carousel × 3_
 
@@ -12916,7 +13007,7 @@ _carousel × 3_
 
 - Alt text: Skin tip carousel: Cover your scalp in strong sun. Photograph of a cotton hat and umbrella on a sunny bench.
 
-### Sat 05 Jun 2027, 19:00 — auto-20261212-374-scalp-sunburn+odia
+### Mon 07 Jun 2027, 14:30 — auto-20261212-374-scalp-sunburn+odia
 
 _carousel × 3_
 
@@ -12930,7 +13021,7 @@ _carousel × 3_
 
 - Alt text: Skin tip carousel: Cover your scalp in strong sun. Photograph of a cotton hat and umbrella on a sunny bench. (Odia version)
 
-### Sun 06 Jun 2027, 10:30 — auto-20261212-375-mango-causes-boils
+### Mon 07 Jun 2027, 19:00 — auto-20261212-375-mango-causes-boils
 
 _carousel × 3_
 
@@ -12942,7 +13033,7 @@ _carousel × 3_
 
 - Alt text: Myth vs fact carousel: Eating mangoes or 'heaty' foods causes boils. Fact: boils are bacterial infections of hair follicles.
 
-### Sun 06 Jun 2027, 10:30 — auto-20261212-375-mango-causes-boils+odia
+### Mon 07 Jun 2027, 19:00 — auto-20261212-375-mango-causes-boils+odia
 
 _carousel × 3_
 
@@ -12956,7 +13047,7 @@ _carousel × 3_
 
 - Alt text: Myth vs fact carousel: Eating mangoes or 'heaty' foods causes boils. Fact: boils are bacterial infections of hair follicles. (Odia version)
 
-### Sun 06 Jun 2027, 14:30 — auto-20261212-376-earlobe-repair
+### Tue 08 Jun 2027, 10:30 — auto-20261212-376-earlobe-repair
 
 _carousel × 5_
 
@@ -12968,7 +13059,7 @@ _carousel × 5_
 
 - Alt text: Five-slide explainer on torn earlobe repair: why it happens, how it is repaired, wearing earrings again and suitability.
 
-### Sun 06 Jun 2027, 14:30 — auto-20261212-376-earlobe-repair+odia
+### Tue 08 Jun 2027, 10:30 — auto-20261212-376-earlobe-repair+odia
 
 _carousel × 5_
 
@@ -12982,7 +13073,7 @@ _carousel × 5_
 
 - Alt text: Five-slide explainer on torn earlobe repair: why it happens, how it is repaired, wearing earrings again and suitability. (Odia version)
 
-### Sun 06 Jun 2027, 19:00 — auto-20261212-377-benzoyl-peroxide-fabric
+### Tue 08 Jun 2027, 14:30 — auto-20261212-377-benzoyl-peroxide-fabric
 
 _carousel × 3_
 
@@ -12994,7 +13085,7 @@ _carousel × 3_
 
 - Alt text: Skin tip carousel: Benzoyl peroxide bleaches fabric. Photograph of white towels stacked beside a coloured pillow cover.
 
-### Sun 06 Jun 2027, 19:00 — auto-20261212-377-benzoyl-peroxide-fabric+odia
+### Tue 08 Jun 2027, 14:30 — auto-20261212-377-benzoyl-peroxide-fabric+odia
 
 _carousel × 3_
 
@@ -13008,7 +13099,7 @@ _carousel × 3_
 
 - Alt text: Skin tip carousel: Benzoyl peroxide bleaches fabric. Photograph of white towels stacked beside a coloured pillow cover. (Odia version)
 
-### Mon 07 Jun 2027, 10:30 — auto-20261212-378-antiseptic-bath-water
+### Tue 08 Jun 2027, 19:00 — auto-20261212-378-antiseptic-bath-water
 
 _carousel × 3_
 
@@ -13020,7 +13111,7 @@ _carousel × 3_
 
 - Alt text: Myth vs fact carousel: Adding antiseptic liquid to bath water every day is healthier. Fact: it can dry and irritate the skin; plain water and a mild cleanser are enough.
 
-### Mon 07 Jun 2027, 10:30 — auto-20261212-378-antiseptic-bath-water+odia
+### Tue 08 Jun 2027, 19:00 — auto-20261212-378-antiseptic-bath-water+odia
 
 _carousel × 3_
 
@@ -13034,7 +13125,7 @@ _carousel × 3_
 
 - Alt text: Myth vs fact carousel: Adding antiseptic liquid to bath water every day is healthier. Fact: it can dry and irritate the skin; plain water and a mild cleanser are enough. (Odia version)
 
-### Mon 07 Jun 2027, 14:30 — auto-20261212-379-keloids
+### Wed 09 Jun 2027, 10:30 — auto-20261212-379-keloids
 
 _carousel × 5_
 
@@ -13046,7 +13137,7 @@ _carousel × 5_
 
 - Alt text: Five-slide explainer on keloids: what they are, where they appear, how they are treated and suitability.
 
-### Mon 07 Jun 2027, 14:30 — auto-20261212-379-keloids+odia
+### Wed 09 Jun 2027, 10:30 — auto-20261212-379-keloids+odia
 
 _carousel × 5_
 
@@ -13060,7 +13151,7 @@ _carousel × 5_
 
 - Alt text: Five-slide explainer on keloids: what they are, where they appear, how they are treated and suitability. (Odia version)
 
-### Mon 07 Jun 2027, 19:00 — auto-20261212-380-dry-clothes-fully
+### Wed 09 Jun 2027, 14:30 — auto-20261212-380-dry-clothes-fully
 
 _carousel × 3_
 
@@ -13072,7 +13163,7 @@ _carousel × 3_
 
 - Alt text: Skin tip carousel: Wear clothes only when fully dry. Photograph of cotton clothes drying in the sun.
 
-### Mon 07 Jun 2027, 19:00 — auto-20261212-380-dry-clothes-fully+odia
+### Wed 09 Jun 2027, 14:30 — auto-20261212-380-dry-clothes-fully+odia
 
 _carousel × 3_
 
@@ -13086,7 +13177,7 @@ _carousel × 3_
 
 - Alt text: Skin tip carousel: Wear clothes only when fully dry. Photograph of cotton clothes drying in the sun. (Odia version)
 
-### Tue 08 Jun 2027, 10:30 — auto-20261212-381-makeup-for-acne-skin
+### Wed 09 Jun 2027, 19:00 — auto-20261212-381-makeup-for-acne-skin
 
 _carousel × 3_
 
@@ -13098,7 +13189,7 @@ _carousel × 3_
 
 - Alt text: Skin tip carousel: Pick oil-free, non-comedogenic make-up. Photograph of make-up compacts and clean brushes on a dressing table.
 
-### Tue 08 Jun 2027, 10:30 — auto-20261212-381-makeup-for-acne-skin+odia
+### Wed 09 Jun 2027, 19:00 — auto-20261212-381-makeup-for-acne-skin+odia
 
 _carousel × 3_
 
@@ -13112,7 +13203,7 @@ _carousel × 3_
 
 - Alt text: Skin tip carousel: Pick oil-free, non-comedogenic make-up. Photograph of make-up compacts and clean brushes on a dressing table. (Odia version)
 
-### Tue 08 Jun 2027, 14:30 — auto-20261212-382-sun-spots-lentigines
+### Thu 10 Jun 2027, 10:30 — auto-20261212-382-sun-spots-lentigines
 
 _carousel × 5_
 
@@ -13124,7 +13215,7 @@ _carousel × 5_
 
 - Alt text: Five-slide explainer on flat brown sun spots: what they are, checking first, lightening options and suitability.
 
-### Tue 08 Jun 2027, 14:30 — auto-20261212-382-sun-spots-lentigines+odia
+### Thu 10 Jun 2027, 10:30 — auto-20261212-382-sun-spots-lentigines+odia
 
 _carousel × 5_
 
@@ -13138,7 +13229,7 @@ _carousel × 5_
 
 - Alt text: Five-slide explainer on flat brown sun spots: what they are, checking first, lightening options and suitability. (Odia version)
 
-### Tue 08 Jun 2027, 19:00 — auto-20261212-383-tan-protects
+### Thu 10 Jun 2027, 14:30 — auto-20261212-383-tan-protects
 
 _carousel × 3_
 
@@ -13150,7 +13241,7 @@ _carousel × 3_
 
 - Alt text: Myth vs fact carousel: A tan protects your skin from the sun. Fact: a tan is the skin's response to UV damage and protects very little.
 
-### Tue 08 Jun 2027, 19:00 — auto-20261212-383-tan-protects+odia
+### Thu 10 Jun 2027, 14:30 — auto-20261212-383-tan-protects+odia
 
 _carousel × 3_
 
@@ -13164,7 +13255,7 @@ _carousel × 3_
 
 - Alt text: Myth vs fact carousel: A tan protects your skin from the sun. Fact: a tan is the skin's response to UV damage and protects very little. (Odia version)
 
-### Wed 09 Jun 2027, 10:30 — auto-20261212-384-cotton-for-eczema
+### Thu 10 Jun 2027, 19:00 — auto-20261212-384-cotton-for-eczema
 
 _carousel × 3_
 
@@ -13176,7 +13267,7 @@ _carousel × 3_
 
 - Alt text: Skin tip carousel: Wear loose, soft cotton. Photograph of a folded white cotton kurta and a moisturiser jar.
 
-### Wed 09 Jun 2027, 10:30 — auto-20261212-384-cotton-for-eczema+odia
+### Thu 10 Jun 2027, 19:00 — auto-20261212-384-cotton-for-eczema+odia
 
 _carousel × 3_
 
@@ -13190,7 +13281,7 @@ _carousel × 3_
 
 - Alt text: Skin tip carousel: Wear loose, soft cotton. Photograph of a folded white cotton kurta and a moisturiser jar. (Odia version)
 
-### Wed 09 Jun 2027, 14:30 — auto-20261212-385-hydroquinone-caution
+### Fri 11 Jun 2027, 10:30 — auto-20261212-385-hydroquinone-caution
 
 _carousel × 5_
 
@@ -13202,7 +13293,7 @@ _carousel × 5_
 
 - Alt text: Five-slide explainer on hydroquinone: what it is, risks of long use, shop creams and safe use.
 
-### Wed 09 Jun 2027, 14:30 — auto-20261212-385-hydroquinone-caution+odia
+### Fri 11 Jun 2027, 10:30 — auto-20261212-385-hydroquinone-caution+odia
 
 _carousel × 5_
 
@@ -13216,7 +13307,7 @@ _carousel × 5_
 
 - Alt text: Five-slide explainer on hydroquinone: what it is, risks of long use, shop creams and safe use. (Odia version)
 
-### Wed 09 Jun 2027, 19:00 — auto-20261212-386-scars-fade-alone-keloid
+### Fri 11 Jun 2027, 14:30 — auto-20261212-386-scars-fade-alone-keloid
 
 _carousel × 3_
 
@@ -13228,7 +13319,7 @@ _carousel × 3_
 
 - Alt text: Myth vs fact carousel: A keloid will shrink and disappear on its own. Fact: keloids rarely shrink by themselves, and early treatment works better.
 
-### Wed 09 Jun 2027, 19:00 — auto-20261212-386-scars-fade-alone-keloid+odia
+### Fri 11 Jun 2027, 14:30 — auto-20261212-386-scars-fade-alone-keloid+odia
 
 _carousel × 3_
 
@@ -13242,7 +13333,7 @@ _carousel × 3_
 
 - Alt text: Myth vs fact carousel: A keloid will shrink and disappear on its own. Fact: keloids rarely shrink by themselves, and early treatment works better. (Odia version)
 
-### Thu 10 Jun 2027, 10:30 — auto-20261212-387-smoking-psoriasis
+### Fri 11 Jun 2027, 19:00 — auto-20261212-387-smoking-psoriasis
 
 _carousel × 3_
 
@@ -13254,7 +13345,7 @@ _carousel × 3_
 
 - Alt text: Skin tip carousel: Quitting smoking helps psoriasis. Photograph of a snapped cigarette beside a green apple and a glass of water.
 
-### Thu 10 Jun 2027, 10:30 — auto-20261212-387-smoking-psoriasis+odia
+### Fri 11 Jun 2027, 19:00 — auto-20261212-387-smoking-psoriasis+odia
 
 _carousel × 3_
 
@@ -13268,7 +13359,7 @@ _carousel × 3_
 
 - Alt text: Skin tip carousel: Quitting smoking helps psoriasis. Photograph of a snapped cigarette beside a green apple and a glass of water. (Odia version)
 
-### Thu 10 Jun 2027, 14:30 — auto-20261212-388-head-lice-treatment
+### Sat 12 Jun 2027, 10:30 — auto-20261212-388-head-lice-treatment
 
 _carousel × 5_
 
@@ -13280,7 +13371,7 @@ _carousel × 5_
 
 - Alt text: Five-slide explainer on head lice treatment: using the lotion correctly, combing, treating the household and safety.
 
-### Thu 10 Jun 2027, 14:30 — auto-20261212-388-head-lice-treatment+odia
+### Sat 12 Jun 2027, 10:30 — auto-20261212-388-head-lice-treatment+odia
 
 _carousel × 5_
 
@@ -13294,7 +13385,7 @@ _carousel × 5_
 
 - Alt text: Five-slide explainer on head lice treatment: using the lotion correctly, combing, treating the household and safety. (Odia version)
 
-### Thu 10 Jun 2027, 19:00 — auto-20261212-389-haldi-patch-check
+### Sat 12 Jun 2027, 14:30 — auto-20261212-389-haldi-patch-check
 
 _carousel × 3_
 
@@ -13306,7 +13397,7 @@ _carousel × 3_
 
 - Alt text: Skin tip carousel: Patch test the haldi paste. Photograph of a brass bowl of turmeric paste with marigold flowers.
 
-### Thu 10 Jun 2027, 19:00 — auto-20261212-389-haldi-patch-check+odia
+### Sat 12 Jun 2027, 14:30 — auto-20261212-389-haldi-patch-check+odia
 
 _carousel × 3_
 
@@ -13320,7 +13411,7 @@ _carousel × 3_
 
 - Alt text: Skin tip carousel: Patch test the haldi paste. Photograph of a brass bowl of turmeric paste with marigold flowers. (Odia version)
 
-### Fri 11 Jun 2027, 10:30 — auto-20261212-390-coconut-oil-sunscreen
+### Sat 12 Jun 2027, 19:00 — auto-20261212-390-coconut-oil-sunscreen
 
 _carousel × 3_
 
@@ -13332,7 +13423,7 @@ _carousel × 3_
 
 - Alt text: Myth vs fact carousel: Coconut oil is a natural sunscreen. Fact: it offers very little sun protection, far less than any sunscreen.
 
-### Fri 11 Jun 2027, 10:30 — auto-20261212-390-coconut-oil-sunscreen+odia
+### Sat 12 Jun 2027, 19:00 — auto-20261212-390-coconut-oil-sunscreen+odia
 
 _carousel × 3_
 
@@ -13346,7 +13437,7 @@ _carousel × 3_
 
 - Alt text: Myth vs fact carousel: Coconut oil is a natural sunscreen. Fact: it offers very little sun protection, far less than any sunscreen. (Odia version)
 
-### Fri 11 Jun 2027, 14:30 — auto-20261212-391-dark-underarms-treatment
+### Sun 13 Jun 2027, 10:30 — auto-20261212-391-dark-underarms-treatment
 
 _carousel × 5_
 
@@ -13358,7 +13449,7 @@ _carousel × 5_
 
 - Alt text: Five-slide explainer on dark underarms: common causes, other causes, what helps and suitability.
 
-### Fri 11 Jun 2027, 14:30 — auto-20261212-391-dark-underarms-treatment+odia
+### Sun 13 Jun 2027, 10:30 — auto-20261212-391-dark-underarms-treatment+odia
 
 _carousel × 5_
 
@@ -13372,7 +13463,7 @@ _carousel × 5_
 
 - Alt text: Five-slide explainer on dark underarms: common causes, other causes, what helps and suitability. (Odia version)
 
-### Fri 11 Jun 2027, 19:00 — auto-20261212-392-water-bottle-outdoors
+### Sun 13 Jun 2027, 14:30 — auto-20261212-392-water-bottle-outdoors
 
 _carousel × 3_
 
@@ -13384,7 +13475,7 @@ _carousel × 3_
 
 - Alt text: Skin tip carousel: Drink water and take shade breaks. Photograph of a steel water bottle on a bench in the shade.
 
-### Fri 11 Jun 2027, 19:00 — auto-20261212-392-water-bottle-outdoors+odia
+### Sun 13 Jun 2027, 14:30 — auto-20261212-392-water-bottle-outdoors+odia
 
 _carousel × 3_
 
@@ -13398,7 +13489,7 @@ _carousel × 3_
 
 - Alt text: Skin tip carousel: Drink water and take shade breaks. Photograph of a steel water bottle on a bench in the shade. (Odia version)
 
-### Sat 12 Jun 2027, 10:30 — auto-20261212-393-newborn-peeling-oil
+### Sun 13 Jun 2027, 19:00 — auto-20261212-393-newborn-peeling-oil
 
 _carousel × 3_
 
@@ -13410,7 +13501,7 @@ _carousel × 3_
 
 - Alt text: Myth vs fact carousel: A newborn's peeling skin needs oil all the time. Fact: peeling in the first weeks is normal and heavy oil is not needed.
 
-### Sat 12 Jun 2027, 10:30 — auto-20261212-393-newborn-peeling-oil+odia
+### Sun 13 Jun 2027, 19:00 — auto-20261212-393-newborn-peeling-oil+odia
 
 _carousel × 3_
 
@@ -13424,7 +13515,7 @@ _carousel × 3_
 
 - Alt text: Myth vs fact carousel: A newborn's peeling skin needs oil all the time. Fact: peeling in the first weeks is normal and heavy oil is not needed. (Odia version)
 
-### Sat 12 Jun 2027, 14:30 — auto-20261212-394-nail-psoriasis
+### Mon 14 Jun 2027, 10:30 — auto-20261212-394-nail-psoriasis
 
 _carousel × 5_
 
@@ -13436,7 +13527,7 @@ _carousel × 5_
 
 - Alt text: Five-slide explainer on nail psoriasis: what it looks like, not always fungus, daily care and suitability.
 
-### Sat 12 Jun 2027, 14:30 — auto-20261212-394-nail-psoriasis+odia
+### Mon 14 Jun 2027, 10:30 — auto-20261212-394-nail-psoriasis+odia
 
 _carousel × 5_
 
@@ -13450,7 +13541,7 @@ _carousel × 5_
 
 - Alt text: Five-slide explainer on nail psoriasis: what it looks like, not always fungus, daily care and suitability. (Odia version)
 
-### Sat 12 Jun 2027, 19:00 — auto-20261212-395-change-socks-daily
+### Mon 14 Jun 2027, 14:30 — auto-20261212-395-change-socks-daily
 
 _carousel × 3_
 
@@ -13462,7 +13553,7 @@ _carousel × 3_
 
 - Alt text: Skin tip carousel: Wear clean socks every day. Photograph of rolled cotton socks and shoes airing by a doorway.
 
-### Sat 12 Jun 2027, 19:00 — auto-20261212-395-change-socks-daily+odia
+### Mon 14 Jun 2027, 14:30 — auto-20261212-395-change-socks-daily+odia
 
 _carousel × 3_
 
@@ -13476,7 +13567,7 @@ _carousel × 3_
 
 - Alt text: Skin tip carousel: Wear clean socks every day. Photograph of rolled cotton socks and shoes airing by a doorway. (Odia version)
 
-### Sun 13 Jun 2027, 10:30 — auto-20261212-396-hair-towel-squeeze
+### Mon 14 Jun 2027, 19:00 — auto-20261212-396-hair-towel-squeeze
 
 _carousel × 3_
 
@@ -13488,7 +13579,7 @@ _carousel × 3_
 
 - Alt text: Skin tip carousel: Squeeze hair dry, don't rub. Photograph of a soft cotton cloth and a wide-toothed comb.
 
-### Sun 13 Jun 2027, 10:30 — auto-20261212-396-hair-towel-squeeze+odia
+### Mon 14 Jun 2027, 19:00 — auto-20261212-396-hair-towel-squeeze+odia
 
 _carousel × 3_
 
@@ -13502,7 +13593,7 @@ _carousel × 3_
 
 - Alt text: Skin tip carousel: Squeeze hair dry, don't rub. Photograph of a soft cotton cloth and a wide-toothed comb. (Odia version)
 
-### Sun 13 Jun 2027, 14:30 — auto-20261212-397-acanthosis-nigricans
+### Tue 15 Jun 2027, 10:30 — auto-20261212-397-acanthosis-nigricans
 
 _carousel × 5_
 
@@ -13514,7 +13605,7 @@ _carousel × 5_
 
 - Alt text: Five-slide explainer on acanthosis nigricans: what it is, what the doctor checks, treating the cause and suitability.
 
-### Sun 13 Jun 2027, 14:30 — auto-20261212-397-acanthosis-nigricans+odia
+### Tue 15 Jun 2027, 10:30 — auto-20261212-397-acanthosis-nigricans+odia
 
 _carousel × 5_
 
@@ -13528,7 +13619,7 @@ _carousel × 5_
 
 - Alt text: Five-slide explainer on acanthosis nigricans: what it is, what the doctor checks, treating the cause and suitability. (Odia version)
 
-### Sun 13 Jun 2027, 19:00 — auto-20261212-398-nail-fungus-cosmetic
+### Tue 15 Jun 2027, 14:30 — auto-20261212-398-nail-fungus-cosmetic
 
 _carousel × 3_
 
@@ -13540,7 +13631,7 @@ _carousel × 3_
 
 - Alt text: Myth vs fact carousel: Nail fungus is only a cosmetic problem. Fact: it can become painful and spread to other nails, the skin and family members.
 
-### Sun 13 Jun 2027, 19:00 — auto-20261212-398-nail-fungus-cosmetic+odia
+### Tue 15 Jun 2027, 14:30 — auto-20261212-398-nail-fungus-cosmetic+odia
 
 _carousel × 3_
 
@@ -13554,7 +13645,7 @@ _carousel × 3_
 
 - Alt text: Myth vs fact carousel: Nail fungus is only a cosmetic problem. Fact: it can become painful and spread to other nails, the skin and family members. (Odia version)
 
-### Mon 14 Jun 2027, 10:30 — auto-20261212-399-stress-and-flares
+### Tue 15 Jun 2027, 19:00 — auto-20261212-399-stress-and-flares
 
 _carousel × 3_
 
@@ -13566,7 +13657,7 @@ _carousel × 3_
 
 - Alt text: Skin tip carousel: Stress can trigger skin flares. Photograph of a cup of tea, a notebook and a potted plant on a desk.
 
-### Mon 14 Jun 2027, 10:30 — auto-20261212-399-stress-and-flares+odia
+### Tue 15 Jun 2027, 19:00 — auto-20261212-399-stress-and-flares+odia
 
 _carousel × 3_
 
@@ -13580,7 +13671,7 @@ _carousel × 3_
 
 - Alt text: Skin tip carousel: Stress can trigger skin flares. Photograph of a cup of tea, a notebook and a potted plant on a desk. (Odia version)
 
-### Mon 14 Jun 2027, 14:30 — auto-20261212-400-actinic-purpura
+### Wed 16 Jun 2027, 10:30 — auto-20261212-400-actinic-purpura
 
 _carousel × 5_
 
@@ -13592,7 +13683,7 @@ _carousel × 5_
 
 - Alt text: Five-slide explainer on easy bruising on older forearms: what it looks like, why it happens, what to expect and when to see a doctor.
 
-### Mon 14 Jun 2027, 14:30 — auto-20261212-400-actinic-purpura+odia
+### Wed 16 Jun 2027, 10:30 — auto-20261212-400-actinic-purpura+odia
 
 _carousel × 5_
 
@@ -13606,7 +13697,7 @@ _carousel × 5_
 
 - Alt text: Five-slide explainer on easy bruising on older forearms: what it looks like, why it happens, what to expect and when to see a doctor. (Odia version)
 
-### Mon 14 Jun 2027, 19:00 — auto-20261212-401-gram-flour-baby-rub
+### Wed 16 Jun 2027, 14:30 — auto-20261212-401-gram-flour-baby-rub
 
 _carousel × 3_
 
@@ -13618,7 +13709,7 @@ _carousel × 3_
 
 - Alt text: Myth vs fact carousel: Rubbing a baby with gram flour removes hair and lightens skin. Fact: fine baby hair falls naturally and skin colour is genetic.
 
-### Mon 14 Jun 2027, 19:00 — auto-20261212-401-gram-flour-baby-rub+odia
+### Wed 16 Jun 2027, 14:30 — auto-20261212-401-gram-flour-baby-rub+odia
 
 _carousel × 3_
 
@@ -13632,7 +13723,7 @@ _carousel × 3_
 
 - Alt text: Myth vs fact carousel: Rubbing a baby with gram flour removes hair and lightens skin. Fact: fine baby hair falls naturally and skin colour is genetic. (Odia version)
 
-### Tue 15 Jun 2027, 10:30 — auto-20261212-402-car-window-side
+### Wed 16 Jun 2027, 19:00 — auto-20261212-402-car-window-side
 
 _carousel × 3_
 
@@ -13644,7 +13735,7 @@ _carousel × 3_
 
 - Alt text: Skin tip carousel: Protect the window side. Photograph of sunlight streaming through a car side window onto a seat.
 
-### Tue 15 Jun 2027, 10:30 — auto-20261212-402-car-window-side+odia
+### Wed 16 Jun 2027, 19:00 — auto-20261212-402-car-window-side+odia
 
 _carousel × 3_
 
@@ -13658,7 +13749,7 @@ _carousel × 3_
 
 - Alt text: Skin tip carousel: Protect the window side. Photograph of sunlight streaming through a car side window onto a seat. (Odia version)
 
-### Tue 15 Jun 2027, 14:30 — auto-20261212-403-cutaneous-larva-migrans
+### Thu 17 Jun 2027, 10:30 — auto-20261212-403-cutaneous-larva-migrans
 
 _carousel × 5_
 
@@ -13670,7 +13761,7 @@ _carousel × 5_
 
 - Alt text: Five-slide explainer on cutaneous larva migrans: what it is, what causes it, how it is treated and prevention.
 
-### Tue 15 Jun 2027, 14:30 — auto-20261212-403-cutaneous-larva-migrans+odia
+### Thu 17 Jun 2027, 10:30 — auto-20261212-403-cutaneous-larva-migrans+odia
 
 _carousel × 5_
 
