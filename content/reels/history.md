@@ -89,3 +89,63 @@ Every Reel topic, so new batches never repeat one. `review.py` adds to this list
 | 2027-02-22 | Summer Hair | Summer and your scalp. |
 | 2027-02-23 | Clinic Visit | Seeing a dermatologist? Prepare a little. |
 | 2027-02-24 | Do Not Self-Treat | Never self-treat these skin problems. |
+| 2027-02-25 | Sunburn | Got sunburnt today? Do this tonight. |
+| 2027-02-26 | Sunscreen | Oily skin and sunscreen feels heavy? |
+| 2027-02-27 | Myth Or Fact | Does sunscreen cause pimples? |
+| 2027-02-28 | Sun Safety | Sunscreen is only one part of it. |
+| 2027-03-01 | Lip Care | Lips getting darker? |
+| 2027-03-02 | Sun Safety | Burning faster on new medicines? |
+| 2027-03-03 | Child Skin | Children and the summer sun. |
+| 2027-03-04 | Foot Care | Sweaty feet, smelly shoes? |
+| 2027-03-05 | Underarm Care | Underarms sore or darker in summer? |
+| 2027-03-06 | Skin Patches | Light patches on chest or back this summer? |
+| 2027-03-07 | Chafing | Inner thighs red and stinging? |
+| 2027-03-08 | Summer Routine | Your routine for the heat. |
+| 2027-03-09 | Sweating | Sweat soaking through even when cool? |
+| 2027-03-10 | Boils | A painful boil? Do not squeeze it. |
+| 2027-03-11 | Exam Season | Exams and breakouts? |
+| 2027-03-12 | Hair Fall | Hair falling, months after a stressful time? |
+| 2027-03-13 | Habits | Picking your skin when anxious? |
+| 2027-03-14 | Myth Or Fact | Is your phone screen ageing your skin? |
+| 2027-03-15 | Lip Care | Sore, cracked corners of the mouth? |
+| 2027-03-16 | Hair Care | Does a helmet cause hair fall? |
+| 2027-03-17 | Eye Area | Puffy eyes every morning? |
+| 2027-03-18 | Mehendi | Black henna this wedding season? |
+| 2027-03-19 | Holi | Holi is coming. Prepare your skin. |
+| 2027-03-20 | Holi | Not all Holi colours are skin-safe. |
+| 2027-03-21 | Holi | Holi and your hair. |
+| 2027-03-22 | Holi | Colour in your eyes? Do this. |
+| 2027-03-23 | Holi | After Holi: remove colour gently. |
+| 2027-03-24 | Allergy | Itchy rash under earrings or a watch? |
+| 2027-03-25 | Summer | Dress for your skin this summer. |
+| 2027-03-26 | Season Change | Time to switch your routine. |
+| 2027-03-27 | Redness | Face turns red in the heat? |
+| 2027-03-28 | Eczema | Eczema flaring in the heat? |
+| 2027-03-29 | Sunscreen | Water-resistant is not waterproof. |
+| 2027-03-30 | Sun Allergy | Itchy bumps after the first sunny days? |
+| 2027-03-31 | Spots | New brown spots on your face? |
+| 2027-04-01 | Hair Care | Summer sun and your hair. |
+| 2027-04-02 | Myth Or Fact | Lemon on skin, then sun? Careful. |
+| 2027-04-03 | Child Skin | Crusty sores around a child's nose? |
+| 2027-04-04 | Chickenpox | Chickenpox at home? Care for the skin. |
+| 2027-04-05 | Swimming | Swimming this summer? Protect your skin. |
+| 2027-04-06 | Hair Care | Swimming and dry hair? |
+| 2027-04-07 | Child Skin | Small pearly bumps on a child's skin? |
+| 2027-04-08 | Lip Care | Tingling, then blisters on the lip? |
+| 2027-04-09 | Foot Care | Hard, painful skin on your feet? |
+| 2027-04-10 | Wedding Season | Wedding coming up? Start early. |
+| 2027-04-11 | Wedding Season | Bleach or facial before an event? |
+| 2027-04-12 | Hair Removal | Bumps after waxing or threading? |
+| 2027-04-13 | Makeup | Makeup melting in the heat? |
+| 2027-04-14 | Pana Sankranti | Pana Sankranti and summer drinks. |
+| 2027-04-15 | Hair Care | Straightening or curling every day? |
+| 2027-04-16 | Hair Fall | Hairline thinning at the edges? |
+| 2027-04-17 | Travel | Holiday packing? Keep it simple. |
+| 2027-04-18 | Beach | Heading to the beach? |
+| 2027-04-19 | Travel | Long journey ahead? |
+| 2027-04-20 | Head Lice | Child scratching their head a lot? |
+| 2027-04-21 | Bites | Using mosquito repellent on your skin? |
+| 2027-04-22 | Sunscreen | Left your sunscreen in the car? |
+| 2027-04-23 | Nail Care | Summer pedicure? Check the hygiene. |
+| 2027-04-24 | When To Worry | A rash that needs a doctor today. |
+| 2027-04-25 | Summer | Your summer skin checklist. |
