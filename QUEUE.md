@@ -1,12 +1,32 @@
 # Upcoming posts
 
-116 queued. Times are estimates in Asia/Kolkata.
+176 queued. Times are estimates in Asia/Kolkata.
 
 ## Grid
 
 Newest at the top left, as the profile grid will look once everything is posted.
 
 <table>
+<tr><td>🎬</td><td>🎬</td><td>🎬</td></tr>
+<tr><td>🎬</td><td>🎬</td><td>🎬</td></tr>
+<tr><td>🎬</td><td>🎬</td><td>🎬</td></tr>
+<tr><td>🎬</td><td>🎬</td><td>🎬</td></tr>
+<tr><td>🎬</td><td>🎬</td><td>🎬</td></tr>
+<tr><td>🎬</td><td>🎬</td><td>🎬</td></tr>
+<tr><td>🎬</td><td>🎬</td><td>🎬</td></tr>
+<tr><td>🎬</td><td>🎬</td><td>🎬</td></tr>
+<tr><td>🎬</td><td>🎬</td><td>🎬</td></tr>
+<tr><td>🎬</td><td>🎬</td><td>🎬</td></tr>
+<tr><td>🎬</td><td>🎬</td><td>🎬</td></tr>
+<tr><td>🎬</td><td>🎬</td><td>🎬</td></tr>
+<tr><td>🎬</td><td>🎬</td><td>🎬</td></tr>
+<tr><td>🎬</td><td>🎬</td><td>🎬</td></tr>
+<tr><td>🎬</td><td>🎬</td><td>🎬</td></tr>
+<tr><td>🎬</td><td>🎬</td><td>🎬</td></tr>
+<tr><td>🎬</td><td>🎬</td><td>🎬</td></tr>
+<tr><td>🎬</td><td>🎬</td><td>🎬</td></tr>
+<tr><td>🎬</td><td>🎬</td><td>🎬</td></tr>
+<tr><td>🎬</td><td>🎬</td><td>🎬</td></tr>
 <tr><td>🎬</td><td>🎬</td><td>🎬</td></tr>
 <tr><td>🎬</td><td>🎬</td><td>🎬</td></tr>
 <tr><td>🎬</td><td>🎬</td><td>🎬</td></tr>
@@ -1877,3 +1897,1083 @@ _reel_
 > #skinemergency #skinhealth #seeadoctor #skincaretips #dermatology #reels
 
 - Held until 24 Feb 2027 20:00
+
+### Fri 26 Feb 2027, 10:30 — 2027-02-25-2000-reel-sunburn-first-aid.mp4
+
+_reel_
+
+🎬
+
+> Got sunburnt today? Here is what helps tonight.
+> 
+> • Cool, not icy: a cool shower or damp cloth
+> • Moisturise gently: a plain, fragrance-free cream
+> • Leave peeling skin: do not pull or scrub it
+> 
+> If you see blisters, or feel feverish or dizzy, see a doctor.
+> 
+> #sunburn #sunprotection #summerskin #skincaretips #dermatology #reels
+
+- Held until 25 Feb 2027 20:00
+
+### Sat 27 Feb 2027, 10:30 — 2027-02-26-2000-reel-sunscreen-for-oily-skin.mp4
+
+_reel_
+
+🎬
+
+> Oily skin, and sunscreen feels heavy and greasy?
+> 
+> • Try a gel: light, water-based textures
+> • Look for non-comedogenic: less likely to block pores
+> • Wash it off at night: a mild cleanser is enough
+> 
+> The best sunscreen is the one you are happy to wear every day.
+> 
+> #sunscreen #oilyskin #spf #skincaretips #dermatology #reels
+
+- Held until 26 Feb 2027 20:00
+
+### Sun 28 Feb 2027, 10:30 — 2027-02-27-2000-reel-sunscreen-and-pimples.mp4
+
+_reel_
+
+🎬
+
+> Does sunscreen cause pimples? Usually, no.
+> 
+> • Usually, it is not the cause: heavy formulas can be
+> • Choose light textures: gel or fluid for acne-prone skin
+> • Cleanse every night: sunscreen, sweat and oil together
+> 
+> Skipping sunscreen can leave acne marks darker for longer.
+> 
+> #sunscreen #acne #skinmyths #skincaretips #dermatology #reels
+
+- Held until 27 Feb 2027 20:00
+
+### Mon 01 Mar 2027, 10:30 — 2027-02-28-2000-reel-sun-protection-beyond-cream.mp4
+
+_reel_
+
+🎬
+
+> Sunscreen is important, but it is only one part of sun protection.
+> 
+> • Shade at midday: the strongest sun is around noon
+> • Cover up: an umbrella, hat and full sleeves
+> • Sunglasses: protect the eyes and the skin around them
+> 
+> Together with sunscreen, these give your skin the best protection.
+> 
+> #sunprotection #summerskin #sunsafety #skincaretips #dermatology #reels
+
+- Held until 28 Feb 2027 20:00
+
+### Tue 02 Mar 2027, 10:30 — 2027-03-01-2000-reel-dark-lips.mp4
+
+_reel_
+
+🎬
+
+> Are your lips getting darker over time?
+> 
+> • Sun protection: a lip balm with SPF outdoors
+> • Stop licking and biting: it dries and irritates the lips
+> • No smoking: it is a common cause of dark lips
+> 
+> New or sudden patches on the lips should be checked by a dermatologist.
+> 
+> #lipcare #darklips #spf #skincaretips #dermatology #reels
+
+- Held until 01 Mar 2027 20:00
+
+### Wed 03 Mar 2027, 10:30 — 2027-03-02-2000-reel-medicines-and-sun.mp4
+
+_reel_
+
+🎬
+
+> Burning more easily since starting a new medicine?
+> 
+> • Some medicines do this: certain antibiotics and acne treatments
+> • Ask when prescribed: your doctor or pharmacist can tell you
+> • Protect extra well: shade, cover and sunscreen
+> 
+> Never stop a medicine on your own; ask your doctor first.
+> 
+> #sunsensitivity #sunprotection #medicines #skincaretips #dermatology #reels
+
+- Held until 02 Mar 2027 20:00
+
+### Thu 04 Mar 2027, 10:30 — 2027-03-03-2000-reel-children-in-the-sun.mp4
+
+_reel_
+
+🎬
+
+> Children's skin burns easily in the summer sun.
+> 
+> • Shade first: especially in the middle of the day
+> • Hats and light clothes: loose cotton covers the most skin
+> • Sunscreen on exposed skin: for children past babyhood
+> 
+> For babies under six months, rely on shade and clothing, and ask your doctor.
+> 
+> #kidsskincare #sunprotection #parenting #skincaretips #dermatology #reels
+
+- Held until 03 Mar 2027 20:00
+
+### Fri 05 Mar 2027, 10:30 — 2027-03-04-2000-reel-sweaty-smelly-feet.mp4
+
+_reel_
+
+🎬
+
+> Sweaty feet and smelly shoes in the heat?
+> 
+> • Dry between the toes: after every wash
+> • Cotton socks: change them every day
+> • Rest your shoes: let each pair dry for a day
+> 
+> Itching or peeling between the toes may be an infection, so see a doctor.
+> 
+> #footcare #sweatyfeet #summerskin #skincaretips #dermatology #reels
+
+- Held until 04 Mar 2027 20:00
+
+### Sat 06 Mar 2027, 10:30 — 2027-03-05-2000-reel-underarm-care-summer.mp4
+
+_reel_
+
+🎬
+
+> Are your underarms sore or getting darker this summer?
+> 
+> • Gentle hair removal: a clean, sharp razor or trimmer
+> • Fragrance-free products: less likely to sting
+> • No scrubbing: friction makes it darker
+> 
+> Darkening that comes with weight gain should be checked by a doctor.
+> 
+> #underarmcare #summerskin #darkunderarms #skincaretips #dermatology #reels
+
+- Held until 05 Mar 2027 20:00
+
+### Sun 07 Mar 2027, 10:30 — 2027-03-06-2000-reel-white-patches-in-summer.mp4
+
+_reel_
+
+🎬
+
+> Noticed light patches on your chest or back this summer?
+> 
+> • Often a yeast infection: it grows more in heat and sweat
+> • It is not vitiligo: and it is not contagious
+> • Treatment helps: colour returns slowly over weeks
+> 
+> A dermatologist can confirm what the patches are.
+> 
+> #fungalinfection #skinpatches #summerskin #skincaretips #dermatology #reels
+
+- Held until 06 Mar 2027 20:00
+
+### Mon 08 Mar 2027, 10:30 — 2027-03-07-2000-reel-thigh-chafing.mp4
+
+_reel_
+
+🎬
+
+> Inner thighs red and stinging in the heat?
+> 
+> • It is friction: skin rubbing on skin in the heat
+> • Add a layer: light cotton shorts under clothes
+> • Keep it dry: a barrier cream can help
+> 
+> If the rash spreads or itches, see a doctor, as it may be fungal.
+> 
+> #chafing #summerskin #bodycare #skincaretips #dermatology #reels
+
+- Held until 07 Mar 2027 20:00
+
+### Tue 09 Mar 2027, 10:30 — 2027-03-08-2000-reel-summer-skincare-routine.mp4
+
+_reel_
+
+🎬
+
+> Summer heat calls for a lighter routine.
+> 
+> • A light moisturiser: gel or lotion instead of cream
+> • Water-resistant sunscreen: reapply when outdoors
+> • Blot, do not wash: blotting paper during the day
+> 
+> In summer, fewer and lighter products usually work best.
+> 
+> #summerskincare #skincareroutine #oilyskin #skincaretips #dermatology #reels
+
+- Held until 08 Mar 2027 20:00
+
+### Wed 10 Mar 2027, 10:30 — 2027-03-09-2000-reel-excessive-sweating.mp4
+
+_reel_
+
+🎬
+
+> Does sweat soak through your clothes even when you feel cool?
+> 
+> • It has a name: hyperhidrosis, and it is common
+> • Antiperspirant at night: it works better on dry skin
+> • Treatments exist: a dermatologist can advise
+> 
+> Night sweats or weight loss need a doctor's check.
+> 
+> #hyperhidrosis #sweating #summerskin #skincaretips #dermatology #reels
+
+- Held until 09 Mar 2027 20:00
+
+### Thu 11 Mar 2027, 10:30 — 2027-03-10-2000-reel-boils-in-summer.mp4
+
+_reel_
+
+🎬
+
+> Got a painful boil? Please do not squeeze it.
+> 
+> • Hands off: squeezing spreads infection
+> • Warm compress: a clean warm cloth a few times a day
+> • Keep things separate: own towel, washed often
+> 
+> Fever, a large boil or boils that keep coming back need a doctor, and a sugar check.
+> 
+> #boils #skininfection #summerskin #skincaretips #dermatology #reels
+
+- Held until 10 Mar 2027 20:00
+
+### Fri 12 Mar 2027, 10:30 — 2027-03-11-2000-reel-exam-stress-acne.mp4
+
+_reel_
+
+🎬
+
+> Exams coming and your skin is breaking out?
+> 
+> • Stress can play a part: it may make acne worse
+> • Hands off your face: picking leaves marks
+> • Keep it simple: cleanse, treat, sunscreen
+> 
+> And protect your sleep, because it helps your skin too.
+> 
+> #acne #examstress #studentlife #skincaretips #dermatology #reels
+
+- Held until 11 Mar 2027 20:00
+
+### Sat 13 Mar 2027, 10:30 — 2027-03-12-2000-reel-stress-hair-fall.mp4
+
+_reel_
+
+🎬
+
+> Losing more hair, a few months after a stressful time?
+> 
+> • It comes later: two to three months after
+> • Usually temporary: most hair grows back
+> • Look for the cause: iron, thyroid, diet
+> 
+> Round bald patches need a dermatologist.
+> 
+> #hairfall #stress #haircare #skincaretips #dermatology #reels
+
+- Held until 12 Mar 2027 20:00
+
+### Sun 14 Mar 2027, 10:30 — 2027-03-13-2000-reel-skin-picking-habit.mp4
+
+_reel_
+
+🎬
+
+> Do you pick your skin or pull your hair when you feel anxious?
+> 
+> • It is common: many people do it without noticing
+> • Notice the moments: stress, boredom, mirrors
+> • Keep hands busy: and nails short
+> 
+> If it is hard to stop, help is available, so talk to your doctor.
+> 
+> #skinpicking #mentalhealth #skinhabits #skincaretips #dermatology #reels
+
+- Held until 13 Mar 2027 20:00
+
+### Mon 15 Mar 2027, 10:30 — 2027-03-14-2000-reel-screens-and-skin.mp4
+
+_reel_
+
+🎬
+
+> Is your phone screen ageing your skin?
+> 
+> • Evidence is limited: screens give far less light than sun
+> • Sleep matters more: late screens cut sleep
+> • Touching your face: clean hands, clean phone
+> 
+> Daily sunscreen is still mainly for the sun.
+> 
+> #bluelight #skinmyths #screentime #skincaretips #dermatology #reels
+
+- Held until 14 Mar 2027 20:00
+
+### Tue 16 Mar 2027, 10:30 — 2027-03-15-2000-reel-cracked-mouth-corners.mp4
+
+_reel_
+
+🎬
+
+> Sore, cracked corners of the mouth?
+> 
+> • Saliva is a cause: licking keeps the area wet
+> • Protect the corners: a plain ointment helps
+> • Other causes: infection or low vitamins
+> 
+> If it lasts more than two weeks, see a doctor.
+> 
+> #lipcare #crackedlips #angularcheilitis #skincaretips #dermatology #reels
+
+- Held until 15 Mar 2027 20:00
+
+### Wed 17 Mar 2027, 10:30 — 2027-03-16-2000-reel-helmet-and-hair-fall.mp4
+
+_reel_
+
+🎬
+
+> Does wearing a helmet cause hair fall?
+> 
+> • Not by itself: a well-fitting helmet is fine
+> • Use a cotton liner: it absorbs sweat
+> • Keep it clean: and not too tight
+> 
+> So always wear it, because your safety comes first.
+> 
+> #hairfall #helmet #haircare #skincaretips #dermatology #reels
+
+- Held until 16 Mar 2027 20:00
+
+### Thu 18 Mar 2027, 10:30 — 2027-03-17-2000-reel-puffy-eyes-morning.mp4
+
+_reel_
+
+🎬
+
+> Waking up with puffy eyes?
+> 
+> • Salt and late nights: both can add puffiness
+> • Allergies: rubbing makes it worse
+> • A cool compress: a few minutes helps
+> 
+> Swelling that stays all day, or with other symptoms, needs a doctor.
+> 
+> #puffyeyes #eyecare #skincaretips #skincaretips #dermatology #reels
+
+- Held until 17 Mar 2027 20:00
+
+### Fri 19 Mar 2027, 10:30 — 2027-03-18-2000-reel-black-henna-warning.mp4
+
+_reel_
+
+🎬
+
+> Planning mehendi this wedding season? Be careful with black henna.
+> 
+> • Natural henna is brown-orange: very black dye is a warning sign
+> • It can contain hair dye: which may cause severe reactions
+> • Itching or blisters?: wash it off and see a doctor
+> 
+> When in doubt, choose natural henna.
+> 
+> #mehendi #henna #contactallergy #skincaretips #dermatology #reels
+
+- Held until 18 Mar 2027 20:00
+
+### Sat 20 Mar 2027, 10:30 — 2027-03-19-2000-reel-before-holi-skin-prep.mp4
+
+_reel_
+
+🎬
+
+> Holi is coming, so prepare your skin before you play.
+> 
+> • Moisturise well: a layer before you go out
+> • Sunscreen: you will be outdoors for hours
+> • Cover up: full sleeves, oil on nails
+> 
+> Prepared skin is much easier to clean afterwards.
+> 
+> #holi #holiskincare #festivals #skincaretips #dermatology #reels
+
+- Held until 19 Mar 2027 20:00
+
+### Sun 21 Mar 2027, 10:30 — 2027-03-20-2000-reel-choosing-holi-colours.mp4
+
+_reel_
+
+🎬
+
+> Not all Holi colours are safe for your skin.
+> 
+> • Avoid shiny colours: metallic or glittery powders
+> • Skip industrial dyes: strong smell, very bright
+> • Prefer known safe colours: dry powder over paste
+> 
+> And keep all colours away from the eyes.
+> 
+> #holi #holicolours #skinsafety #skincaretips #dermatology #reels
+
+- Held until 20 Mar 2027 20:00
+
+### Mon 22 Mar 2027, 10:30 — 2027-03-21-2000-reel-hair-care-holi.mp4
+
+_reel_
+
+🎬
+
+> Playing Holi? Look after your hair too.
+> 
+> • Oil before you play: it acts as a barrier
+> • Cover up: a cap or scarf
+> • Rinse first, then shampoo: cool water, mild shampoo
+> 
+> Finish with a conditioner to soften dry ends.
+> 
+> #holi #haircare #festivals #skincaretips #dermatology #reels
+
+- Held until 21 Mar 2027 20:00
+
+### Tue 23 Mar 2027, 10:30 — 2027-03-22-2000-reel-holi-colour-in-eyes.mp4
+
+_reel_
+
+🎬
+
+> Got colour in your eyes while playing Holi?
+> 
+> • Do not rub: it scratches the eye
+> • Rinse with clean water: gently, for several minutes
+> • Pain or redness stays?: see an eye doctor
+> 
+> Sunglasses while playing can help protect your eyes.
+> 
+> #holi #eyecare #holisafety #skincaretips #dermatology #reels
+
+- Held until 22 Mar 2027 20:00
+
+### Wed 24 Mar 2027, 10:30 — 2027-03-23-2000-reel-after-holi-colour-removal.mp4
+
+_reel_
+
+🎬
+
+> After Holi, remove the colour gently.
+> 
+> • Oil first: it loosens the colour
+> • Mild cleanser: no kerosene, no harsh scrubbing
+> • Moisturise: some colour fades over days
+> 
+> If you get a rash or burning, see a dermatologist.
+> 
+> #holi #afterholi #skincare #skincaretips #dermatology #reels
+
+- Held until 23 Mar 2027 20:00
+
+### Thu 25 Mar 2027, 10:30 — 2027-03-24-2000-reel-jewellery-rash.mp4
+
+_reel_
+
+🎬
+
+> An itchy rash under earrings, a watch or a belt buckle?
+> 
+> • Often nickel: a common metal allergy
+> • Avoid contact: choose nickel-free pieces
+> • Keep it short: remove when you can
+> 
+> If the rash does not settle, a dermatologist can test for the allergy.
+> 
+> #nickelallergy #jewellery #skinallergy #skincaretips #dermatology #reels
+
+- Held until 24 Mar 2027 20:00
+
+### Fri 26 Mar 2027, 10:30 — 2027-03-25-2000-reel-summer-clothing-skin.mp4
+
+_reel_
+
+🎬
+
+> Dress for your skin this summer.
+> 
+> • Loose cotton or linen: lets sweat evaporate
+> • Light colours: stay cooler in the sun
+> • Change sweaty clothes: do not let them dry on you
+> 
+> Comfortable clothes mean fewer heat rashes and infections.
+> 
+> #summerskin #heatrash #summerstyle #skincaretips #dermatology #reels
+
+- Held until 25 Mar 2027 20:00
+
+### Sat 27 Mar 2027, 10:30 — 2027-03-26-2000-reel-switch-to-summer-routine.mp4
+
+_reel_
+
+🎬
+
+> Winter is over, so it is time to switch your routine.
+> 
+> • Lighter moisturiser: winter creams can feel heavy
+> • Keep sunscreen: now more than ever
+> • Watch for sweat rashes: shower after heavy sweating
+> 
+> Make changes slowly, one product at a time.
+> 
+> #skincareroutine #summerskincare #seasonchange #skincaretips #dermatology #reels
+
+- Held until 26 Mar 2027 20:00
+
+### Sun 28 Mar 2027, 10:30 — 2027-03-27-2000-reel-face-flushing-heat.mp4
+
+_reel_
+
+🎬
+
+> Does your face turn red and hot in the heat?
+> 
+> • Know your triggers: heat, spicy food, hot drinks
+> • Be gentle: mild cleanser, no scrubs
+> • Daily sunscreen: sun is a common trigger
+> 
+> Redness that stays, or comes with bumps, may be rosacea, so get it checked.
+> 
+> #rosacea #redness #sensitiveskin #skincaretips #dermatology #reels
+
+- Held until 27 Mar 2027 20:00
+
+### Mon 29 Mar 2027, 10:30 — 2027-03-28-2000-reel-eczema-in-summer.mp4
+
+_reel_
+
+🎬
+
+> Eczema flaring up in the summer heat?
+> 
+> • Sweat can trigger itch: rinse it off soon
+> • Light moisturiser: still every day
+> • Soft cotton clothes: no rough or tight fabrics
+> 
+> If the skin oozes or crusts, see your dermatologist.
+> 
+> #eczema #atopicdermatitis #summerskin #skincaretips #dermatology #reels
+
+- Held until 28 Mar 2027 20:00
+
+### Tue 30 Mar 2027, 10:30 — 2027-03-29-2000-reel-water-resistant-sunscreen.mp4
+
+_reel_
+
+🎬
+
+> Water-resistant sunscreen is not the same as waterproof.
+> 
+> • It lasts a set time: usually 40 or 80 minutes
+> • Towels remove it: reapply after drying off
+> • Sweat counts too: reapply on long days out
+> 
+> No sunscreen stays on forever.
+> 
+> #sunscreen #spf #summerskin #skincaretips #dermatology #reels
+
+- Held until 29 Mar 2027 20:00
+
+### Wed 31 Mar 2027, 10:30 — 2027-03-30-2000-reel-sun-allergy-rash.mp4
+
+_reel_
+
+🎬
+
+> Itchy bumps on your arms or neck after the first sunny days?
+> 
+> • It may be sun allergy: on arms, neck and chest
+> • Build up slowly: short times outdoors at first
+> • Cover and protect: clothing and sunscreen
+> 
+> If it keeps coming back, a dermatologist can help.
+> 
+> #sunallergy #summerskin #sunprotection #skincaretips #dermatology #reels
+
+- Held until 30 Mar 2027 20:00
+
+### Thu 01 Apr 2027, 10:30 — 2027-03-31-2000-reel-freckles-and-sun-spots.mp4
+
+_reel_
+
+🎬
+
+> Noticed new brown spots on your face?
+> 
+> • Sun brings them out: freckles darken in summer
+> • Prevention works: daily sunscreen and shade
+> • Treatments exist: after a doctor's check
+> 
+> Any spot that grows, bleeds or changes needs a check.
+> 
+> #freckles #sunspots #pigmentation #skincaretips #dermatology #reels
+
+- Held until 31 Mar 2027 20:00
+
+### Fri 02 Apr 2027, 10:30 — 2027-04-01-2000-reel-sun-damaged-hair.mp4
+
+_reel_
+
+🎬
+
+> Strong summer sun affects your hair too.
+> 
+> • Sun dries hair: and fades colour
+> • Cover it: a scarf, cap or umbrella
+> • Condition: after every wash
+> 
+> And keep your scalp clean, because sweat builds up quickly.
+> 
+> #haircare #summerhair #sundamage #skincaretips #dermatology #reels
+
+- Held until 01 Apr 2027 20:00
+
+### Sat 03 Apr 2027, 10:30 — 2027-04-02-2000-reel-lemon-and-sun-burns.mp4
+
+_reel_
+
+🎬
+
+> Lemon on your skin, and then sunlight? Be careful.
+> 
+> • It can burn: lemon juice plus sunlight
+> • Dark streaks: that may last for weeks
+> • Wash your hands: after squeezing citrus outdoors
+> 
+> Natural is not always gentle.
+> 
+> #skinmyths #lemon #sunsafety #skincaretips #dermatology #reels
+
+- Held until 02 Apr 2027 20:00
+
+### Sun 04 Apr 2027, 10:30 — 2027-04-03-2000-reel-impetigo-in-children.mp4
+
+_reel_
+
+🎬
+
+> Crusty yellow sores around a child's nose or mouth?
+> 
+> • It may be impetigo: a common skin infection
+> • It spreads easily: separate towel, short nails
+> • Needs treatment: not home remedies
+> 
+> See a doctor early, before it spreads.
+> 
+> #impetigo #kidsskin #parenting #skincaretips #dermatology #reels
+
+- Held until 03 Apr 2027 20:00
+
+### Mon 05 Apr 2027, 10:30 — 2027-04-04-2000-reel-chickenpox-skin-care.mp4
+
+_reel_
+
+🎬
+
+> Chickenpox at home this season? Care for the skin.
+> 
+> • Try not to scratch: scratching leaves scars
+> • Keep it cool: loose cotton, a cool bath
+> • Calamine may soothe: ask your doctor first
+> 
+> High fever, eye problems or breathing trouble need a doctor quickly.
+> 
+> #chickenpox #itchyskin #familyhealth #skincaretips #dermatology #reels
+
+- Held until 04 Apr 2027 20:00
+
+### Tue 06 Apr 2027, 10:30 — 2027-04-05-2000-reel-swimming-pool-skin.mp4
+
+_reel_
+
+🎬
+
+> Swimming this summer? Protect your skin too.
+> 
+> • Rinse after: chlorine dries the skin
+> • Moisturise: right after the shower
+> • Sunscreen outdoors: water-resistant, reapply
+> 
+> An itchy rash after swimming should be checked by a dermatologist.
+> 
+> #swimming #summerskin #chlorine #skincaretips #dermatology #reels
+
+- Held until 05 Apr 2027 20:00
+
+### Wed 07 Apr 2027, 10:30 — 2027-04-06-2000-reel-swimmers-hair.mp4
+
+_reel_
+
+🎬
+
+> Does swimming leave your hair dry and rough?
+> 
+> • Wet it first: hair soaks up less pool water
+> • Wear a cap: it keeps most water out
+> • Rinse and condition: straight after
+> 
+> Three small steps, for softer hair.
+> 
+> #haircare #swimming #summerhair #skincaretips #dermatology #reels
+
+- Held until 06 Apr 2027 20:00
+
+### Thu 08 Apr 2027, 10:30 — 2027-04-07-2000-reel-molluscum-in-children.mp4
+
+_reel_
+
+🎬
+
+> Small, shiny, pearly bumps on a child's skin?
+> 
+> • It may be molluscum: a common viral skin condition
+> • Spreads by contact: separate towels, no scratching
+> • Do not squeeze: it can spread and scar
+> 
+> A doctor can confirm it and advise whether treatment is needed.
+> 
+> #molluscum #kidsskin #parenting #skincaretips #dermatology #reels
+
+- Held until 07 Apr 2027 20:00
+
+### Fri 09 Apr 2027, 10:30 — 2027-04-08-2000-reel-cold-sores.mp4
+
+_reel_
+
+🎬
+
+> Tingling, then small blisters on the lip?
+> 
+> • It may be a cold sore: a common virus
+> • It spreads by contact: no sharing cups or towels
+> • Sun can trigger it: use lip balm with SPF
+> 
+> Frequent sores, or any near the eye, need a doctor.
+> 
+> #coldsores #lipcare #skinhealth #skincaretips #dermatology #reels
+
+- Held until 08 Apr 2027 20:00
+
+### Sat 10 Apr 2027, 10:30 — 2027-04-09-2000-reel-corns-and-calluses.mp4
+
+_reel_
+
+🎬
+
+> Hard, painful skin on your feet?
+> 
+> • Friction causes it: tight or hard footwear
+> • Comfortable shoes: soft, well-fitting
+> • Do not cut it at home: blades cause infections
+> 
+> If you have diabetes, always see a doctor for foot problems.
+> 
+> #footcare #corns #diabetes #skincaretips #dermatology #reels
+
+- Held until 09 Apr 2027 20:00
+
+### Sun 11 Apr 2027, 10:30 — 2027-04-10-2000-reel-pre-wedding-skin-plan.mp4
+
+_reel_
+
+🎬
+
+> Have a wedding coming up? Start your skin plan early.
+> 
+> • Begin months ahead: treatments need time
+> • Nothing new last-minute: no new products in the final weeks
+> • Sleep and sunscreen: the basics still matter
+> 
+> A dermatologist can help you plan the right timeline.
+> 
+> #bridalskincare #weddingseason #skincareplan #skincaretips #dermatology #reels
+
+- Held until 10 Apr 2027 20:00
+
+### Mon 12 Apr 2027, 10:30 — 2027-04-11-2000-reel-bleach-and-facials-caution.mp4
+
+_reel_
+
+🎬
+
+> Planning a bleach or facial before an event?
+> 
+> • Bleach can irritate: burning, redness, patches
+> • Patch test first: days before, not hours
+> • Leave a gap: at least a week before the event
+> 
+> If your skin is sensitive, ask a dermatologist first.
+> 
+> #facial #bleach #weddingseason #skincaretips #dermatology #reels
+
+- Held until 11 Apr 2027 20:00
+
+### Tue 13 Apr 2027, 10:30 — 2027-04-12-2000-reel-waxing-threading-care.mp4
+
+_reel_
+
+🎬
+
+> Getting bumps or redness after waxing or threading?
+> 
+> • Clean skin before: and clean tools
+> • Calm it after: a cool compress, no makeup for hours
+> • Skip it: on active pimples or retinoid-treated skin
+> 
+> Pus-filled bumps need a doctor's advice.
+> 
+> #waxing #threading #hairremoval #skincaretips #dermatology #reels
+
+- Held until 12 Apr 2027 20:00
+
+### Wed 14 Apr 2027, 10:30 — 2027-04-13-2000-reel-makeup-in-the-heat.mp4
+
+_reel_
+
+🎬
+
+> Makeup melting in the summer heat?
+> 
+> • Thin layers: less product lasts longer
+> • Oil-free products: gel moisturiser, light base
+> • Remove it fully: every night, no exceptions
+> 
+> Clean skin overnight means fewer breakouts.
+> 
+> #makeup #summermakeup #acne #skincaretips #dermatology #reels
+
+- Held until 13 Apr 2027 20:00
+
+### Thu 15 Apr 2027, 10:30 — 2027-04-14-2000-reel-bela-pana-and-skin.mp4
+
+_reel_
+
+🎬
+
+> Happy Pana Sankranti, and welcome to the Odia New Year!
+> 
+> • Enjoy the tradition: cool drinks help in the heat
+> • Watch the sugar: sweet drinks may affect acne for some
+> • Water first: through the whole day
+> 
+> Stay cool, and look after your skin this summer.
+> 
+> #panasankranti #odianewyear #summerskin #skincaretips #dermatology #reels
+
+- Held until 14 Apr 2027 20:00
+
+### Fri 16 Apr 2027, 10:30 — 2027-04-15-2000-reel-heat-styling-hair.mp4
+
+_reel_
+
+🎬
+
+> Straightening or curling your hair every day?
+> 
+> • Heat protectant: before every use
+> • Lower the heat: and fewer passes
+> • Give rest days: let hair recover
+> 
+> Broken strands are damage, not hair fall from the root.
+> 
+> #haircare #heatstyling #hairbreakage #skincaretips #dermatology #reels
+
+- Held until 15 Apr 2027 20:00
+
+### Sat 17 Apr 2027, 10:30 — 2027-04-16-2000-reel-tight-hairstyles.mp4
+
+_reel_
+
+🎬
+
+> Is your hairline thinning at the edges?
+> 
+> • Tight styles pull: buns, braids, ponytails
+> • Loosen and vary: change the parting
+> • Soft ties: no rubber bands
+> 
+> Caught early, this kind of hair loss can recover, so see a dermatologist.
+> 
+> #hairfall #tractionalopecia #haircare #skincaretips #dermatology #reels
+
+- Held until 16 Apr 2027 20:00
+
+### Sun 18 Apr 2027, 10:30 — 2027-04-17-2000-reel-travel-skincare-kit.mp4
+
+_reel_
+
+🎬
+
+> Packing for the summer holidays? Keep your skin kit simple.
+> 
+> • The basics: cleanser, moisturiser, sunscreen
+> • Your prescriptions: in your hand luggage
+> • Small extras: lip balm, hand sanitiser
+> 
+> And do not start new products while you travel.
+> 
+> #travelskincare #summerholidays #skincare #skincaretips #dermatology #reels
+
+- Held until 17 Apr 2027 20:00
+
+### Mon 19 Apr 2027, 10:30 — 2027-04-18-2000-reel-beach-trip-skin.mp4
+
+_reel_
+
+🎬
+
+> Heading to the beach this summer?
+> 
+> • Sand and water reflect sun: you burn faster
+> • Reapply after swimming: and after towelling
+> • Shade and hats: avoid midday hours
+> 
+> Rinse off salt and sand before bed.
+> 
+> #beachskincare #sunprotection #summerholidays #skincaretips #dermatology #reels
+
+- Held until 18 Apr 2027 20:00
+
+### Tue 20 Apr 2027, 10:30 — 2027-04-19-2000-reel-long-journey-skin.mp4
+
+_reel_
+
+🎬
+
+> A long train, bus or car journey ahead?
+> 
+> • AC dries the skin: moisturise on the way
+> • Sun through windows: sunscreen on the window side
+> • Drink water: small sips through the trip
+> 
+> Small habits help you arrive with comfortable skin.
+> 
+> #travelskincare #dryskin #summerholidays #skincaretips #dermatology #reels
+
+- Held until 19 Apr 2027 20:00
+
+### Wed 21 Apr 2027, 10:30 — 2027-04-20-2000-reel-head-lice-summer.mp4
+
+_reel_
+
+🎬
+
+> Is your child scratching their head a lot?
+> 
+> • Check for lice: a fine comb on wet hair
+> • Do not share: combs, towels or caps
+> • Treat the household: ask a doctor or pharmacist
+> 
+> Lice are common and are not a sign of being dirty.
+> 
+> #headlice #kidshealth #parenting #skincaretips #dermatology #reels
+
+- Held until 20 Apr 2027 20:00
+
+### Thu 22 Apr 2027, 10:30 — 2027-04-21-2000-reel-mosquito-repellent-safety.mp4
+
+_reel_
+
+🎬
+
+> Using mosquito repellent on your skin this season?
+> 
+> • Follow the label: amount and age limits
+> • Not on cuts or rashes: or near eyes and mouth
+> • Wash it off: when you come indoors
+> 
+> Mosquito nets and full sleeves help too.
+> 
+> #mosquito #insectbites #summerskin #skincaretips #dermatology #reels
+
+- Held until 21 Apr 2027 20:00
+
+### Fri 23 Apr 2027, 10:30 — 2027-04-22-2000-reel-sunscreen-storage-heat.mp4
+
+_reel_
+
+🎬
+
+> Did you leave your sunscreen in a hot car?
+> 
+> • Heat breaks it down: it may protect less
+> • Check the date: and the open-jar symbol
+> • Look and smell: separated or odd? Replace it
+> 
+> Store sunscreen somewhere cool and shaded.
+> 
+> #sunscreen #skincaretips #summerskin #skincaretips #dermatology #reels
+
+- Held until 22 Apr 2027 20:00
+
+### Sat 24 Apr 2027, 10:30 — 2027-04-23-2000-reel-salon-pedicure-hygiene.mp4
+
+_reel_
+
+🎬
+
+> Getting a pedicure for summer sandals? Check the hygiene first.
+> 
+> • Clean tools: sterilised or your own
+> • Clean foot tubs: cleaned between clients
+> • No cuticle cutting: it invites infection
+> 
+> Thick or discoloured nails afterwards should be checked by a doctor.
+> 
+> #pedicure #nailcare #nailfungus #skincaretips #dermatology #reels
+
+- Held until 23 Apr 2027 20:00
+
+### Sun 25 Apr 2027, 10:30 — 2027-04-24-2000-reel-rash-needs-doctor-today.mp4
+
+_reel_
+
+🎬
+
+> Some rashes need a doctor the same day.
+> 
+> • Rash with fever: especially in children
+> • Swelling of lips or eyes: or trouble breathing
+> • Blisters or peeling: spreading quickly
+> 
+> Do not wait, and do not treat these at home.
+> 
+> #skinrash #whentoseeadoctor #skinhealth #skincaretips #dermatology #reels
+
+- Held until 24 Apr 2027 20:00
+
+### Mon 26 Apr 2027, 10:30 — 2027-04-25-2000-reel-summer-skin-checklist.mp4
+
+_reel_
+
+🎬
+
+> Here is your summer skin checklist.
+> 
+> • Sunscreen and shade: every day, reapply outdoors
+> • Shower after sweating: then loose cotton
+> • Water and sleep: the simple basics
+> 
+> If anything on your skin looks unusual, ask your dermatologist.
+> 
+> #summerskincare #skincareroutine #checklist #skincaretips #dermatology #reels
+
+- Held until 25 Apr 2027 20:00
