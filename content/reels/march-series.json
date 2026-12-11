@@ -1,0 +1,1232 @@
+[
+ {
+  "n": 86,
+  "slug": "sunburn-first-aid",
+  "label": "SUNBURN",
+  "hook": [
+   "Got *sunburnt* today?",
+   "Do this tonight."
+  ],
+  "items": [
+   [
+    "Cool, not icy",
+    "A cool shower or damp cloth"
+   ],
+   [
+    "Moisturise gently",
+    "A plain, fragrance-free cream"
+   ],
+   [
+    "Leave peeling skin",
+    "Do not pull or scrub it"
+   ]
+  ],
+  "note": [
+   "*Blisters*, fever or dizziness?",
+   "See a doctor."
+  ],
+  "say": [
+   "Got sunburnt today? Here is what helps tonight.",
+   "Cool the skin with a cool shower or a damp cloth, not ice.",
+   "Apply a plain, fragrance-free moisturiser gently, several times a day.",
+   "Let peeling skin come off on its own, and do not scrub it.",
+   "If you see blisters, or feel feverish or dizzy, see a doctor."
+  ],
+  "prompts": [
+   "A straw sun hat lying on warm sand-coloured linen in late afternoon light",
+   "A folded damp white cloth beside a ceramic bowl of cool water",
+   "A plain unbranded cream jar with a soft swirl of cream",
+   "A soft cotton towel folded neatly on a wooden stool"
+  ],
+  "tags": "#sunburn #sunprotection #summerskin"
+ },
+ {
+  "n": 87,
+  "slug": "sunscreen-for-oily-skin",
+  "label": "SUNSCREEN",
+  "hook": [
+   "Oily skin and",
+   "*sunscreen* feels heavy?"
+  ],
+  "items": [
+   [
+    "Try a gel",
+    "Light, water-based textures"
+   ],
+   [
+    "Look for non-comedogenic",
+    "Less likely to block pores"
+   ],
+   [
+    "Wash it off at night",
+    "A mild cleanser is enough"
+   ]
+  ],
+  "note": [
+   "The right texture",
+   "makes it *daily*."
+  ],
+  "say": [
+   "Oily skin, and sunscreen feels heavy and greasy?",
+   "Try a gel or fluid texture, which feels much lighter.",
+   "Look for the words non-comedogenic, which means less likely to block pores.",
+   "At night, wash it off with a mild cleanser.",
+   "The best sunscreen is the one you are happy to wear every day."
+  ],
+  "prompts": [
+   "An unbranded clear gel sunscreen tube on a navy surface with water droplets",
+   "A drop of clear gel on a glass slab catching the light",
+   "A small magnifying glass resting on a plain white skincare tube",
+   "A ceramic soap dish with a white foam cleanser bottle beside it"
+  ],
+  "tags": "#sunscreen #oilyskin #spf"
+ },
+ {
+  "n": 88,
+  "slug": "sunscreen-and-pimples",
+  "label": "MYTH OR FACT",
+  "hook": [
+   "Does *sunscreen*",
+   "cause pimples?"
+  ],
+  "items": [
+   [
+    "Usually, it is not the cause",
+    "Heavy formulas can be"
+   ],
+   [
+    "Choose light textures",
+    "Gel or fluid for acne-prone skin"
+   ],
+   [
+    "Cleanse every night",
+    "Sunscreen, sweat and oil together"
+   ]
+  ],
+  "note": [
+   "Skipping it can leave",
+   "*darker marks*."
+  ],
+  "say": [
+   "Does sunscreen cause pimples? Usually, no.",
+   "Very heavy, greasy formulas can block pores in acne-prone skin.",
+   "A light gel or fluid sunscreen is usually a better fit.",
+   "Wash your face every night to remove sunscreen, sweat and oil.",
+   "Skipping sunscreen can leave acne marks darker for longer."
+  ],
+  "prompts": [
+   "Two unbranded sunscreen bottles of different sizes on a brass tray",
+   "A clear gel texture swatch on a cream linen background",
+   "A white ceramic basin with a small folded face towel",
+   "A tiny potted fern beside a plain white bottle in soft light"
+  ],
+  "tags": "#sunscreen #acne #skinmyths"
+ },
+ {
+  "n": 89,
+  "slug": "sun-protection-beyond-cream",
+  "label": "SUN SAFETY",
+  "hook": [
+   "Sunscreen is only",
+   "*one* part of it."
+  ],
+  "items": [
+   [
+    "Shade at midday",
+    "The strongest sun is around noon"
+   ],
+   [
+    "Cover up",
+    "An umbrella, hat and full sleeves"
+   ],
+   [
+    "Sunglasses",
+    "Protect the eyes and the skin around them"
+   ]
+  ],
+  "note": [
+   "Use *all three*",
+   "with sunscreen."
+  ],
+  "say": [
+   "Sunscreen is important, but it is only one part of sun protection.",
+   "Stay in the shade when you can around the middle of the day.",
+   "Carry an umbrella, and wear a hat and loose full sleeves outdoors.",
+   "Wear sunglasses to protect your eyes and the thin skin around them.",
+   "Together with sunscreen, these give your skin the best protection."
+  ],
+  "prompts": [
+   "A navy umbrella half open on a cream tiled floor in sunlight",
+   "A wide-brimmed straw hat and a light cotton scarf on a chair",
+   "A pair of tortoiseshell sunglasses on folded linen",
+   "Soft shadows of leaves falling across a cream wall"
+  ],
+  "tags": "#sunprotection #summerskin #sunsafety"
+ },
+ {
+  "n": 90,
+  "slug": "dark-lips",
+  "label": "LIP CARE",
+  "hook": [
+   "Lips getting",
+   "*darker*?"
+  ],
+  "items": [
+   [
+    "Sun protection",
+    "A lip balm with SPF outdoors"
+   ],
+   [
+    "Stop licking and biting",
+    "It dries and irritates the lips"
+   ],
+   [
+    "No smoking",
+    "It is a common cause of dark lips"
+   ]
+  ],
+  "note": [
+   "*Sudden patches* on the lips?",
+   "Get them checked."
+  ],
+  "say": [
+   "Are your lips getting darker over time?",
+   "Sun is a common reason, so use a lip balm with SPF outdoors.",
+   "Licking and biting the lips dries and irritates them.",
+   "Smoking is another common cause of dark lips.",
+   "New or sudden patches on the lips should be checked by a dermatologist."
+  ],
+  "prompts": [
+   "An unbranded lip balm tin on a navy velvet surface",
+   "A small brass dish holding a closed lip balm stick",
+   "A glass of water with a slice of cucumber on a cream napkin",
+   "A dried rose petal resting on cream linen"
+  ],
+  "tags": "#lipcare #darklips #spf"
+ },
+ {
+  "n": 91,
+  "slug": "medicines-and-sun",
+  "label": "SUN SAFETY",
+  "hook": [
+   "Burning faster",
+   "on *new medicines*?"
+  ],
+  "items": [
+   [
+    "Some medicines do this",
+    "Certain antibiotics and acne treatments"
+   ],
+   [
+    "Ask when prescribed",
+    "Your doctor or pharmacist can tell you"
+   ],
+   [
+    "Protect extra well",
+    "Shade, cover and sunscreen"
+   ]
+  ],
+  "note": [
+   "Never *stop a medicine*",
+   "without advice."
+  ],
+  "say": [
+   "Burning more easily since starting a new medicine?",
+   "Some medicines, including certain antibiotics and acne treatments, make skin more sensitive to sun.",
+   "Ask your doctor or pharmacist whether yours does.",
+   "If it does, use shade, covering clothes and sunscreen carefully.",
+   "Never stop a medicine on your own; ask your doctor first."
+  ],
+  "prompts": [
+   "A plain white pill organiser with closed lids on a navy surface",
+   "A glass of water beside an unlabelled amber medicine bottle",
+   "A notepad and pen resting on cream linen, blank page",
+   "A navy umbrella leaning against a cream wall in bright sun"
+  ],
+  "tags": "#sunsensitivity #sunprotection #medicines"
+ },
+ {
+  "n": 92,
+  "slug": "children-in-the-sun",
+  "label": "CHILD SKIN",
+  "hook": [
+   "Children and",
+   "the *summer sun*."
+  ],
+  "items": [
+   [
+    "Shade first",
+    "Especially in the middle of the day"
+   ],
+   [
+    "Hats and light clothes",
+    "Loose cotton covers the most skin"
+   ],
+   [
+    "Sunscreen on exposed skin",
+    "For children past babyhood"
+   ]
+  ],
+  "note": [
+   "Babies under six months:",
+   "*shade and clothing*, ask your doctor."
+  ],
+  "say": [
+   "Children's skin burns easily in the summer sun.",
+   "Keep them in the shade, especially in the middle of the day.",
+   "A hat and loose cotton clothes protect more skin than any cream.",
+   "For older children, use sunscreen on the skin that stays uncovered.",
+   "For babies under six months, rely on shade and clothing, and ask your doctor."
+  ],
+  "prompts": [
+   "A small child's straw hat on a wooden bench in dappled shade",
+   "Tiny folded cotton clothes in pale colours on a shelf",
+   "A child-sized water bottle beside a plain sunscreen tube",
+   "A beach umbrella casting a cool shadow on cream sand"
+  ],
+  "tags": "#kidsskincare #sunprotection #parenting"
+ },
+ {
+  "n": 93,
+  "slug": "sweaty-smelly-feet",
+  "label": "FOOT CARE",
+  "hook": [
+   "Sweaty feet,",
+   "*smelly shoes*?"
+  ],
+  "items": [
+   [
+    "Dry between the toes",
+    "After every wash"
+   ],
+   [
+    "Cotton socks",
+    "Change them every day"
+   ],
+   [
+    "Rest your shoes",
+    "Let each pair dry for a day"
+   ]
+  ],
+  "note": [
+   "*Peeling or itching*",
+   "between the toes? See a doctor."
+  ],
+  "say": [
+   "Sweaty feet and smelly shoes in the heat?",
+   "Dry carefully between your toes after every wash.",
+   "Wear cotton socks, and change them every day.",
+   "Let each pair of shoes dry out for a day before wearing it again.",
+   "Itching or peeling between the toes may be an infection, so see a doctor."
+  ],
+  "prompts": [
+   "A pair of clean canvas shoes airing on a sunny windowsill",
+   "Rolled cotton socks in a woven basket",
+   "A soft towel folded beside a small wooden foot stool",
+   "A shoe rack with neatly spaced pairs in warm light"
+  ],
+  "tags": "#footcare #sweatyfeet #summerskin"
+ },
+ {
+  "n": 94,
+  "slug": "underarm-care-summer",
+  "label": "UNDERARM CARE",
+  "hook": [
+   "Underarms *sore* or",
+   "darker in summer?"
+  ],
+  "items": [
+   [
+    "Gentle hair removal",
+    "A clean, sharp razor or trimmer"
+   ],
+   [
+    "Fragrance-free products",
+    "Less likely to sting"
+   ],
+   [
+    "No scrubbing",
+    "Friction makes it darker"
+   ]
+  ],
+  "note": [
+   "Darkening with *weight gain*?",
+   "Get checked."
+  ],
+  "say": [
+   "Are your underarms sore or getting darker this summer?",
+   "Remove hair gently, with a clean, sharp razor or a trimmer.",
+   "Choose fragrance-free deodorants, which are less likely to sting.",
+   "Do not scrub, because friction can make the skin darker.",
+   "Darkening that comes with weight gain should be checked by a doctor."
+  ],
+  "prompts": [
+   "An unbranded roll-on deodorant on a cream ceramic tray",
+   "A clean safety razor resting on a folded navy towel",
+   "A plain white pump bottle beside eucalyptus leaves",
+   "A soft cotton sleeveless top folded on linen"
+  ],
+  "tags": "#underarmcare #summerskin #darkunderarms"
+ },
+ {
+  "n": 95,
+  "slug": "white-patches-in-summer",
+  "label": "SKIN PATCHES",
+  "hook": [
+   "Light *patches* on chest",
+   "or back this summer?"
+  ],
+  "items": [
+   [
+    "Often a yeast infection",
+    "It grows more in heat and sweat"
+   ],
+   [
+    "It is not vitiligo",
+    "And it is not contagious"
+   ],
+   [
+    "Treatment helps",
+    "Colour returns slowly over weeks"
+   ]
+  ],
+  "note": [
+   "Get it *diagnosed*,",
+   "not guessed."
+  ],
+  "say": [
+   "Noticed light patches on your chest or back this summer?",
+   "They are often a common yeast infection that grows more in heat and sweat.",
+   "It is not vitiligo, and it does not spread between people.",
+   "It responds to treatment, though skin colour returns slowly over weeks.",
+   "A dermatologist can confirm what the patches are."
+  ],
+  "prompts": [
+   "A plain white cotton vest drying on a line in bright sun",
+   "A magnifying glass resting on cream linen",
+   "A clean towel and an unbranded body wash bottle on a stool",
+   "A small calendar with blank pages beside a brass pen"
+  ],
+  "tags": "#fungalinfection #skinpatches #summerskin"
+ },
+ {
+  "n": 96,
+  "slug": "thigh-chafing",
+  "label": "CHAFING",
+  "hook": [
+   "Inner thighs *red*",
+   "and stinging?"
+  ],
+  "items": [
+   [
+    "It is friction",
+    "Skin rubbing on skin in the heat"
+   ],
+   [
+    "Add a layer",
+    "Light cotton shorts under clothes"
+   ],
+   [
+    "Keep it dry",
+    "A barrier cream can help"
+   ]
+  ],
+  "note": [
+   "Rash *spreading*",
+   "or itchy? Get it checked."
+  ],
+  "say": [
+   "Inner thighs red and stinging in the heat?",
+   "That is often chafing, from skin rubbing on skin.",
+   "Light cotton shorts under a skirt or dress can stop the friction.",
+   "Keep the area dry, and a plain barrier cream can protect it.",
+   "If the rash spreads or itches, see a doctor, as it may be fungal."
+  ],
+  "prompts": [
+   "Soft cotton shorts folded neatly on a navy surface",
+   "A plain tin of barrier cream with the lid off",
+   "A light cotton summer dress hanging on a wooden hanger",
+   "A powder puff resting in a shallow brass dish"
+  ],
+  "tags": "#chafing #summerskin #bodycare"
+ },
+ {
+  "n": 97,
+  "slug": "summer-skincare-routine",
+  "label": "SUMMER ROUTINE",
+  "hook": [
+   "Your routine",
+   "for the *heat*."
+  ],
+  "items": [
+   [
+    "A light moisturiser",
+    "Gel or lotion instead of cream"
+   ],
+   [
+    "Water-resistant sunscreen",
+    "Reapply when outdoors"
+   ],
+   [
+    "Blot, do not wash",
+    "Blotting paper during the day"
+   ]
+  ],
+  "note": [
+   "*Less* is often",
+   "more in summer."
+  ],
+  "say": [
+   "Summer heat calls for a lighter routine.",
+   "Swap a heavy cream for a light gel or lotion moisturiser.",
+   "Use a water-resistant sunscreen, and reapply when you are outdoors.",
+   "During the day, blot oil with blotting paper instead of washing again and again.",
+   "In summer, fewer and lighter products usually work best."
+  ],
+  "prompts": [
+   "A light gel moisturiser jar on a navy tray with ice cubes beside it",
+   "An unbranded sunscreen bottle on a sunny cream tablecloth",
+   "A small stack of blotting papers in a brass holder",
+   "Three plain skincare bottles in a neat row"
+  ],
+  "tags": "#summerskincare #skincareroutine #oilyskin"
+ },
+ {
+  "n": 98,
+  "slug": "excessive-sweating",
+  "label": "SWEATING",
+  "hook": [
+   "Sweat *soaking* through",
+   "even when cool?"
+  ],
+  "items": [
+   [
+    "It has a name",
+    "Hyperhidrosis, and it is common"
+   ],
+   [
+    "Antiperspirant at night",
+    "It works better on dry skin"
+   ],
+   [
+    "Treatments exist",
+    "A dermatologist can advise"
+   ]
+  ],
+  "note": [
+   "Night sweats or *weight loss*?",
+   "See a doctor."
+  ],
+  "say": [
+   "Does sweat soak through your clothes even when you feel cool?",
+   "Heavy sweating like this is called hyperhidrosis, and it is common.",
+   "An antiperspirant applied at night on dry skin often works better.",
+   "Several treatments exist, so a dermatologist can advise you.",
+   "Night sweats or weight loss need a doctor's check."
+  ],
+  "prompts": [
+   "A light blue cotton shirt hanging in a bright room",
+   "An unbranded antiperspirant on a bedside table at night",
+   "A hand fan made of woven palm on cream linen",
+   "A folded handkerchief on a brass tray"
+  ],
+  "tags": "#hyperhidrosis #sweating #summerskin"
+ },
+ {
+  "n": 99,
+  "slug": "boils-in-summer",
+  "label": "BOILS",
+  "hook": [
+   "A *painful boil*?",
+   "Do not squeeze it."
+  ],
+  "items": [
+   [
+    "Hands off",
+    "Squeezing spreads infection"
+   ],
+   [
+    "Warm compress",
+    "A clean warm cloth a few times a day"
+   ],
+   [
+    "Keep things separate",
+    "Own towel, washed often"
+   ]
+  ],
+  "note": [
+   "Fever, large or *repeated* boils?",
+   "See a doctor."
+  ],
+  "say": [
+   "Got a painful boil? Please do not squeeze it.",
+   "Squeezing can push the infection deeper and spread it.",
+   "A clean, warm compress a few times a day may help it settle.",
+   "Use your own towel and wash it often.",
+   "Fever, a large boil or boils that keep coming back need a doctor, and a sugar check."
+  ],
+  "prompts": [
+   "A folded warm cloth beside a ceramic bowl with gentle steam",
+   "A neat stack of clean white towels on a shelf",
+   "A bar of plain soap on a wooden soap dish",
+   "A brass bowl of clean water in soft light"
+  ],
+  "tags": "#boils #skininfection #summerskin"
+ },
+ {
+  "n": 100,
+  "slug": "exam-stress-acne",
+  "label": "EXAM SEASON",
+  "hook": [
+   "Exams and",
+   "*breakouts*?"
+  ],
+  "items": [
+   [
+    "Stress can play a part",
+    "It may make acne worse"
+   ],
+   [
+    "Hands off your face",
+    "Picking leaves marks"
+   ],
+   [
+    "Keep it simple",
+    "Cleanse, treat, sunscreen"
+   ]
+  ],
+  "note": [
+   "Sleep is part",
+   "of your *skincare*."
+  ],
+  "say": [
+   "Exams coming and your skin is breaking out?",
+   "Stress may make acne worse for some people.",
+   "Try not to touch or pick, because that leaves marks.",
+   "Keep your routine simple: cleanse, use your acne treatment, and wear sunscreen.",
+   "And protect your sleep, because it helps your skin too."
+  ],
+  "prompts": [
+   "A neat stack of notebooks and a pencil on a wooden desk",
+   "A desk lamp glowing beside a closed book at night",
+   "Three simple skincare bottles on a navy shelf",
+   "A cup of tea and an alarm clock on a bedside table"
+  ],
+  "tags": "#acne #examstress #studentlife"
+ },
+ {
+  "n": 101,
+  "slug": "stress-hair-fall",
+  "label": "HAIR FALL",
+  "hook": [
+   "Hair falling,",
+   "*months after* a stressful time?"
+  ],
+  "items": [
+   [
+    "It comes later",
+    "Two to three months after"
+   ],
+   [
+    "Usually temporary",
+    "Most hair grows back"
+   ],
+   [
+    "Look for the cause",
+    "Iron, thyroid, diet"
+   ]
+  ],
+  "note": [
+   "*Bald patches*?",
+   "See a dermatologist."
+  ],
+  "say": [
+   "Losing more hair, a few months after a stressful time?",
+   "Stress-related shedding often starts two to three months later.",
+   "It is usually temporary, and most hair grows back.",
+   "A doctor may still check iron, thyroid and diet.",
+   "Round bald patches need a dermatologist."
+  ],
+  "prompts": [
+   "A wooden comb resting on a cream towel",
+   "A calendar page with circled days, no writing visible",
+   "A cup of herbal tea on a navy saucer",
+   "A soft hair brush beside a small potted plant"
+  ],
+  "tags": "#hairfall #stress #haircare"
+ },
+ {
+  "n": 102,
+  "slug": "skin-picking-habit",
+  "label": "HABITS",
+  "hook": [
+   "Picking your skin",
+   "when *anxious*?"
+  ],
+  "items": [
+   [
+    "It is common",
+    "Many people do it without noticing"
+   ],
+   [
+    "Notice the moments",
+    "Stress, boredom, mirrors"
+   ],
+   [
+    "Keep hands busy",
+    "And nails short"
+   ]
+  ],
+  "note": [
+   "Hard to stop? *Help* is",
+   "available. Ask your doctor."
+  ],
+  "say": [
+   "Do you pick your skin or pull your hair when you feel anxious?",
+   "It is common, and many people do it without noticing.",
+   "Notice when it happens, such as during stress or at a mirror.",
+   "Keep your hands busy and your nails short.",
+   "If it is hard to stop, help is available, so talk to your doctor."
+  ],
+  "prompts": [
+   "A smooth stress ball on a wooden desk",
+   "A pair of hands holding a warm cup, fingers only",
+   "A small hand mirror placed face down on linen",
+   "A nail clipper beside a folded navy cloth"
+  ],
+  "tags": "#skinpicking #mentalhealth #skinhabits"
+ },
+ {
+  "n": 103,
+  "slug": "screens-and-skin",
+  "label": "MYTH OR FACT",
+  "hook": [
+   "Is your *phone screen*",
+   "ageing your skin?"
+  ],
+  "items": [
+   [
+    "Evidence is limited",
+    "Screens give far less light than sun"
+   ],
+   [
+    "Sleep matters more",
+    "Late screens cut sleep"
+   ],
+   [
+    "Touching your face",
+    "Clean hands, clean phone"
+   ]
+  ],
+  "note": [
+   "Sunscreen is still",
+   "for the *sun*."
+  ],
+  "say": [
+   "Is your phone screen ageing your skin?",
+   "Evidence is limited, and screens give out far less light than the sun.",
+   "Late-night screen time cutting your sleep may matter more.",
+   "So does touching your face, so keep your hands and phone clean.",
+   "Daily sunscreen is still mainly for the sun."
+  ],
+  "prompts": [
+   "A smartphone face down on a navy desk beside a plant",
+   "A bedside clock and a closed laptop in dim evening light",
+   "A microfibre cloth folded beside a phone",
+   "Morning sunlight streaming across a cream wall"
+  ],
+  "tags": "#bluelight #skinmyths #screentime"
+ },
+ {
+  "n": 104,
+  "slug": "cracked-mouth-corners",
+  "label": "LIP CARE",
+  "hook": [
+   "Sore, *cracked corners*",
+   "of the mouth?"
+  ],
+  "items": [
+   [
+    "Saliva is a cause",
+    "Licking keeps the area wet"
+   ],
+   [
+    "Protect the corners",
+    "A plain ointment helps"
+   ],
+   [
+    "Other causes",
+    "Infection or low vitamins"
+   ]
+  ],
+  "note": [
+   "Lasting *more than two weeks*?",
+   "See a doctor."
+  ],
+  "say": [
+   "Sore, cracked corners of the mouth?",
+   "Licking the area keeps it wet with saliva, which irritates it.",
+   "A thin layer of plain ointment can protect the corners.",
+   "Sometimes the cause is an infection or low vitamins.",
+   "If it lasts more than two weeks, see a doctor."
+  ],
+  "prompts": [
+   "A small tin of plain ointment on a brass tray",
+   "A glass of water on a cream napkin with soft shadows",
+   "A bowl of leafy greens and lentils on a navy table",
+   "A folded linen napkin with a dried flower"
+  ],
+  "tags": "#lipcare #crackedlips #angularcheilitis"
+ },
+ {
+  "n": 105,
+  "slug": "helmet-and-hair-fall",
+  "label": "HAIR CARE",
+  "hook": [
+   "Does a *helmet*",
+   "cause hair fall?"
+  ],
+  "items": [
+   [
+    "Not by itself",
+    "A well-fitting helmet is fine"
+   ],
+   [
+    "Use a cotton liner",
+    "It absorbs sweat"
+   ],
+   [
+    "Keep it clean",
+    "And not too tight"
+   ]
+  ],
+  "note": [
+   "Always wear it.",
+   "*Safety first*."
+  ],
+  "say": [
+   "Does wearing a helmet cause hair fall?",
+   "Not by itself; a well-fitting helmet is not a cause of baldness.",
+   "A thin cotton cap underneath absorbs sweat and reduces friction.",
+   "Clean the helmet lining regularly, and avoid one that is too tight.",
+   "So always wear it, because your safety comes first."
+  ],
+  "prompts": [
+   "A motorcycle helmet resting on a wooden bench, no logos",
+   "A thin cotton skull cap folded on linen",
+   "A spray bottle and cloth beside a helmet lining",
+   "A wooden comb and a towel on a navy surface"
+  ],
+  "tags": "#hairfall #helmet #haircare"
+ },
+ {
+  "n": 106,
+  "slug": "puffy-eyes-morning",
+  "label": "EYE AREA",
+  "hook": [
+   "*Puffy eyes*",
+   "every morning?"
+  ],
+  "items": [
+   [
+    "Salt and late nights",
+    "Both can add puffiness"
+   ],
+   [
+    "Allergies",
+    "Rubbing makes it worse"
+   ],
+   [
+    "A cool compress",
+    "A few minutes helps"
+   ]
+  ],
+  "note": [
+   "Swelling that *stays*?",
+   "See a doctor."
+  ],
+  "say": [
+   "Waking up with puffy eyes?",
+   "Salty dinners and late nights can both add puffiness.",
+   "Allergies are another cause, and rubbing makes it worse.",
+   "A cool compress for a few minutes usually helps.",
+   "Swelling that stays all day, or with other symptoms, needs a doctor."
+  ],
+  "prompts": [
+   "Two chilled spoons on a white linen napkin",
+   "A ceramic salt cellar beside a small wooden spoon",
+   "A cool damp cloth folded in a shallow brass bowl",
+   "A bedside lamp and pillow in early morning light"
+  ],
+  "tags": "#puffyeyes #eyecare #skincaretips"
+ },
+ {
+  "n": 107,
+  "slug": "black-henna-warning",
+  "label": "MEHENDI",
+  "hook": [
+   "*Black henna*",
+   "this wedding season?"
+  ],
+  "items": [
+   [
+    "Natural henna is brown-orange",
+    "Very black dye is a warning sign"
+   ],
+   [
+    "It can contain hair dye",
+    "Which may cause severe reactions"
+   ],
+   [
+    "Itching or blisters?",
+    "Wash it off and see a doctor"
+   ]
+  ],
+  "note": [
+   "When in doubt,",
+   "*choose natural henna*."
+  ],
+  "say": [
+   "Planning mehendi this wedding season? Be careful with black henna.",
+   "Natural henna stains brown to orange, and very black colour is a warning sign.",
+   "Black henna can contain hair dye chemicals that may cause severe skin reactions.",
+   "If it itches or blisters, wash it off and see a doctor.",
+   "When in doubt, choose natural henna."
+  ],
+  "prompts": [
+   "A small bowl of green henna paste with a brass spoon",
+   "Dried henna leaves scattered on cream linen",
+   "A henna cone resting on a navy tray, no hands",
+   "Marigold flowers beside a brass bowl"
+  ],
+  "tags": "#mehendi #henna #contactallergy"
+ },
+ {
+  "n": 108,
+  "slug": "before-holi-skin-prep",
+  "label": "HOLI",
+  "hook": [
+   "Holi is coming.",
+   "*Prepare your skin*."
+  ],
+  "items": [
+   [
+    "Moisturise well",
+    "A layer before you go out"
+   ],
+   [
+    "Sunscreen",
+    "You will be outdoors for hours"
+   ],
+   [
+    "Cover up",
+    "Full sleeves, oil on nails"
+   ]
+  ],
+  "note": [
+   "Prepared skin is",
+   "*easier to clean*."
+  ],
+  "say": [
+   "Holi is coming, so prepare your skin before you play.",
+   "Apply a good layer of moisturiser on your face and body.",
+   "Wear sunscreen, because you will be outdoors for hours.",
+   "Choose full sleeves, and put a little oil or polish on your nails.",
+   "Prepared skin is much easier to clean afterwards."
+  ],
+  "prompts": [
+   "Small bowls of bright coloured powder on a navy tray",
+   "A plain jar of moisturiser beside marigolds",
+   "A white long-sleeved cotton kurta folded on linen",
+   "A bottle of coconut oil beside a brass dish"
+  ],
+  "tags": "#holi #holiskincare #festivals"
+ },
+ {
+  "n": 109,
+  "slug": "choosing-holi-colours",
+  "label": "HOLI",
+  "hook": [
+   "Not all *Holi colours*",
+   "are skin-safe."
+  ],
+  "items": [
+   [
+    "Avoid shiny colours",
+    "Metallic or glittery powders"
+   ],
+   [
+    "Skip industrial dyes",
+    "Strong smell, very bright"
+   ],
+   [
+    "Prefer known safe colours",
+    "Dry powder over paste"
+   ]
+  ],
+  "note": [
+   "*Keep colours away*",
+   "from the eyes."
+  ],
+  "say": [
+   "Not all Holi colours are safe for your skin.",
+   "Avoid shiny, metallic or glittery powders.",
+   "Skip colours with a strong chemical smell or that look unusually bright.",
+   "Prefer colours sold as skin-safe, and dry powder over wet paste.",
+   "And keep all colours away from the eyes."
+  ],
+  "prompts": [
+   "Three heaps of soft pastel coloured powder in brass bowls",
+   "Rose petals and turmeric in small dishes",
+   "A wooden scoop resting in pink powder",
+   "A cloth pouch tied with string beside flowers"
+  ],
+  "tags": "#holi #holicolours #skinsafety"
+ },
+ {
+  "n": 110,
+  "slug": "hair-care-holi",
+  "label": "HOLI",
+  "hook": [
+   "Holi and",
+   "*your hair*."
+  ],
+  "items": [
+   [
+    "Oil before you play",
+    "It acts as a barrier"
+   ],
+   [
+    "Cover up",
+    "A cap or scarf"
+   ],
+   [
+    "Rinse first, then shampoo",
+    "Cool water, mild shampoo"
+   ]
+  ],
+  "note": [
+   "Follow with",
+   "*conditioner*."
+  ],
+  "say": [
+   "Playing Holi? Look after your hair too.",
+   "Apply oil to your hair before you play, as a barrier.",
+   "A cap or a scarf keeps most of the colour out.",
+   "Afterwards, rinse well with cool water before using a mild shampoo.",
+   "Finish with a conditioner to soften dry ends."
+  ],
+  "prompts": [
+   "A silk scarf folded beside small bowls of colour",
+   "A glass bottle of hair oil on a navy tray",
+   "A wooden wide-tooth comb on a white towel",
+   "A plain shampoo bottle beside a brass jug"
+  ],
+  "tags": "#holi #haircare #festivals"
+ },
+ {
+  "n": 111,
+  "slug": "holi-colour-in-eyes",
+  "label": "HOLI",
+  "hook": [
+   "*Colour* in your eyes?",
+   "Do this."
+  ],
+  "items": [
+   [
+    "Do not rub",
+    "It scratches the eye"
+   ],
+   [
+    "Rinse with clean water",
+    "Gently, for several minutes"
+   ],
+   [
+    "Pain or redness stays?",
+    "See an eye doctor"
+   ]
+  ],
+  "note": [
+   "Protect your eyes,",
+   "*play safe*."
+  ],
+  "say": [
+   "Got colour in your eyes while playing Holi?",
+   "Do not rub them, as that can scratch the eye.",
+   "Rinse gently with plenty of clean water for several minutes.",
+   "If pain, redness or blurred vision stays, see an eye doctor the same day.",
+   "Sunglasses while playing can help protect your eyes."
+  ],
+  "prompts": [
+   "A glass jug of clean water on a white tiled counter",
+   "A pair of sunglasses resting beside coloured powder",
+   "A small clean basin filled with water",
+   "A soft folded cotton cloth on a brass tray"
+  ],
+  "tags": "#holi #eyecare #holisafety"
+ },
+ {
+  "n": 112,
+  "slug": "after-holi-colour-removal",
+  "label": "HOLI",
+  "hook": [
+   "After Holi:",
+   "remove colour *gently*."
+  ],
+  "items": [
+   [
+    "Oil first",
+    "It loosens the colour"
+   ],
+   [
+    "Mild cleanser",
+    "No kerosene, no harsh scrubbing"
+   ],
+   [
+    "Moisturise",
+    "Some colour fades over days"
+   ]
+  ],
+  "note": [
+   "*Rash or burning*?",
+   "See a dermatologist."
+  ],
+  "say": [
+   "After Holi, remove the colour gently.",
+   "Massage in a little oil first, to loosen the colour.",
+   "Wash with a mild cleanser, and never use kerosene or harsh scrubbing.",
+   "Moisturise afterwards; some colour fades over a few days.",
+   "If you get a rash or burning, see a dermatologist."
+  ],
+  "prompts": [
+   "A bottle of oil beside a few streaks of colour on a white towel",
+   "A soft sponge and mild cleanser in a ceramic dish",
+   "A clean white towel folded on a wooden stool",
+   "A plain moisturiser jar beside a single marigold"
+  ],
+  "tags": "#holi #afterholi #skincare"
+ },
+ {
+  "n": 113,
+  "slug": "jewellery-rash",
+  "label": "ALLERGY",
+  "hook": [
+   "*Itchy rash* under",
+   "earrings or a watch?"
+  ],
+  "items": [
+   [
+    "Often nickel",
+    "A common metal allergy"
+   ],
+   [
+    "Avoid contact",
+    "Choose nickel-free pieces"
+   ],
+   [
+    "Keep it short",
+    "Remove when you can"
+   ]
+  ],
+  "note": [
+   "Rash *won't settle*?",
+   "A dermatologist can test."
+  ],
+  "say": [
+   "An itchy rash under earrings, a watch or a belt buckle?",
+   "It is often an allergy to nickel, a common metal in jewellery.",
+   "Avoid contact with it, and choose nickel-free pieces.",
+   "Wear such jewellery for short times, and remove it when you can.",
+   "If the rash does not settle, a dermatologist can test for the allergy."
+  ],
+  "prompts": [
+   "A pair of gold earrings on a navy velvet tray",
+   "A wristwatch lying on cream linen",
+   "A small jewellery box with a few bangles",
+   "A brass belt buckle on folded fabric"
+  ],
+  "tags": "#nickelallergy #jewellery #skinallergy"
+ },
+ {
+  "n": 114,
+  "slug": "summer-clothing-skin",
+  "label": "SUMMER",
+  "hook": [
+   "Dress for",
+   "*your skin* this summer."
+  ],
+  "items": [
+   [
+    "Loose cotton or linen",
+    "Lets sweat evaporate"
+   ],
+   [
+    "Light colours",
+    "Stay cooler in the sun"
+   ],
+   [
+    "Change sweaty clothes",
+    "Do not let them dry on you"
+   ]
+  ],
+  "note": [
+   "Comfortable skin",
+   "*fewer rashes*."
+  ],
+  "say": [
+   "Dress for your skin this summer.",
+   "Loose cotton or linen lets sweat evaporate and keeps you cooler.",
+   "Light colours absorb less heat in the sun.",
+   "Change out of sweaty clothes, rather than letting them dry on you.",
+   "Comfortable clothes mean fewer heat rashes and infections."
+  ],
+  "prompts": [
+   "Loose linen shirts hanging on wooden hangers",
+   "A stack of pale cotton t-shirts on a shelf",
+   "A laundry basket of fresh white clothes in sunlight",
+   "A light cotton kurta draped over a chair"
+  ],
+  "tags": "#summerskin #heatrash #summerstyle"
+ },
+ {
+  "n": 115,
+  "slug": "switch-to-summer-routine",
+  "label": "SEASON CHANGE",
+  "hook": [
+   "Time to *switch*",
+   "your routine."
+  ],
+  "items": [
+   [
+    "Lighter moisturiser",
+    "Winter creams can feel heavy"
+   ],
+   [
+    "Keep sunscreen",
+    "Now more than ever"
+   ],
+   [
+    "Watch for sweat rashes",
+    "Shower after heavy sweating"
+   ]
+  ],
+  "note": [
+   "Change slowly,",
+   "*one product* at a time."
+  ],
+  "say": [
+   "Winter is over, so it is time to switch your routine.",
+   "Replace a heavy winter cream with a lighter moisturiser.",
+   "Keep your sunscreen, because now you need it more than ever.",
+   "Shower after heavy sweating to prevent rashes.",
+   "Make changes slowly, one product at a time."
+  ],
+  "prompts": [
+   "A heavy cream jar and a light gel bottle side by side",
+   "Sunlight streaming onto a bathroom shelf with plants",
+   "A shower head with soft water droplets, tiled wall",
+   "A single new skincare bottle with a ribbon on navy"
+  ],
+  "tags": "#skincareroutine #summerskincare #seasonchange"
+ }
+]
