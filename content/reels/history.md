@@ -149,3 +149,8 @@ Every Reel topic, so new batches never repeat one. `review.py` adds to this list
 | 2027-04-23 | Nail Care | Summer pedicure? Check the hygiene. |
 | 2027-04-24 | When To Worry | A rash that needs a doctor today. |
 | 2027-04-25 | Summer | Your summer skin checklist. |
+| 2027-04-26 | Mango Season | Rash around the mouth after mangoes? |
+| 2027-04-27 | Summer | In the AC all day? |
+| 2027-04-28 | Myth Or Fact | Does ice shrink your pores? |
+| 2027-04-29 | Summer | Working outdoors all day? |
+| 2027-04-30 | Sun Safety | New tablet, sudden sunburn? |

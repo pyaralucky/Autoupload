@@ -1,0 +1,207 @@
+[
+ {
+  "n": 146,
+  "slug": "mango-mouth-rash",
+  "label": "MANGO SEASON",
+  "hook": [
+   "Rash around the mouth",
+   "after *mangoes?*"
+  ],
+  "items": [
+   [
+    "The peel sap",
+    "Can irritate skin near the lips"
+   ],
+   [
+    "Peel and slice it",
+    "Instead of biting the skin"
+   ],
+   [
+    "Rinse after eating",
+    "Mouth and hands"
+   ]
+  ],
+  "note": [
+   "Swelling or trouble breathing?",
+   "*Get help at once*."
+  ],
+  "say": [
+   "Itchy rash around your mouth after mangoes?",
+   "The sap in the mango peel can irritate the lips for some people.",
+   "Peel the mango and eat it in slices, instead of biting the skin.",
+   "Rinse your mouth and hands with water after eating.",
+   "If your lips or face swell, or breathing is hard, get help at once."
+  ],
+  "prompts": [
+   "A wicker basket of ripe yellow mangoes on cream linen",
+   "A single mango with its peel partly removed on a brass plate",
+   "Neat mango slices in a white bowl with a small fork",
+   "A brass water jug and a folded cotton hand towel"
+  ],
+  "tags": "#mangoseason #summerskin #lipcare"
+ },
+ {
+  "n": 147,
+  "slug": "ac-dry-skin",
+  "label": "SUMMER",
+  "hook": [
+   "In the *AC*",
+   "all day?"
+  ],
+  "items": [
+   [
+    "Cool air is dry air",
+    "It pulls moisture from skin"
+   ],
+   [
+    "Moisturise twice a day",
+    "A light lotion is enough"
+   ],
+   [
+    "Sip water",
+    "Even if you don't feel thirsty"
+   ]
+  ],
+  "note": [
+   "Itchy, flaky patches?",
+   "*See a dermatologist*."
+  ],
+  "say": [
+   "Sitting in air conditioning all day?",
+   "Cool, dry air slowly pulls moisture out of your skin.",
+   "Use a light moisturiser in the morning and again at night.",
+   "Keep a bottle of water nearby and sip through the day.",
+   "If your skin stays itchy or flaky, see a dermatologist."
+  ],
+  "prompts": [
+   "A white wall air conditioner above a tidy desk with a plant",
+   "A light lotion pump bottle without a label on folded linen",
+   "A morning and night pair: lotion bottle beside a small brass lamp",
+   "A steel water bottle and a glass of water on a desk"
+  ],
+  "tags": "#airconditioning #dryskin #moisturiser"
+ },
+ {
+  "n": 148,
+  "slug": "ice-facial-myth",
+  "label": "MYTH OR FACT",
+  "hook": [
+   "Does *ice* shrink",
+   "your pores?"
+  ],
+  "items": [
+   [
+    "Only for a moment",
+    "Pores look smaller, then return"
+   ],
+   [
+    "Never directly on skin",
+    "Wrap ice in a soft cloth"
+   ],
+   [
+    "Short and gentle",
+    "A few seconds at a time"
+   ]
+  ],
+  "note": [
+   "Sensitive or red skin?",
+   "*Skip the ice*."
+  ],
+  "say": [
+   "Can rubbing ice on your face shrink your pores?",
+   "Only for a moment. Soon they look the same again.",
+   "Never put ice straight on the skin, wrap it in a soft cloth.",
+   "Keep it short and gentle, just a few seconds at a time.",
+   "If your skin is sensitive or turns red easily, it is better to skip the ice."
+  ],
+  "prompts": [
+   "Clear ice cubes in a small brass bowl",
+   "A close view of ice cubes melting on cream linen",
+   "Ice cubes wrapped in a soft white muslin cloth",
+   "A small wall clock beside a folded cotton towel"
+  ],
+  "tags": "#icefacial #pores #skincaremyths"
+ },
+ {
+  "n": 149,
+  "slug": "outdoor-work-heat",
+  "label": "SUMMER",
+  "hook": [
+   "Working *outdoors*",
+   "all day?"
+  ],
+  "items": [
+   [
+    "Cover up",
+    "Wide hat, loose full sleeves"
+   ],
+   [
+    "Reapply sunscreen",
+    "Every two to three hours"
+   ],
+   [
+    "Take shade breaks",
+    "And drink water often"
+   ]
+  ],
+  "note": [
+   "Blisters or a burn that won't settle?",
+   "*See a dermatologist*."
+  ],
+  "say": [
+   "Working outdoors all day in this heat?",
+   "Cover up with a wide hat and loose, light, full-sleeved clothes.",
+   "Reapply sunscreen on exposed skin every two to three hours.",
+   "Take short breaks in the shade, and drink water often.",
+   "If you get blisters or a burn that does not settle, see a dermatologist."
+  ],
+  "prompts": [
+   "A wide straw hat hanging on a wooden peg in bright sunlight",
+   "A loose light cotton full-sleeved shirt on a hanger",
+   "An unbranded sunscreen tube beside a pocket watch",
+   "A shaded bench under a tree with a clay water pot"
+  ],
+  "tags": "#outdoorwork #sunprotection #heatwave"
+ },
+ {
+  "n": 150,
+  "slug": "medicines-sun-sensitive",
+  "label": "SUN SAFETY",
+  "hook": [
+   "New tablet,",
+   "*sudden sunburn?*"
+  ],
+  "items": [
+   [
+    "Some medicines",
+    "Can make skin sun-sensitive"
+   ],
+   [
+    "Burning on exposed skin",
+    "Face, neck, arms, hands"
+   ],
+   [
+    "Don't stop on your own",
+    "Ask your doctor first"
+   ]
+  ],
+  "note": [
+   "Ask when you start",
+   "*a new medicine*."
+  ],
+  "say": [
+   "Started a new tablet and burning easily in the sun?",
+   "Some medicines can make the skin more sensitive to sunlight.",
+   "It often shows as a burn-like rash on the face, neck, arms and hands.",
+   "Do not stop the medicine on your own, ask your doctor first.",
+   "When you start a new medicine, ask whether you need extra sun care."
+  ],
+  "prompts": [
+   "A blister strip of plain white tablets beside a glass of water",
+   "Sunlight falling through a window onto cream linen",
+   "A folded cotton scarf and a pair of thin gloves",
+   "A small notebook and pen beside a tablet strip"
+  ],
+  "tags": "#sunsensitivity #medicines #sunsafety"
+ }
+]
