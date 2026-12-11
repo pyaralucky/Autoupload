@@ -1,0 +1,1232 @@
+[
+ {
+  "n": 116,
+  "slug": "face-flushing-heat",
+  "label": "REDNESS",
+  "hook": [
+   "Face turns *red*",
+   "in the heat?"
+  ],
+  "items": [
+   [
+    "Know your triggers",
+    "Heat, spicy food, hot drinks"
+   ],
+   [
+    "Be gentle",
+    "Mild cleanser, no scrubs"
+   ],
+   [
+    "Daily sunscreen",
+    "Sun is a common trigger"
+   ]
+  ],
+  "note": [
+   "Redness that *stays*?",
+   "It may be rosacea. Get checked."
+  ],
+  "say": [
+   "Does your face turn red and hot in the heat?",
+   "Common triggers are heat, spicy food and hot drinks.",
+   "Be gentle with your skin, using a mild cleanser and no scrubs.",
+   "Wear sunscreen daily, because sun is a common trigger too.",
+   "Redness that stays, or comes with bumps, may be rosacea, so get it checked."
+  ],
+  "prompts": [
+   "A glass of cool water with ice on a navy table",
+   "A small bowl of red chillies beside a brass spoon",
+   "A soft cotton pad and a mild cleanser bottle on linen",
+   "A wide-brimmed hat hanging on a hook in warm light"
+  ],
+  "tags": "#rosacea #redness #sensitiveskin"
+ },
+ {
+  "n": 117,
+  "slug": "eczema-in-summer",
+  "label": "ECZEMA",
+  "hook": [
+   "*Eczema* flaring",
+   "in the heat?"
+  ],
+  "items": [
+   [
+    "Sweat can trigger itch",
+    "Rinse it off soon"
+   ],
+   [
+    "Light moisturiser",
+    "Still every day"
+   ],
+   [
+    "Soft cotton clothes",
+    "No rough or tight fabrics"
+   ]
+  ],
+  "note": [
+   "*Oozing or crusting*?",
+   "See your dermatologist."
+  ],
+  "say": [
+   "Eczema flaring up in the summer heat?",
+   "Sweat can trigger itching, so rinse it off soon after.",
+   "Keep moisturising every day, with a lighter lotion if needed.",
+   "Wear soft, loose cotton, and avoid rough or tight fabrics.",
+   "If the skin oozes or crusts, see your dermatologist."
+  ],
+  "prompts": [
+   "A shower with soft water droplets against cream tiles",
+   "A plain lotion pump bottle on a navy tray",
+   "Soft folded cotton pyjamas on a bed",
+   "A ceiling fan seen from below in a bright room"
+  ],
+  "tags": "#eczema #atopicdermatitis #summerskin"
+ },
+ {
+  "n": 118,
+  "slug": "water-resistant-sunscreen",
+  "label": "SUNSCREEN",
+  "hook": [
+   "*Water-resistant*",
+   "is not waterproof."
+  ],
+  "items": [
+   [
+    "It lasts a set time",
+    "Usually 40 or 80 minutes"
+   ],
+   [
+    "Towels remove it",
+    "Reapply after drying off"
+   ],
+   [
+    "Sweat counts too",
+    "Reapply on long days out"
+   ]
+  ],
+  "note": [
+   "No sunscreen",
+   "is *sweat-proof*."
+  ],
+  "say": [
+   "Water-resistant sunscreen is not the same as waterproof.",
+   "It stays on for a set time in water or sweat, usually forty or eighty minutes.",
+   "Drying with a towel removes it, so reapply afterwards.",
+   "On long, sweaty days out, reapply every couple of hours.",
+   "No sunscreen stays on forever."
+  ],
+  "prompts": [
+   "An unbranded sunscreen bottle with water droplets on a navy surface",
+   "A sand timer on a cream linen tablecloth",
+   "A striped towel folded beside a pool edge, no people",
+   "A water bottle and sunglasses on a wooden bench"
+  ],
+  "tags": "#sunscreen #spf #summerskin"
+ },
+ {
+  "n": 119,
+  "slug": "sun-allergy-rash",
+  "label": "SUN ALLERGY",
+  "hook": [
+   "Itchy bumps after",
+   "*the first sunny days*?"
+  ],
+  "items": [
+   [
+    "It may be sun allergy",
+    "On arms, neck and chest"
+   ],
+   [
+    "Build up slowly",
+    "Short times outdoors at first"
+   ],
+   [
+    "Cover and protect",
+    "Clothing and sunscreen"
+   ]
+  ],
+  "note": [
+   "Keeps coming back?",
+   "A *dermatologist* can help."
+  ],
+  "say": [
+   "Itchy bumps on your arms or neck after the first sunny days?",
+   "It may be a sun allergy, which often appears on sun-exposed skin.",
+   "Some people do better by building up time outdoors slowly.",
+   "Cover up with light clothing, and use sunscreen.",
+   "If it keeps coming back, a dermatologist can help."
+  ],
+  "prompts": [
+   "Sunlight falling through a window onto a cream sofa",
+   "A light long-sleeved cotton shirt on a hanger",
+   "An unbranded sunscreen bottle beside a straw bag",
+   "A shaded garden bench under leafy trees"
+  ],
+  "tags": "#sunallergy #summerskin #sunprotection"
+ },
+ {
+  "n": 120,
+  "slug": "freckles-and-sun-spots",
+  "label": "SPOTS",
+  "hook": [
+   "New *brown spots*",
+   "on your face?"
+  ],
+  "items": [
+   [
+    "Sun brings them out",
+    "Freckles darken in summer"
+   ],
+   [
+    "Prevention works",
+    "Daily sunscreen and shade"
+   ],
+   [
+    "Treatments exist",
+    "After a doctor's check"
+   ]
+  ],
+  "note": [
+   "A spot that *changes*?",
+   "Get it checked."
+  ],
+  "say": [
+   "Noticed new brown spots on your face?",
+   "The sun often brings out freckles and sun spots, and darkens them in summer.",
+   "Daily sunscreen and shade help prevent new ones.",
+   "Treatments exist, but a dermatologist should check the spots first.",
+   "Any spot that grows, bleeds or changes needs a check."
+  ],
+  "prompts": [
+   "Dappled sunlight on a cream wall with leaf shadows",
+   "A brass hand mirror lying on navy velvet",
+   "An unbranded sunscreen tube on a sunny windowsill",
+   "A magnifying glass on a folded white cloth"
+  ],
+  "tags": "#freckles #sunspots #pigmentation"
+ },
+ {
+  "n": 121,
+  "slug": "sun-damaged-hair",
+  "label": "HAIR CARE",
+  "hook": [
+   "Summer sun",
+   "and *your hair*."
+  ],
+  "items": [
+   [
+    "Sun dries hair",
+    "And fades colour"
+   ],
+   [
+    "Cover it",
+    "A scarf, cap or umbrella"
+   ],
+   [
+    "Condition",
+    "After every wash"
+   ]
+  ],
+  "note": [
+   "Healthy scalp,",
+   "*healthy hair*."
+  ],
+  "say": [
+   "Strong summer sun affects your hair too.",
+   "It can dry the hair and fade colour.",
+   "Cover your hair with a scarf, cap or umbrella when outdoors.",
+   "Use a conditioner after every wash to protect the ends.",
+   "And keep your scalp clean, because sweat builds up quickly."
+  ],
+  "prompts": [
+   "A cotton scarf draped on a straw hat in sunlight",
+   "A plain conditioner bottle on a navy shelf",
+   "A wooden comb with a few strands of dark hair on linen",
+   "A cap hanging on a wooden peg"
+  ],
+  "tags": "#haircare #summerhair #sundamage"
+ },
+ {
+  "n": 122,
+  "slug": "lemon-and-sun-burns",
+  "label": "MYTH OR FACT",
+  "hook": [
+   "*Lemon on skin*,",
+   "then sun? Careful."
+  ],
+  "items": [
+   [
+    "It can burn",
+    "Lemon juice plus sunlight"
+   ],
+   [
+    "Dark streaks",
+    "That may last for weeks"
+   ],
+   [
+    "Wash your hands",
+    "After squeezing citrus outdoors"
+   ]
+  ],
+  "note": [
+   "Natural is not",
+   "*always gentle*."
+  ],
+  "say": [
+   "Lemon on your skin, and then sunlight? Be careful.",
+   "Lemon and lime juice can react with sunlight and burn the skin.",
+   "It can leave dark streaks that may last for weeks.",
+   "Wash your hands after squeezing citrus, especially outdoors.",
+   "Natural is not always gentle."
+  ],
+  "prompts": [
+   "Halved lemons and limes on a brass tray in bright sun",
+   "A glass of lemon water on a cream napkin",
+   "A bar of soap and a small towel beside a basin",
+   "A lemon tree branch against a navy wall"
+  ],
+  "tags": "#skinmyths #lemon #sunsafety"
+ },
+ {
+  "n": 123,
+  "slug": "impetigo-in-children",
+  "label": "CHILD SKIN",
+  "hook": [
+   "*Crusty sores*",
+   "around a child's nose?"
+  ],
+  "items": [
+   [
+    "It may be impetigo",
+    "A common skin infection"
+   ],
+   [
+    "It spreads easily",
+    "Separate towel, short nails"
+   ],
+   [
+    "Needs treatment",
+    "Not home remedies"
+   ]
+  ],
+  "note": [
+   "See a doctor",
+   "*early*."
+  ],
+  "say": [
+   "Crusty yellow sores around a child's nose or mouth?",
+   "It may be impetigo, a common skin infection in children.",
+   "It spreads easily, so give the child a separate towel and keep nails short.",
+   "It usually needs prescribed treatment, not home remedies.",
+   "See a doctor early, before it spreads."
+  ],
+  "prompts": [
+   "A small child's towel folded on a wooden shelf",
+   "A child's nail clipper beside a toy block",
+   "A box of tissues on a navy bedside table",
+   "A small bar of soap on a ceramic dish"
+  ],
+  "tags": "#impetigo #kidsskin #parenting"
+ },
+ {
+  "n": 124,
+  "slug": "chickenpox-skin-care",
+  "label": "CHICKENPOX",
+  "hook": [
+   "*Chickenpox* at home?",
+   "Care for the skin."
+  ],
+  "items": [
+   [
+    "Try not to scratch",
+    "Scratching leaves scars"
+   ],
+   [
+    "Keep it cool",
+    "Loose cotton, a cool bath"
+   ],
+   [
+    "Calamine may soothe",
+    "Ask your doctor first"
+   ]
+  ],
+  "note": [
+   "Fever, eye or chest problems?",
+   "*See a doctor*."
+  ],
+  "say": [
+   "Chickenpox at home this season? Care for the skin.",
+   "Try not to scratch, because scratching can leave scars.",
+   "Loose cotton clothes and a cool bath may ease the itch.",
+   "Your doctor may suggest calamine or other medicines.",
+   "High fever, eye problems or breathing trouble need a doctor quickly."
+  ],
+  "prompts": [
+   "A bottle of pink lotion with a cotton ball on a tray",
+   "Soft white cotton clothes folded on a bed",
+   "A bowl of cool water and a washcloth",
+   "A thermometer on a bedside table beside a glass of water"
+  ],
+  "tags": "#chickenpox #itchyskin #familyhealth"
+ },
+ {
+  "n": 125,
+  "slug": "swimming-pool-skin",
+  "label": "SWIMMING",
+  "hook": [
+   "Swimming this summer?",
+   "Protect *your skin*."
+  ],
+  "items": [
+   [
+    "Rinse after",
+    "Chlorine dries the skin"
+   ],
+   [
+    "Moisturise",
+    "Right after the shower"
+   ],
+   [
+    "Sunscreen outdoors",
+    "Water-resistant, reapply"
+   ]
+  ],
+  "note": [
+   "Itchy rash after swimming?",
+   "*Get it checked*."
+  ],
+  "say": [
+   "Swimming this summer? Protect your skin too.",
+   "Rinse off soon after, because chlorine dries the skin.",
+   "Moisturise right after your shower.",
+   "At outdoor pools, use a water-resistant sunscreen and reapply it after every swim.",
+   "An itchy rash after swimming should be checked by a dermatologist."
+  ],
+  "prompts": [
+   "Calm blue pool water with sunlight ripples, no people",
+   "A pair of swimming goggles on a striped towel",
+   "A plain moisturiser bottle on a poolside bench",
+   "A rolled towel and flip-flops on a tiled floor"
+  ],
+  "tags": "#swimming #summerskin #chlorine"
+ },
+ {
+  "n": 126,
+  "slug": "swimmers-hair",
+  "label": "HAIR CARE",
+  "hook": [
+   "Swimming and",
+   "*dry hair*?"
+  ],
+  "items": [
+   [
+    "Wet it first",
+    "Hair soaks up less pool water"
+   ],
+   [
+    "Wear a cap",
+    "It keeps most water out"
+   ],
+   [
+    "Rinse and condition",
+    "Straight after"
+   ]
+  ],
+  "note": [
+   "Three steps,",
+   "*softer hair*."
+  ],
+  "say": [
+   "Does swimming leave your hair dry and rough?",
+   "Wet your hair with tap water first, so it soaks up less pool water.",
+   "A swimming cap keeps most of the water out.",
+   "Rinse and condition your hair straight after swimming.",
+   "Three small steps, for softer hair."
+  ],
+  "prompts": [
+   "A silicone swimming cap on a poolside bench",
+   "A shower with water running against blue tiles",
+   "A conditioner bottle and comb on a white towel",
+   "Pool lanes seen from above in bright sun, no people"
+  ],
+  "tags": "#haircare #swimming #summerhair"
+ },
+ {
+  "n": 127,
+  "slug": "molluscum-in-children",
+  "label": "CHILD SKIN",
+  "hook": [
+   "Small *pearly bumps*",
+   "on a child's skin?"
+  ],
+  "items": [
+   [
+    "It may be molluscum",
+    "A common viral skin condition"
+   ],
+   [
+    "Spreads by contact",
+    "Separate towels, no scratching"
+   ],
+   [
+    "Do not squeeze",
+    "It can spread and scar"
+   ]
+  ],
+  "note": [
+   "A doctor can",
+   "*confirm and advise*."
+  ],
+  "say": [
+   "Small, shiny, pearly bumps on a child's skin?",
+   "It may be molluscum, a common viral skin condition in children.",
+   "It spreads by contact, so use separate towels and avoid scratching.",
+   "Do not squeeze the bumps, as that can spread them and leave marks.",
+   "A doctor can confirm it and advise whether treatment is needed."
+  ],
+  "prompts": [
+   "A child's towel and bath toy on a tiled shelf",
+   "Small smooth pearls scattered on navy velvet",
+   "A magnifying glass on a child's drawing paper, blank",
+   "A child's nail clipper on a folded cloth"
+  ],
+  "tags": "#molluscum #kidsskin #parenting"
+ },
+ {
+  "n": 128,
+  "slug": "cold-sores",
+  "label": "LIP CARE",
+  "hook": [
+   "Tingling, then",
+   "*blisters* on the lip?"
+  ],
+  "items": [
+   [
+    "It may be a cold sore",
+    "A common virus"
+   ],
+   [
+    "It spreads by contact",
+    "No sharing cups or towels"
+   ],
+   [
+    "Sun can trigger it",
+    "Use lip balm with SPF"
+   ]
+  ],
+  "note": [
+   "Frequent or *near the eye*?",
+   "See a doctor."
+  ],
+  "say": [
+   "Tingling, then small blisters on the lip?",
+   "It may be a cold sore, caused by a common virus.",
+   "It spreads by contact, so do not share cups, towels or kisses while it is active.",
+   "Strong sun can trigger it, so use a lip balm with SPF.",
+   "Frequent sores, or any near the eye, need a doctor."
+  ],
+  "prompts": [
+   "Two cups on a tray set apart from each other",
+   "An unbranded SPF lip balm on navy linen",
+   "A neatly folded personal hand towel on a hook",
+   "A glass of water and a tissue box on a desk"
+  ],
+  "tags": "#coldsores #lipcare #skinhealth"
+ },
+ {
+  "n": 129,
+  "slug": "corns-and-calluses",
+  "label": "FOOT CARE",
+  "hook": [
+   "Hard, *painful skin*",
+   "on your feet?"
+  ],
+  "items": [
+   [
+    "Friction causes it",
+    "Tight or hard footwear"
+   ],
+   [
+    "Comfortable shoes",
+    "Soft, well-fitting"
+   ],
+   [
+    "Do not cut it at home",
+    "Blades cause infections"
+   ]
+  ],
+  "note": [
+   "*Diabetes*? Always",
+   "see a doctor for foot problems."
+  ],
+  "say": [
+   "Hard, painful skin on your feet?",
+   "Corns and calluses come from friction, often from tight or hard footwear.",
+   "Choose soft, well-fitting shoes and sandals.",
+   "Do not cut them at home, as blades can cause infections.",
+   "If you have diabetes, always see a doctor for foot problems."
+  ],
+  "prompts": [
+   "A pair of soft leather sandals on a wooden floor",
+   "A pumice stone and a towel on a bath ledge",
+   "A shoe box with tissue paper and comfortable shoes",
+   "A foot cream jar on a navy tray"
+  ],
+  "tags": "#footcare #corns #diabetes"
+ },
+ {
+  "n": 130,
+  "slug": "pre-wedding-skin-plan",
+  "label": "WEDDING SEASON",
+  "hook": [
+   "Wedding coming up?",
+   "*Start early*."
+  ],
+  "items": [
+   [
+    "Begin months ahead",
+    "Treatments need time"
+   ],
+   [
+    "Nothing new last-minute",
+    "No new products in the final weeks"
+   ],
+   [
+    "Sleep and sunscreen",
+    "The basics still matter"
+   ]
+  ],
+  "note": [
+   "Plan with your",
+   "*dermatologist*."
+  ],
+  "say": [
+   "Have a wedding coming up? Start your skin plan early.",
+   "Treatments for acne or pigmentation need months, not days.",
+   "Try nothing new in the last few weeks before the big day.",
+   "Sleep well, and keep wearing sunscreen every day.",
+   "A dermatologist can help you plan the right timeline."
+  ],
+  "prompts": [
+   "Marigold garlands draped on a brass stand",
+   "A calendar with a ribbon bookmark on cream linen",
+   "Three simple skincare bottles on a navy vanity",
+   "A bedside lamp beside a neatly made bed"
+  ],
+  "tags": "#bridalskincare #weddingseason #skincareplan"
+ },
+ {
+  "n": 131,
+  "slug": "bleach-and-facials-caution",
+  "label": "WEDDING SEASON",
+  "hook": [
+   "Bleach or facial",
+   "*before an event*?"
+  ],
+  "items": [
+   [
+    "Bleach can irritate",
+    "Burning, redness, patches"
+   ],
+   [
+    "Patch test first",
+    "Days before, not hours"
+   ],
+   [
+    "Leave a gap",
+    "At least a week before the event"
+   ]
+  ],
+  "note": [
+   "Sensitive skin?",
+   "*Ask first*."
+  ],
+  "say": [
+   "Planning a bleach or facial before an event?",
+   "Bleach can irritate the skin, causing burning, redness or patches.",
+   "Always patch test a few days before, not on the day.",
+   "Leave at least a week between any facial and the event.",
+   "If your skin is sensitive, ask a dermatologist first."
+  ],
+  "prompts": [
+   "A small glass mixing bowl and spatula on a navy tray",
+   "A folded white facial towel with a sprig of jasmine",
+   "A calendar page with a gold ribbon, no writing",
+   "A cotton pad on a ceramic dish"
+  ],
+  "tags": "#facial #bleach #weddingseason"
+ },
+ {
+  "n": 132,
+  "slug": "waxing-threading-care",
+  "label": "HAIR REMOVAL",
+  "hook": [
+   "Bumps after",
+   "*waxing or threading*?"
+  ],
+  "items": [
+   [
+    "Clean skin before",
+    "And clean tools"
+   ],
+   [
+    "Calm it after",
+    "A cool compress, no makeup for hours"
+   ],
+   [
+    "Skip it",
+    "On active pimples or retinoid-treated skin"
+   ]
+  ],
+  "note": [
+   "*Pus-filled bumps*?",
+   "See a doctor."
+  ],
+  "say": [
+   "Getting bumps or redness after waxing or threading?",
+   "Start with clean skin, and make sure the tools are clean.",
+   "Afterwards, a cool compress helps, and skip makeup for a few hours.",
+   "Avoid waxing over active pimples or skin you treat with retinoids.",
+   "Pus-filled bumps need a doctor's advice."
+  ],
+  "prompts": [
+   "A spool of cotton thread on a navy surface",
+   "A small wax pot and wooden sticks on a tray",
+   "A cool damp cloth in a ceramic bowl",
+   "A clean tweezer on folded cream linen"
+  ],
+  "tags": "#waxing #threading #hairremoval"
+ },
+ {
+  "n": 133,
+  "slug": "makeup-in-the-heat",
+  "label": "MAKEUP",
+  "hook": [
+   "Makeup *melting*",
+   "in the heat?"
+  ],
+  "items": [
+   [
+    "Thin layers",
+    "Less product lasts longer"
+   ],
+   [
+    "Oil-free products",
+    "Gel moisturiser, light base"
+   ],
+   [
+    "Remove it fully",
+    "Every night, no exceptions"
+   ]
+  ],
+  "note": [
+   "Clean skin can",
+   "*breathe* better."
+  ],
+  "say": [
+   "Makeup melting in the summer heat?",
+   "Thin layers last longer than heavy ones, and look more natural.",
+   "Choose oil-free products, with a light gel moisturiser underneath.",
+   "Remove all makeup every night before bed, even when you are tired.",
+   "Clean skin overnight means fewer breakouts."
+  ],
+  "prompts": [
+   "A few makeup brushes standing in a brass cup",
+   "A light gel moisturiser jar beside a makeup sponge",
+   "Cotton pads and a cleansing water bottle on a tray",
+   "A vanity mirror with soft lights, no reflection of a person"
+  ],
+  "tags": "#makeup #summermakeup #acne"
+ },
+ {
+  "n": 134,
+  "slug": "bela-pana-and-skin",
+  "label": "PANA SANKRANTI",
+  "hook": [
+   "*Pana Sankranti*",
+   "and summer drinks."
+  ],
+  "items": [
+   [
+    "Enjoy the tradition",
+    "Cool drinks help in the heat"
+   ],
+   [
+    "Watch the sugar",
+    "Sweet drinks may affect acne for some"
+   ],
+   [
+    "Water first",
+    "Through the whole day"
+   ]
+  ],
+  "note": [
+   "Happy *Odia New Year*!",
+   "Stay cool."
+  ],
+  "say": [
+   "Happy Pana Sankranti, and welcome to the Odia New Year!",
+   "Cool traditional drinks are a lovely way to beat the heat.",
+   "Go easy on added sugar, which may affect acne for some people.",
+   "Keep plain water as your main drink through the day.",
+   "Stay cool, and look after your skin this summer."
+  ],
+  "prompts": [
+   "A brass glass of cool traditional fruit drink on a navy table",
+   "A wood apple cut open beside a clay pot",
+   "Mango leaves and marigolds arranged on cream linen",
+   "A clay water pot with a brass tumbler"
+  ],
+  "tags": "#panasankranti #odianewyear #summerskin"
+ },
+ {
+  "n": 135,
+  "slug": "heat-styling-hair",
+  "label": "HAIR CARE",
+  "hook": [
+   "Straightening or curling",
+   "*every day*?"
+  ],
+  "items": [
+   [
+    "Heat protectant",
+    "Before every use"
+   ],
+   [
+    "Lower the heat",
+    "And fewer passes"
+   ],
+   [
+    "Give rest days",
+    "Let hair recover"
+   ]
+  ],
+  "note": [
+   "Breakage is",
+   "*not hair fall*."
+  ],
+  "say": [
+   "Straightening or curling your hair every day?",
+   "Use a heat protectant before every use.",
+   "Lower the temperature, and pass over each section fewer times.",
+   "Give your hair rest days to recover.",
+   "Broken strands are damage, not hair fall from the root."
+  ],
+  "prompts": [
+   "A hair straightener resting on a heat mat, no logos",
+   "A spray bottle beside a wooden comb on navy linen",
+   "A soft hair tie and a silk scrunchie on a tray",
+   "A hair brush lying on a white towel"
+  ],
+  "tags": "#haircare #heatstyling #hairbreakage"
+ },
+ {
+  "n": 136,
+  "slug": "tight-hairstyles",
+  "label": "HAIR FALL",
+  "hook": [
+   "Hairline *thinning*",
+   "at the edges?"
+  ],
+  "items": [
+   [
+    "Tight styles pull",
+    "Buns, braids, ponytails"
+   ],
+   [
+    "Loosen and vary",
+    "Change the parting"
+   ],
+   [
+    "Soft ties",
+    "No rubber bands"
+   ]
+  ],
+  "note": [
+   "Caught early,",
+   "it can *recover*."
+  ],
+  "say": [
+   "Is your hairline thinning at the edges?",
+   "Tight buns, braids and ponytails pull on the roots over time.",
+   "Loosen your style, and change the parting often.",
+   "Use soft fabric ties instead of rubber bands.",
+   "Caught early, this kind of hair loss can recover, so see a dermatologist."
+  ],
+  "prompts": [
+   "Soft fabric scrunchies in muted colours on a tray",
+   "A loose braid of dark hair on cream linen, no person",
+   "A wide-tooth wooden comb on navy velvet",
+   "Hair pins arranged in a small brass dish"
+  ],
+  "tags": "#hairfall #tractionalopecia #haircare"
+ },
+ {
+  "n": 137,
+  "slug": "travel-skincare-kit",
+  "label": "TRAVEL",
+  "hook": [
+   "Holiday packing?",
+   "*Keep it simple*."
+  ],
+  "items": [
+   [
+    "The basics",
+    "Cleanser, moisturiser, sunscreen"
+   ],
+   [
+    "Your prescriptions",
+    "In your hand luggage"
+   ],
+   [
+    "Small extras",
+    "Lip balm, hand sanitiser"
+   ]
+  ],
+  "note": [
+   "Do not try *new products*",
+   "while travelling."
+  ],
+  "say": [
+   "Packing for the summer holidays? Keep your skin kit simple.",
+   "Take the basics: cleanser, moisturiser and sunscreen.",
+   "Keep any prescribed creams or medicines in your hand luggage.",
+   "Add a lip balm and hand sanitiser.",
+   "And do not start new products while you travel."
+  ],
+  "prompts": [
+   "A small travel pouch with three mini bottles on a navy surface",
+   "An open suitcase with folded clothes, no labels",
+   "A lip balm and hand sanitiser on a cream tray",
+   "A passport-sized notebook and sunglasses on linen"
+  ],
+  "tags": "#travelskincare #summerholidays #skincare"
+ },
+ {
+  "n": 138,
+  "slug": "beach-trip-skin",
+  "label": "BEACH",
+  "hook": [
+   "Heading to",
+   "*the beach*?"
+  ],
+  "items": [
+   [
+    "Sand and water reflect sun",
+    "You burn faster"
+   ],
+   [
+    "Reapply after swimming",
+    "And after towelling"
+   ],
+   [
+    "Shade and hats",
+    "Avoid midday hours"
+   ]
+  ],
+  "note": [
+   "Rinse off *salt and sand*",
+   "before bed."
+  ],
+  "say": [
+   "Heading to the beach this summer?",
+   "Sand and water reflect sunlight, so you burn faster.",
+   "Reapply sunscreen after swimming and after drying with a towel.",
+   "Use shade and a hat, and avoid the midday hours.",
+   "Rinse off salt and sand before bed."
+  ],
+  "prompts": [
+   "An empty beach umbrella on golden sand by calm sea",
+   "A straw hat and sunscreen bottle on a beach towel",
+   "Seashells on wet sand in soft light",
+   "An outdoor shower post on the beach at sunset, no people"
+  ],
+  "tags": "#beachskincare #sunprotection #summerholidays"
+ },
+ {
+  "n": 139,
+  "slug": "long-journey-skin",
+  "label": "TRAVEL",
+  "hook": [
+   "Long *journey*",
+   "ahead?"
+  ],
+  "items": [
+   [
+    "AC dries the skin",
+    "Moisturise on the way"
+   ],
+   [
+    "Sun through windows",
+    "Sunscreen on the window side"
+   ],
+   [
+    "Drink water",
+    "Small sips through the trip"
+   ]
+  ],
+  "note": [
+   "Arrive with",
+   "*comfortable skin*."
+  ],
+  "say": [
+   "A long train, bus or car journey ahead?",
+   "Air conditioning dries the skin, so carry a small moisturiser.",
+   "Sun comes through windows, so wear sunscreen on the window side.",
+   "Sip water through the journey.",
+   "Small habits help you arrive with comfortable skin."
+  ],
+  "prompts": [
+   "A train window with soft sunlight and a cushion, no people",
+   "A small travel moisturiser tube on a fold-down tray",
+   "A reusable water bottle in a seat pocket",
+   "A rolled travel pillow on navy fabric"
+  ],
+  "tags": "#travelskincare #dryskin #summerholidays"
+ },
+ {
+  "n": 140,
+  "slug": "head-lice-summer",
+  "label": "HEAD LICE",
+  "hook": [
+   "Child scratching",
+   "their *head* a lot?"
+  ],
+  "items": [
+   [
+    "Check for lice",
+    "A fine comb on wet hair"
+   ],
+   [
+    "Do not share",
+    "Combs, towels or caps"
+   ],
+   [
+    "Treat the household",
+    "Ask a doctor or pharmacist"
+   ]
+  ],
+  "note": [
+   "Lice are *not a sign*",
+   "of being dirty."
+  ],
+  "say": [
+   "Is your child scratching their head a lot?",
+   "Check for lice with a fine comb through wet hair.",
+   "Do not share combs, towels, pillows or caps.",
+   "Ask a doctor or pharmacist about treatment, and check the whole family.",
+   "Lice are common and are not a sign of being dirty."
+  ],
+  "prompts": [
+   "A fine-tooth metal comb on a white towel",
+   "Children's caps hanging on separate pegs",
+   "Two pillows in different pillowcases on a bed",
+   "A small bowl of water beside a comb on navy linen"
+  ],
+  "tags": "#headlice #kidshealth #parenting"
+ },
+ {
+  "n": 141,
+  "slug": "mosquito-repellent-safety",
+  "label": "BITES",
+  "hook": [
+   "Using *mosquito repellent*",
+   "on your skin?"
+  ],
+  "items": [
+   [
+    "Follow the label",
+    "Amount and age limits"
+   ],
+   [
+    "Not on cuts or rashes",
+    "Or near eyes and mouth"
+   ],
+   [
+    "Wash it off",
+    "When you come indoors"
+   ]
+  ],
+  "note": [
+   "Nets and *full sleeves*",
+   "help too."
+  ],
+  "say": [
+   "Using mosquito repellent on your skin this season?",
+   "Follow the label, including how much to use and age limits for children.",
+   "Do not apply it on cuts, rashes, or near the eyes and mouth.",
+   "Wash it off when you come indoors for the night.",
+   "Mosquito nets and full sleeves help too."
+  ],
+  "prompts": [
+   "A mosquito net draped over a bed in soft evening light",
+   "An unbranded spray bottle on a navy windowsill",
+   "A long-sleeved cotton shirt hanging by a window",
+   "A citronella candle glowing on a brass plate"
+  ],
+  "tags": "#mosquito #insectbites #summerskin"
+ },
+ {
+  "n": 142,
+  "slug": "sunscreen-storage-heat",
+  "label": "SUNSCREEN",
+  "hook": [
+   "Left your sunscreen",
+   "*in the car*?"
+  ],
+  "items": [
+   [
+    "Heat breaks it down",
+    "It may protect less"
+   ],
+   [
+    "Check the date",
+    "And the open-jar symbol"
+   ],
+   [
+    "Look and smell",
+    "Separated or odd? Replace it"
+   ]
+  ],
+  "note": [
+   "Store it",
+   "*cool and shaded*."
+  ],
+  "say": [
+   "Did you leave your sunscreen in a hot car?",
+   "Heat can break sunscreen down, so it may protect less.",
+   "Check the expiry date and the open-jar symbol on the pack.",
+   "If it has separated or smells different, replace it.",
+   "Store sunscreen somewhere cool and shaded."
+  ],
+  "prompts": [
+   "A car dashboard in bright sun with a closed glove box, no logos",
+   "An unbranded sunscreen tube in a shaded drawer",
+   "A magnifying glass over the crimped end of a blank tube",
+   "A cool pantry shelf with neatly arranged bottles"
+  ],
+  "tags": "#sunscreen #skincaretips #summerskin"
+ },
+ {
+  "n": 143,
+  "slug": "salon-pedicure-hygiene",
+  "label": "NAIL CARE",
+  "hook": [
+   "Summer *pedicure*?",
+   "Check the hygiene."
+  ],
+  "items": [
+   [
+    "Clean tools",
+    "Sterilised or your own"
+   ],
+   [
+    "Clean foot tubs",
+    "Cleaned between clients"
+   ],
+   [
+    "No cuticle cutting",
+    "It invites infection"
+   ]
+  ],
+  "note": [
+   "Discoloured, *thick nails* after?",
+   "See a doctor."
+  ],
+  "say": [
+   "Getting a pedicure for summer sandals? Check the hygiene first.",
+   "Tools should be sterilised, or bring your own.",
+   "Foot tubs should be cleaned between clients.",
+   "Ask them not to cut your cuticles, as that invites infection.",
+   "Thick or discoloured nails afterwards should be checked by a doctor."
+  ],
+  "prompts": [
+   "A sealed pouch of metal nail tools on a navy tray",
+   "A clean white foot basin with rose petals",
+   "A bottle of nail oil beside folded towels",
+   "A pair of open-toe sandals on a wooden floor"
+  ],
+  "tags": "#pedicure #nailcare #nailfungus"
+ },
+ {
+  "n": 144,
+  "slug": "rash-needs-doctor-today",
+  "label": "WHEN TO WORRY",
+  "hook": [
+   "A rash that needs",
+   "a doctor *today*."
+  ],
+  "items": [
+   [
+    "Rash with fever",
+    "Especially in children"
+   ],
+   [
+    "Swelling of lips or eyes",
+    "Or trouble breathing"
+   ],
+   [
+    "Blisters or peeling",
+    "Spreading quickly"
+   ]
+  ],
+  "note": [
+   "Do not wait.",
+   "*Get help quickly*."
+  ],
+  "say": [
+   "Some rashes need a doctor the same day.",
+   "A rash with fever, especially in a child, needs prompt care.",
+   "Swelling of the lips or eyes, or trouble breathing, is an emergency.",
+   "Blisters, peeling or a rash spreading quickly also needs help.",
+   "Do not wait, and do not treat these at home."
+  ],
+  "prompts": [
+   "A thermometer on a navy bedside table beside a glass of water",
+   "A phone face down beside car keys on a table",
+   "A first-aid box closed on a cream shelf, no symbols",
+   "An open doorway with bright light streaming in"
+  ],
+  "tags": "#skinrash #whentoseeadoctor #skinhealth"
+ },
+ {
+  "n": 145,
+  "slug": "summer-skin-checklist",
+  "label": "SUMMER",
+  "hook": [
+   "Your summer",
+   "*skin checklist*."
+  ],
+  "items": [
+   [
+    "Sunscreen and shade",
+    "Every day, reapply outdoors"
+   ],
+   [
+    "Shower after sweating",
+    "Then loose cotton"
+   ],
+   [
+    "Water and sleep",
+    "The simple basics"
+   ]
+  ],
+  "note": [
+   "Anything unusual?",
+   "*Ask your dermatologist*."
+  ],
+  "say": [
+   "Here is your summer skin checklist.",
+   "Sunscreen and shade every day, and reapply whenever you are outdoors.",
+   "Shower after heavy sweating, and wear loose cotton clothes.",
+   "Drink enough water through the day, and sleep well at night.",
+   "If anything on your skin looks unusual, ask your dermatologist."
+  ],
+  "prompts": [
+   "A checklist notepad with blank lines and a brass pen",
+   "An unbranded sunscreen bottle beside a straw hat",
+   "Loose white cotton clothes on a wooden rail",
+   "A clay water pot and a glass in warm afternoon light"
+  ],
+  "tags": "#summerskincare #skincareroutine #checklist"
+ }
+]
