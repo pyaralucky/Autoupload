@@ -1,197 +1,199 @@
 # Posts for review
 
-Batch of 2026-12-05: **19 new posts** (7 treatment explainers, 7 skin tips #13–19, 5 myth-vs-fact #8–12), each in **English** and **Odia**, all as swipeable carousels. Merge the pull request to queue them; nothing here is published before that.
+Batch of 2026-12-11: **19 new posts** (6 treatment explainers, 7 skin tips #20–26, 6 myth-vs-fact #13–18), each in **English** and **Odia**, all as swipeable carousels. Merge the pull request to queue them; nothing here is published before that.
 
 To drop a post, delete its two folders in `queue/` on this branch (the English one and the `+odia` one). To change wording, tell Claude what you want. **The Odia was written by Claude and needs your proofreading.**
 
-No photo of the doctor is in `content/photos/doctor/`, so this batch has no quote post. Add one there and the next batch can include it.
+Every treatment in the brief already had an explainer, so this week's six explainers take a new angle on treatments in the list (aftercare, preparation, melasma, the hair consultation, adult acne, lasers on Indian skin).
 
-## 1. Treatment explained: Acne scars: what can help
+No photo of the doctor is in `content/photos/doctor/`, so this batch has no quote post.
 
-<img src="../queue/auto-20261205-01-acne-scar-treatment/1.jpg" width="190"> <img src="../queue/auto-20261205-01-acne-scar-treatment/2.jpg" width="190"> <img src="../queue/auto-20261205-01-acne-scar-treatment/3.jpg" width="190"> <img src="../queue/auto-20261205-01-acne-scar-treatment/4.jpg" width="190"> <img src="../queue/auto-20261205-01-acne-scar-treatment/5.jpg" width="190">
+## 1. Treatment explained: After a chemical peel: caring for your skin
 
-<img src="../queue/auto-20261205-01-acne-scar-treatment%2Bodia/1.jpg" width="190"> <img src="../queue/auto-20261205-01-acne-scar-treatment%2Bodia/2.jpg" width="190"> <img src="../queue/auto-20261205-01-acne-scar-treatment%2Bodia/3.jpg" width="190"> <img src="../queue/auto-20261205-01-acne-scar-treatment%2Bodia/4.jpg" width="190"> <img src="../queue/auto-20261205-01-acne-scar-treatment%2Bodia/5.jpg" width="190">
+<img src="../queue/auto-20261211-01-chemical-peel-aftercare/1.jpg" width="190"> <img src="../queue/auto-20261211-01-chemical-peel-aftercare/2.jpg" width="190"> <img src="../queue/auto-20261211-01-chemical-peel-aftercare/3.jpg" width="190"> <img src="../queue/auto-20261211-01-chemical-peel-aftercare/4.jpg" width="190"> <img src="../queue/auto-20261211-01-chemical-peel-aftercare/5.jpg" width="190">
 
-> Acne scars are common and can be improved. The right method depends on the type of scar, your skin type and whether acne is still active. Swipe through for what scars are, how they are treated and what to expect. A dermatologist should assess your skin before treatment is chosen.
+<img src="../queue/auto-20261211-01-chemical-peel-aftercare%2Bodia/1.jpg" width="190"> <img src="../queue/auto-20261211-01-chemical-peel-aftercare%2Bodia/2.jpg" width="190"> <img src="../queue/auto-20261211-01-chemical-peel-aftercare%2Bodia/3.jpg" width="190"> <img src="../queue/auto-20261211-01-chemical-peel-aftercare%2Bodia/4.jpg" width="190"> <img src="../queue/auto-20261211-01-chemical-peel-aftercare%2Bodia/5.jpg" width="190">
+
+> The days after a chemical peel matter as much as the peel itself. Gentle care, a plain moisturiser and daily sunscreen help the skin settle, while picking at flakes or using strong products can cause marks. Swipe through for what is normal, what helps and what to avoid. Your dermatologist will give aftercare suited to your peel.
 > 
-> #acnescars #acnescartreatment #acne #scartreatment #skincare #skincaretips #healthyskin #dermatology #dermatologist
+> #chemicalpeel #peelaftercare #skinpeel #aftercare #skincare #skincaretips #healthyskin #dermatology #dermatologist
 
-## 2. Skin tip #13: Don't lick dry lips
+## 2. Skin tip #20: Wear cotton under wool
 
-<img src="../queue/auto-20261205-02-dont-lick-dry-lips/1.jpg" width="250"> <img src="../queue/auto-20261205-02-dont-lick-dry-lips/2.jpg" width="250"> <img src="../queue/auto-20261205-02-dont-lick-dry-lips/3.jpg" width="250">
+<img src="../queue/auto-20261211-02-cotton-under-woollens/1.jpg" width="250"> <img src="../queue/auto-20261211-02-cotton-under-woollens/2.jpg" width="250"> <img src="../queue/auto-20261211-02-cotton-under-woollens/3.jpg" width="250">
 
-<img src="../queue/auto-20261205-02-dont-lick-dry-lips%2Bodia/1.jpg" width="250"> <img src="../queue/auto-20261205-02-dont-lick-dry-lips%2Bodia/2.jpg" width="250"> <img src="../queue/auto-20261205-02-dont-lick-dry-lips%2Bodia/3.jpg" width="250">
+<img src="../queue/auto-20261211-02-cotton-under-woollens%2Bodia/1.jpg" width="250"> <img src="../queue/auto-20261211-02-cotton-under-woollens%2Bodia/2.jpg" width="250"> <img src="../queue/auto-20261211-02-cotton-under-woollens%2Bodia/3.jpg" width="250">
 
-> Winter air dries the lips quickly, and licking them only makes it worse because saliva evaporates and pulls moisture away. Apply a plain, fragrance-free lip balm or petroleum jelly through the day and before bed. Cracks that do not heal, or sores at the corners of the mouth, should be checked by a dermatologist.
+> Sweaters and shawls keep us warm, but rough wool rubbing on dry winter skin often starts an itch. A thin cotton layer underneath protects the skin, especially for children and people with eczema. An itch that does not settle with simple care should be checked by a dermatologist.
 > 
-> #lipcare #drylips #chappedlips #winterskincare #skincare #skincaretips #healthyskin #dermatology #dermatologist
+> #winterskincare #dryskin #itchyskin #eczema #skincare #skincaretips #healthyskin #dermatology #dermatologist
 
-## 3. Myth vs fact #8: Natural or herbal products cannot harm the skin
+## 3. Myth vs fact #13: Plucking a grey hair makes more grow back
 
-<img src="../queue/auto-20261205-03-natural-means-safe/1.jpg" width="250"> <img src="../queue/auto-20261205-03-natural-means-safe/2.jpg" width="250"> <img src="../queue/auto-20261205-03-natural-means-safe/3.jpg" width="250">
+<img src="../queue/auto-20261211-03-plucking-grey-hair/1.jpg" width="250"> <img src="../queue/auto-20261211-03-plucking-grey-hair/2.jpg" width="250"> <img src="../queue/auto-20261211-03-plucking-grey-hair/3.jpg" width="250">
 
-<img src="../queue/auto-20261205-03-natural-means-safe%2Bodia/1.jpg" width="250"> <img src="../queue/auto-20261205-03-natural-means-safe%2Bodia/2.jpg" width="250"> <img src="../queue/auto-20261205-03-natural-means-safe%2Bodia/3.jpg" width="250">
+<img src="../queue/auto-20261211-03-plucking-grey-hair%2Bodia/1.jpg" width="250"> <img src="../queue/auto-20261211-03-plucking-grey-hair%2Bodia/2.jpg" width="250"> <img src="../queue/auto-20261211-03-plucking-grey-hair%2Bodia/3.jpg" width="250">
 
-> Many of the strongest skin irritants come from plants. Herbal and home-made products can cause rashes and allergies just like any other product. Patch test before using something new, and if a rash develops, stop and see a dermatologist.
+> Pulling out a grey hair will not make the hairs around it turn grey. Each hair grows from its own root, but plucking the same spot again and again can damage it and thin the hair. Greying very early is worth discussing with a doctor.
 > 
-> #naturalskincare #herbal #skinallergy #skincaremyths #mythvsfact #skincare #skincaretips #healthyskin #dermatology #dermatologist
+> #greyhair #hairmyths #haircare #mythvsfact #skincare #skincaretips #healthyskin #dermatology #dermatologist
 
-## 4. Treatment explained: Laser toning and resurfacing, explained
+## 4. Treatment explained: Before laser hair reduction: how to prepare
 
-<img src="../queue/auto-20261205-04-laser-toning/1.jpg" width="190"> <img src="../queue/auto-20261205-04-laser-toning/2.jpg" width="190"> <img src="../queue/auto-20261205-04-laser-toning/3.jpg" width="190"> <img src="../queue/auto-20261205-04-laser-toning/4.jpg" width="190"> <img src="../queue/auto-20261205-04-laser-toning/5.jpg" width="190">
+<img src="../queue/auto-20261211-04-laser-hair-reduction-prep/1.jpg" width="190"> <img src="../queue/auto-20261211-04-laser-hair-reduction-prep/2.jpg" width="190"> <img src="../queue/auto-20261211-04-laser-hair-reduction-prep/3.jpg" width="190"> <img src="../queue/auto-20261211-04-laser-hair-reduction-prep/4.jpg" width="190"> <img src="../queue/auto-20261211-04-laser-hair-reduction-prep/5.jpg" width="190">
 
-<img src="../queue/auto-20261205-04-laser-toning%2Bodia/1.jpg" width="190"> <img src="../queue/auto-20261205-04-laser-toning%2Bodia/2.jpg" width="190"> <img src="../queue/auto-20261205-04-laser-toning%2Bodia/3.jpg" width="190"> <img src="../queue/auto-20261205-04-laser-toning%2Bodia/4.jpg" width="190"> <img src="../queue/auto-20261205-04-laser-toning%2Bodia/5.jpg" width="190">
+<img src="../queue/auto-20261211-04-laser-hair-reduction-prep%2Bodia/1.jpg" width="190"> <img src="../queue/auto-20261211-04-laser-hair-reduction-prep%2Bodia/2.jpg" width="190"> <img src="../queue/auto-20261211-04-laser-hair-reduction-prep%2Bodia/3.jpg" width="190"> <img src="../queue/auto-20261211-04-laser-hair-reduction-prep%2Bodia/4.jpg" width="190"> <img src="../queue/auto-20261211-04-laser-hair-reduction-prep%2Bodia/5.jpg" width="190">
 
-> Laser toning and resurfacing use medical lasers to work on uneven tone, dark patches, texture and some scars. Different lasers suit different skin types and concerns. Swipe through for what they do and what a session involves. A dermatologist should assess your skin before any laser treatment.
+> Good preparation makes laser hair reduction safer and more effective. Shaving instead of waxing, avoiding a fresh tan and telling your doctor about medicines all help. Swipe through for how to prepare. Suitability and the number of sessions are decided after an assessment by the dermatologist.
 > 
-> #lasertoning #laserresurfacing #lasertreatment #pigmentation #skincare #skincaretips #healthyskin #dermatology #dermatologist
+> #laserhairreduction #laserhairremoval #hairremoval #laser #skincare #skincaretips #healthyskin #dermatology #dermatologist
 
-## 5. Skin tip #14: Care for your heels at night
+## 5. Skin tip #21: Pat your skin dry
 
-<img src="../queue/auto-20261205-05-cracked-heels-winter/1.jpg" width="250"> <img src="../queue/auto-20261205-05-cracked-heels-winter/2.jpg" width="250"> <img src="../queue/auto-20261205-05-cracked-heels-winter/3.jpg" width="250">
+<img src="../queue/auto-20261211-05-pat-dry-dont-rub/1.jpg" width="250"> <img src="../queue/auto-20261211-05-pat-dry-dont-rub/2.jpg" width="250"> <img src="../queue/auto-20261211-05-pat-dry-dont-rub/3.jpg" width="250">
 
-<img src="../queue/auto-20261205-05-cracked-heels-winter%2Bodia/1.jpg" width="250"> <img src="../queue/auto-20261205-05-cracked-heels-winter%2Bodia/2.jpg" width="250"> <img src="../queue/auto-20261205-05-cracked-heels-winter%2Bodia/3.jpg" width="250">
+<img src="../queue/auto-20261211-05-pat-dry-dont-rub%2Bodia/1.jpg" width="250"> <img src="../queue/auto-20261211-05-pat-dry-dont-rub%2Bodia/2.jpg" width="250"> <img src="../queue/auto-20261211-05-pat-dry-dont-rub%2Bodia/3.jpg" width="250">
 
-> Dry winter air and open footwear leave the heels rough and cracked. A thick moisturiser at night, sealed in with cotton socks, softens them over a few days. Deep, painful or bleeding cracks, or cracks in people with diabetes, should be seen by a doctor.
+> How you dry your skin matters as much as how you wash it. Rubbing hard with a towel strips moisture and irritates the skin, while gentle patting keeps it calm. Use a soft towel of your own and wash it often.
 > 
-> #crackedheels #footcare #dryskin #winterskincare #skincare #skincaretips #healthyskin #dermatology #dermatologist
+> #gentleskincare #sensitiveskin #skincarehabits #dryskin #skincare #skincaretips #healthyskin #dermatology #dermatologist
 
-## 6. Myth vs fact #9: Dandruff means a dry scalp, so oiling will cure it
+## 6. Myth vs fact #14: The right cream will make stretch marks disappear
 
-<img src="../queue/auto-20261205-06-dandruff-dry-scalp/1.jpg" width="250"> <img src="../queue/auto-20261205-06-dandruff-dry-scalp/2.jpg" width="250"> <img src="../queue/auto-20261205-06-dandruff-dry-scalp/3.jpg" width="250">
+<img src="../queue/auto-20261211-06-stretch-mark-creams/1.jpg" width="250"> <img src="../queue/auto-20261211-06-stretch-mark-creams/2.jpg" width="250"> <img src="../queue/auto-20261211-06-stretch-mark-creams/3.jpg" width="250">
 
-<img src="../queue/auto-20261205-06-dandruff-dry-scalp%2Bodia/1.jpg" width="250"> <img src="../queue/auto-20261205-06-dandruff-dry-scalp%2Bodia/2.jpg" width="250"> <img src="../queue/auto-20261205-06-dandruff-dry-scalp%2Bodia/3.jpg" width="250">
+<img src="../queue/auto-20261211-06-stretch-mark-creams%2Bodia/1.jpg" width="250"> <img src="../queue/auto-20261211-06-stretch-mark-creams%2Bodia/2.jpg" width="250"> <img src="../queue/auto-20261211-06-stretch-mark-creams%2Bodia/3.jpg" width="250">
 
-> Dandruff is not simply dryness. It is linked to a yeast that lives on the scalp, and thick oil left on for hours can make it worse. Medicated shampoos usually help. Severe flaking, redness or itching that does not settle should be assessed by a dermatologist.
+> Stretch marks appear when the skin stretches quickly, in pregnancy, growth spurts or weight change. Creams sold as stretch-mark removers cannot erase them, though early red marks respond better than old white ones. A dermatologist can explain realistic options.
 > 
-> #dandruff #scalpcare #haircare #skincaremyths #mythvsfact #skincare #skincaretips #healthyskin #dermatology #dermatologist
+> #stretchmarks #skinmyths #mythvsfact #bodyskincare #skincare #skincaretips #healthyskin #dermatology #dermatologist
 
-## 7. Treatment explained: PRP and GFC for hair: how they work
+## 7. Treatment explained: Melasma: why it needs patient care
 
-<img src="../queue/auto-20261205-07-prp-gfc-hair/1.jpg" width="190"> <img src="../queue/auto-20261205-07-prp-gfc-hair/2.jpg" width="190"> <img src="../queue/auto-20261205-07-prp-gfc-hair/3.jpg" width="190"> <img src="../queue/auto-20261205-07-prp-gfc-hair/4.jpg" width="190"> <img src="../queue/auto-20261205-07-prp-gfc-hair/5.jpg" width="190">
+<img src="../queue/auto-20261211-07-melasma-treatment/1.jpg" width="190"> <img src="../queue/auto-20261211-07-melasma-treatment/2.jpg" width="190"> <img src="../queue/auto-20261211-07-melasma-treatment/3.jpg" width="190"> <img src="../queue/auto-20261211-07-melasma-treatment/4.jpg" width="190"> <img src="../queue/auto-20261211-07-melasma-treatment/5.jpg" width="190">
 
-<img src="../queue/auto-20261205-07-prp-gfc-hair%2Bodia/1.jpg" width="190"> <img src="../queue/auto-20261205-07-prp-gfc-hair%2Bodia/2.jpg" width="190"> <img src="../queue/auto-20261205-07-prp-gfc-hair%2Bodia/3.jpg" width="190"> <img src="../queue/auto-20261205-07-prp-gfc-hair%2Bodia/4.jpg" width="190"> <img src="../queue/auto-20261205-07-prp-gfc-hair%2Bodia/5.jpg" width="190">
+<img src="../queue/auto-20261211-07-melasma-treatment%2Bodia/1.jpg" width="190"> <img src="../queue/auto-20261211-07-melasma-treatment%2Bodia/2.jpg" width="190"> <img src="../queue/auto-20261211-07-melasma-treatment%2Bodia/3.jpg" width="190"> <img src="../queue/auto-20261211-07-melasma-treatment%2Bodia/4.jpg" width="190"> <img src="../queue/auto-20261211-07-melasma-treatment%2Bodia/5.jpg" width="190">
 
-> PRP and GFC use growth factors from your own blood to support hair in pattern thinning. They are one option among several, and they work best when the cause of hair loss has been identified. Swipe through for how they work and what to expect. A dermatologist should examine your scalp before treatment is chosen.
+> Melasma is one of the most common reasons for dark patches on the face, especially in women. It can be controlled with the right plan, but it needs patience and steady sun protection because it can return. Swipe through for what it is, how it is treated and why it comes back. A dermatologist should assess your skin before treatment is chosen.
 > 
-> #prp #gfc #hairloss #hairthinning #haircare #skincare #skincaretips #healthyskin #dermatology #dermatologist
+> #melasma #pigmentation #darkpatches #hyperpigmentation #skincare #skincaretips #healthyskin #dermatology #dermatologist
 
-## 8. Skin tip #15: Use enough sunscreen
+## 8. Skin tip #22: Clean your phone screen
 
-<img src="../queue/auto-20261205-08-how-much-sunscreen/1.jpg" width="250"> <img src="../queue/auto-20261205-08-how-much-sunscreen/2.jpg" width="250"> <img src="../queue/auto-20261205-08-how-much-sunscreen/3.jpg" width="250">
+<img src="../queue/auto-20261211-08-clean-phone-screen/1.jpg" width="250"> <img src="../queue/auto-20261211-08-clean-phone-screen/2.jpg" width="250"> <img src="../queue/auto-20261211-08-clean-phone-screen/3.jpg" width="250">
 
-<img src="../queue/auto-20261205-08-how-much-sunscreen%2Bodia/1.jpg" width="250"> <img src="../queue/auto-20261205-08-how-much-sunscreen%2Bodia/2.jpg" width="250"> <img src="../queue/auto-20261205-08-how-much-sunscreen%2Bodia/3.jpg" width="250">
+<img src="../queue/auto-20261211-08-clean-phone-screen%2Bodia/1.jpg" width="250"> <img src="../queue/auto-20261211-08-clean-phone-screen%2Bodia/2.jpg" width="250"> <img src="../queue/auto-20261211-08-clean-phone-screen%2Bodia/3.jpg" width="250">
 
-> The SPF on the label is measured with a generous layer. A thin smear gives much less protection. A simple guide: two finger-lengths of sunscreen for the face and neck, every morning.
+> If breakouts keep appearing on the side you hold your phone, the screen may be part of the reason. Wipe it daily and use earphones or the speaker for long calls. Acne that persists should be assessed by a dermatologist.
+> 
+> #acne #pimples #acnetips #skincarehabits #skincare #skincaretips #healthyskin #dermatology #dermatologist
+
+## 9. Myth vs fact #15: Hot water opens pores and cold water closes them
+
+<img src="../queue/auto-20261211-09-pores-open-close/1.jpg" width="250"> <img src="../queue/auto-20261211-09-pores-open-close/2.jpg" width="250"> <img src="../queue/auto-20261211-09-pores-open-close/3.jpg" width="250">
+
+<img src="../queue/auto-20261211-09-pores-open-close%2Bodia/1.jpg" width="250"> <img src="../queue/auto-20261211-09-pores-open-close%2Bodia/2.jpg" width="250"> <img src="../queue/auto-20261211-09-pores-open-close%2Bodia/3.jpg" width="250">
+
+> Pores are simply openings for oil and hair, and they do not open or shut with temperature. Their size depends mostly on genes, oiliness and age. Gentle cleansing and daily sunscreen keep them looking their best, and a dermatologist can advise on large pores or blackheads.
+> 
+> #pores #openpores #skinmyths #mythvsfact #skincare #skincaretips #healthyskin #dermatology #dermatologist
+
+## 10. Treatment explained: Hair and scalp check: what happens at the clinic
+
+<img src="../queue/auto-20261211-10-hair-scalp-check/1.jpg" width="190"> <img src="../queue/auto-20261211-10-hair-scalp-check/2.jpg" width="190"> <img src="../queue/auto-20261211-10-hair-scalp-check/3.jpg" width="190"> <img src="../queue/auto-20261211-10-hair-scalp-check/4.jpg" width="190"> <img src="../queue/auto-20261211-10-hair-scalp-check/5.jpg" width="190">
+
+<img src="../queue/auto-20261211-10-hair-scalp-check%2Bodia/1.jpg" width="190"> <img src="../queue/auto-20261211-10-hair-scalp-check%2Bodia/2.jpg" width="190"> <img src="../queue/auto-20261211-10-hair-scalp-check%2Bodia/3.jpg" width="190"> <img src="../queue/auto-20261211-10-hair-scalp-check%2Bodia/4.jpg" width="190"> <img src="../queue/auto-20261211-10-hair-scalp-check%2Bodia/5.jpg" width="190">
+
+> Hair fall has many possible causes, so a hair consultation starts with finding the reason. Expect questions about your health and habits, a close look at the scalp and sometimes blood tests. Swipe through for what happens at the clinic. Treatment is chosen only after the dermatologist has assessed you.
+> 
+> #hairfall #hairloss #scalpcare #hairtreatment #skincare #skincaretips #healthyskin #dermatology #dermatologist
+
+## 11. Skin tip #23: Sleep is skincare too
+
+<img src="../queue/auto-20261211-11-sleep-is-skincare/1.jpg" width="250"> <img src="../queue/auto-20261211-11-sleep-is-skincare/2.jpg" width="250"> <img src="../queue/auto-20261211-11-sleep-is-skincare/3.jpg" width="250">
+
+<img src="../queue/auto-20261211-11-sleep-is-skincare%2Bodia/1.jpg" width="250"> <img src="../queue/auto-20261211-11-sleep-is-skincare%2Bodia/2.jpg" width="250"> <img src="../queue/auto-20261211-11-sleep-is-skincare%2Bodia/3.jpg" width="250">
+
+> No cream can make up for regular short nights. Good sleep gives the skin time to repair, and helps with stress-related breakouts too. Aim for a regular bedtime and seven to nine hours a night.
+> 
+> #sleep #beautysleep #darkcircles #healthyhabits #skincare #skincaretips #healthyskin #dermatology #dermatologist
+
+## 12. Myth vs fact #16: Expensive skincare always works better
+
+<img src="../queue/auto-20261211-12-expensive-is-better/1.jpg" width="250"> <img src="../queue/auto-20261211-12-expensive-is-better/2.jpg" width="250"> <img src="../queue/auto-20261211-12-expensive-is-better/3.jpg" width="250">
+
+<img src="../queue/auto-20261211-12-expensive-is-better%2Bodia/1.jpg" width="250"> <img src="../queue/auto-20261211-12-expensive-is-better%2Bodia/2.jpg" width="250"> <img src="../queue/auto-20261211-12-expensive-is-better%2Bodia/3.jpg" width="250">
+
+> A higher price often pays for fragrance, packaging and advertising rather than results. Simple, affordable products with the right ingredients, used every day, work well for most skin. If you are unsure what suits you, a dermatologist can help you build a routine.
+> 
+> #skincareroutine #skinmyths #mythvsfact #simpleskincare #skincare #skincaretips #healthyskin #dermatology #dermatologist
+
+## 13. Treatment explained: Acne after 25: treating adult acne
+
+<img src="../queue/auto-20261211-13-adult-acne-treatment/1.jpg" width="190"> <img src="../queue/auto-20261211-13-adult-acne-treatment/2.jpg" width="190"> <img src="../queue/auto-20261211-13-adult-acne-treatment/3.jpg" width="190"> <img src="../queue/auto-20261211-13-adult-acne-treatment/4.jpg" width="190"> <img src="../queue/auto-20261211-13-adult-acne-treatment/5.jpg" width="190">
+
+<img src="../queue/auto-20261211-13-adult-acne-treatment%2Bodia/1.jpg" width="190"> <img src="../queue/auto-20261211-13-adult-acne-treatment%2Bodia/2.jpg" width="190"> <img src="../queue/auto-20261211-13-adult-acne-treatment%2Bodia/3.jpg" width="190"> <img src="../queue/auto-20261211-13-adult-acne-treatment%2Bodia/4.jpg" width="190"> <img src="../queue/auto-20261211-13-adult-acne-treatment%2Bodia/5.jpg" width="190">
+
+> Acne does not always end with the teenage years. In adults it is often linked to hormones, stress or products used on the skin and hair, so finding the trigger matters. Swipe through for why it happens, how it is treated and what to expect. A dermatologist should assess your skin before treatment is chosen.
+> 
+> #adultacne #acne #acnetreatment #hormonalacne #skincare #skincaretips #healthyskin #dermatology #dermatologist
+
+## 14. Skin tip #24: Apply sunscreen 15 minutes before going out
+
+<img src="../queue/auto-20261211-14-sunscreen-15-minutes/1.jpg" width="250"> <img src="../queue/auto-20261211-14-sunscreen-15-minutes/2.jpg" width="250"> <img src="../queue/auto-20261211-14-sunscreen-15-minutes/3.jpg" width="250">
+
+<img src="../queue/auto-20261211-14-sunscreen-15-minutes%2Bodia/1.jpg" width="250"> <img src="../queue/auto-20261211-14-sunscreen-15-minutes%2Bodia/2.jpg" width="250"> <img src="../queue/auto-20261211-14-sunscreen-15-minutes%2Bodia/3.jpg" width="250">
+
+> Sunscreen works best when it has settled on the skin before you step out. Make it the last step of your morning routine, then give it about fifteen minutes before make-up or going outside. Reapply when you are out for long.
 > 
 > #sunscreen #spf #sunprotection #skincareroutine #skincare #skincaretips #healthyskin #dermatology #dermatologist
 
-## 9. Myth vs fact #10: Shaving makes hair grow back thicker and darker
+## 15. Myth vs fact #17: Psoriasis spreads by touch
 
-<img src="../queue/auto-20261205-09-shaving-thicker-hair/1.jpg" width="250"> <img src="../queue/auto-20261205-09-shaving-thicker-hair/2.jpg" width="250"> <img src="../queue/auto-20261205-09-shaving-thicker-hair/3.jpg" width="250">
+<img src="../queue/auto-20261211-15-psoriasis-not-contagious/1.jpg" width="250"> <img src="../queue/auto-20261211-15-psoriasis-not-contagious/2.jpg" width="250"> <img src="../queue/auto-20261211-15-psoriasis-not-contagious/3.jpg" width="250">
 
-<img src="../queue/auto-20261205-09-shaving-thicker-hair%2Bodia/1.jpg" width="250"> <img src="../queue/auto-20261205-09-shaving-thicker-hair%2Bodia/2.jpg" width="250"> <img src="../queue/auto-20261205-09-shaving-thicker-hair%2Bodia/3.jpg" width="250">
+<img src="../queue/auto-20261211-15-psoriasis-not-contagious%2Bodia/1.jpg" width="250"> <img src="../queue/auto-20261211-15-psoriasis-not-contagious%2Bodia/2.jpg" width="250"> <img src="../queue/auto-20261211-15-psoriasis-not-contagious%2Bodia/3.jpg" width="250">
 
-> This is one of the oldest beauty myths. Shaving trims hair at the skin's surface; it cannot reach the root, so it cannot change how thick, dark or fast hair grows. Shave with a clean, sharp razor in the direction of hair growth to reduce irritation.
+> People with psoriasis often face stares and avoidance because others fear it will spread. It will not: psoriasis comes from the immune system, not from germs. Kindness helps, and so does seeing a dermatologist, because good control is possible.
 > 
-> #shaving #hairremoval #bodyhair #skincaremyths #mythvsfact #skincare #skincaretips #healthyskin #dermatology #dermatologist
+> #psoriasis #psoriasisawareness #skinmyths #mythvsfact #skincare #skincaretips #healthyskin #dermatology #dermatologist
 
-## 10. Treatment explained: Anti-wrinkle injections, explained
+## 16. Treatment explained: Laser on Indian skin: is it safe?
 
-<img src="../queue/auto-20261205-10-anti-wrinkle-injections/1.jpg" width="190"> <img src="../queue/auto-20261205-10-anti-wrinkle-injections/2.jpg" width="190"> <img src="../queue/auto-20261205-10-anti-wrinkle-injections/3.jpg" width="190"> <img src="../queue/auto-20261205-10-anti-wrinkle-injections/4.jpg" width="190"> <img src="../queue/auto-20261205-10-anti-wrinkle-injections/5.jpg" width="190">
+<img src="../queue/auto-20261211-16-laser-on-indian-skin/1.jpg" width="190"> <img src="../queue/auto-20261211-16-laser-on-indian-skin/2.jpg" width="190"> <img src="../queue/auto-20261211-16-laser-on-indian-skin/3.jpg" width="190"> <img src="../queue/auto-20261211-16-laser-on-indian-skin/4.jpg" width="190"> <img src="../queue/auto-20261211-16-laser-on-indian-skin/5.jpg" width="190">
 
-<img src="../queue/auto-20261205-10-anti-wrinkle-injections%2Bodia/1.jpg" width="190"> <img src="../queue/auto-20261205-10-anti-wrinkle-injections%2Bodia/2.jpg" width="190"> <img src="../queue/auto-20261205-10-anti-wrinkle-injections%2Bodia/3.jpg" width="190"> <img src="../queue/auto-20261205-10-anti-wrinkle-injections%2Bodia/4.jpg" width="190"> <img src="../queue/auto-20261205-10-anti-wrinkle-injections%2Bodia/5.jpg" width="190">
+<img src="../queue/auto-20261211-16-laser-on-indian-skin%2Bodia/1.jpg" width="190"> <img src="../queue/auto-20261211-16-laser-on-indian-skin%2Bodia/2.jpg" width="190"> <img src="../queue/auto-20261211-16-laser-on-indian-skin%2Bodia/3.jpg" width="190"> <img src="../queue/auto-20261211-16-laser-on-indian-skin%2Bodia/4.jpg" width="190"> <img src="../queue/auto-20261211-16-laser-on-indian-skin%2Bodia/5.jpg" width="190">
 
-> Anti-wrinkle injections soften lines that form when the face moves, such as forehead and frown lines. The effect is temporary and builds over a few days. Swipe through for what they are and what a session involves. They should only be given by a trained doctor after an assessment.
+> Many people worry that lasers are not meant for Indian skin. Brown skin does need more care, because it reacts more easily with dark or light patches, but the right laser and settings make treatment possible. Swipe through for why skin type matters and what makes laser safer. A dermatologist should assess you before any laser treatment.
 > 
-> #antiwrinkle #wrinkletreatment #finelines #aestheticdermatology #skincare #skincaretips #healthyskin #dermatology #dermatologist
+> #lasertreatment #indianskin #brownskin #laserskincare #skincare #skincaretips #healthyskin #dermatology #dermatologist
 
-## 11. Skin tip #16: Sensitive skin? Choose fragrance-free
+## 17. Skin tip #25: Wash make-up brushes every week
 
-<img src="../queue/auto-20261205-11-fragrance-free-sensitive/1.jpg" width="250"> <img src="../queue/auto-20261205-11-fragrance-free-sensitive/2.jpg" width="250"> <img src="../queue/auto-20261205-11-fragrance-free-sensitive/3.jpg" width="250">
+<img src="../queue/auto-20261211-17-wash-makeup-brushes/1.jpg" width="250"> <img src="../queue/auto-20261211-17-wash-makeup-brushes/2.jpg" width="250"> <img src="../queue/auto-20261211-17-wash-makeup-brushes/3.jpg" width="250">
 
-<img src="../queue/auto-20261205-11-fragrance-free-sensitive%2Bodia/1.jpg" width="250"> <img src="../queue/auto-20261205-11-fragrance-free-sensitive%2Bodia/2.jpg" width="250"> <img src="../queue/auto-20261205-11-fragrance-free-sensitive%2Bodia/3.jpg" width="250">
+<img src="../queue/auto-20261211-17-wash-makeup-brushes%2Bodia/1.jpg" width="250"> <img src="../queue/auto-20261211-17-wash-makeup-brushes%2Bodia/2.jpg" width="250"> <img src="../queue/auto-20261211-17-wash-makeup-brushes%2Bodia/3.jpg" width="250">
 
-> Fragrance makes products pleasant to use, but it is one of the commonest reasons skin reacts with redness, itching or stinging. If your skin is sensitive, simple fragrance-free products are usually a safer choice. A rash that keeps coming back should be assessed by a dermatologist.
+> Make-up tools touch your face every day and quietly collect oil and bacteria. Wash brushes and sponges weekly with a mild cleanser, let them dry fully, and do not share them. Breakouts that persist should be assessed by a dermatologist.
 > 
-> #sensitiveskin #fragrancefree #skinallergy #gentleskincare #skincare #skincaretips #healthyskin #dermatology #dermatologist
+> #makeupbrushes #makeuphygiene #acne #skincarehabits #skincare #skincaretips #healthyskin #dermatology #dermatologist
 
-## 12. Myth vs fact #11: A high SPF means you don't need to reapply
+## 18. Myth vs fact #18: Washing your face many times a day controls oily skin
 
-<img src="../queue/auto-20261205-12-high-spf-all-day/1.jpg" width="250"> <img src="../queue/auto-20261205-12-high-spf-all-day/2.jpg" width="250"> <img src="../queue/auto-20261205-12-high-spf-all-day/3.jpg" width="250">
+<img src="../queue/auto-20261211-18-washing-oily-skin/1.jpg" width="250"> <img src="../queue/auto-20261211-18-washing-oily-skin/2.jpg" width="250"> <img src="../queue/auto-20261211-18-washing-oily-skin/3.jpg" width="250">
 
-<img src="../queue/auto-20261205-12-high-spf-all-day%2Bodia/1.jpg" width="250"> <img src="../queue/auto-20261205-12-high-spf-all-day%2Bodia/2.jpg" width="250"> <img src="../queue/auto-20261205-12-high-spf-all-day%2Bodia/3.jpg" width="250">
+<img src="../queue/auto-20261211-18-washing-oily-skin%2Bodia/1.jpg" width="250"> <img src="../queue/auto-20261211-18-washing-oily-skin%2Bodia/2.jpg" width="250"> <img src="../queue/auto-20261211-18-washing-oily-skin%2Bodia/3.jpg" width="250">
 
-> A higher SPF filters more UV rays, but it does not last longer on the skin. Sweat, water, rubbing and time remove every sunscreen. When you are outdoors, reapply every two to three hours and after swimming or heavy sweating.
+> Shiny skin tempts many people to wash again and again, but stripping the skin leaves it dry and irritated without reducing oil. Twice a day with a mild cleanser and a light, oil-free moisturiser works better. Persistent oiliness with acne can be assessed by a dermatologist.
 > 
-> #sunscreen #spf #sunprotection #skincaremyths #mythvsfact #skincare #skincaretips #healthyskin #dermatology #dermatologist
+> #oilyskin #facewash #skinmyths #mythvsfact #skincare #skincaretips #healthyskin #dermatology #dermatologist
 
-## 13. Treatment explained: Dermal fillers: what they do
+## 19. Skin tip #26: Keep nails short and clean
 
-<img src="../queue/auto-20261205-13-dermal-fillers/1.jpg" width="190"> <img src="../queue/auto-20261205-13-dermal-fillers/2.jpg" width="190"> <img src="../queue/auto-20261205-13-dermal-fillers/3.jpg" width="190"> <img src="../queue/auto-20261205-13-dermal-fillers/4.jpg" width="190"> <img src="../queue/auto-20261205-13-dermal-fillers/5.jpg" width="190">
+<img src="../queue/auto-20261211-19-keep-nails-short/1.jpg" width="250"> <img src="../queue/auto-20261211-19-keep-nails-short/2.jpg" width="250"> <img src="../queue/auto-20261211-19-keep-nails-short/3.jpg" width="250">
 
-<img src="../queue/auto-20261205-13-dermal-fillers%2Bodia/1.jpg" width="190"> <img src="../queue/auto-20261205-13-dermal-fillers%2Bodia/2.jpg" width="190"> <img src="../queue/auto-20261205-13-dermal-fillers%2Bodia/3.jpg" width="190"> <img src="../queue/auto-20261205-13-dermal-fillers%2Bodia/4.jpg" width="190"> <img src="../queue/auto-20261205-13-dermal-fillers%2Bodia/5.jpg" width="190">
+<img src="../queue/auto-20261211-19-keep-nails-short%2Bodia/1.jpg" width="250"> <img src="../queue/auto-20261211-19-keep-nails-short%2Bodia/2.jpg" width="250"> <img src="../queue/auto-20261211-19-keep-nails-short%2Bodia/3.jpg" width="250">
 
-> Dermal fillers restore volume and soften deep folds. Most are made of hyaluronic acid, which the body slowly absorbs over time. Swipe through for what they are used for and what to expect. Fillers should only be given by a trained doctor after an assessment.
+> Scratching is hard to resist, but long or dirty nails break the skin and can turn a simple itch into an infection. Keep nails short and clean, especially for children. A persistent or spreading itch needs a proper diagnosis.
 > 
-> #dermalfillers #fillers #hyaluronicacid #aestheticdermatology #skincare #skincaretips #healthyskin #dermatology #dermatologist
-
-## 14. Skin tip #17: Wash soon after sweating
-
-<img src="../queue/auto-20261205-14-wash-after-sweating/1.jpg" width="250"> <img src="../queue/auto-20261205-14-wash-after-sweating/2.jpg" width="250"> <img src="../queue/auto-20261205-14-wash-after-sweating/3.jpg" width="250">
-
-<img src="../queue/auto-20261205-14-wash-after-sweating%2Bodia/1.jpg" width="250"> <img src="../queue/auto-20261205-14-wash-after-sweating%2Bodia/2.jpg" width="250"> <img src="../queue/auto-20261205-14-wash-after-sweating%2Bodia/3.jpg" width="250">
-
-> Exercise is good for you and your skin, but sweat, oil and dirt left sitting on the skin can block pores. Change out of damp clothes and rinse with a mild cleanser soon after a workout. Breakouts that persist despite this should be assessed by a dermatologist.
-> 
-> #workoutskincare #acne #bodyacne #skincarehabits #skincare #skincaretips #healthyskin #dermatology #dermatologist
-
-## 15. Myth vs fact #12: Mixed creams from the chemist clear ringworm
-
-<img src="../queue/auto-20261205-15-steroid-mixed-creams-ringworm/1.jpg" width="250"> <img src="../queue/auto-20261205-15-steroid-mixed-creams-ringworm/2.jpg" width="250"> <img src="../queue/auto-20261205-15-steroid-mixed-creams-ringworm/3.jpg" width="250">
-
-<img src="../queue/auto-20261205-15-steroid-mixed-creams-ringworm%2Bodia/1.jpg" width="250"> <img src="../queue/auto-20261205-15-steroid-mixed-creams-ringworm%2Bodia/2.jpg" width="250"> <img src="../queue/auto-20261205-15-steroid-mixed-creams-ringworm%2Bodia/3.jpg" width="250">
-
-> Fungal infections such as ringworm are common in our climate. Creams that mix an antifungal with a steroid are widely sold, but the steroid can make the infection spread and become harder to treat. An itchy, ring-shaped or spreading rash should be diagnosed and treated by a dermatologist.
-> 
-> #ringworm #fungalinfection #steroidcream #skincaremyths #mythvsfact #skincare #skincaretips #healthyskin #dermatology #dermatologist
-
-## 16. Treatment explained: Moles, warts and skin tags: removal explained
-
-<img src="../queue/auto-20261205-16-mole-wart-skin-tag-removal/1.jpg" width="190"> <img src="../queue/auto-20261205-16-mole-wart-skin-tag-removal/2.jpg" width="190"> <img src="../queue/auto-20261205-16-mole-wart-skin-tag-removal/3.jpg" width="190"> <img src="../queue/auto-20261205-16-mole-wart-skin-tag-removal/4.jpg" width="190"> <img src="../queue/auto-20261205-16-mole-wart-skin-tag-removal/5.jpg" width="190">
-
-<img src="../queue/auto-20261205-16-mole-wart-skin-tag-removal%2Bodia/1.jpg" width="190"> <img src="../queue/auto-20261205-16-mole-wart-skin-tag-removal%2Bodia/2.jpg" width="190"> <img src="../queue/auto-20261205-16-mole-wart-skin-tag-removal%2Bodia/3.jpg" width="190"> <img src="../queue/auto-20261205-16-mole-wart-skin-tag-removal%2Bodia/4.jpg" width="190"> <img src="../queue/auto-20261205-16-mole-wart-skin-tag-removal%2Bodia/5.jpg" width="190">
-
-> Moles, warts and skin tags are common and can usually be removed with a short clinic procedure. Each is treated differently, and a mole that is changing must be examined first. Swipe through for how removal works and what to expect. Please do not try to cut, tie or burn a growth at home.
-> 
-> #moleremoval #wartremoval #skintagremoval #skincheck #skincare #skincaretips #healthyskin #dermatology #dermatologist
-
-## 17. Skin tip #18: Keep towels and razors personal
-
-<img src="../queue/auto-20261205-17-dont-share-towels/1.jpg" width="250"> <img src="../queue/auto-20261205-17-dont-share-towels/2.jpg" width="250"> <img src="../queue/auto-20261205-17-dont-share-towels/3.jpg" width="250">
-
-<img src="../queue/auto-20261205-17-dont-share-towels%2Bodia/1.jpg" width="250"> <img src="../queue/auto-20261205-17-dont-share-towels%2Bodia/2.jpg" width="250"> <img src="../queue/auto-20261205-17-dont-share-towels%2Bodia/3.jpg" width="250">
-
-> Ringworm and other skin infections pass easily from one person to another through damp, shared towels and razors. Give every family member their own towel and dry towels fully, in sunlight if possible. An itchy, spreading rash should be checked by a dermatologist rather than treated with creams bought over the counter.
-> 
-> #ringworm #fungalinfection #hygiene #skininfection #skincare #skincaretips #healthyskin #dermatology #dermatologist
-
-## 18. Treatment explained: Laser tattoo removal: how it works
-
-<img src="../queue/auto-20261205-18-laser-tattoo-removal/1.jpg" width="190"> <img src="../queue/auto-20261205-18-laser-tattoo-removal/2.jpg" width="190"> <img src="../queue/auto-20261205-18-laser-tattoo-removal/3.jpg" width="190"> <img src="../queue/auto-20261205-18-laser-tattoo-removal/4.jpg" width="190"> <img src="../queue/auto-20261205-18-laser-tattoo-removal/5.jpg" width="190">
-
-<img src="../queue/auto-20261205-18-laser-tattoo-removal%2Bodia/1.jpg" width="190"> <img src="../queue/auto-20261205-18-laser-tattoo-removal%2Bodia/2.jpg" width="190"> <img src="../queue/auto-20261205-18-laser-tattoo-removal%2Bodia/3.jpg" width="190"> <img src="../queue/auto-20261205-18-laser-tattoo-removal%2Bodia/4.jpg" width="190"> <img src="../queue/auto-20261205-18-laser-tattoo-removal%2Bodia/5.jpg" width="190">
-
-> Laser tattoo removal breaks ink into tiny particles that the body clears over time. How well a tattoo fades depends on its colours, depth and age, and on your skin type. Swipe through for how it works and what to expect. A dermatologist should assess the tattoo before treatment begins.
-> 
-> #tattooremoval #lasertattooremoval #lasertreatment #tattoo #skincare #skincaretips #healthyskin #dermatology #dermatologist
-
-## 19. Skin tip #19: Check the open-jar symbol
-
-<img src="../queue/auto-20261205-19-open-jar-symbol/1.jpg" width="250"> <img src="../queue/auto-20261205-19-open-jar-symbol/2.jpg" width="250"> <img src="../queue/auto-20261205-19-open-jar-symbol/3.jpg" width="250">
-
-<img src="../queue/auto-20261205-19-open-jar-symbol%2Bodia/1.jpg" width="250"> <img src="../queue/auto-20261205-19-open-jar-symbol%2Bodia/2.jpg" width="250"> <img src="../queue/auto-20261205-19-open-jar-symbol%2Bodia/3.jpg" width="250">
-
-> Skincare does not last forever once opened. Look for the open-jar symbol on the pack, and write the opening date on the lid. If a product smells, looks or feels different, it is safer to replace it.
-> 
-> #skincareproducts #expirydate #skincarehabits #skincare #skincaretips #healthyskin #dermatology #dermatologist
+> #itchyskin #nailcare #skininfection #skincarehabits #skincare #skincaretips #healthyskin #dermatology #dermatologist

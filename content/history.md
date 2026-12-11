@@ -45,3 +45,22 @@ Claude adds a line here for every post it creates, so topics are not repeated.
 - 2026-12-05 | Skin tip #18 | Keep towels and razors personal
 - 2026-12-05 | Treatment explained | Laser tattoo removal: how it works
 - 2026-12-05 | Skin tip #19 | Check the open-jar symbol
+- 2026-12-11 | Treatment explained | After a chemical peel: caring for your skin
+- 2026-12-11 | Skin tip #20 | Wear cotton under wool
+- 2026-12-11 | Myth vs fact #13 | Plucking a grey hair makes more grow back
+- 2026-12-11 | Treatment explained | Before laser hair reduction: how to prepare
+- 2026-12-11 | Skin tip #21 | Pat your skin dry
+- 2026-12-11 | Myth vs fact #14 | The right cream will make stretch marks disappear
+- 2026-12-11 | Treatment explained | Melasma: why it needs patient care
+- 2026-12-11 | Skin tip #22 | Clean your phone screen
+- 2026-12-11 | Myth vs fact #15 | Hot water opens pores and cold water closes them
+- 2026-12-11 | Treatment explained | Hair and scalp check: what happens at the clinic
+- 2026-12-11 | Skin tip #23 | Sleep is skincare too
+- 2026-12-11 | Myth vs fact #16 | Expensive skincare always works better
+- 2026-12-11 | Treatment explained | Acne after 25: treating adult acne
+- 2026-12-11 | Skin tip #24 | Apply sunscreen 15 minutes before going out
+- 2026-12-11 | Myth vs fact #17 | Psoriasis spreads by touch
+- 2026-12-11 | Treatment explained | Laser on Indian skin: is it safe?
+- 2026-12-11 | Skin tip #25 | Wash make-up brushes every week
+- 2026-12-11 | Myth vs fact #18 | Washing your face many times a day controls oily skin
+- 2026-12-11 | Skin tip #26 | Keep nails short and clean
