@@ -629,6 +629,8 @@ def _publish_item(item, clients, extra, config, env, session, root, base, index)
                 url = first_url if own else _story_url(item, root, base, first_url, session)
                 _share_story(client, url)
                 record["accounts"][name]["story"] = True
+                kind = "post picture" if url == first_url else "full-screen picture"
+                print(f"  Story on {name}: {kind}")
             except InstagramError as exc:
                 warnings.append(f"story ({name}): {exc}")
         page = extra.get(f"facebook:{name}")
