@@ -467,3 +467,19 @@ Claude adds a line here for every post it creates, so topics are not repeated.
 - 2026-12-11 | Myth vs fact #126 | Does rubbing a baby with gram flour remove hair and lighten skin?
 - 2026-12-11 | Skin tip #186 | Long drives? Sun comes through the side window
 - 2026-12-11 | Treatment explained | An itchy, wavy line moving under the skin
+- 2026-12-12 | Treatment explained | Lump under the skin? It may be a cyst
+- 2026-12-12 | Myth vs fact #127 | Multani mitti suits every skin type
+- 2026-12-12 | Skin tip #187 | Follow sanitiser with hand cream
+- 2026-12-12 | Treatment explained | Pimples on the back and chest? They can be treated
+- 2026-12-12 | Myth vs fact #128 | Rose water makes the skin fairer
+- 2026-12-12 | Skin tip #188 | Keep sunscreen cool and shaded
+- 2026-12-12 | Treatment explained | Pale patches in summer? Often a fungus
+- 2026-12-12 | Myth vs fact #129 | Water-resistant sunscreen lasts all day
+- 2026-12-12 | Skin tip #189 | Use fewer, lighter layers
+- 2026-12-12 | Treatment explained | Dark lips? Know the causes
+- 2026-12-12 | Myth vs fact #130 | Steaming your face opens and deep-cleans pores
+- 2026-12-12 | Skin tip #190 | Let towels dry fully
+- 2026-12-12 | Treatment explained | Microdermabrasion: a gentle skin polish
+- 2026-12-12 | Myth vs fact #131 | A turmeric face pack cures acne and dark spots
+- 2026-12-12 | Skin tip #191 | Look for three things
+- 2026-12-12 | Treatment explained | A soft, rubbery lump? It may be a lipoma
