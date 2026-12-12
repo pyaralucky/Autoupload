@@ -153,4 +153,20 @@ Every Reel topic, so new batches never repeat one. `review.py` adds to this list
 | 2027-04-27 | Summer | In the AC all day? |
 | 2027-04-28 | Myth Or Fact | Does ice shrink your pores? |
 | 2027-04-29 | Summer | Working outdoors all day? |
-| 2027-04-30 | Sun Safety | New tablet, sudden sunburn? |
+| 2027-04-30 | Sun Safety | Perfume on your neck, then the sun? |
+| 2027-05-01 | Acne | Pimples where your helmet strap rubs? |
+| 2027-05-02 | Sunscreen | Missing these spots with sunscreen? |
+| 2027-05-03 | Baby Skin | Tiny red bumps on your baby in the heat? |
+| 2027-05-04 | Summer | Itchy bumps after a sweaty workout? |
+| 2027-05-05 | Summer | Bathing three times a day? |
+| 2027-05-06 | Summer | Using powder for sweat? |
+| 2027-05-07 | Myth Or Fact | Does tomato remove a tan? |
+| 2027-05-08 | Sun Safety | Sunglasses protect your skin too. |
+| 2027-05-09 | Mother'S Day | Mother's Day: care for yourself too. |
+| 2027-05-10 | Pigmentation | Dark knees and elbows? |
+| 2027-05-11 | Skin Facts | Stretch marks: what helps? |
+| 2027-05-12 | Foot Care | Painful corner of the big toenail? |
+| 2027-05-13 | Summer | Touched a hairy caterpillar? |
+| 2027-05-14 | Wedding Season | Wedding next week? Try nothing new. |
+| 2027-05-15 | Summer | Your summer night routine. |
+| 2027-05-16 | Tattoo Care | New tattoo this summer? |
