@@ -20,6 +20,7 @@ There are about 2,400 slides, so the previews are split by month:
 - [February 2027](review-carousels/2027-02.md) (84 posts)
 - [March 2027](review-carousels/2027-03.md) (93 posts, including Holi skin-care posts on 14, 15 and 27 Mar)
 - [April 2027](review-carousels/2027-04.md) (90 posts)
+- [Early May 2027](review-carousels/2027-05.md) (16 posts, 1 to 6 May; added later from the last credits)
 
 ## Please check these medically first
 
