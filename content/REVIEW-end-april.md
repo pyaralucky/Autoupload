@@ -129,3 +129,5 @@ Video: [queue/2027-04-30-2000-reel-medicines-sun-sensitive.mp4](../queue/2027-04
 - Pictures are AI-generated (Higgsfield); the voice is an AI voice.
 
 - To drop a Reel, delete its `.mp4` and `.txt` in `queue/` on this branch before merging.
+
+> **Update:** the 30 April Reel above ("New tablet, sudden sunburn?") repeated a topic already queued for 2 March, so it was replaced by "Perfume on your neck, then the sun?" in the May batch (see REVIEW-may.md).
