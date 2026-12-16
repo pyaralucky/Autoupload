@@ -1,6 +1,6 @@
 # Upcoming posts
 
-1002 queued. Times are estimates in Asia/Kolkata.
+1000 queued. Times are estimates in Asia/Kolkata.
 
 ## Grid
 
@@ -340,36 +340,10 @@ Newest at the top left, as the profile grid will look once everything is posted.
 <tr><td><img src="queue/auto-20261211-18-washing-oily-skin%2Bodia/1.jpg" width="220" alt="auto-20261211-18-washing-oily-skin+odia"></td><td><img src="queue/auto-20261211-18-washing-oily-skin/1.jpg" width="220" alt="auto-20261211-18-washing-oily-skin"></td><td><img src="queue/auto-20261211-17-wash-makeup-brushes%2Bodia/1.jpg" width="220" alt="auto-20261211-17-wash-makeup-brushes+odia"></td></tr>
 <tr><td><img src="queue/auto-20261211-17-wash-makeup-brushes/1.jpg" width="220" alt="auto-20261211-17-wash-makeup-brushes"></td><td>🎬</td><td><img src="queue/auto-20261211-16-laser-on-indian-skin%2Bodia/1.jpg" width="220" alt="auto-20261211-16-laser-on-indian-skin+odia"></td></tr>
 <tr><td><img src="queue/auto-20261211-16-laser-on-indian-skin/1.jpg" width="220" alt="auto-20261211-16-laser-on-indian-skin"></td><td><img src="queue/auto-20261211-15-psoriasis-not-contagious%2Bodia/1.jpg" width="220" alt="auto-20261211-15-psoriasis-not-contagious+odia"></td><td><img src="queue/auto-20261211-15-psoriasis-not-contagious/1.jpg" width="220" alt="auto-20261211-15-psoriasis-not-contagious"></td></tr>
-<tr><td>🎬</td><td><img src="queue/auto-20261211-14-sunscreen-15-minutes%2Bodia/1.jpg" width="220" alt="auto-20261211-14-sunscreen-15-minutes+odia"></td><td><img src="queue/auto-20261211-14-sunscreen-15-minutes/1.jpg" width="220" alt="auto-20261211-14-sunscreen-15-minutes"></td></tr>
+<tr><td>🎬</td></tr>
 </table>
 
 ## Schedule
-
-### Wed 16 Dec 2026, 19:00 — auto-20261211-14-sunscreen-15-minutes
-
-_carousel × 3_
-
-<img src="queue/auto-20261211-14-sunscreen-15-minutes/1.jpg" width="320" alt="auto-20261211-14-sunscreen-15-minutes">
-
-> Sunscreen works best when it has settled on the skin before you step out. Make it the last step of your morning routine, then give it about fifteen minutes before make-up or going outside. Reapply when you are out for long.
-> 
-> #sunscreen #spf #sunprotection #skincareroutine #skincare #skincaretips #healthyskin #dermatology #dermatologist
-
-- Alt text: Skin tip carousel: Apply sunscreen 15 minutes before going out. Photograph of an unbranded sunscreen tube by a sunny window.
-
-### Wed 16 Dec 2026, 19:00 — auto-20261211-14-sunscreen-15-minutes+odia
-
-_carousel × 3_
-
-<img src="queue/auto-20261211-14-sunscreen-15-minutes%2Bodia/1.jpg" width="320" alt="auto-20261211-14-sunscreen-15-minutes+odia">
-
-> ବାହାରିବାର ୧୫ ମିନିଟ୍ ପୂର୍ବରୁ ସନସ୍କ୍ରିନ୍ ଲଗାନ୍ତୁ।
-> 
-> Sunscreen works best when it has settled on the skin before you step out. Make it the last step of your morning routine, then give it about fifteen minutes before make-up or going outside. Reapply when you are out for long.
-> 
-> #sunscreen #spf #sunprotection #skincareroutine #skincare #skincaretips #healthyskin #dermatology #dermatologist #odia
-
-- Alt text: Skin tip carousel: Apply sunscreen 15 minutes before going out. Photograph of an unbranded sunscreen tube by a sunny window. (Odia version)
 
 ### Thu 17 Dec 2026, 10:30 — 2026-12-16-2000-reel-diet-psoriasis.mp4
 
