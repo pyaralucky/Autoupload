@@ -1,6 +1,6 @@
 # Upcoming posts
 
-985 queued. Times are estimates in Asia/Kolkata.
+983 queued. Times are estimates in Asia/Kolkata.
 
 ## Grid
 
@@ -334,37 +334,10 @@ Newest at the top left, as the profile grid will look once everything is posted.
 <tr><td><img src="queue/auto-20261212-007-cradle-cap/1.jpg" width="220" alt="auto-20261212-007-cradle-cap"></td><td>🎬</td><td><img src="queue/auto-20261212-006-pregnancy-all-skincare-unsafe%2Bodia/1.jpg" width="220" alt="auto-20261212-006-pregnancy-all-skincare-unsafe+odia"></td></tr>
 <tr><td><img src="queue/auto-20261212-006-pregnancy-all-skincare-unsafe/1.jpg" width="220" alt="auto-20261212-006-pregnancy-all-skincare-unsafe"></td><td><img src="queue/auto-20261212-005-tinted-sunscreen%2Bodia/1.jpg" width="220" alt="auto-20261212-005-tinted-sunscreen+odia"></td><td><img src="queue/auto-20261212-005-tinted-sunscreen/1.jpg" width="220" alt="auto-20261212-005-tinted-sunscreen"></td></tr>
 <tr><td>🎬</td><td><img src="queue/auto-20261212-004-wound-care-scars%2Bodia/1.jpg" width="220" alt="auto-20261212-004-wound-care-scars+odia"></td><td><img src="queue/auto-20261212-004-wound-care-scars/1.jpg" width="220" alt="auto-20261212-004-wound-care-scars"></td></tr>
-<tr><td><img src="queue/auto-20261212-003-beard-oil-grows%2Bodia/1.jpg" width="220" alt="auto-20261212-003-beard-oil-grows+odia"></td><td><img src="queue/auto-20261212-003-beard-oil-grows/1.jpg" width="220" alt="auto-20261212-003-beard-oil-grows"></td><td><img src="queue/auto-20261212-002-conditioner-winter-hair%2Bodia/1.jpg" width="220" alt="auto-20261212-002-conditioner-winter-hair+odia"></td></tr>
-<tr><td><img src="queue/auto-20261212-002-conditioner-winter-hair/1.jpg" width="220" alt="auto-20261212-002-conditioner-winter-hair"></td></tr>
+<tr><td><img src="queue/auto-20261212-003-beard-oil-grows%2Bodia/1.jpg" width="220" alt="auto-20261212-003-beard-oil-grows+odia"></td><td><img src="queue/auto-20261212-003-beard-oil-grows/1.jpg" width="220" alt="auto-20261212-003-beard-oil-grows"></td></tr>
 </table>
 
 ## Schedule
-
-### Sat 19 Dec 2026, 10:30 — auto-20261212-002-conditioner-winter-hair
-
-_carousel × 3_
-
-<img src="queue/auto-20261212-002-conditioner-winter-hair/1.jpg" width="320" alt="auto-20261212-002-conditioner-winter-hair">
-
-> Cold, dry winter air can leave hair rough, frizzy and easy to break. Using a conditioner after every shampoo, rinsing with lukewarm water and cutting back on heat styling all help. Cover your hair on windy days. Hair fall or a flaky scalp that persists should be checked by a dermatologist.
-> 
-> #winterhaircare #haircare #dryhair #conditioner #skincare #skincaretips #healthyskin #dermatology #dermatologist
-
-- Alt text: Skin tip carousel: Use a conditioner after shampoo. Photograph of a conditioner bottle, a wide-tooth comb and a knitted scarf.
-
-### Sat 19 Dec 2026, 10:30 — auto-20261212-002-conditioner-winter-hair+odia
-
-_carousel × 3_
-
-<img src="queue/auto-20261212-002-conditioner-winter-hair%2Bodia/1.jpg" width="320" alt="auto-20261212-002-conditioner-winter-hair+odia">
-
-> ଶୀତରେ ସାମ୍ପୁ ପରେ କଣ୍ଡିସନର୍ ଲଗାଇ କେଶକୁ ନରମ ରଖନ୍ତୁ।
-> 
-> Cold, dry winter air can leave hair rough, frizzy and easy to break. Using a conditioner after every shampoo, rinsing with lukewarm water and cutting back on heat styling all help. Cover your hair on windy days. Hair fall or a flaky scalp that persists should be checked by a dermatologist.
-> 
-> #winterhaircare #haircare #dryhair #conditioner #skincare #skincaretips #healthyskin #dermatology #dermatologist #odia
-
-- Alt text: Skin tip carousel: Use a conditioner after shampoo. Photograph of a conditioner bottle, a wide-tooth comb and a knitted scarf. (Odia version)
 
 ### Sat 19 Dec 2026, 14:30 — auto-20261212-003-beard-oil-grows
 
