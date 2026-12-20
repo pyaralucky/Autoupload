@@ -1,6 +1,6 @@
 # Upcoming posts
 
-978 queued. Times are estimates in Asia/Kolkata.
+977 queued. Times are estimates in Asia/Kolkata.
 
 ## Grid
 
@@ -332,22 +332,10 @@ Newest at the top left, as the profile grid will look once everything is posted.
 <tr><td>🎬</td><td><img src="queue/auto-20261212-009-short-ingredient-list%2Bodia/1.jpg" width="220" alt="auto-20261212-009-short-ingredient-list+odia"></td><td><img src="queue/auto-20261212-009-short-ingredient-list/1.jpg" width="220" alt="auto-20261212-009-short-ingredient-list"></td></tr>
 <tr><td><img src="queue/auto-20261212-008-exercise-shower%2Bodia/1.jpg" width="220" alt="auto-20261212-008-exercise-shower+odia"></td><td><img src="queue/auto-20261212-008-exercise-shower/1.jpg" width="220" alt="auto-20261212-008-exercise-shower"></td><td>🎬</td></tr>
 <tr><td><img src="queue/auto-20261212-007-cradle-cap%2Bodia/1.jpg" width="220" alt="auto-20261212-007-cradle-cap+odia"></td><td><img src="queue/auto-20261212-007-cradle-cap/1.jpg" width="220" alt="auto-20261212-007-cradle-cap"></td><td><img src="queue/auto-20261212-006-pregnancy-all-skincare-unsafe%2Bodia/1.jpg" width="220" alt="auto-20261212-006-pregnancy-all-skincare-unsafe+odia"></td></tr>
-<tr><td><img src="queue/auto-20261212-006-pregnancy-all-skincare-unsafe/1.jpg" width="220" alt="auto-20261212-006-pregnancy-all-skincare-unsafe"></td><td><img src="queue/auto-20261212-005-tinted-sunscreen%2Bodia/1.jpg" width="220" alt="auto-20261212-005-tinted-sunscreen+odia"></td><td><img src="queue/auto-20261212-005-tinted-sunscreen/1.jpg" width="220" alt="auto-20261212-005-tinted-sunscreen"></td></tr>
+<tr><td><img src="queue/auto-20261212-006-pregnancy-all-skincare-unsafe/1.jpg" width="220" alt="auto-20261212-006-pregnancy-all-skincare-unsafe"></td><td><img src="queue/auto-20261212-005-tinted-sunscreen%2Bodia/1.jpg" width="220" alt="auto-20261212-005-tinted-sunscreen+odia"></td></tr>
 </table>
 
 ## Schedule
-
-### Sun 20 Dec 2026, 10:30 — auto-20261212-005-tinted-sunscreen
-
-_carousel × 3_
-
-<img src="queue/auto-20261212-005-tinted-sunscreen/1.jpg" width="320" alt="auto-20261212-005-tinted-sunscreen">
-
-> For people with melasma or other dark patches, protecting against visible light matters as well as UV. Tinted sunscreens containing iron oxides add that protection and can replace a light foundation. Pick a shade close to your skin and apply enough. A dermatologist can advise on treating pigmentation.
-> 
-> #tintedsunscreen #melasma #pigmentation #sunscreen #skincare #skincaretips #healthyskin #dermatology #dermatologist
-
-- Alt text: Skin tip carousel: Choose a tinted sunscreen. Photograph of a sunscreen tube with a swirl of beige tinted cream.
 
 ### Sun 20 Dec 2026, 10:30 — auto-20261212-005-tinted-sunscreen+odia
 
