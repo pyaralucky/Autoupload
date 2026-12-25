@@ -1,6 +1,6 @@
 # Upcoming posts
 
-944 queued. Times are estimates in Asia/Kolkata.
+942 queued. Times are estimates in Asia/Kolkata.
 
 ## Grid
 
@@ -321,36 +321,9 @@ Newest at the top left, as the profile grid will look once everything is posted.
 <tr><td><img src="queue/auto-20261212-023-read-the-leaflet%2Bodia/1.jpg" width="220" alt="auto-20261212-023-read-the-leaflet+odia"></td><td><img src="queue/auto-20261212-023-read-the-leaflet/1.jpg" width="220" alt="auto-20261212-023-read-the-leaflet"></td><td>🎬</td></tr>
 <tr><td><img src="queue/auto-20261212-022-menopause-skin%2Bodia/1.jpg" width="220" alt="auto-20261212-022-menopause-skin+odia"></td><td><img src="queue/auto-20261212-022-menopause-skin/1.jpg" width="220" alt="auto-20261212-022-menopause-skin"></td><td><img src="queue/auto-20261212-021-mustard-oil-baby%2Bodia/1.jpg" width="220" alt="auto-20261212-021-mustard-oil-baby+odia"></td></tr>
 <tr><td><img src="queue/auto-20261212-021-mustard-oil-baby/1.jpg" width="220" alt="auto-20261212-021-mustard-oil-baby"></td><td>🎬</td><td>🎬</td></tr>
-<tr><td><img src="queue/auto-20261212-020-salicylic-blackheads%2Bodia/1.jpg" width="220" alt="auto-20261212-020-salicylic-blackheads+odia"></td><td><img src="queue/auto-20261212-020-salicylic-blackheads/1.jpg" width="220" alt="auto-20261212-020-salicylic-blackheads"></td></tr>
 </table>
 
 ## Schedule
-
-### Fri 25 Dec 2026, 14:30 — auto-20261212-020-salicylic-blackheads
-
-_carousel × 3_
-
-<img src="queue/auto-20261212-020-salicylic-blackheads/1.jpg" width="320" alt="auto-20261212-020-salicylic-blackheads">
-
-> Salicylic acid dissolves in oil, so it can work inside clogged pores to loosen blackheads and whiteheads. Start with a face wash or leave-on product a few times a week, as it can dry the skin. People who are pregnant or allergic to aspirin should ask a doctor before using it on large areas. Acne that does not improve can be treated by a dermatologist.
-> 
-> #salicylicacid #blackheads #whiteheads #acnetips #skincare #skincaretips #healthyskin #dermatology #dermatologist
-
-- Alt text: Skin tip carousel: Try salicylic acid. Photograph of a face wash bottle and a small dropper bottle beside a towel.
-
-### Fri 25 Dec 2026, 14:30 — auto-20261212-020-salicylic-blackheads+odia
-
-_carousel × 3_
-
-<img src="queue/auto-20261212-020-salicylic-blackheads%2Bodia/1.jpg" width="320" alt="auto-20261212-020-salicylic-blackheads+odia">
-
-> ବ୍ଲାକହେଡ୍ ପାଇଁ ସପ୍ତାହରେ କିଛି ଥର ସାଲିସିଲିକ୍ ଏସିଡ୍ ବ୍ୟବହାର କରି ଦେଖନ୍ତୁ।
-> 
-> Salicylic acid dissolves in oil, so it can work inside clogged pores to loosen blackheads and whiteheads. Start with a face wash or leave-on product a few times a week, as it can dry the skin. People who are pregnant or allergic to aspirin should ask a doctor before using it on large areas. Acne that does not improve can be treated by a dermatologist.
-> 
-> #salicylicacid #blackheads #whiteheads #acnetips #skincare #skincaretips #healthyskin #dermatology #dermatologist #odia
-
-- Alt text: Skin tip carousel: Try salicylic acid. Photograph of a face wash bottle and a small dropper bottle beside a towel. (Odia version)
 
 ### Fri 25 Dec 2026, 19:00 — 2026-12-25-1630-reel-santas-best-gift.mp4
 
