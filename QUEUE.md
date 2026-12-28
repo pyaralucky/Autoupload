@@ -1,6 +1,6 @@
 # Upcoming posts
 
-922 queued. Times are estimates in Asia/Kolkata.
+920 queued. Times are estimates in Asia/Kolkata.
 
 ## Grid
 
@@ -313,37 +313,10 @@ Newest at the top left, as the profile grid will look once everything is posted.
 <tr><td>🎬</td><td><img src="queue/auto-20261212-033-white-patch-worms%2Bodia/1.jpg" width="220" alt="auto-20261212-033-white-patch-worms+odia"></td><td><img src="queue/auto-20261212-033-white-patch-worms/1.jpg" width="220" alt="auto-20261212-033-white-patch-worms"></td></tr>
 <tr><td><img src="queue/auto-20261212-032-cream-on-clean-dry-skin%2Bodia/1.jpg" width="220" alt="auto-20261212-032-cream-on-clean-dry-skin+odia"></td><td><img src="queue/auto-20261212-032-cream-on-clean-dry-skin/1.jpg" width="220" alt="auto-20261212-032-cream-on-clean-dry-skin"></td><td>🎬</td></tr>
 <tr><td><img src="queue/auto-20261212-031-comedone-extraction%2Bodia/1.jpg" width="220" alt="auto-20261212-031-comedone-extraction+odia"></td><td><img src="queue/auto-20261212-031-comedone-extraction/1.jpg" width="220" alt="auto-20261212-031-comedone-extraction"></td><td><img src="queue/auto-20261212-030-vitamin-c-storage%2Bodia/1.jpg" width="220" alt="auto-20261212-030-vitamin-c-storage+odia"></td></tr>
-<tr><td><img src="queue/auto-20261212-030-vitamin-c-storage/1.jpg" width="220" alt="auto-20261212-030-vitamin-c-storage"></td><td>🎬</td><td><img src="queue/auto-20261212-029-herbal-hair-dye-safe%2Bodia/1.jpg" width="220" alt="auto-20261212-029-herbal-hair-dye-safe+odia"></td></tr>
-<tr><td><img src="queue/auto-20261212-029-herbal-hair-dye-safe/1.jpg" width="220" alt="auto-20261212-029-herbal-hair-dye-safe"></td></tr>
+<tr><td><img src="queue/auto-20261212-030-vitamin-c-storage/1.jpg" width="220" alt="auto-20261212-030-vitamin-c-storage"></td><td>🎬</td></tr>
 </table>
 
 ## Schedule
-
-### Mon 28 Dec 2026, 19:00 — auto-20261212-029-herbal-hair-dye-safe
-
-_carousel × 3_
-
-<img src="queue/auto-20261212-029-herbal-hair-dye-safe/1.jpg" width="320" alt="auto-20261212-029-herbal-hair-dye-safe">
-
-> Words like herbal, natural or ammonia-free on a hair dye box do not mean it is allergy-free. Many such dyes still contain the chemicals most often behind hair dye allergy. Read the ingredients and do the allergy test before every use, even with a dye you have used before. Swelling of the face or eyes after dyeing needs urgent medical care.
-> 
-> #hairdye #hairdyeallergy #contactdermatitis #mythvsfact #skincare #skincaretips #healthyskin #dermatology #dermatologist
-
-- Alt text: Myth vs fact carousel: Herbal or ammonia-free hair dyes cannot cause allergy. Fact: many still contain the chemicals that most often cause hair dye allergy.
-
-### Mon 28 Dec 2026, 19:00 — auto-20261212-029-herbal-hair-dye-safe+odia
-
-_carousel × 3_
-
-<img src="queue/auto-20261212-029-herbal-hair-dye-safe%2Bodia/1.jpg" width="320" alt="auto-20261212-029-herbal-hair-dye-safe+odia">
-
-> ହର୍ବାଲ୍ ବା ଆମୋନିଆ-ମୁକ୍ତ କେଶ ରଙ୍ଗରେ ମଧ୍ୟ ଆଲର୍ଜି ହୋଇପାରେ।
-> 
-> Words like herbal, natural or ammonia-free on a hair dye box do not mean it is allergy-free. Many such dyes still contain the chemicals most often behind hair dye allergy. Read the ingredients and do the allergy test before every use, even with a dye you have used before. Swelling of the face or eyes after dyeing needs urgent medical care.
-> 
-> #hairdye #hairdyeallergy #contactdermatitis #mythvsfact #skincare #skincaretips #healthyskin #dermatology #dermatologist #odia
-
-- Alt text: Myth vs fact carousel: Herbal or ammonia-free hair dyes cannot cause allergy. Fact: many still contain the chemicals that most often cause hair dye allergy. (Odia version)
 
 ### Tue 29 Dec 2026, 10:30 — 2026-12-28-2000-reel-chapped-lips.mp4
 
