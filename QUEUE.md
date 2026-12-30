@@ -1,6 +1,6 @@
 # Upcoming posts
 
-906 queued. Times are estimates in Asia/Kolkata.
+905 queued. Times are estimates in Asia/Kolkata.
 
 ## Grid
 
@@ -79,259 +79,241 @@ Newest at the top left, as the profile grid will look once everything is posted.
 <tr><td><img src="queue/auto-20261212-316-hand-foot-mouth/1.jpg" width="220" alt="auto-20261212-316-hand-foot-mouth"></td><td><img src="queue/auto-20261212-315-body-heat-pimples%2Bodia/1.jpg" width="220" alt="auto-20261212-315-body-heat-pimples+odia"></td><td><img src="queue/auto-20261212-315-body-heat-pimples/1.jpg" width="220" alt="auto-20261212-315-body-heat-pimples"></td></tr>
 <tr><td><img src="queue/auto-20261212-314-antihistamine-drowsy%2Bodia/1.jpg" width="220" alt="auto-20261212-314-antihistamine-drowsy+odia"></td><td><img src="queue/auto-20261212-314-antihistamine-drowsy/1.jpg" width="220" alt="auto-20261212-314-antihistamine-drowsy"></td><td><img src="queue/auto-20261212-313-parthenium-dermatitis%2Bodia/1.jpg" width="220" alt="auto-20261212-313-parthenium-dermatitis+odia"></td></tr>
 <tr><td><img src="queue/auto-20261212-313-parthenium-dermatitis/1.jpg" width="220" alt="auto-20261212-313-parthenium-dermatitis"></td><td><img src="queue/auto-20261212-312-sweets-cause-fungal%2Bodia/1.jpg" width="220" alt="auto-20261212-312-sweets-cause-fungal+odia"></td><td><img src="queue/auto-20261212-312-sweets-cause-fungal/1.jpg" width="220" alt="auto-20261212-312-sweets-cause-fungal"></td></tr>
-<tr><td><img src="queue/auto-20261212-311-period-acne-tracking%2Bodia/1.jpg" width="220" alt="auto-20261212-311-period-acne-tracking+odia"></td><td><img src="queue/auto-20261212-311-period-acne-tracking/1.jpg" width="220" alt="auto-20261212-311-period-acne-tracking"></td><td><img src="queue/auto-20261212-310-lupus-skin%2Bodia/1.jpg" width="220" alt="auto-20261212-310-lupus-skin+odia"></td></tr>
-<tr><td><img src="queue/auto-20261212-310-lupus-skin/1.jpg" width="220" alt="auto-20261212-310-lupus-skin"></td><td>🎬</td><td><img src="queue/auto-20261212-309-dry-hair-before-tying%2Bodia/1.jpg" width="220" alt="auto-20261212-309-dry-hair-before-tying+odia"></td></tr>
-<tr><td><img src="queue/auto-20261212-309-dry-hair-before-tying/1.jpg" width="220" alt="auto-20261212-309-dry-hair-before-tying"></td><td><img src="queue/auto-20261212-308-stop-when-better%2Bodia/1.jpg" width="220" alt="auto-20261212-308-stop-when-better+odia"></td><td><img src="queue/auto-20261212-308-stop-when-better/1.jpg" width="220" alt="auto-20261212-308-stop-when-better"></td></tr>
-<tr><td>🎬</td><td><img src="queue/auto-20261212-307-thyroid-and-skin%2Bodia/1.jpg" width="220" alt="auto-20261212-307-thyroid-and-skin+odia"></td><td><img src="queue/auto-20261212-307-thyroid-and-skin/1.jpg" width="220" alt="auto-20261212-307-thyroid-and-skin"></td></tr>
-<tr><td><img src="queue/auto-20261212-306-new-clothes-dye%2Bodia/1.jpg" width="220" alt="auto-20261212-306-new-clothes-dye+odia"></td><td><img src="queue/auto-20261212-306-new-clothes-dye/1.jpg" width="220" alt="auto-20261212-306-new-clothes-dye"></td><td>🎬</td></tr>
-<tr><td><img src="queue/auto-20261212-305-vitiligo-from-white-food%2Bodia/1.jpg" width="220" alt="auto-20261212-305-vitiligo-from-white-food+odia"></td><td><img src="queue/auto-20261212-305-vitiligo-from-white-food/1.jpg" width="220" alt="auto-20261212-305-vitiligo-from-white-food"></td><td><img src="queue/auto-20261212-304-erythrasma%2Bodia/1.jpg" width="220" alt="auto-20261212-304-erythrasma+odia"></td></tr>
-<tr><td><img src="queue/auto-20261212-304-erythrasma/1.jpg" width="220" alt="auto-20261212-304-erythrasma"></td><td>🎬</td><td><img src="queue/auto-20261212-303-baby-bath-basics%2Bodia/1.jpg" width="220" alt="auto-20261212-303-baby-bath-basics+odia"></td></tr>
-<tr><td><img src="queue/auto-20261212-303-baby-bath-basics/1.jpg" width="220" alt="auto-20261212-303-baby-bath-basics"></td><td><img src="queue/auto-20261212-302-bath-safety-elderly%2Bodia/1.jpg" width="220" alt="auto-20261212-302-bath-safety-elderly+odia"></td><td><img src="queue/auto-20261212-302-bath-safety-elderly/1.jpg" width="220" alt="auto-20261212-302-bath-safety-elderly"></td></tr>
-<tr><td>🎬</td><td><img src="queue/auto-20261212-301-holi-rash%2Bodia/1.jpg" width="220" alt="auto-20261212-301-holi-rash+odia"></td><td><img src="queue/auto-20261212-301-holi-rash/1.jpg" width="220" alt="auto-20261212-301-holi-rash"></td></tr>
-<tr><td><img src="queue/auto-20261212-300-chickenpox-no-bath%2Bodia/1.jpg" width="220" alt="auto-20261212-300-chickenpox-no-bath+odia"></td><td><img src="queue/auto-20261212-300-chickenpox-no-bath/1.jpg" width="220" alt="auto-20261212-300-chickenpox-no-bath"></td><td>🎬</td></tr>
-<tr><td><img src="queue/auto-20261212-299-travel-skin-kit%2Bodia/1.jpg" width="220" alt="auto-20261212-299-travel-skin-kit+odia"></td><td><img src="queue/auto-20261212-299-travel-skin-kit/1.jpg" width="220" alt="auto-20261212-299-travel-skin-kit"></td><td><img src="queue/auto-20261212-298-pressure-sores%2Bodia/1.jpg" width="220" alt="auto-20261212-298-pressure-sores+odia"></td></tr>
-<tr><td><img src="queue/auto-20261212-298-pressure-sores/1.jpg" width="220" alt="auto-20261212-298-pressure-sores"></td><td>🎬</td><td><img src="queue/auto-20261212-297-more-cream-faster%2Bodia/1.jpg" width="220" alt="auto-20261212-297-more-cream-faster+odia"></td></tr>
-<tr><td><img src="queue/auto-20261212-297-more-cream-faster/1.jpg" width="220" alt="auto-20261212-297-more-cream-faster"></td><td><img src="queue/auto-20261212-296-bath-water-elbow-test%2Bodia/1.jpg" width="220" alt="auto-20261212-296-bath-water-elbow-test+odia"></td><td><img src="queue/auto-20261212-296-bath-water-elbow-test/1.jpg" width="220" alt="auto-20261212-296-bath-water-elbow-test"></td></tr>
-<tr><td>🎬</td><td><img src="queue/auto-20261212-295-koh-test%2Bodia/1.jpg" width="220" alt="auto-20261212-295-koh-test+odia"></td><td><img src="queue/auto-20261212-295-koh-test/1.jpg" width="220" alt="auto-20261212-295-koh-test"></td></tr>
-<tr><td><img src="queue/auto-20261212-294-heel-care-summer%2Bodia/1.jpg" width="220" alt="auto-20261212-294-heel-care-summer+odia"></td><td><img src="queue/auto-20261212-294-heel-care-summer/1.jpg" width="220" alt="auto-20261212-294-heel-care-summer"></td><td>🎬</td></tr>
-<tr><td><img src="queue/auto-20261212-293-itching-means-allergy%2Bodia/1.jpg" width="220" alt="auto-20261212-293-itching-means-allergy+odia"></td><td><img src="queue/auto-20261212-293-itching-means-allergy/1.jpg" width="220" alt="auto-20261212-293-itching-means-allergy"></td><td><img src="queue/auto-20261212-292-molluscum-treatment%2Bodia/1.jpg" width="220" alt="auto-20261212-292-molluscum-treatment+odia"></td></tr>
-<tr><td><img src="queue/auto-20261212-292-molluscum-treatment/1.jpg" width="220" alt="auto-20261212-292-molluscum-treatment"></td><td>🎬</td><td><img src="queue/auto-20261212-291-dont-reuse-prescription%2Bodia/1.jpg" width="220" alt="auto-20261212-291-dont-reuse-prescription+odia"></td></tr>
-<tr><td><img src="queue/auto-20261212-291-dont-reuse-prescription/1.jpg" width="220" alt="auto-20261212-291-dont-reuse-prescription"></td><td><img src="queue/auto-20261212-290-eczema-contagious%2Bodia/1.jpg" width="220" alt="auto-20261212-290-eczema-contagious+odia"></td><td><img src="queue/auto-20261212-290-eczema-contagious/1.jpg" width="220" alt="auto-20261212-290-eczema-contagious"></td></tr>
-<tr><td>🎬</td><td><img src="queue/auto-20261212-289-numbing-cream%2Bodia/1.jpg" width="220" alt="auto-20261212-289-numbing-cream+odia"></td><td><img src="queue/auto-20261212-289-numbing-cream/1.jpg" width="220" alt="auto-20261212-289-numbing-cream"></td></tr>
-<tr><td><img src="queue/auto-20261212-288-helmet-liner%2Bodia/1.jpg" width="220" alt="auto-20261212-288-helmet-liner+odia"></td><td><img src="queue/auto-20261212-288-helmet-liner/1.jpg" width="220" alt="auto-20261212-288-helmet-liner"></td><td>🎬</td></tr>
-<tr><td><img src="queue/auto-20261212-287-loose-cotton-underwear%2Bodia/1.jpg" width="220" alt="auto-20261212-287-loose-cotton-underwear+odia"></td><td><img src="queue/auto-20261212-287-loose-cotton-underwear/1.jpg" width="220" alt="auto-20261212-287-loose-cotton-underwear"></td><td><img src="queue/auto-20261212-286-acne-antibiotic-tablets%2Bodia/1.jpg" width="220" alt="auto-20261212-286-acne-antibiotic-tablets+odia"></td></tr>
-<tr><td><img src="queue/auto-20261212-286-acne-antibiotic-tablets/1.jpg" width="220" alt="auto-20261212-286-acne-antibiotic-tablets"></td><td>🎬</td><td><img src="queue/auto-20261212-285-sunlight-cures-psoriasis-vitiligo%2Bodia/1.jpg" width="220" alt="auto-20261212-285-sunlight-cures-psoriasis-vitiligo+odia"></td></tr>
-<tr><td><img src="queue/auto-20261212-285-sunlight-cures-psoriasis-vitiligo/1.jpg" width="220" alt="auto-20261212-285-sunlight-cures-psoriasis-vitiligo"></td><td><img src="queue/auto-20261212-284-cool-sleep-summer%2Bodia/1.jpg" width="220" alt="auto-20261212-284-cool-sleep-summer+odia"></td><td><img src="queue/auto-20261212-284-cool-sleep-summer/1.jpg" width="220" alt="auto-20261212-284-cool-sleep-summer"></td></tr>
-<tr><td>🎬</td><td><img src="queue/auto-20261212-283-itch-without-rash%2Bodia/1.jpg" width="220" alt="auto-20261212-283-itch-without-rash+odia"></td><td><img src="queue/auto-20261212-283-itch-without-rash/1.jpg" width="220" alt="auto-20261212-283-itch-without-rash"></td></tr>
-<tr><td><img src="queue/auto-20261212-282-fair-baby-foods%2Bodia/1.jpg" width="220" alt="auto-20261212-282-fair-baby-foods+odia"></td><td><img src="queue/auto-20261212-282-fair-baby-foods/1.jpg" width="220" alt="auto-20261212-282-fair-baby-foods"></td><td>🎬</td></tr>
-<tr><td><img src="queue/auto-20261212-281-bring-products-to-visit%2Bodia/1.jpg" width="220" alt="auto-20261212-281-bring-products-to-visit+odia"></td><td><img src="queue/auto-20261212-281-bring-products-to-visit/1.jpg" width="220" alt="auto-20261212-281-bring-products-to-visit"></td><td><img src="queue/auto-20261212-280-leprosy-early-signs%2Bodia/1.jpg" width="220" alt="auto-20261212-280-leprosy-early-signs+odia"></td></tr>
-<tr><td><img src="queue/auto-20261212-280-leprosy-early-signs/1.jpg" width="220" alt="auto-20261212-280-leprosy-early-signs"></td><td>🎬</td><td><img src="queue/auto-20261212-279-cut-toenails-straight%2Bodia/1.jpg" width="220" alt="auto-20261212-279-cut-toenails-straight+odia"></td></tr>
-<tr><td><img src="queue/auto-20261212-279-cut-toenails-straight/1.jpg" width="220" alt="auto-20261212-279-cut-toenails-straight"></td><td><img src="queue/auto-20261212-278-hives-contagious%2Bodia/1.jpg" width="220" alt="auto-20261212-278-hives-contagious+odia"></td><td><img src="queue/auto-20261212-278-hives-contagious/1.jpg" width="220" alt="auto-20261212-278-hives-contagious"></td></tr>
-<tr><td>🎬</td><td><img src="queue/auto-20261212-277-epidermal-cyst%2Bodia/1.jpg" width="220" alt="auto-20261212-277-epidermal-cyst+odia"></td><td><img src="queue/auto-20261212-277-epidermal-cyst/1.jpg" width="220" alt="auto-20261212-277-epidermal-cyst"></td></tr>
-<tr><td><img src="queue/auto-20261212-276-eczema-night-itch%2Bodia/1.jpg" width="220" alt="auto-20261212-276-eczema-night-itch+odia"></td><td><img src="queue/auto-20261212-276-eczema-night-itch/1.jpg" width="220" alt="auto-20261212-276-eczema-night-itch"></td><td>🎬</td></tr>
-<tr><td><img src="queue/auto-20261212-275-spf-makeup-enough%2Bodia/1.jpg" width="220" alt="auto-20261212-275-spf-makeup-enough+odia"></td><td><img src="queue/auto-20261212-275-spf-makeup-enough/1.jpg" width="220" alt="auto-20261212-275-spf-makeup-enough"></td><td><img src="queue/auto-20261212-274-diabetes-skin-signs%2Bodia/1.jpg" width="220" alt="auto-20261212-274-diabetes-skin-signs+odia"></td></tr>
-<tr><td><img src="queue/auto-20261212-274-diabetes-skin-signs/1.jpg" width="220" alt="auto-20261212-274-diabetes-skin-signs"></td><td>🎬</td><td><img src="queue/auto-20261212-273-anti-chafing-thighs%2Bodia/1.jpg" width="220" alt="auto-20261212-273-anti-chafing-thighs+odia"></td></tr>
-<tr><td><img src="queue/auto-20261212-273-anti-chafing-thighs/1.jpg" width="220" alt="auto-20261212-273-anti-chafing-thighs"></td><td><img src="queue/auto-20261212-272-jock-itch-prevention%2Bodia/1.jpg" width="220" alt="auto-20261212-272-jock-itch-prevention+odia"></td><td><img src="queue/auto-20261212-272-jock-itch-prevention/1.jpg" width="220" alt="auto-20261212-272-jock-itch-prevention"></td></tr>
-<tr><td>🎬</td><td><img src="queue/auto-20261212-271-pityriasis-versicolor%2Bodia/1.jpg" width="220" alt="auto-20261212-271-pityriasis-versicolor+odia"></td><td><img src="queue/auto-20261212-271-pityriasis-versicolor/1.jpg" width="220" alt="auto-20261212-271-pityriasis-versicolor"></td></tr>
-<tr><td><img src="queue/auto-20261212-270-skin-biopsy-spreads%2Bodia/1.jpg" width="220" alt="auto-20261212-270-skin-biopsy-spreads+odia"></td><td><img src="queue/auto-20261212-270-skin-biopsy-spreads/1.jpg" width="220" alt="auto-20261212-270-skin-biopsy-spreads"></td><td>🎬</td></tr>
-<tr><td><img src="queue/auto-20261212-269-medicine-list-card%2Bodia/1.jpg" width="220" alt="auto-20261212-269-medicine-list-card+odia"></td><td><img src="queue/auto-20261212-269-medicine-list-card/1.jpg" width="220" alt="auto-20261212-269-medicine-list-card"></td><td><img src="queue/auto-20261212-268-lichen-planus%2Bodia/1.jpg" width="220" alt="auto-20261212-268-lichen-planus+odia"></td></tr>
-<tr><td><img src="queue/auto-20261212-268-lichen-planus/1.jpg" width="220" alt="auto-20261212-268-lichen-planus"></td><td>🎬</td><td><img src="queue/auto-20261212-267-acne-after-marriage%2Bodia/1.jpg" width="220" alt="auto-20261212-267-acne-after-marriage+odia"></td></tr>
-<tr><td><img src="queue/auto-20261212-267-acne-after-marriage/1.jpg" width="220" alt="auto-20261212-267-acne-after-marriage"></td><td><img src="queue/auto-20261212-266-sunscreen-on-healed-scar%2Bodia/1.jpg" width="220" alt="auto-20261212-266-sunscreen-on-healed-scar+odia"></td><td><img src="queue/auto-20261212-266-sunscreen-on-healed-scar/1.jpg" width="220" alt="auto-20261212-266-sunscreen-on-healed-scar"></td></tr>
-<tr><td>🎬</td><td><img src="queue/auto-20261212-265-clinic-photos%2Bodia/1.jpg" width="220" alt="auto-20261212-265-clinic-photos+odia"></td><td><img src="queue/auto-20261212-265-clinic-photos/1.jpg" width="220" alt="auto-20261212-265-clinic-photos"></td></tr>
-<tr><td><img src="queue/auto-20261212-264-under-breast-dry%2Bodia/1.jpg" width="220" alt="auto-20261212-264-under-breast-dry+odia"></td><td><img src="queue/auto-20261212-264-under-breast-dry/1.jpg" width="220" alt="auto-20261212-264-under-breast-dry"></td><td>🎬</td></tr>
-<tr><td><img src="queue/auto-20261212-263-holi-kerosene-removal%2Bodia/1.jpg" width="220" alt="auto-20261212-263-holi-kerosene-removal+odia"></td><td><img src="queue/auto-20261212-263-holi-kerosene-removal/1.jpg" width="220" alt="auto-20261212-263-holi-kerosene-removal"></td><td><img src="queue/auto-20261212-262-ingrown-toenail%2Bodia/1.jpg" width="220" alt="auto-20261212-262-ingrown-toenail+odia"></td></tr>
-<tr><td><img src="queue/auto-20261212-262-ingrown-toenail/1.jpg" width="220" alt="auto-20261212-262-ingrown-toenail"></td><td>🎬</td><td><img src="queue/auto-20261212-261-holi-on-treatment%2Bodia/1.jpg" width="220" alt="auto-20261212-261-holi-on-treatment+odia"></td></tr>
-<tr><td><img src="queue/auto-20261212-261-holi-on-treatment/1.jpg" width="220" alt="auto-20261212-261-holi-on-treatment"></td><td><img src="queue/auto-20261212-260-sweating-detoxes%2Bodia/1.jpg" width="220" alt="auto-20261212-260-sweating-detoxes+odia"></td><td><img src="queue/auto-20261212-260-sweating-detoxes/1.jpg" width="220" alt="auto-20261212-260-sweating-detoxes"></td></tr>
-<tr><td>🎬</td><td><img src="queue/auto-20261212-259-dyshidrotic-eczema%2Bodia/1.jpg" width="220" alt="auto-20261212-259-dyshidrotic-eczema+odia"></td><td><img src="queue/auto-20261212-259-dyshidrotic-eczema/1.jpg" width="220" alt="auto-20261212-259-dyshidrotic-eczema"></td></tr>
-<tr><td><img src="queue/auto-20261212-258-antiperspirant-at-night%2Bodia/1.jpg" width="220" alt="auto-20261212-258-antiperspirant-at-night+odia"></td><td><img src="queue/auto-20261212-258-antiperspirant-at-night/1.jpg" width="220" alt="auto-20261212-258-antiperspirant-at-night"></td><td>🎬</td></tr>
-<tr><td><img src="queue/auto-20261212-257-separate-towel-fungal%2Bodia/1.jpg" width="220" alt="auto-20261212-257-separate-towel-fungal+odia"></td><td><img src="queue/auto-20261212-257-separate-towel-fungal/1.jpg" width="220" alt="auto-20261212-257-separate-towel-fungal"></td><td><img src="queue/auto-20261212-256-hidradenitis%2Bodia/1.jpg" width="220" alt="auto-20261212-256-hidradenitis+odia"></td></tr>
-<tr><td><img src="queue/auto-20261212-256-hidradenitis/1.jpg" width="220" alt="auto-20261212-256-hidradenitis"></td><td>🎬</td><td><img src="queue/auto-20261212-255-summer-no-moisturiser%2Bodia/1.jpg" width="220" alt="auto-20261212-255-summer-no-moisturiser+odia"></td></tr>
-<tr><td><img src="queue/auto-20261212-255-summer-no-moisturiser/1.jpg" width="220" alt="auto-20261212-255-summer-no-moisturiser"></td><td><img src="queue/auto-20261212-254-razor-blade-change%2Bodia/1.jpg" width="220" alt="auto-20261212-254-razor-blade-change+odia"></td><td><img src="queue/auto-20261212-254-razor-blade-change/1.jpg" width="220" alt="auto-20261212-254-razor-blade-change"></td></tr>
-<tr><td>🎬</td><td><img src="queue/auto-20261212-253-psoriasis-treatment-options%2Bodia/1.jpg" width="220" alt="auto-20261212-253-psoriasis-treatment-options+odia"></td><td><img src="queue/auto-20261212-253-psoriasis-treatment-options/1.jpg" width="220" alt="auto-20261212-253-psoriasis-treatment-options"></td></tr>
-<tr><td><img src="queue/auto-20261212-252-ringworm-is-a-worm%2Bodia/1.jpg" width="220" alt="auto-20261212-252-ringworm-is-a-worm+odia"></td><td><img src="queue/auto-20261212-252-ringworm-is-a-worm/1.jpg" width="220" alt="auto-20261212-252-ringworm-is-a-worm"></td><td>🎬</td></tr>
-<tr><td><img src="queue/auto-20261212-251-fragrance-on-label%2Bodia/1.jpg" width="220" alt="auto-20261212-251-fragrance-on-label+odia"></td><td><img src="queue/auto-20261212-251-fragrance-on-label/1.jpg" width="220" alt="auto-20261212-251-fragrance-on-label"></td><td><img src="queue/auto-20261212-250-tinea-capitis-children%2Bodia/1.jpg" width="220" alt="auto-20261212-250-tinea-capitis-children+odia"></td></tr>
-<tr><td><img src="queue/auto-20261212-250-tinea-capitis-children/1.jpg" width="220" alt="auto-20261212-250-tinea-capitis-children"></td><td>🎬</td><td><img src="queue/auto-20261212-249-antihistamines-harmful%2Bodia/1.jpg" width="220" alt="auto-20261212-249-antihistamines-harmful+odia"></td></tr>
-<tr><td><img src="queue/auto-20261212-249-antihistamines-harmful/1.jpg" width="220" alt="auto-20261212-249-antihistamines-harmful"></td><td><img src="queue/auto-20261212-248-dont-rub-pigment%2Bodia/1.jpg" width="220" alt="auto-20261212-248-dont-rub-pigment+odia"></td><td><img src="queue/auto-20261212-248-dont-rub-pigment/1.jpg" width="220" alt="auto-20261212-248-dont-rub-pigment"></td></tr>
-<tr><td>🎬</td><td><img src="queue/auto-20261212-247-stasis-dermatitis%2Bodia/1.jpg" width="220" alt="auto-20261212-247-stasis-dermatitis+odia"></td><td><img src="queue/auto-20261212-247-stasis-dermatitis/1.jpg" width="220" alt="auto-20261212-247-stasis-dermatitis"></td></tr>
-<tr><td><img src="queue/auto-20261212-246-hypoallergenic-label%2Bodia/1.jpg" width="220" alt="auto-20261212-246-hypoallergenic-label+odia"></td><td><img src="queue/auto-20261212-246-hypoallergenic-label/1.jpg" width="220" alt="auto-20261212-246-hypoallergenic-label"></td><td>🎬</td></tr>
-<tr><td><img src="queue/auto-20261212-245-scabies-from-pets%2Bodia/1.jpg" width="220" alt="auto-20261212-245-scabies-from-pets+odia"></td><td><img src="queue/auto-20261212-245-scabies-from-pets/1.jpg" width="220" alt="auto-20261212-245-scabies-from-pets"></td><td><img src="queue/auto-20261212-244-plantar-warts%2Bodia/1.jpg" width="220" alt="auto-20261212-244-plantar-warts+odia"></td></tr>
-<tr><td><img src="queue/auto-20261212-244-plantar-warts/1.jpg" width="220" alt="auto-20261212-244-plantar-warts"></td><td>🎬</td><td><img src="queue/auto-20261212-243-midday-sun%2Bodia/1.jpg" width="220" alt="auto-20261212-243-midday-sun+odia"></td></tr>
-<tr><td><img src="queue/auto-20261212-243-midday-sun/1.jpg" width="220" alt="auto-20261212-243-midday-sun"></td><td><img src="queue/auto-20261212-242-glutathione-injections%2Bodia/1.jpg" width="220" alt="auto-20261212-242-glutathione-injections+odia"></td><td><img src="queue/auto-20261212-242-glutathione-injections/1.jpg" width="220" alt="auto-20261212-242-glutathione-injections"></td></tr>
-<tr><td>🎬</td><td><img src="queue/auto-20261212-241-fingertip-unit%2Bodia/1.jpg" width="220" alt="auto-20261212-241-fingertip-unit+odia"></td><td><img src="queue/auto-20261212-241-fingertip-unit/1.jpg" width="220" alt="auto-20261212-241-fingertip-unit"></td></tr>
-<tr><td><img src="queue/auto-20261212-240-riding-gloves-sun%2Bodia/1.jpg" width="220" alt="auto-20261212-240-riding-gloves-sun+odia"></td><td><img src="queue/auto-20261212-240-riding-gloves-sun/1.jpg" width="220" alt="auto-20261212-240-riding-gloves-sun"></td><td>🎬</td></tr>
-<tr><td><img src="queue/auto-20261212-239-kids-sunscreen-play%2Bodia/1.jpg" width="220" alt="auto-20261212-239-kids-sunscreen-play+odia"></td><td><img src="queue/auto-20261212-239-kids-sunscreen-play/1.jpg" width="220" alt="auto-20261212-239-kids-sunscreen-play"></td><td><img src="queue/auto-20261212-238-fractional-co2-laser%2Bodia/1.jpg" width="220" alt="auto-20261212-238-fractional-co2-laser+odia"></td></tr>
-<tr><td><img src="queue/auto-20261212-238-fractional-co2-laser/1.jpg" width="220" alt="auto-20261212-238-fractional-co2-laser"></td><td>🎬</td><td><img src="queue/auto-20261212-237-hives-food-always%2Bodia/1.jpg" width="220" alt="auto-20261212-237-hives-food-always+odia"></td></tr>
-<tr><td><img src="queue/auto-20261212-237-hives-food-always/1.jpg" width="220" alt="auto-20261212-237-hives-food-always"></td><td><img src="queue/auto-20261212-236-nail-polish-break%2Bodia/1.jpg" width="220" alt="auto-20261212-236-nail-polish-break+odia"></td><td><img src="queue/auto-20261212-236-nail-polish-break/1.jpg" width="220" alt="auto-20261212-236-nail-polish-break"></td></tr>
-<tr><td>🎬</td><td><img src="queue/auto-20261212-235-cellulitis-warning%2Bodia/1.jpg" width="220" alt="auto-20261212-235-cellulitis-warning+odia"></td><td><img src="queue/auto-20261212-235-cellulitis-warning/1.jpg" width="220" alt="auto-20261212-235-cellulitis-warning"></td></tr>
-<tr><td><img src="queue/auto-20261212-234-navel-oil-cure%2Bodia/1.jpg" width="220" alt="auto-20261212-234-navel-oil-cure+odia"></td><td><img src="queue/auto-20261212-234-navel-oil-cure/1.jpg" width="220" alt="auto-20261212-234-navel-oil-cure"></td><td>🎬</td></tr>
-<tr><td><img src="queue/auto-20261212-233-sunscreen-expiry%2Bodia/1.jpg" width="220" alt="auto-20261212-233-sunscreen-expiry+odia"></td><td><img src="queue/auto-20261212-233-sunscreen-expiry/1.jpg" width="220" alt="auto-20261212-233-sunscreen-expiry"></td><td><img src="queue/auto-20261212-232-sti-skin-clinic%2Bodia/1.jpg" width="220" alt="auto-20261212-232-sti-skin-clinic+odia"></td></tr>
-<tr><td><img src="queue/auto-20261212-232-sti-skin-clinic/1.jpg" width="220" alt="auto-20261212-232-sti-skin-clinic"></td><td>🎬</td><td><img src="queue/auto-20261212-231-pimple-patch-use%2Bodia/1.jpg" width="220" alt="auto-20261212-231-pimple-patch-use+odia"></td></tr>
-<tr><td><img src="queue/auto-20261212-231-pimple-patch-use/1.jpg" width="220" alt="auto-20261212-231-pimple-patch-use"></td><td><img src="queue/auto-20261212-230-nails-need-to-breathe%2Bodia/1.jpg" width="220" alt="auto-20261212-230-nails-need-to-breathe+odia"></td><td><img src="queue/auto-20261212-230-nails-need-to-breathe/1.jpg" width="220" alt="auto-20261212-230-nails-need-to-breathe"></td></tr>
-<tr><td>🎬</td><td><img src="queue/auto-20261212-229-electrocautery-explained%2Bodia/1.jpg" width="220" alt="auto-20261212-229-electrocautery-explained+odia"></td><td><img src="queue/auto-20261212-229-electrocautery-explained/1.jpg" width="220" alt="auto-20261212-229-electrocautery-explained"></td></tr>
-<tr><td><img src="queue/auto-20261212-228-sunscreen-under-makeup%2Bodia/1.jpg" width="220" alt="auto-20261212-228-sunscreen-under-makeup+odia"></td><td><img src="queue/auto-20261212-228-sunscreen-under-makeup/1.jpg" width="220" alt="auto-20261212-228-sunscreen-under-makeup"></td><td>🎬</td></tr>
-<tr><td><img src="queue/auto-20261212-227-skin-needs-to-breathe%2Bodia/1.jpg" width="220" alt="auto-20261212-227-skin-needs-to-breathe+odia"></td><td><img src="queue/auto-20261212-227-skin-needs-to-breathe/1.jpg" width="220" alt="auto-20261212-227-skin-needs-to-breathe"></td><td><img src="queue/auto-20261212-226-scalp-folliculitis%2Bodia/1.jpg" width="220" alt="auto-20261212-226-scalp-folliculitis+odia"></td></tr>
-<tr><td><img src="queue/auto-20261212-226-scalp-folliculitis/1.jpg" width="220" alt="auto-20261212-226-scalp-folliculitis"></td><td>🎬</td><td><img src="queue/auto-20261212-225-dandruff-oil-pause%2Bodia/1.jpg" width="220" alt="auto-20261212-225-dandruff-oil-pause+odia"></td></tr>
-<tr><td><img src="queue/auto-20261212-225-dandruff-oil-pause/1.jpg" width="220" alt="auto-20261212-225-dandruff-oil-pause"></td><td><img src="queue/auto-20261212-224-oil-blotting%2Bodia/1.jpg" width="220" alt="auto-20261212-224-oil-blotting+odia"></td><td><img src="queue/auto-20261212-224-oil-blotting/1.jpg" width="220" alt="auto-20261212-224-oil-blotting"></td></tr>
-<tr><td>🎬</td><td><img src="queue/auto-20261212-223-blistering-diseases%2Bodia/1.jpg" width="220" alt="auto-20261212-223-blistering-diseases+odia"></td><td><img src="queue/auto-20261212-223-blistering-diseases/1.jpg" width="220" alt="auto-20261212-223-blistering-diseases"></td></tr>
-<tr><td><img src="queue/auto-20261212-222-ice-on-sunburn%2Bodia/1.jpg" width="220" alt="auto-20261212-222-ice-on-sunburn+odia"></td><td><img src="queue/auto-20261212-222-ice-on-sunburn/1.jpg" width="220" alt="auto-20261212-222-ice-on-sunburn"></td><td>🎬</td></tr>
-<tr><td><img src="queue/auto-20261212-221-perfume-on-clothes%2Bodia/1.jpg" width="220" alt="auto-20261212-221-perfume-on-clothes+odia"></td><td><img src="queue/auto-20261212-221-perfume-on-clothes/1.jpg" width="220" alt="auto-20261212-221-perfume-on-clothes"></td><td><img src="queue/auto-20261212-220-nail-fungus-treatment-time%2Bodia/1.jpg" width="220" alt="auto-20261212-220-nail-fungus-treatment-time+odia"></td></tr>
-<tr><td><img src="queue/auto-20261212-220-nail-fungus-treatment-time/1.jpg" width="220" alt="auto-20261212-220-nail-fungus-treatment-time"></td><td>🎬</td><td><img src="queue/auto-20261212-219-sheet-masks-treatment%2Bodia/1.jpg" width="220" alt="auto-20261212-219-sheet-masks-treatment+odia"></td></tr>
-<tr><td><img src="queue/auto-20261212-219-sheet-masks-treatment/1.jpg" width="220" alt="auto-20261212-219-sheet-masks-treatment"></td><td><img src="queue/auto-20261212-218-hives-diary%2Bodia/1.jpg" width="220" alt="auto-20261212-218-hives-diary+odia"></td><td><img src="queue/auto-20261212-218-hives-diary/1.jpg" width="220" alt="auto-20261212-218-hives-diary"></td></tr>
-<tr><td>🎬</td><td><img src="queue/auto-20261212-217-serious-drug-rash%2Bodia/1.jpg" width="220" alt="auto-20261212-217-serious-drug-rash+odia"></td><td><img src="queue/auto-20261212-217-serious-drug-rash/1.jpg" width="220" alt="auto-20261212-217-serious-drug-rash"></td></tr>
-<tr><td><img src="queue/auto-20261212-216-ingredient-list-order%2Bodia/1.jpg" width="220" alt="auto-20261212-216-ingredient-list-order+odia"></td><td><img src="queue/auto-20261212-216-ingredient-list-order/1.jpg" width="220" alt="auto-20261212-216-ingredient-list-order"></td><td>🎬</td></tr>
-<tr><td><img src="queue/auto-20261212-215-cucumber-dark-circles%2Bodia/1.jpg" width="220" alt="auto-20261212-215-cucumber-dark-circles+odia"></td><td><img src="queue/auto-20261212-215-cucumber-dark-circles/1.jpg" width="220" alt="auto-20261212-215-cucumber-dark-circles"></td><td><img src="queue/auto-20261212-214-steroid-damaged-face%2Bodia/1.jpg" width="220" alt="auto-20261212-214-steroid-damaged-face+odia"></td></tr>
-<tr><td><img src="queue/auto-20261212-214-steroid-damaged-face/1.jpg" width="220" alt="auto-20261212-214-steroid-damaged-face"></td><td>🎬</td><td><img src="queue/auto-20261212-213-watch-strap-sweat%2Bodia/1.jpg" width="220" alt="auto-20261212-213-watch-strap-sweat+odia"></td></tr>
-<tr><td><img src="queue/auto-20261212-213-watch-strap-sweat/1.jpg" width="220" alt="auto-20261212-213-watch-strap-sweat"></td><td><img src="queue/auto-20261212-212-retinol-thins-skin%2Bodia/1.jpg" width="220" alt="auto-20261212-212-retinol-thins-skin+odia"></td><td><img src="queue/auto-20261212-212-retinol-thins-skin/1.jpg" width="220" alt="auto-20261212-212-retinol-thins-skin"></td></tr>
-<tr><td>🎬</td><td><img src="queue/auto-20261212-211-milia%2Bodia/1.jpg" width="220" alt="auto-20261212-211-milia+odia"></td><td><img src="queue/auto-20261212-211-milia/1.jpg" width="220" alt="auto-20261212-211-milia"></td></tr>
-<tr><td><img src="queue/auto-20261212-210-beard-wash%2Bodia/1.jpg" width="220" alt="auto-20261212-210-beard-wash+odia"></td><td><img src="queue/auto-20261212-210-beard-wash/1.jpg" width="220" alt="auto-20261212-210-beard-wash"></td><td>🎬</td></tr>
-<tr><td><img src="queue/auto-20261212-209-no-raw-garlic-on-skin%2Bodia/1.jpg" width="220" alt="auto-20261212-209-no-raw-garlic-on-skin+odia"></td><td><img src="queue/auto-20261212-209-no-raw-garlic-on-skin/1.jpg" width="220" alt="auto-20261212-209-no-raw-garlic-on-skin"></td><td><img src="queue/auto-20261212-208-skin-biopsy-explained%2Bodia/1.jpg" width="220" alt="auto-20261212-208-skin-biopsy-explained+odia"></td></tr>
-<tr><td><img src="queue/auto-20261212-208-skin-biopsy-explained/1.jpg" width="220" alt="auto-20261212-208-skin-biopsy-explained"></td><td>🎬</td><td><img src="queue/auto-20261212-207-blood-impurity-skin%2Bodia/1.jpg" width="220" alt="auto-20261212-207-blood-impurity-skin+odia"></td></tr>
-<tr><td><img src="queue/auto-20261212-207-blood-impurity-skin/1.jpg" width="220" alt="auto-20261212-207-blood-impurity-skin"></td><td><img src="queue/auto-20261212-206-walks-and-circulation%2Bodia/1.jpg" width="220" alt="auto-20261212-206-walks-and-circulation+odia"></td><td><img src="queue/auto-20261212-206-walks-and-circulation/1.jpg" width="220" alt="auto-20261212-206-walks-and-circulation"></td></tr>
-<tr><td>🎬</td><td><img src="queue/auto-20261212-205-groin-fungal-rash%2Bodia/1.jpg" width="220" alt="auto-20261212-205-groin-fungal-rash+odia"></td><td><img src="queue/auto-20261212-205-groin-fungal-rash/1.jpg" width="220" alt="auto-20261212-205-groin-fungal-rash"></td></tr>
-<tr><td><img src="queue/auto-20261212-204-cutting-hair-grows-faster%2Bodia/1.jpg" width="220" alt="auto-20261212-204-cutting-hair-grows-faster+odia"></td><td><img src="queue/auto-20261212-204-cutting-hair-grows-faster/1.jpg" width="220" alt="auto-20261212-204-cutting-hair-grows-faster"></td><td>🎬</td></tr>
-<tr><td><img src="queue/auto-20261212-203-pea-sized-retinoid%2Bodia/1.jpg" width="220" alt="auto-20261212-203-pea-sized-retinoid+odia"></td><td><img src="queue/auto-20261212-203-pea-sized-retinoid/1.jpg" width="220" alt="auto-20261212-203-pea-sized-retinoid"></td><td><img src="queue/auto-20261212-202-hyperhidrosis-treatment%2Bodia/1.jpg" width="220" alt="auto-20261212-202-hyperhidrosis-treatment+odia"></td></tr>
-<tr><td><img src="queue/auto-20261212-202-hyperhidrosis-treatment/1.jpg" width="220" alt="auto-20261212-202-hyperhidrosis-treatment"></td><td>🎬</td><td><img src="queue/auto-20261212-201-dry-between-toes%2Bodia/1.jpg" width="220" alt="auto-20261212-201-dry-between-toes+odia"></td></tr>
-<tr><td><img src="queue/auto-20261212-201-dry-between-toes/1.jpg" width="220" alt="auto-20261212-201-dry-between-toes"></td><td><img src="queue/auto-20261212-200-scabies-dirty-people%2Bodia/1.jpg" width="220" alt="auto-20261212-200-scabies-dirty-people+odia"></td><td><img src="queue/auto-20261212-200-scabies-dirty-people/1.jpg" width="220" alt="auto-20261212-200-scabies-dirty-people"></td></tr>
-<tr><td>🎬</td><td><img src="queue/auto-20261212-199-infant-skin-care-basics%2Bodia/1.jpg" width="220" alt="auto-20261212-199-infant-skin-care-basics+odia"></td><td><img src="queue/auto-20261212-199-infant-skin-care-basics/1.jpg" width="220" alt="auto-20261212-199-infant-skin-care-basics"></td></tr>
-<tr><td><img src="queue/auto-20261212-198-hostel-bathroom-slippers%2Bodia/1.jpg" width="220" alt="auto-20261212-198-hostel-bathroom-slippers+odia"></td><td><img src="queue/auto-20261212-198-hostel-bathroom-slippers/1.jpg" width="220" alt="auto-20261212-198-hostel-bathroom-slippers"></td><td>🎬</td></tr>
-<tr><td><img src="queue/auto-20261212-197-antifungal-powder-cures%2Bodia/1.jpg" width="220" alt="auto-20261212-197-antifungal-powder-cures+odia"></td><td><img src="queue/auto-20261212-197-antifungal-powder-cures/1.jpg" width="220" alt="auto-20261212-197-antifungal-powder-cures"></td><td><img src="queue/auto-20261212-196-lichen-simplex%2Bodia/1.jpg" width="220" alt="auto-20261212-196-lichen-simplex+odia"></td></tr>
-<tr><td><img src="queue/auto-20261212-196-lichen-simplex/1.jpg" width="220" alt="auto-20261212-196-lichen-simplex"></td><td>🎬</td><td><img src="queue/auto-20261212-195-teen-first-shave%2Bodia/1.jpg" width="220" alt="auto-20261212-195-teen-first-shave+odia"></td></tr>
-<tr><td><img src="queue/auto-20261212-195-teen-first-shave/1.jpg" width="220" alt="auto-20261212-195-teen-first-shave"></td><td><img src="queue/auto-20261212-194-nickel-free-jewellery%2Bodia/1.jpg" width="220" alt="auto-20261212-194-nickel-free-jewellery+odia"></td><td><img src="queue/auto-20261212-194-nickel-free-jewellery/1.jpg" width="220" alt="auto-20261212-194-nickel-free-jewellery"></td></tr>
-<tr><td>🎬</td><td><img src="queue/auto-20261212-193-laser-hair-aftercare%2Bodia/1.jpg" width="220" alt="auto-20261212-193-laser-hair-aftercare+odia"></td><td><img src="queue/auto-20261212-193-laser-hair-aftercare/1.jpg" width="220" alt="auto-20261212-193-laser-hair-aftercare"></td></tr>
-<tr><td><img src="queue/auto-20261212-192-hundred-hairs-normal%2Bodia/1.jpg" width="220" alt="auto-20261212-192-hundred-hairs-normal+odia"></td><td><img src="queue/auto-20261212-192-hundred-hairs-normal/1.jpg" width="220" alt="auto-20261212-192-hundred-hairs-normal"></td><td>🎬</td></tr>
-<tr><td><img src="queue/auto-20261212-191-school-shoes-dry%2Bodia/1.jpg" width="220" alt="auto-20261212-191-school-shoes-dry+odia"></td><td><img src="queue/auto-20261212-191-school-shoes-dry/1.jpg" width="220" alt="auto-20261212-191-school-shoes-dry"></td><td><img src="queue/auto-20261212-190-acne-keloidalis%2Bodia/1.jpg" width="220" alt="auto-20261212-190-acne-keloidalis+odia"></td></tr>
-<tr><td><img src="queue/auto-20261212-190-acne-keloidalis/1.jpg" width="220" alt="auto-20261212-190-acne-keloidalis"></td><td>🎬</td><td><img src="queue/auto-20261212-189-vitc-niacinamide-clash%2Bodia/1.jpg" width="220" alt="auto-20261212-189-vitc-niacinamide-clash+odia"></td></tr>
-<tr><td><img src="queue/auto-20261212-189-vitc-niacinamide-clash/1.jpg" width="220" alt="auto-20261212-189-vitc-niacinamide-clash"></td><td><img src="queue/auto-20261212-188-moisturise-when-clear%2Bodia/1.jpg" width="220" alt="auto-20261212-188-moisturise-when-clear+odia"></td><td><img src="queue/auto-20261212-188-moisturise-when-clear/1.jpg" width="220" alt="auto-20261212-188-moisturise-when-clear"></td></tr>
-<tr><td>🎬</td><td><img src="queue/auto-20261212-187-first-dermatology-visit%2Bodia/1.jpg" width="220" alt="auto-20261212-187-first-dermatology-visit+odia"></td><td><img src="queue/auto-20261212-187-first-dermatology-visit/1.jpg" width="220" alt="auto-20261212-187-first-dermatology-visit"></td></tr>
-<tr><td><img src="queue/auto-20261212-186-rubber-slipper-rash%2Bodia/1.jpg" width="220" alt="auto-20261212-186-rubber-slipper-rash+odia"></td><td><img src="queue/auto-20261212-186-rubber-slipper-rash/1.jpg" width="220" alt="auto-20261212-186-rubber-slipper-rash"></td><td>🎬</td></tr>
-<tr><td><img src="queue/auto-20261212-185-conditioner-hair-fall%2Bodia/1.jpg" width="220" alt="auto-20261212-185-conditioner-hair-fall+odia"></td><td><img src="queue/auto-20261212-185-conditioner-hair-fall/1.jpg" width="220" alt="auto-20261212-185-conditioner-hair-fall"></td><td><img src="queue/auto-20261212-184-nail-health-signs%2Bodia/1.jpg" width="220" alt="auto-20261212-184-nail-health-signs+odia"></td></tr>
-<tr><td><img src="queue/auto-20261212-184-nail-health-signs/1.jpg" width="220" alt="auto-20261212-184-nail-health-signs"></td><td>🎬</td><td><img src="queue/auto-20261212-183-wound-keep-moist%2Bodia/1.jpg" width="220" alt="auto-20261212-183-wound-keep-moist+odia"></td></tr>
-<tr><td><img src="queue/auto-20261212-183-wound-keep-moist/1.jpg" width="220" alt="auto-20261212-183-wound-keep-moist"></td><td><img src="queue/auto-20261212-182-every-white-patch-vitiligo%2Bodia/1.jpg" width="220" alt="auto-20261212-182-every-white-patch-vitiligo+odia"></td><td><img src="queue/auto-20261212-182-every-white-patch-vitiligo/1.jpg" width="220" alt="auto-20261212-182-every-white-patch-vitiligo"></td></tr>
-<tr><td>🎬</td><td><img src="queue/auto-20261212-181-hair-smoothening-risks%2Bodia/1.jpg" width="220" alt="auto-20261212-181-hair-smoothening-risks+odia"></td><td><img src="queue/auto-20261212-181-hair-smoothening-risks/1.jpg" width="220" alt="auto-20261212-181-hair-smoothening-risks"></td></tr>
-<tr><td><img src="queue/auto-20261212-180-pet-allergy-skin%2Bodia/1.jpg" width="220" alt="auto-20261212-180-pet-allergy-skin+odia"></td><td><img src="queue/auto-20261212-180-pet-allergy-skin/1.jpg" width="220" alt="auto-20261212-180-pet-allergy-skin"></td><td>🎬</td></tr>
-<tr><td><img src="queue/auto-20261212-179-cap-and-umbrella%2Bodia/1.jpg" width="220" alt="auto-20261212-179-cap-and-umbrella+odia"></td><td><img src="queue/auto-20261212-179-cap-and-umbrella/1.jpg" width="220" alt="auto-20261212-179-cap-and-umbrella"></td><td><img src="queue/auto-20261212-178-infantile-hemangioma%2Bodia/1.jpg" width="220" alt="auto-20261212-178-infantile-hemangioma+odia"></td></tr>
-<tr><td><img src="queue/auto-20261212-178-infantile-hemangioma/1.jpg" width="220" alt="auto-20261212-178-infantile-hemangioma"></td><td>🎬</td><td><img src="queue/auto-20261212-177-baking-soda-brightens%2Bodia/1.jpg" width="220" alt="auto-20261212-177-baking-soda-brightens+odia"></td></tr>
-<tr><td><img src="queue/auto-20261212-177-baking-soda-brightens/1.jpg" width="220" alt="auto-20261212-177-baking-soda-brightens"></td><td><img src="queue/auto-20261212-176-hair-removal-cream-test%2Bodia/1.jpg" width="220" alt="auto-20261212-176-hair-removal-cream-test+odia"></td><td><img src="queue/auto-20261212-176-hair-removal-cream-test/1.jpg" width="220" alt="auto-20261212-176-hair-removal-cream-test"></td></tr>
-<tr><td>🎬</td><td><img src="queue/auto-20261212-175-aha-bha-explained%2Bodia/1.jpg" width="220" alt="auto-20261212-175-aha-bha-explained+odia"></td><td><img src="queue/auto-20261212-175-aha-bha-explained/1.jpg" width="220" alt="auto-20261212-175-aha-bha-explained"></td></tr>
-<tr><td><img src="queue/auto-20261212-174-dandruff-contagious%2Bodia/1.jpg" width="220" alt="auto-20261212-174-dandruff-contagious+odia"></td><td><img src="queue/auto-20261212-174-dandruff-contagious/1.jpg" width="220" alt="auto-20261212-174-dandruff-contagious"></td><td>🎬</td></tr>
-<tr><td><img src="queue/auto-20261212-173-gloves-for-dishes%2Bodia/1.jpg" width="220" alt="auto-20261212-173-gloves-for-dishes+odia"></td><td><img src="queue/auto-20261212-173-gloves-for-dishes/1.jpg" width="220" alt="auto-20261212-173-gloves-for-dishes"></td><td><img src="queue/auto-20261212-172-ringworm-full-course%2Bodia/1.jpg" width="220" alt="auto-20261212-172-ringworm-full-course+odia"></td></tr>
-<tr><td><img src="queue/auto-20261212-172-ringworm-full-course/1.jpg" width="220" alt="auto-20261212-172-ringworm-full-course"></td><td>🎬</td><td><img src="queue/auto-20261212-171-dermatologist-not-salon%2Bodia/1.jpg" width="220" alt="auto-20261212-171-dermatologist-not-salon+odia"></td></tr>
-<tr><td><img src="queue/auto-20261212-171-dermatologist-not-salon/1.jpg" width="220" alt="auto-20261212-171-dermatologist-not-salon"></td><td><img src="queue/auto-20261212-170-waxing-darkens-skin%2Bodia/1.jpg" width="220" alt="auto-20261212-170-waxing-darkens-skin+odia"></td><td><img src="queue/auto-20261212-170-waxing-darkens-skin/1.jpg" width="220" alt="auto-20261212-170-waxing-darkens-skin"></td></tr>
-<tr><td>🎬</td><td><img src="queue/auto-20261212-169-alopecia-areata%2Bodia/1.jpg" width="220" alt="auto-20261212-169-alopecia-areata+odia"></td><td><img src="queue/auto-20261212-169-alopecia-areata/1.jpg" width="220" alt="auto-20261212-169-alopecia-areata"></td></tr>
-<tr><td><img src="queue/auto-20261212-168-vitamin-supplements-ask%2Bodia/1.jpg" width="220" alt="auto-20261212-168-vitamin-supplements-ask+odia"></td><td><img src="queue/auto-20261212-168-vitamin-supplements-ask/1.jpg" width="220" alt="auto-20261212-168-vitamin-supplements-ask"></td><td>🎬</td></tr>
-<tr><td><img src="queue/auto-20261212-167-aloe-cures-all%2Bodia/1.jpg" width="220" alt="auto-20261212-167-aloe-cures-all+odia"></td><td><img src="queue/auto-20261212-167-aloe-cures-all/1.jpg" width="220" alt="auto-20261212-167-aloe-cures-all"></td><td><img src="queue/auto-20261212-166-phototherapy-explained%2Bodia/1.jpg" width="220" alt="auto-20261212-166-phototherapy-explained+odia"></td></tr>
-<tr><td><img src="queue/auto-20261212-166-phototherapy-explained/1.jpg" width="220" alt="auto-20261212-166-phototherapy-explained"></td><td>🎬</td><td><img src="queue/auto-20261212-165-shaving-prep%2Bodia/1.jpg" width="220" alt="auto-20261212-165-shaving-prep+odia"></td></tr>
-<tr><td><img src="queue/auto-20261212-165-shaving-prep/1.jpg" width="220" alt="auto-20261212-165-shaving-prep"></td><td><img src="queue/auto-20261212-164-non-comedogenic-label%2Bodia/1.jpg" width="220" alt="auto-20261212-164-non-comedogenic-label+odia"></td><td><img src="queue/auto-20261212-164-non-comedogenic-label/1.jpg" width="220" alt="auto-20261212-164-non-comedogenic-label"></td></tr>
-<tr><td>🎬</td><td><img src="queue/auto-20261212-163-filaria-leg-care%2Bodia/1.jpg" width="220" alt="auto-20261212-163-filaria-leg-care+odia"></td><td><img src="queue/auto-20261212-163-filaria-leg-care/1.jpg" width="220" alt="auto-20261212-163-filaria-leg-care"></td></tr>
-<tr><td><img src="queue/auto-20261212-162-warts-from-frogs%2Bodia/1.jpg" width="220" alt="auto-20261212-162-warts-from-frogs+odia"></td><td><img src="queue/auto-20261212-162-warts-from-frogs/1.jpg" width="220" alt="auto-20261212-162-warts-from-frogs"></td><td>🎬</td></tr>
-<tr><td><img src="queue/auto-20261212-161-dont-pop-blisters%2Bodia/1.jpg" width="220" alt="auto-20261212-161-dont-pop-blisters+odia"></td><td><img src="queue/auto-20261212-161-dont-pop-blisters/1.jpg" width="220" alt="auto-20261212-161-dont-pop-blisters"></td><td><img src="queue/auto-20261212-160-hair-dye-allergy%2Bodia/1.jpg" width="220" alt="auto-20261212-160-hair-dye-allergy+odia"></td></tr>
-<tr><td><img src="queue/auto-20261212-160-hair-dye-allergy/1.jpg" width="220" alt="auto-20261212-160-hair-dye-allergy"></td><td>🎬</td><td><img src="queue/auto-20261212-159-fungal-poor-hygiene%2Bodia/1.jpg" width="220" alt="auto-20261212-159-fungal-poor-hygiene+odia"></td></tr>
-<tr><td><img src="queue/auto-20261212-159-fungal-poor-hygiene/1.jpg" width="220" alt="auto-20261212-159-fungal-poor-hygiene"></td><td><img src="queue/auto-20261212-158-neem-paste-caution%2Bodia/1.jpg" width="220" alt="auto-20261212-158-neem-paste-caution+odia"></td><td><img src="queue/auto-20261212-158-neem-paste-caution/1.jpg" width="220" alt="auto-20261212-158-neem-paste-caution"></td></tr>
-<tr><td>🎬</td><td><img src="queue/auto-20261212-157-skin-and-mind%2Bodia/1.jpg" width="220" alt="auto-20261212-157-skin-and-mind+odia"></td><td><img src="queue/auto-20261212-157-skin-and-mind/1.jpg" width="220" alt="auto-20261212-157-skin-and-mind"></td></tr>
-<tr><td><img src="queue/auto-20261212-156-men-need-moisturiser%2Bodia/1.jpg" width="220" alt="auto-20261212-156-men-need-moisturiser+odia"></td><td><img src="queue/auto-20261212-156-men-need-moisturiser/1.jpg" width="220" alt="auto-20261212-156-men-need-moisturiser"></td><td>🎬</td></tr>
-<tr><td><img src="queue/auto-20261212-155-facials-cure-acne%2Bodia/1.jpg" width="220" alt="auto-20261212-155-facials-cure-acne+odia"></td><td><img src="queue/auto-20261212-155-facials-cure-acne/1.jpg" width="220" alt="auto-20261212-155-facials-cure-acne"></td><td><img src="queue/auto-20261212-154-occupational-dermatitis%2Bodia/1.jpg" width="220" alt="auto-20261212-154-occupational-dermatitis+odia"></td></tr>
-<tr><td><img src="queue/auto-20261212-154-occupational-dermatitis/1.jpg" width="220" alt="auto-20261212-154-occupational-dermatitis"></td><td>🎬</td><td><img src="queue/auto-20261212-153-sunscreen-texture-choice%2Bodia/1.jpg" width="220" alt="auto-20261212-153-sunscreen-texture-choice+odia"></td></tr>
-<tr><td><img src="queue/auto-20261212-153-sunscreen-texture-choice/1.jpg" width="220" alt="auto-20261212-153-sunscreen-texture-choice"></td><td><img src="queue/auto-20261212-152-neem-bath-cures%2Bodia/1.jpg" width="220" alt="auto-20261212-152-neem-bath-cures+odia"></td><td><img src="queue/auto-20261212-152-neem-bath-cures/1.jpg" width="220" alt="auto-20261212-152-neem-bath-cures"></td></tr>
-<tr><td>🎬</td><td><img src="queue/auto-20261212-151-nevus-of-ota%2Bodia/1.jpg" width="220" alt="auto-20261212-151-nevus-of-ota+odia"></td><td><img src="queue/auto-20261212-151-nevus-of-ota/1.jpg" width="220" alt="auto-20261212-151-nevus-of-ota"></td></tr>
-<tr><td><img src="queue/auto-20261212-150-kumkum-sindoor-rash%2Bodia/1.jpg" width="220" alt="auto-20261212-150-kumkum-sindoor-rash+odia"></td><td><img src="queue/auto-20261212-150-kumkum-sindoor-rash/1.jpg" width="220" alt="auto-20261212-150-kumkum-sindoor-rash"></td><td>🎬</td></tr>
-<tr><td><img src="queue/auto-20261212-149-acne-face-mapping%2Bodia/1.jpg" width="220" alt="auto-20261212-149-acne-face-mapping+odia"></td><td><img src="queue/auto-20261212-149-acne-face-mapping/1.jpg" width="220" alt="auto-20261212-149-acne-face-mapping"></td><td><img src="queue/auto-20261212-148-seborrheic-dermatitis%2Bodia/1.jpg" width="220" alt="auto-20261212-148-seborrheic-dermatitis+odia"></td></tr>
-<tr><td><img src="queue/auto-20261212-148-seborrheic-dermatitis/1.jpg" width="220" alt="auto-20261212-148-seborrheic-dermatitis"></td><td>🎬</td><td><img src="queue/auto-20261212-147-mask-strap-acne%2Bodia/1.jpg" width="220" alt="auto-20261212-147-mask-strap-acne+odia"></td></tr>
-<tr><td><img src="queue/auto-20261212-147-mask-strap-acne/1.jpg" width="220" alt="auto-20261212-147-mask-strap-acne"></td><td><img src="queue/auto-20261212-146-cracked-fingertips%2Bodia/1.jpg" width="220" alt="auto-20261212-146-cracked-fingertips+odia"></td><td><img src="queue/auto-20261212-146-cracked-fingertips/1.jpg" width="220" alt="auto-20261212-146-cracked-fingertips"></td></tr>
-<tr><td>🎬</td><td><img src="queue/auto-20261212-145-chronic-urticaria%2Bodia/1.jpg" width="220" alt="auto-20261212-145-chronic-urticaria+odia"></td><td><img src="queue/auto-20261212-145-chronic-urticaria/1.jpg" width="220" alt="auto-20261212-145-chronic-urticaria"></td></tr>
-<tr><td><img src="queue/auto-20261212-144-spirit-on-pimples%2Bodia/1.jpg" width="220" alt="auto-20261212-144-spirit-on-pimples+odia"></td><td><img src="queue/auto-20261212-144-spirit-on-pimples/1.jpg" width="220" alt="auto-20261212-144-spirit-on-pimples"></td><td>🎬</td></tr>
-<tr><td><img src="queue/auto-20261212-143-alcohol-flushing%2Bodia/1.jpg" width="220" alt="auto-20261212-143-alcohol-flushing+odia"></td><td><img src="queue/auto-20261212-143-alcohol-flushing/1.jpg" width="220" alt="auto-20261212-143-alcohol-flushing"></td><td><img src="queue/auto-20261212-142-vitiligo-treatment-options%2Bodia/1.jpg" width="220" alt="auto-20261212-142-vitiligo-treatment-options+odia"></td></tr>
-<tr><td><img src="queue/auto-20261212-142-vitiligo-treatment-options/1.jpg" width="220" alt="auto-20261212-142-vitiligo-treatment-options"></td><td>🎬</td><td><img src="queue/auto-20261212-141-sun-dries-acne%2Bodia/1.jpg" width="220" alt="auto-20261212-141-sun-dries-acne+odia"></td></tr>
-<tr><td><img src="queue/auto-20261212-141-sun-dries-acne/1.jpg" width="220" alt="auto-20261212-141-sun-dries-acne"></td><td><img src="queue/auto-20261212-140-no-kitchen-scrubs-acne%2Bodia/1.jpg" width="220" alt="auto-20261212-140-no-kitchen-scrubs-acne+odia"></td><td><img src="queue/auto-20261212-140-no-kitchen-scrubs-acne/1.jpg" width="220" alt="auto-20261212-140-no-kitchen-scrubs-acne"></td></tr>
-<tr><td>🎬</td><td><img src="queue/auto-20261212-139-papular-urticaria%2Bodia/1.jpg" width="220" alt="auto-20261212-139-papular-urticaria+odia"></td><td><img src="queue/auto-20261212-139-papular-urticaria/1.jpg" width="220" alt="auto-20261212-139-papular-urticaria"></td></tr>
-<tr><td><img src="queue/auto-20261212-138-wide-tooth-comb-wet%2Bodia/1.jpg" width="220" alt="auto-20261212-138-wide-tooth-comb-wet+odia"></td><td><img src="queue/auto-20261212-138-wide-tooth-comb-wet/1.jpg" width="220" alt="auto-20261212-138-wide-tooth-comb-wet"></td><td>🎬</td></tr>
-<tr><td><img src="queue/auto-20261212-137-dermatologist-only-cosmetic%2Bodia/1.jpg" width="220" alt="auto-20261212-137-dermatologist-only-cosmetic+odia"></td><td><img src="queue/auto-20261212-137-dermatologist-only-cosmetic/1.jpg" width="220" alt="auto-20261212-137-dermatologist-only-cosmetic"></td><td><img src="queue/auto-20261212-136-hirsutism%2Bodia/1.jpg" width="220" alt="auto-20261212-136-hirsutism+odia"></td></tr>
-<tr><td><img src="queue/auto-20261212-136-hirsutism/1.jpg" width="220" alt="auto-20261212-136-hirsutism"></td><td>🎬</td><td><img src="queue/auto-20261212-135-coconut-oil-where%2Bodia/1.jpg" width="220" alt="auto-20261212-135-coconut-oil-where+odia"></td></tr>
-<tr><td><img src="queue/auto-20261212-135-coconut-oil-where/1.jpg" width="220" alt="auto-20261212-135-coconut-oil-where"></td><td><img src="queue/auto-20261212-134-hundred-brush-strokes%2Bodia/1.jpg" width="220" alt="auto-20261212-134-hundred-brush-strokes+odia"></td><td><img src="queue/auto-20261212-134-hundred-brush-strokes/1.jpg" width="220" alt="auto-20261212-134-hundred-brush-strokes"></td></tr>
-<tr><td>🎬</td><td><img src="queue/auto-20261212-133-recurring-boils%2Bodia/1.jpg" width="220" alt="auto-20261212-133-recurring-boils+odia"></td><td><img src="queue/auto-20261212-133-recurring-boils/1.jpg" width="220" alt="auto-20261212-133-recurring-boils"></td></tr>
-<tr><td><img src="queue/auto-20261212-132-check-kids-hair-lice%2Bodia/1.jpg" width="220" alt="auto-20261212-132-check-kids-hair-lice+odia"></td><td><img src="queue/auto-20261212-132-check-kids-hair-lice/1.jpg" width="220" alt="auto-20261212-132-check-kids-hair-lice"></td><td>🎬</td></tr>
-<tr><td><img src="queue/auto-20261212-131-write-questions-down%2Bodia/1.jpg" width="220" alt="auto-20261212-131-write-questions-down+odia"></td><td><img src="queue/auto-20261212-131-write-questions-down/1.jpg" width="220" alt="auto-20261212-131-write-questions-down"></td><td><img src="queue/auto-20261212-130-minoxidil-explained%2Bodia/1.jpg" width="220" alt="auto-20261212-130-minoxidil-explained+odia"></td></tr>
-<tr><td><img src="queue/auto-20261212-130-minoxidil-explained/1.jpg" width="220" alt="auto-20261212-130-minoxidil-explained"></td><td>🎬</td><td><img src="queue/auto-20261212-129-fungus-only-summer%2Bodia/1.jpg" width="220" alt="auto-20261212-129-fungus-only-summer+odia"></td></tr>
-<tr><td><img src="queue/auto-20261212-129-fungus-only-summer/1.jpg" width="220" alt="auto-20261212-129-fungus-only-summer"></td><td><img src="queue/auto-20261212-128-mole-self-check%2Bodia/1.jpg" width="220" alt="auto-20261212-128-mole-self-check+odia"></td><td><img src="queue/auto-20261212-128-mole-self-check/1.jpg" width="220" alt="auto-20261212-128-mole-self-check"></td></tr>
-<tr><td>🎬</td><td><img src="queue/auto-20261212-127-scabies-treatment-steps%2Bodia/1.jpg" width="220" alt="auto-20261212-127-scabies-treatment-steps+odia"></td><td><img src="queue/auto-20261212-127-scabies-treatment-steps/1.jpg" width="220" alt="auto-20261212-127-scabies-treatment-steps"></td></tr>
-<tr><td><img src="queue/auto-20261212-126-onion-juice-regrows%2Bodia/1.jpg" width="220" alt="auto-20261212-126-onion-juice-regrows+odia"></td><td><img src="queue/auto-20261212-126-onion-juice-regrows/1.jpg" width="220" alt="auto-20261212-126-onion-juice-regrows"></td><td>🎬</td></tr>
-<tr><td><img src="queue/auto-20261212-125-mild-body-cleanser%2Bodia/1.jpg" width="220" alt="auto-20261212-125-mild-body-cleanser+odia"></td><td><img src="queue/auto-20261212-125-mild-body-cleanser/1.jpg" width="220" alt="auto-20261212-125-mild-body-cleanser"></td><td><img src="queue/auto-20261212-124-vitiligo-grafting%2Bodia/1.jpg" width="220" alt="auto-20261212-124-vitiligo-grafting+odia"></td></tr>
-<tr><td><img src="queue/auto-20261212-124-vitiligo-grafting/1.jpg" width="220" alt="auto-20261212-124-vitiligo-grafting"></td><td>🎬</td><td><img src="queue/auto-20261212-123-remove-makeup-gently%2Bodia/1.jpg" width="220" alt="auto-20261212-123-remove-makeup-gently+odia"></td></tr>
-<tr><td><img src="queue/auto-20261212-123-remove-makeup-gently/1.jpg" width="220" alt="auto-20261212-123-remove-makeup-gently"></td><td><img src="queue/auto-20261212-122-hair-serum-regrowth%2Bodia/1.jpg" width="220" alt="auto-20261212-122-hair-serum-regrowth+odia"></td><td><img src="queue/auto-20261212-122-hair-serum-regrowth/1.jpg" width="220" alt="auto-20261212-122-hair-serum-regrowth"></td></tr>
-<tr><td>🎬</td><td><img src="queue/auto-20261212-121-fixed-drug-eruption%2Bodia/1.jpg" width="220" alt="auto-20261212-121-fixed-drug-eruption+odia"></td><td><img src="queue/auto-20261212-121-fixed-drug-eruption/1.jpg" width="220" alt="auto-20261212-121-fixed-drug-eruption"></td></tr>
-<tr><td><img src="queue/auto-20261212-120-ringworm-pets%2Bodia/1.jpg" width="220" alt="auto-20261212-120-ringworm-pets+odia"></td><td><img src="queue/auto-20261212-120-ringworm-pets/1.jpg" width="220" alt="auto-20261212-120-ringworm-pets"></td><td>🎬</td></tr>
-<tr><td><img src="queue/auto-20261212-119-tingling-means-working%2Bodia/1.jpg" width="220" alt="auto-20261212-119-tingling-means-working+odia"></td><td><img src="queue/auto-20261212-119-tingling-means-working/1.jpg" width="220" alt="auto-20261212-119-tingling-means-working"></td><td><img src="queue/auto-20261212-118-b12-deficiency-skin%2Bodia/1.jpg" width="220" alt="auto-20261212-118-b12-deficiency-skin+odia"></td></tr>
-<tr><td><img src="queue/auto-20261212-118-b12-deficiency-skin/1.jpg" width="220" alt="auto-20261212-118-b12-deficiency-skin"></td><td>🎬</td><td><img src="queue/auto-20261212-117-clean-spectacle-pads%2Bodia/1.jpg" width="220" alt="auto-20261212-117-clean-spectacle-pads+odia"></td></tr>
-<tr><td><img src="queue/auto-20261212-117-clean-spectacle-pads/1.jpg" width="220" alt="auto-20261212-117-clean-spectacle-pads"></td><td><img src="queue/auto-20261212-116-dandruff-shampoo-contact%2Bodia/1.jpg" width="220" alt="auto-20261212-116-dandruff-shampoo-contact+odia"></td><td><img src="queue/auto-20261212-116-dandruff-shampoo-contact/1.jpg" width="220" alt="auto-20261212-116-dandruff-shampoo-contact"></td></tr>
-<tr><td>🎬</td><td><img src="queue/auto-20261212-115-childhood-eczema%2Bodia/1.jpg" width="220" alt="auto-20261212-115-childhood-eczema+odia"></td><td><img src="queue/auto-20261212-115-childhood-eczema/1.jpg" width="220" alt="auto-20261212-115-childhood-eczema"></td></tr>
-<tr><td><img src="queue/auto-20261212-114-blood-test-skin-allergy%2Bodia/1.jpg" width="220" alt="auto-20261212-114-blood-test-skin-allergy+odia"></td><td><img src="queue/auto-20261212-114-blood-test-skin-allergy/1.jpg" width="220" alt="auto-20261212-114-blood-test-skin-allergy"></td><td>🎬</td></tr>
-<tr><td><img src="queue/auto-20261212-113-corn-pads-caution%2Bodia/1.jpg" width="220" alt="auto-20261212-113-corn-pads-caution+odia"></td><td><img src="queue/auto-20261212-113-corn-pads-caution/1.jpg" width="220" alt="auto-20261212-113-corn-pads-caution"></td><td><img src="queue/auto-20261212-112-woods-lamp%2Bodia/1.jpg" width="220" alt="auto-20261212-112-woods-lamp+odia"></td></tr>
-<tr><td><img src="queue/auto-20261212-112-woods-lamp/1.jpg" width="220" alt="auto-20261212-112-woods-lamp"></td><td>🎬</td><td><img src="queue/auto-20261212-111-dandruff-causes-baldness%2Bodia/1.jpg" width="220" alt="auto-20261212-111-dandruff-causes-baldness+odia"></td></tr>
-<tr><td><img src="queue/auto-20261212-111-dandruff-causes-baldness/1.jpg" width="220" alt="auto-20261212-111-dandruff-causes-baldness"></td><td><img src="queue/auto-20261212-110-skin-tags-friction%2Bodia/1.jpg" width="220" alt="auto-20261212-110-skin-tags-friction+odia"></td><td><img src="queue/auto-20261212-110-skin-tags-friction/1.jpg" width="220" alt="auto-20261212-110-skin-tags-friction"></td></tr>
-<tr><td>🎬</td><td><img src="queue/auto-20261212-109-hair-transplant-basics%2Bodia/1.jpg" width="220" alt="auto-20261212-109-hair-transplant-basics+odia"></td><td><img src="queue/auto-20261212-109-hair-transplant-basics/1.jpg" width="220" alt="auto-20261212-109-hair-transplant-basics"></td></tr>
-<tr><td><img src="queue/auto-20261212-108-sunscreen-and-acne-meds%2Bodia/1.jpg" width="220" alt="auto-20261212-108-sunscreen-and-acne-meds+odia"></td><td><img src="queue/auto-20261212-108-sunscreen-and-acne-meds/1.jpg" width="220" alt="auto-20261212-108-sunscreen-and-acne-meds"></td><td>🎬</td></tr>
-<tr><td><img src="queue/auto-20261212-107-lip-balm-addiction%2Bodia/1.jpg" width="220" alt="auto-20261212-107-lip-balm-addiction+odia"></td><td><img src="queue/auto-20261212-107-lip-balm-addiction/1.jpg" width="220" alt="auto-20261212-107-lip-balm-addiction"></td><td><img src="queue/auto-20261212-106-xanthelasma%2Bodia/1.jpg" width="220" alt="auto-20261212-106-xanthelasma+odia"></td></tr>
-<tr><td><img src="queue/auto-20261212-106-xanthelasma/1.jpg" width="220" alt="auto-20261212-106-xanthelasma"></td><td>🎬</td><td><img src="queue/auto-20261212-105-hair-oil-off-forehead%2Bodia/1.jpg" width="220" alt="auto-20261212-105-hair-oil-off-forehead+odia"></td></tr>
-<tr><td><img src="queue/auto-20261212-105-hair-oil-off-forehead/1.jpg" width="220" alt="auto-20261212-105-hair-oil-off-forehead"></td><td><img src="queue/auto-20261212-104-allergy-after-years%2Bodia/1.jpg" width="220" alt="auto-20261212-104-allergy-after-years+odia"></td><td><img src="queue/auto-20261212-104-allergy-after-years/1.jpg" width="220" alt="auto-20261212-104-allergy-after-years"></td></tr>
-<tr><td>🎬</td><td><img src="queue/auto-20261212-103-microneedling-aftercare%2Bodia/1.jpg" width="220" alt="auto-20261212-103-microneedling-aftercare+odia"></td><td><img src="queue/auto-20261212-103-microneedling-aftercare/1.jpg" width="220" alt="auto-20261212-103-microneedling-aftercare"></td></tr>
-<tr><td><img src="queue/auto-20261212-102-lip-scrub-skip%2Bodia/1.jpg" width="220" alt="auto-20261212-102-lip-scrub-skip+odia"></td><td><img src="queue/auto-20261212-102-lip-scrub-skip/1.jpg" width="220" alt="auto-20261212-102-lip-scrub-skip"></td><td>🎬</td></tr>
-<tr><td><img src="queue/auto-20261212-101-glycerin-budget%2Bodia/1.jpg" width="220" alt="auto-20261212-101-glycerin-budget+odia"></td><td><img src="queue/auto-20261212-101-glycerin-budget/1.jpg" width="220" alt="auto-20261212-101-glycerin-budget"></td><td><img src="queue/auto-20261212-100-hair-pulling-habit%2Bodia/1.jpg" width="220" alt="auto-20261212-100-hair-pulling-habit+odia"></td></tr>
-<tr><td><img src="queue/auto-20261212-100-hair-pulling-habit/1.jpg" width="220" alt="auto-20261212-100-hair-pulling-habit"></td><td>🎬</td><td><img src="queue/auto-20261212-099-hydrogen-peroxide-wounds%2Bodia/1.jpg" width="220" alt="auto-20261212-099-hydrogen-peroxide-wounds+odia"></td></tr>
-<tr><td><img src="queue/auto-20261212-099-hydrogen-peroxide-wounds/1.jpg" width="220" alt="auto-20261212-099-hydrogen-peroxide-wounds"></td><td><img src="queue/auto-20261212-098-treat-whole-area-acne%2Bodia/1.jpg" width="220" alt="auto-20261212-098-treat-whole-area-acne+odia"></td><td><img src="queue/auto-20261212-098-treat-whole-area-acne/1.jpg" width="220" alt="auto-20261212-098-treat-whole-area-acne"></td></tr>
-<tr><td>🎬</td><td><img src="queue/auto-20261212-097-lichen-planus-pigmentosus%2Bodia/1.jpg" width="220" alt="auto-20261212-097-lichen-planus-pigmentosus+odia"></td><td><img src="queue/auto-20261212-097-lichen-planus-pigmentosus/1.jpg" width="220" alt="auto-20261212-097-lichen-planus-pigmentosus"></td></tr>
-<tr><td><img src="queue/auto-20261212-096-leprosy-spreads-by-touch%2Bodia/1.jpg" width="220" alt="auto-20261212-096-leprosy-spreads-by-touch+odia"></td><td><img src="queue/auto-20261212-096-leprosy-spreads-by-touch/1.jpg" width="220" alt="auto-20261212-096-leprosy-spreads-by-touch"></td><td>🎬</td></tr>
-<tr><td><img src="queue/auto-20261212-095-rinse-detergent-well%2Bodia/1.jpg" width="220" alt="auto-20261212-095-rinse-detergent-well+odia"></td><td><img src="queue/auto-20261212-095-rinse-detergent-well/1.jpg" width="220" alt="auto-20261212-095-rinse-detergent-well"></td><td><img src="queue/auto-20261212-094-retinoid-types%2Bodia/1.jpg" width="220" alt="auto-20261212-094-retinoid-types+odia"></td></tr>
-<tr><td><img src="queue/auto-20261212-094-retinoid-types/1.jpg" width="220" alt="auto-20261212-094-retinoid-types"></td><td>🎬</td><td><img src="queue/auto-20261212-093-wash-stored-blankets%2Bodia/1.jpg" width="220" alt="auto-20261212-093-wash-stored-blankets+odia"></td></tr>
-<tr><td><img src="queue/auto-20261212-093-wash-stored-blankets/1.jpg" width="220" alt="auto-20261212-093-wash-stored-blankets"></td><td><img src="queue/auto-20261212-092-raw-garlic-cures%2Bodia/1.jpg" width="220" alt="auto-20261212-092-raw-garlic-cures+odia"></td><td><img src="queue/auto-20261212-092-raw-garlic-cures/1.jpg" width="220" alt="auto-20261212-092-raw-garlic-cures"></td></tr>
-<tr><td>🎬</td><td><img src="queue/auto-20261212-091-hand-eczema%2Bodia/1.jpg" width="220" alt="auto-20261212-091-hand-eczema+odia"></td><td><img src="queue/auto-20261212-091-hand-eczema/1.jpg" width="220" alt="auto-20261212-091-hand-eczema"></td></tr>
-<tr><td><img src="queue/auto-20261212-090-dont-scratch-warts%2Bodia/1.jpg" width="220" alt="auto-20261212-090-dont-scratch-warts+odia"></td><td><img src="queue/auto-20261212-090-dont-scratch-warts/1.jpg" width="220" alt="auto-20261212-090-dont-scratch-warts"></td><td>🎬</td></tr>
-<tr><td><img src="queue/auto-20261212-089-pure-gold-no-rash%2Bodia/1.jpg" width="220" alt="auto-20261212-089-pure-gold-no-rash+odia"></td><td><img src="queue/auto-20261212-089-pure-gold-no-rash/1.jpg" width="220" alt="auto-20261212-089-pure-gold-no-rash"></td><td><img src="queue/auto-20261212-088-pityriasis-rosea%2Bodia/1.jpg" width="220" alt="auto-20261212-088-pityriasis-rosea+odia"></td></tr>
-<tr><td><img src="queue/auto-20261212-088-pityriasis-rosea/1.jpg" width="220" alt="auto-20261212-088-pityriasis-rosea"></td><td>🎬</td><td><img src="queue/auto-20261212-087-elderly-nail-help%2Bodia/1.jpg" width="220" alt="auto-20261212-087-elderly-nail-help+odia"></td></tr>
-<tr><td><img src="queue/auto-20261212-087-elderly-nail-help/1.jpg" width="220" alt="auto-20261212-087-elderly-nail-help"></td><td><img src="queue/auto-20261212-086-salon-tool-hygiene%2Bodia/1.jpg" width="220" alt="auto-20261212-086-salon-tool-hygiene+odia"></td><td><img src="queue/auto-20261212-086-salon-tool-hygiene/1.jpg" width="220" alt="auto-20261212-086-salon-tool-hygiene"></td></tr>
-<tr><td>🎬</td><td><img src="queue/auto-20261212-085-perioral-dermatitis%2Bodia/1.jpg" width="220" alt="auto-20261212-085-perioral-dermatitis+odia"></td><td><img src="queue/auto-20261212-085-perioral-dermatitis/1.jpg" width="220" alt="auto-20261212-085-perioral-dermatitis"></td></tr>
-<tr><td><img src="queue/auto-20261212-084-apple-cider-vinegar-toner%2Bodia/1.jpg" width="220" alt="auto-20261212-084-apple-cider-vinegar-toner+odia"></td><td><img src="queue/auto-20261212-084-apple-cider-vinegar-toner/1.jpg" width="220" alt="auto-20261212-084-apple-cider-vinegar-toner"></td><td>🎬</td></tr>
-<tr><td><img src="queue/auto-20261212-083-eyelid-gentle-products%2Bodia/1.jpg" width="220" alt="auto-20261212-083-eyelid-gentle-products+odia"></td><td><img src="queue/auto-20261212-083-eyelid-gentle-products/1.jpg" width="220" alt="auto-20261212-083-eyelid-gentle-products"></td><td><img src="queue/auto-20261212-082-paronychia%2Bodia/1.jpg" width="220" alt="auto-20261212-082-paronychia+odia"></td></tr>
-<tr><td><img src="queue/auto-20261212-082-paronychia/1.jpg" width="220" alt="auto-20261212-082-paronychia"></td><td>🎬</td><td><img src="queue/auto-20261212-081-petroleum-jelly-clogs%2Bodia/1.jpg" width="220" alt="auto-20261212-081-petroleum-jelly-clogs+odia"></td></tr>
-<tr><td><img src="queue/auto-20261212-081-petroleum-jelly-clogs/1.jpg" width="220" alt="auto-20261212-081-petroleum-jelly-clogs"></td><td><img src="queue/auto-20261212-080-count-not-panic-shedding%2Bodia/1.jpg" width="220" alt="auto-20261212-080-count-not-panic-shedding+odia"></td><td><img src="queue/auto-20261212-080-count-not-panic-shedding/1.jpg" width="220" alt="auto-20261212-080-count-not-panic-shedding"></td></tr>
-<tr><td>🎬</td><td><img src="queue/auto-20261212-079-ichthyosis%2Bodia/1.jpg" width="220" alt="auto-20261212-079-ichthyosis+odia"></td><td><img src="queue/auto-20261212-079-ichthyosis/1.jpg" width="220" alt="auto-20261212-079-ichthyosis"></td></tr>
-<tr><td><img src="queue/auto-20261212-078-holy-dip-skin-care%2Bodia/1.jpg" width="220" alt="auto-20261212-078-holy-dip-skin-care+odia"></td><td><img src="queue/auto-20261212-078-holy-dip-skin-care/1.jpg" width="220" alt="auto-20261212-078-holy-dip-skin-care"></td><td>🎬</td></tr>
-<tr><td><img src="queue/auto-20261212-077-dark-skin-no-cancer%2Bodia/1.jpg" width="220" alt="auto-20261212-077-dark-skin-no-cancer+odia"></td><td><img src="queue/auto-20261212-077-dark-skin-no-cancer/1.jpg" width="220" alt="auto-20261212-077-dark-skin-no-cancer"></td><td><img src="queue/auto-20261212-076-ceramides-barrier%2Bodia/1.jpg" width="220" alt="auto-20261212-076-ceramides-barrier+odia"></td></tr>
-<tr><td><img src="queue/auto-20261212-076-ceramides-barrier/1.jpg" width="220" alt="auto-20261212-076-ceramides-barrier"></td><td>🎬</td><td><img src="queue/auto-20261212-075-moisturise-nails%2Bodia/1.jpg" width="220" alt="auto-20261212-075-moisturise-nails+odia"></td></tr>
-<tr><td><img src="queue/auto-20261212-075-moisturise-nails/1.jpg" width="220" alt="auto-20261212-075-moisturise-nails"></td><td><img src="queue/auto-20261212-074-steroid-phobia%2Bodia/1.jpg" width="220" alt="auto-20261212-074-steroid-phobia+odia"></td><td><img src="queue/auto-20261212-074-steroid-phobia/1.jpg" width="220" alt="auto-20261212-074-steroid-phobia"></td></tr>
-<tr><td>🎬</td><td><img src="queue/auto-20261212-073-piercing-aftercare%2Bodia/1.jpg" width="220" alt="auto-20261212-073-piercing-aftercare+odia"></td><td><img src="queue/auto-20261212-073-piercing-aftercare/1.jpg" width="220" alt="auto-20261212-073-piercing-aftercare"></td></tr>
-<tr><td><img src="queue/auto-20261212-072-kite-flying-sun%2Bodia/1.jpg" width="220" alt="auto-20261212-072-kite-flying-sun+odia"></td><td><img src="queue/auto-20261212-072-kite-flying-sun/1.jpg" width="220" alt="auto-20261212-072-kite-flying-sun"></td><td>🎬</td></tr>
-<tr><td><img src="queue/auto-20261212-071-heat-tool-lowest%2Bodia/1.jpg" width="220" alt="auto-20261212-071-heat-tool-lowest+odia"></td><td><img src="queue/auto-20261212-071-heat-tool-lowest/1.jpg" width="220" alt="auto-20261212-071-heat-tool-lowest"></td><td><img src="queue/auto-20261212-070-shingles%2Bodia/1.jpg" width="220" alt="auto-20261212-070-shingles+odia"></td></tr>
-<tr><td><img src="queue/auto-20261212-070-shingles/1.jpg" width="220" alt="auto-20261212-070-shingles"></td><td>🎬</td><td><img src="queue/auto-20261212-069-blue-spot-baby%2Bodia/1.jpg" width="220" alt="auto-20261212-069-blue-spot-baby+odia"></td></tr>
-<tr><td><img src="queue/auto-20261212-069-blue-spot-baby/1.jpg" width="220" alt="auto-20261212-069-blue-spot-baby"></td><td><img src="queue/auto-20261212-068-photos-of-flares%2Bodia/1.jpg" width="220" alt="auto-20261212-068-photos-of-flares+odia"></td><td><img src="queue/auto-20261212-068-photos-of-flares/1.jpg" width="220" alt="auto-20261212-068-photos-of-flares"></td></tr>
-<tr><td>🎬</td><td><img src="queue/auto-20261212-067-female-pattern-hair-loss%2Bodia/1.jpg" width="220" alt="auto-20261212-067-female-pattern-hair-loss+odia"></td><td><img src="queue/auto-20261212-067-female-pattern-hair-loss/1.jpg" width="220" alt="auto-20261212-067-female-pattern-hair-loss"></td></tr>
-<tr><td><img src="queue/auto-20261212-066-sunscreen-vitamin-d%2Bodia/1.jpg" width="220" alt="auto-20261212-066-sunscreen-vitamin-d+odia"></td><td><img src="queue/auto-20261212-066-sunscreen-vitamin-d/1.jpg" width="220" alt="auto-20261212-066-sunscreen-vitamin-d"></td><td>🎬</td></tr>
-<tr><td><img src="queue/auto-20261212-065-urgent-swelling-sign%2Bodia/1.jpg" width="220" alt="auto-20261212-065-urgent-swelling-sign+odia"></td><td><img src="queue/auto-20261212-065-urgent-swelling-sign/1.jpg" width="220" alt="auto-20261212-065-urgent-swelling-sign"></td><td><img src="queue/auto-20261212-064-scalp-psoriasis%2Bodia/1.jpg" width="220" alt="auto-20261212-064-scalp-psoriasis+odia"></td></tr>
-<tr><td><img src="queue/auto-20261212-064-scalp-psoriasis/1.jpg" width="220" alt="auto-20261212-064-scalp-psoriasis"></td><td>🎬</td><td><img src="queue/auto-20261212-063-lip-balm-plain%2Bodia/1.jpg" width="220" alt="auto-20261212-063-lip-balm-plain+odia"></td></tr>
-<tr><td><img src="queue/auto-20261212-063-lip-balm-plain/1.jpg" width="220" alt="auto-20261212-063-lip-balm-plain"></td><td><img src="queue/auto-20261212-062-minoxidil-dependence%2Bodia/1.jpg" width="220" alt="auto-20261212-062-minoxidil-dependence+odia"></td><td><img src="queue/auto-20261212-062-minoxidil-dependence/1.jpg" width="220" alt="auto-20261212-062-minoxidil-dependence"></td></tr>
-<tr><td>🎬</td><td><img src="queue/auto-20261212-061-burns-first-aid%2Bodia/1.jpg" width="220" alt="auto-20261212-061-burns-first-aid+odia"></td><td><img src="queue/auto-20261212-061-burns-first-aid/1.jpg" width="220" alt="auto-20261212-061-burns-first-aid"></td></tr>
-<tr><td><img src="queue/auto-20261212-060-dont-mix-actives-start%2Bodia/1.jpg" width="220" alt="auto-20261212-060-dont-mix-actives-start+odia"></td><td><img src="queue/auto-20261212-060-dont-mix-actives-start/1.jpg" width="220" alt="auto-20261212-060-dont-mix-actives-start"></td><td>🎬</td></tr>
-<tr><td><img src="queue/auto-20261212-059-lice-dirty-hair%2Bodia/1.jpg" width="220" alt="auto-20261212-059-lice-dirty-hair+odia"></td><td><img src="queue/auto-20261212-059-lice-dirty-hair/1.jpg" width="220" alt="auto-20261212-059-lice-dirty-hair"></td><td><img src="queue/auto-20261212-058-acne-in-pregnancy%2Bodia/1.jpg" width="220" alt="auto-20261212-058-acne-in-pregnancy+odia"></td></tr>
-<tr><td><img src="queue/auto-20261212-058-acne-in-pregnancy/1.jpg" width="220" alt="auto-20261212-058-acne-in-pregnancy"></td><td>🎬</td><td><img src="queue/auto-20261212-057-hot-water-bottle-care%2Bodia/1.jpg" width="220" alt="auto-20261212-057-hot-water-bottle-care+odia"></td></tr>
-<tr><td><img src="queue/auto-20261212-057-hot-water-bottle-care/1.jpg" width="220" alt="auto-20261212-057-hot-water-bottle-care"></td><td><img src="queue/auto-20261212-056-wait-for-acne-cream%2Bodia/1.jpg" width="220" alt="auto-20261212-056-wait-for-acne-cream+odia"></td><td><img src="queue/auto-20261212-056-wait-for-acne-cream/1.jpg" width="220" alt="auto-20261212-056-wait-for-acne-cream"></td></tr>
-<tr><td>🎬</td><td><img src="queue/auto-20261212-055-rosacea%2Bodia/1.jpg" width="220" alt="auto-20261212-055-rosacea+odia"></td><td><img src="queue/auto-20261212-055-rosacea/1.jpg" width="220" alt="auto-20261212-055-rosacea"></td></tr>
-<tr><td><img src="queue/auto-20261212-054-wipes-replace-washing%2Bodia/1.jpg" width="220" alt="auto-20261212-054-wipes-replace-washing+odia"></td><td><img src="queue/auto-20261212-054-wipes-replace-washing/1.jpg" width="220" alt="auto-20261212-054-wipes-replace-washing"></td><td>🎬</td></tr>
-<tr><td><img src="queue/auto-20261212-053-no-baking-soda-face%2Bodia/1.jpg" width="220" alt="auto-20261212-053-no-baking-soda-face+odia"></td><td><img src="queue/auto-20261212-053-no-baking-soda-face/1.jpg" width="220" alt="auto-20261212-053-no-baking-soda-face"></td><td><img src="queue/auto-20261212-052-keratosis-pilaris%2Bodia/1.jpg" width="220" alt="auto-20261212-052-keratosis-pilaris+odia"></td></tr>
-<tr><td><img src="queue/auto-20261212-052-keratosis-pilaris/1.jpg" width="220" alt="auto-20261212-052-keratosis-pilaris"></td><td>🎬</td><td><img src="queue/auto-20261212-051-scratching-helps-itch%2Bodia/1.jpg" width="220" alt="auto-20261212-051-scratching-helps-itch+odia"></td></tr>
-<tr><td><img src="queue/auto-20261212-051-scratching-helps-itch/1.jpg" width="220" alt="auto-20261212-051-scratching-helps-itch"></td><td><img src="queue/auto-20261212-050-psoriasis-winter-care%2Bodia/1.jpg" width="220" alt="auto-20261212-050-psoriasis-winter-care+odia"></td><td><img src="queue/auto-20261212-050-psoriasis-winter-care/1.jpg" width="220" alt="auto-20261212-050-psoriasis-winter-care"></td></tr>
-<tr><td>🎬</td><td><img src="queue/auto-20261212-049-pregnancy-itching%2Bodia/1.jpg" width="220" alt="auto-20261212-049-pregnancy-itching+odia"></td><td><img src="queue/auto-20261212-049-pregnancy-itching/1.jpg" width="220" alt="auto-20261212-049-pregnancy-itching"></td></tr>
-<tr><td><img src="queue/auto-20261212-048-psoriasis-from-diet%2Bodia/1.jpg" width="220" alt="auto-20261212-048-psoriasis-from-diet+odia"></td><td><img src="queue/auto-20261212-048-psoriasis-from-diet/1.jpg" width="220" alt="auto-20261212-048-psoriasis-from-diet"></td><td>🎬</td></tr>
-<tr><td><img src="queue/auto-20261212-047-moisturise-shins-elderly%2Bodia/1.jpg" width="220" alt="auto-20261212-047-moisturise-shins-elderly+odia"></td><td><img src="queue/auto-20261212-047-moisturise-shins-elderly/1.jpg" width="220" alt="auto-20261212-047-moisturise-shins-elderly"></td><td><img src="queue/auto-20261212-046-elderly-skin-infections%2Bodia/1.jpg" width="220" alt="auto-20261212-046-elderly-skin-infections+odia"></td></tr>
-<tr><td><img src="queue/auto-20261212-046-elderly-skin-infections/1.jpg" width="220" alt="auto-20261212-046-elderly-skin-infections"></td><td>🎬</td><td><img src="queue/auto-20261212-045-erythema-ab-igne%2Bodia/1.jpg" width="220" alt="auto-20261212-045-erythema-ab-igne+odia"></td></tr>
-<tr><td><img src="queue/auto-20261212-045-erythema-ab-igne/1.jpg" width="220" alt="auto-20261212-045-erythema-ab-igne"></td><td><img src="queue/auto-20261212-044-skin-type-never-changes%2Bodia/1.jpg" width="220" alt="auto-20261212-044-skin-type-never-changes+odia"></td><td><img src="queue/auto-20261212-044-skin-type-never-changes/1.jpg" width="220" alt="auto-20261212-044-skin-type-never-changes"></td></tr>
-<tr><td>🎬</td><td><img src="queue/auto-20261212-043-eyelid-dermatitis%2Bodia/1.jpg" width="220" alt="auto-20261212-043-eyelid-dermatitis+odia"></td><td><img src="queue/auto-20261212-043-eyelid-dermatitis/1.jpg" width="220" alt="auto-20261212-043-eyelid-dermatitis"></td></tr>
-<tr><td><img src="queue/auto-20261212-042-psoriasis-dont-pick-scales%2Bodia/1.jpg" width="220" alt="auto-20261212-042-psoriasis-dont-pick-scales+odia"></td><td><img src="queue/auto-20261212-042-psoriasis-dont-pick-scales/1.jpg" width="220" alt="auto-20261212-042-psoriasis-dont-pick-scales"></td><td>🎬</td></tr>
-<tr><td><img src="queue/auto-20261212-041-wrinkles-only-age%2Bodia/1.jpg" width="220" alt="auto-20261212-041-wrinkles-only-age+odia"></td><td><img src="queue/auto-20261212-041-wrinkles-only-age/1.jpg" width="220" alt="auto-20261212-041-wrinkles-only-age"></td><td><img src="queue/auto-20261212-040-rash-with-fever%2Bodia/1.jpg" width="220" alt="auto-20261212-040-rash-with-fever+odia"></td></tr>
-<tr><td><img src="queue/auto-20261212-040-rash-with-fever/1.jpg" width="220" alt="auto-20261212-040-rash-with-fever"></td><td>🎬</td><td><img src="queue/auto-20261212-039-niacinamide-gentle-start%2Bodia/1.jpg" width="220" alt="auto-20261212-039-niacinamide-gentle-start+odia"></td></tr>
-<tr><td><img src="queue/auto-20261212-039-niacinamide-gentle-start/1.jpg" width="220" alt="auto-20261212-039-niacinamide-gentle-start"></td><td><img src="queue/auto-20261212-038-replace-eye-makeup%2Bodia/1.jpg" width="220" alt="auto-20261212-038-replace-eye-makeup+odia"></td><td><img src="queue/auto-20261212-038-replace-eye-makeup/1.jpg" width="220" alt="auto-20261212-038-replace-eye-makeup"></td></tr>
-<tr><td>🎬</td><td><img src="queue/auto-20261212-037-isotretinoin-explained%2Bodia/1.jpg" width="220" alt="auto-20261212-037-isotretinoin-explained+odia"></td><td><img src="queue/auto-20261212-037-isotretinoin-explained/1.jpg" width="220" alt="auto-20261212-037-isotretinoin-explained"></td></tr>
-<tr><td><img src="queue/auto-20261212-036-sindoor-safe-always%2Bodia/1.jpg" width="220" alt="auto-20261212-036-sindoor-safe-always+odia"></td><td><img src="queue/auto-20261212-036-sindoor-safe-always/1.jpg" width="220" alt="auto-20261212-036-sindoor-safe-always"></td><td>🎬</td></tr>
+<tr><td><img src="queue/auto-20261212-311-period-acne-tracking%2Bodia/1.jpg" width="220" alt="auto-20261212-311-period-acne-tracking+odia"></td><td><img src="queue/auto-20261212-311-period-acne-tracking/1.jpg" width="220" alt="auto-20261212-311-period-acne-tracking"></td><td>🎬</td></tr>
+<tr><td><img src="queue/auto-20261212-310-lupus-skin%2Bodia/1.jpg" width="220" alt="auto-20261212-310-lupus-skin+odia"></td><td><img src="queue/auto-20261212-310-lupus-skin/1.jpg" width="220" alt="auto-20261212-310-lupus-skin"></td><td><img src="queue/auto-20261212-309-dry-hair-before-tying%2Bodia/1.jpg" width="220" alt="auto-20261212-309-dry-hair-before-tying+odia"></td></tr>
+<tr><td><img src="queue/auto-20261212-309-dry-hair-before-tying/1.jpg" width="220" alt="auto-20261212-309-dry-hair-before-tying"></td><td>🎬</td><td><img src="queue/auto-20261212-308-stop-when-better%2Bodia/1.jpg" width="220" alt="auto-20261212-308-stop-when-better+odia"></td></tr>
+<tr><td><img src="queue/auto-20261212-308-stop-when-better/1.jpg" width="220" alt="auto-20261212-308-stop-when-better"></td><td><img src="queue/auto-20261212-307-thyroid-and-skin%2Bodia/1.jpg" width="220" alt="auto-20261212-307-thyroid-and-skin+odia"></td><td><img src="queue/auto-20261212-307-thyroid-and-skin/1.jpg" width="220" alt="auto-20261212-307-thyroid-and-skin"></td></tr>
+<tr><td>🎬</td><td><img src="queue/auto-20261212-306-new-clothes-dye%2Bodia/1.jpg" width="220" alt="auto-20261212-306-new-clothes-dye+odia"></td><td><img src="queue/auto-20261212-306-new-clothes-dye/1.jpg" width="220" alt="auto-20261212-306-new-clothes-dye"></td></tr>
+<tr><td><img src="queue/auto-20261212-305-vitiligo-from-white-food%2Bodia/1.jpg" width="220" alt="auto-20261212-305-vitiligo-from-white-food+odia"></td><td><img src="queue/auto-20261212-305-vitiligo-from-white-food/1.jpg" width="220" alt="auto-20261212-305-vitiligo-from-white-food"></td><td>🎬</td></tr>
+<tr><td><img src="queue/auto-20261212-304-erythrasma%2Bodia/1.jpg" width="220" alt="auto-20261212-304-erythrasma+odia"></td><td><img src="queue/auto-20261212-304-erythrasma/1.jpg" width="220" alt="auto-20261212-304-erythrasma"></td><td><img src="queue/auto-20261212-303-baby-bath-basics%2Bodia/1.jpg" width="220" alt="auto-20261212-303-baby-bath-basics+odia"></td></tr>
+<tr><td><img src="queue/auto-20261212-303-baby-bath-basics/1.jpg" width="220" alt="auto-20261212-303-baby-bath-basics"></td><td>🎬</td><td><img src="queue/auto-20261212-302-bath-safety-elderly%2Bodia/1.jpg" width="220" alt="auto-20261212-302-bath-safety-elderly+odia"></td></tr>
+<tr><td><img src="queue/auto-20261212-302-bath-safety-elderly/1.jpg" width="220" alt="auto-20261212-302-bath-safety-elderly"></td><td><img src="queue/auto-20261212-301-holi-rash%2Bodia/1.jpg" width="220" alt="auto-20261212-301-holi-rash+odia"></td><td><img src="queue/auto-20261212-301-holi-rash/1.jpg" width="220" alt="auto-20261212-301-holi-rash"></td></tr>
+<tr><td>🎬</td><td><img src="queue/auto-20261212-300-chickenpox-no-bath%2Bodia/1.jpg" width="220" alt="auto-20261212-300-chickenpox-no-bath+odia"></td><td><img src="queue/auto-20261212-300-chickenpox-no-bath/1.jpg" width="220" alt="auto-20261212-300-chickenpox-no-bath"></td></tr>
+<tr><td><img src="queue/auto-20261212-299-travel-skin-kit%2Bodia/1.jpg" width="220" alt="auto-20261212-299-travel-skin-kit+odia"></td><td><img src="queue/auto-20261212-299-travel-skin-kit/1.jpg" width="220" alt="auto-20261212-299-travel-skin-kit"></td><td>🎬</td></tr>
+<tr><td><img src="queue/auto-20261212-298-pressure-sores%2Bodia/1.jpg" width="220" alt="auto-20261212-298-pressure-sores+odia"></td><td><img src="queue/auto-20261212-298-pressure-sores/1.jpg" width="220" alt="auto-20261212-298-pressure-sores"></td><td><img src="queue/auto-20261212-297-more-cream-faster%2Bodia/1.jpg" width="220" alt="auto-20261212-297-more-cream-faster+odia"></td></tr>
+<tr><td><img src="queue/auto-20261212-297-more-cream-faster/1.jpg" width="220" alt="auto-20261212-297-more-cream-faster"></td><td>🎬</td><td><img src="queue/auto-20261212-296-bath-water-elbow-test%2Bodia/1.jpg" width="220" alt="auto-20261212-296-bath-water-elbow-test+odia"></td></tr>
+<tr><td><img src="queue/auto-20261212-296-bath-water-elbow-test/1.jpg" width="220" alt="auto-20261212-296-bath-water-elbow-test"></td><td><img src="queue/auto-20261212-295-koh-test%2Bodia/1.jpg" width="220" alt="auto-20261212-295-koh-test+odia"></td><td><img src="queue/auto-20261212-295-koh-test/1.jpg" width="220" alt="auto-20261212-295-koh-test"></td></tr>
+<tr><td>🎬</td><td><img src="queue/auto-20261212-294-heel-care-summer%2Bodia/1.jpg" width="220" alt="auto-20261212-294-heel-care-summer+odia"></td><td><img src="queue/auto-20261212-294-heel-care-summer/1.jpg" width="220" alt="auto-20261212-294-heel-care-summer"></td></tr>
+<tr><td><img src="queue/auto-20261212-293-itching-means-allergy%2Bodia/1.jpg" width="220" alt="auto-20261212-293-itching-means-allergy+odia"></td><td><img src="queue/auto-20261212-293-itching-means-allergy/1.jpg" width="220" alt="auto-20261212-293-itching-means-allergy"></td><td>🎬</td></tr>
+<tr><td><img src="queue/auto-20261212-292-molluscum-treatment%2Bodia/1.jpg" width="220" alt="auto-20261212-292-molluscum-treatment+odia"></td><td><img src="queue/auto-20261212-292-molluscum-treatment/1.jpg" width="220" alt="auto-20261212-292-molluscum-treatment"></td><td><img src="queue/auto-20261212-291-dont-reuse-prescription%2Bodia/1.jpg" width="220" alt="auto-20261212-291-dont-reuse-prescription+odia"></td></tr>
+<tr><td><img src="queue/auto-20261212-291-dont-reuse-prescription/1.jpg" width="220" alt="auto-20261212-291-dont-reuse-prescription"></td><td>🎬</td><td><img src="queue/auto-20261212-290-eczema-contagious%2Bodia/1.jpg" width="220" alt="auto-20261212-290-eczema-contagious+odia"></td></tr>
+<tr><td><img src="queue/auto-20261212-290-eczema-contagious/1.jpg" width="220" alt="auto-20261212-290-eczema-contagious"></td><td><img src="queue/auto-20261212-289-numbing-cream%2Bodia/1.jpg" width="220" alt="auto-20261212-289-numbing-cream+odia"></td><td><img src="queue/auto-20261212-289-numbing-cream/1.jpg" width="220" alt="auto-20261212-289-numbing-cream"></td></tr>
+<tr><td>🎬</td><td><img src="queue/auto-20261212-288-helmet-liner%2Bodia/1.jpg" width="220" alt="auto-20261212-288-helmet-liner+odia"></td><td><img src="queue/auto-20261212-288-helmet-liner/1.jpg" width="220" alt="auto-20261212-288-helmet-liner"></td></tr>
+<tr><td><img src="queue/auto-20261212-287-loose-cotton-underwear%2Bodia/1.jpg" width="220" alt="auto-20261212-287-loose-cotton-underwear+odia"></td><td><img src="queue/auto-20261212-287-loose-cotton-underwear/1.jpg" width="220" alt="auto-20261212-287-loose-cotton-underwear"></td><td>🎬</td></tr>
+<tr><td><img src="queue/auto-20261212-286-acne-antibiotic-tablets%2Bodia/1.jpg" width="220" alt="auto-20261212-286-acne-antibiotic-tablets+odia"></td><td><img src="queue/auto-20261212-286-acne-antibiotic-tablets/1.jpg" width="220" alt="auto-20261212-286-acne-antibiotic-tablets"></td><td><img src="queue/auto-20261212-285-sunlight-cures-psoriasis-vitiligo%2Bodia/1.jpg" width="220" alt="auto-20261212-285-sunlight-cures-psoriasis-vitiligo+odia"></td></tr>
+<tr><td><img src="queue/auto-20261212-285-sunlight-cures-psoriasis-vitiligo/1.jpg" width="220" alt="auto-20261212-285-sunlight-cures-psoriasis-vitiligo"></td><td>🎬</td><td><img src="queue/auto-20261212-284-cool-sleep-summer%2Bodia/1.jpg" width="220" alt="auto-20261212-284-cool-sleep-summer+odia"></td></tr>
+<tr><td><img src="queue/auto-20261212-284-cool-sleep-summer/1.jpg" width="220" alt="auto-20261212-284-cool-sleep-summer"></td><td><img src="queue/auto-20261212-283-itch-without-rash%2Bodia/1.jpg" width="220" alt="auto-20261212-283-itch-without-rash+odia"></td><td><img src="queue/auto-20261212-283-itch-without-rash/1.jpg" width="220" alt="auto-20261212-283-itch-without-rash"></td></tr>
+<tr><td>🎬</td><td><img src="queue/auto-20261212-282-fair-baby-foods%2Bodia/1.jpg" width="220" alt="auto-20261212-282-fair-baby-foods+odia"></td><td><img src="queue/auto-20261212-282-fair-baby-foods/1.jpg" width="220" alt="auto-20261212-282-fair-baby-foods"></td></tr>
+<tr><td><img src="queue/auto-20261212-281-bring-products-to-visit%2Bodia/1.jpg" width="220" alt="auto-20261212-281-bring-products-to-visit+odia"></td><td><img src="queue/auto-20261212-281-bring-products-to-visit/1.jpg" width="220" alt="auto-20261212-281-bring-products-to-visit"></td><td>🎬</td></tr>
+<tr><td><img src="queue/auto-20261212-280-leprosy-early-signs%2Bodia/1.jpg" width="220" alt="auto-20261212-280-leprosy-early-signs+odia"></td><td><img src="queue/auto-20261212-280-leprosy-early-signs/1.jpg" width="220" alt="auto-20261212-280-leprosy-early-signs"></td><td><img src="queue/auto-20261212-279-cut-toenails-straight%2Bodia/1.jpg" width="220" alt="auto-20261212-279-cut-toenails-straight+odia"></td></tr>
+<tr><td><img src="queue/auto-20261212-279-cut-toenails-straight/1.jpg" width="220" alt="auto-20261212-279-cut-toenails-straight"></td><td>🎬</td><td><img src="queue/auto-20261212-278-hives-contagious%2Bodia/1.jpg" width="220" alt="auto-20261212-278-hives-contagious+odia"></td></tr>
+<tr><td><img src="queue/auto-20261212-278-hives-contagious/1.jpg" width="220" alt="auto-20261212-278-hives-contagious"></td><td><img src="queue/auto-20261212-277-epidermal-cyst%2Bodia/1.jpg" width="220" alt="auto-20261212-277-epidermal-cyst+odia"></td><td><img src="queue/auto-20261212-277-epidermal-cyst/1.jpg" width="220" alt="auto-20261212-277-epidermal-cyst"></td></tr>
+<tr><td>🎬</td><td><img src="queue/auto-20261212-276-eczema-night-itch%2Bodia/1.jpg" width="220" alt="auto-20261212-276-eczema-night-itch+odia"></td><td><img src="queue/auto-20261212-276-eczema-night-itch/1.jpg" width="220" alt="auto-20261212-276-eczema-night-itch"></td></tr>
+<tr><td><img src="queue/auto-20261212-275-spf-makeup-enough%2Bodia/1.jpg" width="220" alt="auto-20261212-275-spf-makeup-enough+odia"></td><td><img src="queue/auto-20261212-275-spf-makeup-enough/1.jpg" width="220" alt="auto-20261212-275-spf-makeup-enough"></td><td>🎬</td></tr>
+<tr><td><img src="queue/auto-20261212-274-diabetes-skin-signs%2Bodia/1.jpg" width="220" alt="auto-20261212-274-diabetes-skin-signs+odia"></td><td><img src="queue/auto-20261212-274-diabetes-skin-signs/1.jpg" width="220" alt="auto-20261212-274-diabetes-skin-signs"></td><td><img src="queue/auto-20261212-273-anti-chafing-thighs%2Bodia/1.jpg" width="220" alt="auto-20261212-273-anti-chafing-thighs+odia"></td></tr>
+<tr><td><img src="queue/auto-20261212-273-anti-chafing-thighs/1.jpg" width="220" alt="auto-20261212-273-anti-chafing-thighs"></td><td>🎬</td><td><img src="queue/auto-20261212-272-jock-itch-prevention%2Bodia/1.jpg" width="220" alt="auto-20261212-272-jock-itch-prevention+odia"></td></tr>
+<tr><td><img src="queue/auto-20261212-272-jock-itch-prevention/1.jpg" width="220" alt="auto-20261212-272-jock-itch-prevention"></td><td><img src="queue/auto-20261212-271-pityriasis-versicolor%2Bodia/1.jpg" width="220" alt="auto-20261212-271-pityriasis-versicolor+odia"></td><td><img src="queue/auto-20261212-271-pityriasis-versicolor/1.jpg" width="220" alt="auto-20261212-271-pityriasis-versicolor"></td></tr>
+<tr><td>🎬</td><td><img src="queue/auto-20261212-270-skin-biopsy-spreads%2Bodia/1.jpg" width="220" alt="auto-20261212-270-skin-biopsy-spreads+odia"></td><td><img src="queue/auto-20261212-270-skin-biopsy-spreads/1.jpg" width="220" alt="auto-20261212-270-skin-biopsy-spreads"></td></tr>
+<tr><td><img src="queue/auto-20261212-269-medicine-list-card%2Bodia/1.jpg" width="220" alt="auto-20261212-269-medicine-list-card+odia"></td><td><img src="queue/auto-20261212-269-medicine-list-card/1.jpg" width="220" alt="auto-20261212-269-medicine-list-card"></td><td>🎬</td></tr>
+<tr><td><img src="queue/auto-20261212-268-lichen-planus%2Bodia/1.jpg" width="220" alt="auto-20261212-268-lichen-planus+odia"></td><td><img src="queue/auto-20261212-268-lichen-planus/1.jpg" width="220" alt="auto-20261212-268-lichen-planus"></td><td><img src="queue/auto-20261212-267-acne-after-marriage%2Bodia/1.jpg" width="220" alt="auto-20261212-267-acne-after-marriage+odia"></td></tr>
+<tr><td><img src="queue/auto-20261212-267-acne-after-marriage/1.jpg" width="220" alt="auto-20261212-267-acne-after-marriage"></td><td>🎬</td><td><img src="queue/auto-20261212-266-sunscreen-on-healed-scar%2Bodia/1.jpg" width="220" alt="auto-20261212-266-sunscreen-on-healed-scar+odia"></td></tr>
+<tr><td><img src="queue/auto-20261212-266-sunscreen-on-healed-scar/1.jpg" width="220" alt="auto-20261212-266-sunscreen-on-healed-scar"></td><td><img src="queue/auto-20261212-265-clinic-photos%2Bodia/1.jpg" width="220" alt="auto-20261212-265-clinic-photos+odia"></td><td><img src="queue/auto-20261212-265-clinic-photos/1.jpg" width="220" alt="auto-20261212-265-clinic-photos"></td></tr>
+<tr><td>🎬</td><td><img src="queue/auto-20261212-264-under-breast-dry%2Bodia/1.jpg" width="220" alt="auto-20261212-264-under-breast-dry+odia"></td><td><img src="queue/auto-20261212-264-under-breast-dry/1.jpg" width="220" alt="auto-20261212-264-under-breast-dry"></td></tr>
+<tr><td><img src="queue/auto-20261212-263-holi-kerosene-removal%2Bodia/1.jpg" width="220" alt="auto-20261212-263-holi-kerosene-removal+odia"></td><td><img src="queue/auto-20261212-263-holi-kerosene-removal/1.jpg" width="220" alt="auto-20261212-263-holi-kerosene-removal"></td><td>🎬</td></tr>
+<tr><td><img src="queue/auto-20261212-262-ingrown-toenail%2Bodia/1.jpg" width="220" alt="auto-20261212-262-ingrown-toenail+odia"></td><td><img src="queue/auto-20261212-262-ingrown-toenail/1.jpg" width="220" alt="auto-20261212-262-ingrown-toenail"></td><td><img src="queue/auto-20261212-261-holi-on-treatment%2Bodia/1.jpg" width="220" alt="auto-20261212-261-holi-on-treatment+odia"></td></tr>
+<tr><td><img src="queue/auto-20261212-261-holi-on-treatment/1.jpg" width="220" alt="auto-20261212-261-holi-on-treatment"></td><td>🎬</td><td><img src="queue/auto-20261212-260-sweating-detoxes%2Bodia/1.jpg" width="220" alt="auto-20261212-260-sweating-detoxes+odia"></td></tr>
+<tr><td><img src="queue/auto-20261212-260-sweating-detoxes/1.jpg" width="220" alt="auto-20261212-260-sweating-detoxes"></td><td><img src="queue/auto-20261212-259-dyshidrotic-eczema%2Bodia/1.jpg" width="220" alt="auto-20261212-259-dyshidrotic-eczema+odia"></td><td><img src="queue/auto-20261212-259-dyshidrotic-eczema/1.jpg" width="220" alt="auto-20261212-259-dyshidrotic-eczema"></td></tr>
+<tr><td>🎬</td><td><img src="queue/auto-20261212-258-antiperspirant-at-night%2Bodia/1.jpg" width="220" alt="auto-20261212-258-antiperspirant-at-night+odia"></td><td><img src="queue/auto-20261212-258-antiperspirant-at-night/1.jpg" width="220" alt="auto-20261212-258-antiperspirant-at-night"></td></tr>
+<tr><td><img src="queue/auto-20261212-257-separate-towel-fungal%2Bodia/1.jpg" width="220" alt="auto-20261212-257-separate-towel-fungal+odia"></td><td><img src="queue/auto-20261212-257-separate-towel-fungal/1.jpg" width="220" alt="auto-20261212-257-separate-towel-fungal"></td><td>🎬</td></tr>
+<tr><td><img src="queue/auto-20261212-256-hidradenitis%2Bodia/1.jpg" width="220" alt="auto-20261212-256-hidradenitis+odia"></td><td><img src="queue/auto-20261212-256-hidradenitis/1.jpg" width="220" alt="auto-20261212-256-hidradenitis"></td><td><img src="queue/auto-20261212-255-summer-no-moisturiser%2Bodia/1.jpg" width="220" alt="auto-20261212-255-summer-no-moisturiser+odia"></td></tr>
+<tr><td><img src="queue/auto-20261212-255-summer-no-moisturiser/1.jpg" width="220" alt="auto-20261212-255-summer-no-moisturiser"></td><td>🎬</td><td><img src="queue/auto-20261212-254-razor-blade-change%2Bodia/1.jpg" width="220" alt="auto-20261212-254-razor-blade-change+odia"></td></tr>
+<tr><td><img src="queue/auto-20261212-254-razor-blade-change/1.jpg" width="220" alt="auto-20261212-254-razor-blade-change"></td><td><img src="queue/auto-20261212-253-psoriasis-treatment-options%2Bodia/1.jpg" width="220" alt="auto-20261212-253-psoriasis-treatment-options+odia"></td><td><img src="queue/auto-20261212-253-psoriasis-treatment-options/1.jpg" width="220" alt="auto-20261212-253-psoriasis-treatment-options"></td></tr>
+<tr><td>🎬</td><td><img src="queue/auto-20261212-252-ringworm-is-a-worm%2Bodia/1.jpg" width="220" alt="auto-20261212-252-ringworm-is-a-worm+odia"></td><td><img src="queue/auto-20261212-252-ringworm-is-a-worm/1.jpg" width="220" alt="auto-20261212-252-ringworm-is-a-worm"></td></tr>
+<tr><td><img src="queue/auto-20261212-251-fragrance-on-label%2Bodia/1.jpg" width="220" alt="auto-20261212-251-fragrance-on-label+odia"></td><td><img src="queue/auto-20261212-251-fragrance-on-label/1.jpg" width="220" alt="auto-20261212-251-fragrance-on-label"></td><td>🎬</td></tr>
+<tr><td><img src="queue/auto-20261212-250-tinea-capitis-children%2Bodia/1.jpg" width="220" alt="auto-20261212-250-tinea-capitis-children+odia"></td><td><img src="queue/auto-20261212-250-tinea-capitis-children/1.jpg" width="220" alt="auto-20261212-250-tinea-capitis-children"></td><td><img src="queue/auto-20261212-249-antihistamines-harmful%2Bodia/1.jpg" width="220" alt="auto-20261212-249-antihistamines-harmful+odia"></td></tr>
+<tr><td><img src="queue/auto-20261212-249-antihistamines-harmful/1.jpg" width="220" alt="auto-20261212-249-antihistamines-harmful"></td><td>🎬</td><td><img src="queue/auto-20261212-248-dont-rub-pigment%2Bodia/1.jpg" width="220" alt="auto-20261212-248-dont-rub-pigment+odia"></td></tr>
+<tr><td><img src="queue/auto-20261212-248-dont-rub-pigment/1.jpg" width="220" alt="auto-20261212-248-dont-rub-pigment"></td><td><img src="queue/auto-20261212-247-stasis-dermatitis%2Bodia/1.jpg" width="220" alt="auto-20261212-247-stasis-dermatitis+odia"></td><td><img src="queue/auto-20261212-247-stasis-dermatitis/1.jpg" width="220" alt="auto-20261212-247-stasis-dermatitis"></td></tr>
+<tr><td>🎬</td><td><img src="queue/auto-20261212-246-hypoallergenic-label%2Bodia/1.jpg" width="220" alt="auto-20261212-246-hypoallergenic-label+odia"></td><td><img src="queue/auto-20261212-246-hypoallergenic-label/1.jpg" width="220" alt="auto-20261212-246-hypoallergenic-label"></td></tr>
+<tr><td><img src="queue/auto-20261212-245-scabies-from-pets%2Bodia/1.jpg" width="220" alt="auto-20261212-245-scabies-from-pets+odia"></td><td><img src="queue/auto-20261212-245-scabies-from-pets/1.jpg" width="220" alt="auto-20261212-245-scabies-from-pets"></td><td>🎬</td></tr>
+<tr><td><img src="queue/auto-20261212-244-plantar-warts%2Bodia/1.jpg" width="220" alt="auto-20261212-244-plantar-warts+odia"></td><td><img src="queue/auto-20261212-244-plantar-warts/1.jpg" width="220" alt="auto-20261212-244-plantar-warts"></td><td><img src="queue/auto-20261212-243-midday-sun%2Bodia/1.jpg" width="220" alt="auto-20261212-243-midday-sun+odia"></td></tr>
+<tr><td><img src="queue/auto-20261212-243-midday-sun/1.jpg" width="220" alt="auto-20261212-243-midday-sun"></td><td>🎬</td><td><img src="queue/auto-20261212-242-glutathione-injections%2Bodia/1.jpg" width="220" alt="auto-20261212-242-glutathione-injections+odia"></td></tr>
+<tr><td><img src="queue/auto-20261212-242-glutathione-injections/1.jpg" width="220" alt="auto-20261212-242-glutathione-injections"></td><td><img src="queue/auto-20261212-241-fingertip-unit%2Bodia/1.jpg" width="220" alt="auto-20261212-241-fingertip-unit+odia"></td><td><img src="queue/auto-20261212-241-fingertip-unit/1.jpg" width="220" alt="auto-20261212-241-fingertip-unit"></td></tr>
+<tr><td>🎬</td><td><img src="queue/auto-20261212-240-riding-gloves-sun%2Bodia/1.jpg" width="220" alt="auto-20261212-240-riding-gloves-sun+odia"></td><td><img src="queue/auto-20261212-240-riding-gloves-sun/1.jpg" width="220" alt="auto-20261212-240-riding-gloves-sun"></td></tr>
+<tr><td><img src="queue/auto-20261212-239-kids-sunscreen-play%2Bodia/1.jpg" width="220" alt="auto-20261212-239-kids-sunscreen-play+odia"></td><td><img src="queue/auto-20261212-239-kids-sunscreen-play/1.jpg" width="220" alt="auto-20261212-239-kids-sunscreen-play"></td><td>🎬</td></tr>
+<tr><td><img src="queue/auto-20261212-238-fractional-co2-laser%2Bodia/1.jpg" width="220" alt="auto-20261212-238-fractional-co2-laser+odia"></td><td><img src="queue/auto-20261212-238-fractional-co2-laser/1.jpg" width="220" alt="auto-20261212-238-fractional-co2-laser"></td><td><img src="queue/auto-20261212-237-hives-food-always%2Bodia/1.jpg" width="220" alt="auto-20261212-237-hives-food-always+odia"></td></tr>
+<tr><td><img src="queue/auto-20261212-237-hives-food-always/1.jpg" width="220" alt="auto-20261212-237-hives-food-always"></td><td>🎬</td><td><img src="queue/auto-20261212-236-nail-polish-break%2Bodia/1.jpg" width="220" alt="auto-20261212-236-nail-polish-break+odia"></td></tr>
+<tr><td><img src="queue/auto-20261212-236-nail-polish-break/1.jpg" width="220" alt="auto-20261212-236-nail-polish-break"></td><td><img src="queue/auto-20261212-235-cellulitis-warning%2Bodia/1.jpg" width="220" alt="auto-20261212-235-cellulitis-warning+odia"></td><td><img src="queue/auto-20261212-235-cellulitis-warning/1.jpg" width="220" alt="auto-20261212-235-cellulitis-warning"></td></tr>
+<tr><td>🎬</td><td><img src="queue/auto-20261212-234-navel-oil-cure%2Bodia/1.jpg" width="220" alt="auto-20261212-234-navel-oil-cure+odia"></td><td><img src="queue/auto-20261212-234-navel-oil-cure/1.jpg" width="220" alt="auto-20261212-234-navel-oil-cure"></td></tr>
+<tr><td><img src="queue/auto-20261212-233-sunscreen-expiry%2Bodia/1.jpg" width="220" alt="auto-20261212-233-sunscreen-expiry+odia"></td><td><img src="queue/auto-20261212-233-sunscreen-expiry/1.jpg" width="220" alt="auto-20261212-233-sunscreen-expiry"></td><td>🎬</td></tr>
+<tr><td><img src="queue/auto-20261212-232-sti-skin-clinic%2Bodia/1.jpg" width="220" alt="auto-20261212-232-sti-skin-clinic+odia"></td><td><img src="queue/auto-20261212-232-sti-skin-clinic/1.jpg" width="220" alt="auto-20261212-232-sti-skin-clinic"></td><td><img src="queue/auto-20261212-231-pimple-patch-use%2Bodia/1.jpg" width="220" alt="auto-20261212-231-pimple-patch-use+odia"></td></tr>
+<tr><td><img src="queue/auto-20261212-231-pimple-patch-use/1.jpg" width="220" alt="auto-20261212-231-pimple-patch-use"></td><td>🎬</td><td><img src="queue/auto-20261212-230-nails-need-to-breathe%2Bodia/1.jpg" width="220" alt="auto-20261212-230-nails-need-to-breathe+odia"></td></tr>
+<tr><td><img src="queue/auto-20261212-230-nails-need-to-breathe/1.jpg" width="220" alt="auto-20261212-230-nails-need-to-breathe"></td><td><img src="queue/auto-20261212-229-electrocautery-explained%2Bodia/1.jpg" width="220" alt="auto-20261212-229-electrocautery-explained+odia"></td><td><img src="queue/auto-20261212-229-electrocautery-explained/1.jpg" width="220" alt="auto-20261212-229-electrocautery-explained"></td></tr>
+<tr><td>🎬</td><td><img src="queue/auto-20261212-228-sunscreen-under-makeup%2Bodia/1.jpg" width="220" alt="auto-20261212-228-sunscreen-under-makeup+odia"></td><td><img src="queue/auto-20261212-228-sunscreen-under-makeup/1.jpg" width="220" alt="auto-20261212-228-sunscreen-under-makeup"></td></tr>
+<tr><td><img src="queue/auto-20261212-227-skin-needs-to-breathe%2Bodia/1.jpg" width="220" alt="auto-20261212-227-skin-needs-to-breathe+odia"></td><td><img src="queue/auto-20261212-227-skin-needs-to-breathe/1.jpg" width="220" alt="auto-20261212-227-skin-needs-to-breathe"></td><td>🎬</td></tr>
+<tr><td><img src="queue/auto-20261212-226-scalp-folliculitis%2Bodia/1.jpg" width="220" alt="auto-20261212-226-scalp-folliculitis+odia"></td><td><img src="queue/auto-20261212-226-scalp-folliculitis/1.jpg" width="220" alt="auto-20261212-226-scalp-folliculitis"></td><td><img src="queue/auto-20261212-225-dandruff-oil-pause%2Bodia/1.jpg" width="220" alt="auto-20261212-225-dandruff-oil-pause+odia"></td></tr>
+<tr><td><img src="queue/auto-20261212-225-dandruff-oil-pause/1.jpg" width="220" alt="auto-20261212-225-dandruff-oil-pause"></td><td>🎬</td><td><img src="queue/auto-20261212-224-oil-blotting%2Bodia/1.jpg" width="220" alt="auto-20261212-224-oil-blotting+odia"></td></tr>
+<tr><td><img src="queue/auto-20261212-224-oil-blotting/1.jpg" width="220" alt="auto-20261212-224-oil-blotting"></td><td><img src="queue/auto-20261212-223-blistering-diseases%2Bodia/1.jpg" width="220" alt="auto-20261212-223-blistering-diseases+odia"></td><td><img src="queue/auto-20261212-223-blistering-diseases/1.jpg" width="220" alt="auto-20261212-223-blistering-diseases"></td></tr>
+<tr><td>🎬</td><td><img src="queue/auto-20261212-222-ice-on-sunburn%2Bodia/1.jpg" width="220" alt="auto-20261212-222-ice-on-sunburn+odia"></td><td><img src="queue/auto-20261212-222-ice-on-sunburn/1.jpg" width="220" alt="auto-20261212-222-ice-on-sunburn"></td></tr>
+<tr><td><img src="queue/auto-20261212-221-perfume-on-clothes%2Bodia/1.jpg" width="220" alt="auto-20261212-221-perfume-on-clothes+odia"></td><td><img src="queue/auto-20261212-221-perfume-on-clothes/1.jpg" width="220" alt="auto-20261212-221-perfume-on-clothes"></td><td>🎬</td></tr>
+<tr><td><img src="queue/auto-20261212-220-nail-fungus-treatment-time%2Bodia/1.jpg" width="220" alt="auto-20261212-220-nail-fungus-treatment-time+odia"></td><td><img src="queue/auto-20261212-220-nail-fungus-treatment-time/1.jpg" width="220" alt="auto-20261212-220-nail-fungus-treatment-time"></td><td><img src="queue/auto-20261212-219-sheet-masks-treatment%2Bodia/1.jpg" width="220" alt="auto-20261212-219-sheet-masks-treatment+odia"></td></tr>
+<tr><td><img src="queue/auto-20261212-219-sheet-masks-treatment/1.jpg" width="220" alt="auto-20261212-219-sheet-masks-treatment"></td><td>🎬</td><td><img src="queue/auto-20261212-218-hives-diary%2Bodia/1.jpg" width="220" alt="auto-20261212-218-hives-diary+odia"></td></tr>
+<tr><td><img src="queue/auto-20261212-218-hives-diary/1.jpg" width="220" alt="auto-20261212-218-hives-diary"></td><td><img src="queue/auto-20261212-217-serious-drug-rash%2Bodia/1.jpg" width="220" alt="auto-20261212-217-serious-drug-rash+odia"></td><td><img src="queue/auto-20261212-217-serious-drug-rash/1.jpg" width="220" alt="auto-20261212-217-serious-drug-rash"></td></tr>
+<tr><td>🎬</td><td><img src="queue/auto-20261212-216-ingredient-list-order%2Bodia/1.jpg" width="220" alt="auto-20261212-216-ingredient-list-order+odia"></td><td><img src="queue/auto-20261212-216-ingredient-list-order/1.jpg" width="220" alt="auto-20261212-216-ingredient-list-order"></td></tr>
+<tr><td><img src="queue/auto-20261212-215-cucumber-dark-circles%2Bodia/1.jpg" width="220" alt="auto-20261212-215-cucumber-dark-circles+odia"></td><td><img src="queue/auto-20261212-215-cucumber-dark-circles/1.jpg" width="220" alt="auto-20261212-215-cucumber-dark-circles"></td><td>🎬</td></tr>
+<tr><td><img src="queue/auto-20261212-214-steroid-damaged-face%2Bodia/1.jpg" width="220" alt="auto-20261212-214-steroid-damaged-face+odia"></td><td><img src="queue/auto-20261212-214-steroid-damaged-face/1.jpg" width="220" alt="auto-20261212-214-steroid-damaged-face"></td><td><img src="queue/auto-20261212-213-watch-strap-sweat%2Bodia/1.jpg" width="220" alt="auto-20261212-213-watch-strap-sweat+odia"></td></tr>
+<tr><td><img src="queue/auto-20261212-213-watch-strap-sweat/1.jpg" width="220" alt="auto-20261212-213-watch-strap-sweat"></td><td>🎬</td><td><img src="queue/auto-20261212-212-retinol-thins-skin%2Bodia/1.jpg" width="220" alt="auto-20261212-212-retinol-thins-skin+odia"></td></tr>
+<tr><td><img src="queue/auto-20261212-212-retinol-thins-skin/1.jpg" width="220" alt="auto-20261212-212-retinol-thins-skin"></td><td><img src="queue/auto-20261212-211-milia%2Bodia/1.jpg" width="220" alt="auto-20261212-211-milia+odia"></td><td><img src="queue/auto-20261212-211-milia/1.jpg" width="220" alt="auto-20261212-211-milia"></td></tr>
+<tr><td>🎬</td><td><img src="queue/auto-20261212-210-beard-wash%2Bodia/1.jpg" width="220" alt="auto-20261212-210-beard-wash+odia"></td><td><img src="queue/auto-20261212-210-beard-wash/1.jpg" width="220" alt="auto-20261212-210-beard-wash"></td></tr>
+<tr><td><img src="queue/auto-20261212-209-no-raw-garlic-on-skin%2Bodia/1.jpg" width="220" alt="auto-20261212-209-no-raw-garlic-on-skin+odia"></td><td><img src="queue/auto-20261212-209-no-raw-garlic-on-skin/1.jpg" width="220" alt="auto-20261212-209-no-raw-garlic-on-skin"></td><td>🎬</td></tr>
+<tr><td><img src="queue/auto-20261212-208-skin-biopsy-explained%2Bodia/1.jpg" width="220" alt="auto-20261212-208-skin-biopsy-explained+odia"></td><td><img src="queue/auto-20261212-208-skin-biopsy-explained/1.jpg" width="220" alt="auto-20261212-208-skin-biopsy-explained"></td><td><img src="queue/auto-20261212-207-blood-impurity-skin%2Bodia/1.jpg" width="220" alt="auto-20261212-207-blood-impurity-skin+odia"></td></tr>
+<tr><td><img src="queue/auto-20261212-207-blood-impurity-skin/1.jpg" width="220" alt="auto-20261212-207-blood-impurity-skin"></td><td>🎬</td><td><img src="queue/auto-20261212-206-walks-and-circulation%2Bodia/1.jpg" width="220" alt="auto-20261212-206-walks-and-circulation+odia"></td></tr>
+<tr><td><img src="queue/auto-20261212-206-walks-and-circulation/1.jpg" width="220" alt="auto-20261212-206-walks-and-circulation"></td><td><img src="queue/auto-20261212-205-groin-fungal-rash%2Bodia/1.jpg" width="220" alt="auto-20261212-205-groin-fungal-rash+odia"></td><td><img src="queue/auto-20261212-205-groin-fungal-rash/1.jpg" width="220" alt="auto-20261212-205-groin-fungal-rash"></td></tr>
+<tr><td>🎬</td><td><img src="queue/auto-20261212-204-cutting-hair-grows-faster%2Bodia/1.jpg" width="220" alt="auto-20261212-204-cutting-hair-grows-faster+odia"></td><td><img src="queue/auto-20261212-204-cutting-hair-grows-faster/1.jpg" width="220" alt="auto-20261212-204-cutting-hair-grows-faster"></td></tr>
+<tr><td><img src="queue/auto-20261212-203-pea-sized-retinoid%2Bodia/1.jpg" width="220" alt="auto-20261212-203-pea-sized-retinoid+odia"></td><td><img src="queue/auto-20261212-203-pea-sized-retinoid/1.jpg" width="220" alt="auto-20261212-203-pea-sized-retinoid"></td><td>🎬</td></tr>
+<tr><td><img src="queue/auto-20261212-202-hyperhidrosis-treatment%2Bodia/1.jpg" width="220" alt="auto-20261212-202-hyperhidrosis-treatment+odia"></td><td><img src="queue/auto-20261212-202-hyperhidrosis-treatment/1.jpg" width="220" alt="auto-20261212-202-hyperhidrosis-treatment"></td><td><img src="queue/auto-20261212-201-dry-between-toes%2Bodia/1.jpg" width="220" alt="auto-20261212-201-dry-between-toes+odia"></td></tr>
+<tr><td><img src="queue/auto-20261212-201-dry-between-toes/1.jpg" width="220" alt="auto-20261212-201-dry-between-toes"></td><td>🎬</td><td><img src="queue/auto-20261212-200-scabies-dirty-people%2Bodia/1.jpg" width="220" alt="auto-20261212-200-scabies-dirty-people+odia"></td></tr>
+<tr><td><img src="queue/auto-20261212-200-scabies-dirty-people/1.jpg" width="220" alt="auto-20261212-200-scabies-dirty-people"></td><td><img src="queue/auto-20261212-199-infant-skin-care-basics%2Bodia/1.jpg" width="220" alt="auto-20261212-199-infant-skin-care-basics+odia"></td><td><img src="queue/auto-20261212-199-infant-skin-care-basics/1.jpg" width="220" alt="auto-20261212-199-infant-skin-care-basics"></td></tr>
+<tr><td>🎬</td><td><img src="queue/auto-20261212-198-hostel-bathroom-slippers%2Bodia/1.jpg" width="220" alt="auto-20261212-198-hostel-bathroom-slippers+odia"></td><td><img src="queue/auto-20261212-198-hostel-bathroom-slippers/1.jpg" width="220" alt="auto-20261212-198-hostel-bathroom-slippers"></td></tr>
+<tr><td><img src="queue/auto-20261212-197-antifungal-powder-cures%2Bodia/1.jpg" width="220" alt="auto-20261212-197-antifungal-powder-cures+odia"></td><td><img src="queue/auto-20261212-197-antifungal-powder-cures/1.jpg" width="220" alt="auto-20261212-197-antifungal-powder-cures"></td><td>🎬</td></tr>
+<tr><td><img src="queue/auto-20261212-196-lichen-simplex%2Bodia/1.jpg" width="220" alt="auto-20261212-196-lichen-simplex+odia"></td><td><img src="queue/auto-20261212-196-lichen-simplex/1.jpg" width="220" alt="auto-20261212-196-lichen-simplex"></td><td><img src="queue/auto-20261212-195-teen-first-shave%2Bodia/1.jpg" width="220" alt="auto-20261212-195-teen-first-shave+odia"></td></tr>
+<tr><td><img src="queue/auto-20261212-195-teen-first-shave/1.jpg" width="220" alt="auto-20261212-195-teen-first-shave"></td><td>🎬</td><td><img src="queue/auto-20261212-194-nickel-free-jewellery%2Bodia/1.jpg" width="220" alt="auto-20261212-194-nickel-free-jewellery+odia"></td></tr>
+<tr><td><img src="queue/auto-20261212-194-nickel-free-jewellery/1.jpg" width="220" alt="auto-20261212-194-nickel-free-jewellery"></td><td><img src="queue/auto-20261212-193-laser-hair-aftercare%2Bodia/1.jpg" width="220" alt="auto-20261212-193-laser-hair-aftercare+odia"></td><td><img src="queue/auto-20261212-193-laser-hair-aftercare/1.jpg" width="220" alt="auto-20261212-193-laser-hair-aftercare"></td></tr>
+<tr><td>🎬</td><td><img src="queue/auto-20261212-192-hundred-hairs-normal%2Bodia/1.jpg" width="220" alt="auto-20261212-192-hundred-hairs-normal+odia"></td><td><img src="queue/auto-20261212-192-hundred-hairs-normal/1.jpg" width="220" alt="auto-20261212-192-hundred-hairs-normal"></td></tr>
+<tr><td><img src="queue/auto-20261212-191-school-shoes-dry%2Bodia/1.jpg" width="220" alt="auto-20261212-191-school-shoes-dry+odia"></td><td><img src="queue/auto-20261212-191-school-shoes-dry/1.jpg" width="220" alt="auto-20261212-191-school-shoes-dry"></td><td>🎬</td></tr>
+<tr><td><img src="queue/auto-20261212-190-acne-keloidalis%2Bodia/1.jpg" width="220" alt="auto-20261212-190-acne-keloidalis+odia"></td><td><img src="queue/auto-20261212-190-acne-keloidalis/1.jpg" width="220" alt="auto-20261212-190-acne-keloidalis"></td><td><img src="queue/auto-20261212-189-vitc-niacinamide-clash%2Bodia/1.jpg" width="220" alt="auto-20261212-189-vitc-niacinamide-clash+odia"></td></tr>
+<tr><td><img src="queue/auto-20261212-189-vitc-niacinamide-clash/1.jpg" width="220" alt="auto-20261212-189-vitc-niacinamide-clash"></td><td>🎬</td><td><img src="queue/auto-20261212-188-moisturise-when-clear%2Bodia/1.jpg" width="220" alt="auto-20261212-188-moisturise-when-clear+odia"></td></tr>
+<tr><td><img src="queue/auto-20261212-188-moisturise-when-clear/1.jpg" width="220" alt="auto-20261212-188-moisturise-when-clear"></td><td><img src="queue/auto-20261212-187-first-dermatology-visit%2Bodia/1.jpg" width="220" alt="auto-20261212-187-first-dermatology-visit+odia"></td><td><img src="queue/auto-20261212-187-first-dermatology-visit/1.jpg" width="220" alt="auto-20261212-187-first-dermatology-visit"></td></tr>
+<tr><td>🎬</td><td><img src="queue/auto-20261212-186-rubber-slipper-rash%2Bodia/1.jpg" width="220" alt="auto-20261212-186-rubber-slipper-rash+odia"></td><td><img src="queue/auto-20261212-186-rubber-slipper-rash/1.jpg" width="220" alt="auto-20261212-186-rubber-slipper-rash"></td></tr>
+<tr><td><img src="queue/auto-20261212-185-conditioner-hair-fall%2Bodia/1.jpg" width="220" alt="auto-20261212-185-conditioner-hair-fall+odia"></td><td><img src="queue/auto-20261212-185-conditioner-hair-fall/1.jpg" width="220" alt="auto-20261212-185-conditioner-hair-fall"></td><td>🎬</td></tr>
+<tr><td><img src="queue/auto-20261212-184-nail-health-signs%2Bodia/1.jpg" width="220" alt="auto-20261212-184-nail-health-signs+odia"></td><td><img src="queue/auto-20261212-184-nail-health-signs/1.jpg" width="220" alt="auto-20261212-184-nail-health-signs"></td><td><img src="queue/auto-20261212-183-wound-keep-moist%2Bodia/1.jpg" width="220" alt="auto-20261212-183-wound-keep-moist+odia"></td></tr>
+<tr><td><img src="queue/auto-20261212-183-wound-keep-moist/1.jpg" width="220" alt="auto-20261212-183-wound-keep-moist"></td><td>🎬</td><td><img src="queue/auto-20261212-182-every-white-patch-vitiligo%2Bodia/1.jpg" width="220" alt="auto-20261212-182-every-white-patch-vitiligo+odia"></td></tr>
+<tr><td><img src="queue/auto-20261212-182-every-white-patch-vitiligo/1.jpg" width="220" alt="auto-20261212-182-every-white-patch-vitiligo"></td><td><img src="queue/auto-20261212-181-hair-smoothening-risks%2Bodia/1.jpg" width="220" alt="auto-20261212-181-hair-smoothening-risks+odia"></td><td><img src="queue/auto-20261212-181-hair-smoothening-risks/1.jpg" width="220" alt="auto-20261212-181-hair-smoothening-risks"></td></tr>
+<tr><td>🎬</td><td><img src="queue/auto-20261212-180-pet-allergy-skin%2Bodia/1.jpg" width="220" alt="auto-20261212-180-pet-allergy-skin+odia"></td><td><img src="queue/auto-20261212-180-pet-allergy-skin/1.jpg" width="220" alt="auto-20261212-180-pet-allergy-skin"></td></tr>
+<tr><td><img src="queue/auto-20261212-179-cap-and-umbrella%2Bodia/1.jpg" width="220" alt="auto-20261212-179-cap-and-umbrella+odia"></td><td><img src="queue/auto-20261212-179-cap-and-umbrella/1.jpg" width="220" alt="auto-20261212-179-cap-and-umbrella"></td><td>🎬</td></tr>
+<tr><td><img src="queue/auto-20261212-178-infantile-hemangioma%2Bodia/1.jpg" width="220" alt="auto-20261212-178-infantile-hemangioma+odia"></td><td><img src="queue/auto-20261212-178-infantile-hemangioma/1.jpg" width="220" alt="auto-20261212-178-infantile-hemangioma"></td><td><img src="queue/auto-20261212-177-baking-soda-brightens%2Bodia/1.jpg" width="220" alt="auto-20261212-177-baking-soda-brightens+odia"></td></tr>
+<tr><td><img src="queue/auto-20261212-177-baking-soda-brightens/1.jpg" width="220" alt="auto-20261212-177-baking-soda-brightens"></td><td>🎬</td><td><img src="queue/auto-20261212-176-hair-removal-cream-test%2Bodia/1.jpg" width="220" alt="auto-20261212-176-hair-removal-cream-test+odia"></td></tr>
+<tr><td><img src="queue/auto-20261212-176-hair-removal-cream-test/1.jpg" width="220" alt="auto-20261212-176-hair-removal-cream-test"></td><td><img src="queue/auto-20261212-175-aha-bha-explained%2Bodia/1.jpg" width="220" alt="auto-20261212-175-aha-bha-explained+odia"></td><td><img src="queue/auto-20261212-175-aha-bha-explained/1.jpg" width="220" alt="auto-20261212-175-aha-bha-explained"></td></tr>
+<tr><td>🎬</td><td><img src="queue/auto-20261212-174-dandruff-contagious%2Bodia/1.jpg" width="220" alt="auto-20261212-174-dandruff-contagious+odia"></td><td><img src="queue/auto-20261212-174-dandruff-contagious/1.jpg" width="220" alt="auto-20261212-174-dandruff-contagious"></td></tr>
+<tr><td><img src="queue/auto-20261212-173-gloves-for-dishes%2Bodia/1.jpg" width="220" alt="auto-20261212-173-gloves-for-dishes+odia"></td><td><img src="queue/auto-20261212-173-gloves-for-dishes/1.jpg" width="220" alt="auto-20261212-173-gloves-for-dishes"></td><td>🎬</td></tr>
+<tr><td><img src="queue/auto-20261212-172-ringworm-full-course%2Bodia/1.jpg" width="220" alt="auto-20261212-172-ringworm-full-course+odia"></td><td><img src="queue/auto-20261212-172-ringworm-full-course/1.jpg" width="220" alt="auto-20261212-172-ringworm-full-course"></td><td><img src="queue/auto-20261212-171-dermatologist-not-salon%2Bodia/1.jpg" width="220" alt="auto-20261212-171-dermatologist-not-salon+odia"></td></tr>
+<tr><td><img src="queue/auto-20261212-171-dermatologist-not-salon/1.jpg" width="220" alt="auto-20261212-171-dermatologist-not-salon"></td><td>🎬</td><td><img src="queue/auto-20261212-170-waxing-darkens-skin%2Bodia/1.jpg" width="220" alt="auto-20261212-170-waxing-darkens-skin+odia"></td></tr>
+<tr><td><img src="queue/auto-20261212-170-waxing-darkens-skin/1.jpg" width="220" alt="auto-20261212-170-waxing-darkens-skin"></td><td><img src="queue/auto-20261212-169-alopecia-areata%2Bodia/1.jpg" width="220" alt="auto-20261212-169-alopecia-areata+odia"></td><td><img src="queue/auto-20261212-169-alopecia-areata/1.jpg" width="220" alt="auto-20261212-169-alopecia-areata"></td></tr>
+<tr><td>🎬</td><td><img src="queue/auto-20261212-168-vitamin-supplements-ask%2Bodia/1.jpg" width="220" alt="auto-20261212-168-vitamin-supplements-ask+odia"></td><td><img src="queue/auto-20261212-168-vitamin-supplements-ask/1.jpg" width="220" alt="auto-20261212-168-vitamin-supplements-ask"></td></tr>
+<tr><td><img src="queue/auto-20261212-167-aloe-cures-all%2Bodia/1.jpg" width="220" alt="auto-20261212-167-aloe-cures-all+odia"></td><td><img src="queue/auto-20261212-167-aloe-cures-all/1.jpg" width="220" alt="auto-20261212-167-aloe-cures-all"></td><td>🎬</td></tr>
+<tr><td><img src="queue/auto-20261212-166-phototherapy-explained%2Bodia/1.jpg" width="220" alt="auto-20261212-166-phototherapy-explained+odia"></td><td><img src="queue/auto-20261212-166-phototherapy-explained/1.jpg" width="220" alt="auto-20261212-166-phototherapy-explained"></td><td><img src="queue/auto-20261212-165-shaving-prep%2Bodia/1.jpg" width="220" alt="auto-20261212-165-shaving-prep+odia"></td></tr>
+<tr><td><img src="queue/auto-20261212-165-shaving-prep/1.jpg" width="220" alt="auto-20261212-165-shaving-prep"></td><td>🎬</td><td><img src="queue/auto-20261212-164-non-comedogenic-label%2Bodia/1.jpg" width="220" alt="auto-20261212-164-non-comedogenic-label+odia"></td></tr>
+<tr><td><img src="queue/auto-20261212-164-non-comedogenic-label/1.jpg" width="220" alt="auto-20261212-164-non-comedogenic-label"></td><td><img src="queue/auto-20261212-163-filaria-leg-care%2Bodia/1.jpg" width="220" alt="auto-20261212-163-filaria-leg-care+odia"></td><td><img src="queue/auto-20261212-163-filaria-leg-care/1.jpg" width="220" alt="auto-20261212-163-filaria-leg-care"></td></tr>
+<tr><td>🎬</td><td><img src="queue/auto-20261212-162-warts-from-frogs%2Bodia/1.jpg" width="220" alt="auto-20261212-162-warts-from-frogs+odia"></td><td><img src="queue/auto-20261212-162-warts-from-frogs/1.jpg" width="220" alt="auto-20261212-162-warts-from-frogs"></td></tr>
+<tr><td><img src="queue/auto-20261212-161-dont-pop-blisters%2Bodia/1.jpg" width="220" alt="auto-20261212-161-dont-pop-blisters+odia"></td><td><img src="queue/auto-20261212-161-dont-pop-blisters/1.jpg" width="220" alt="auto-20261212-161-dont-pop-blisters"></td><td>🎬</td></tr>
+<tr><td><img src="queue/auto-20261212-160-hair-dye-allergy%2Bodia/1.jpg" width="220" alt="auto-20261212-160-hair-dye-allergy+odia"></td><td><img src="queue/auto-20261212-160-hair-dye-allergy/1.jpg" width="220" alt="auto-20261212-160-hair-dye-allergy"></td><td><img src="queue/auto-20261212-159-fungal-poor-hygiene%2Bodia/1.jpg" width="220" alt="auto-20261212-159-fungal-poor-hygiene+odia"></td></tr>
+<tr><td><img src="queue/auto-20261212-159-fungal-poor-hygiene/1.jpg" width="220" alt="auto-20261212-159-fungal-poor-hygiene"></td><td>🎬</td><td><img src="queue/auto-20261212-158-neem-paste-caution%2Bodia/1.jpg" width="220" alt="auto-20261212-158-neem-paste-caution+odia"></td></tr>
+<tr><td><img src="queue/auto-20261212-158-neem-paste-caution/1.jpg" width="220" alt="auto-20261212-158-neem-paste-caution"></td><td><img src="queue/auto-20261212-157-skin-and-mind%2Bodia/1.jpg" width="220" alt="auto-20261212-157-skin-and-mind+odia"></td><td><img src="queue/auto-20261212-157-skin-and-mind/1.jpg" width="220" alt="auto-20261212-157-skin-and-mind"></td></tr>
+<tr><td>🎬</td><td><img src="queue/auto-20261212-156-men-need-moisturiser%2Bodia/1.jpg" width="220" alt="auto-20261212-156-men-need-moisturiser+odia"></td><td><img src="queue/auto-20261212-156-men-need-moisturiser/1.jpg" width="220" alt="auto-20261212-156-men-need-moisturiser"></td></tr>
+<tr><td><img src="queue/auto-20261212-155-facials-cure-acne%2Bodia/1.jpg" width="220" alt="auto-20261212-155-facials-cure-acne+odia"></td><td><img src="queue/auto-20261212-155-facials-cure-acne/1.jpg" width="220" alt="auto-20261212-155-facials-cure-acne"></td><td>🎬</td></tr>
+<tr><td><img src="queue/auto-20261212-154-occupational-dermatitis%2Bodia/1.jpg" width="220" alt="auto-20261212-154-occupational-dermatitis+odia"></td><td><img src="queue/auto-20261212-154-occupational-dermatitis/1.jpg" width="220" alt="auto-20261212-154-occupational-dermatitis"></td><td><img src="queue/auto-20261212-153-sunscreen-texture-choice%2Bodia/1.jpg" width="220" alt="auto-20261212-153-sunscreen-texture-choice+odia"></td></tr>
+<tr><td><img src="queue/auto-20261212-153-sunscreen-texture-choice/1.jpg" width="220" alt="auto-20261212-153-sunscreen-texture-choice"></td><td>🎬</td><td><img src="queue/auto-20261212-152-neem-bath-cures%2Bodia/1.jpg" width="220" alt="auto-20261212-152-neem-bath-cures+odia"></td></tr>
+<tr><td><img src="queue/auto-20261212-152-neem-bath-cures/1.jpg" width="220" alt="auto-20261212-152-neem-bath-cures"></td><td><img src="queue/auto-20261212-151-nevus-of-ota%2Bodia/1.jpg" width="220" alt="auto-20261212-151-nevus-of-ota+odia"></td><td><img src="queue/auto-20261212-151-nevus-of-ota/1.jpg" width="220" alt="auto-20261212-151-nevus-of-ota"></td></tr>
+<tr><td>🎬</td><td><img src="queue/auto-20261212-150-kumkum-sindoor-rash%2Bodia/1.jpg" width="220" alt="auto-20261212-150-kumkum-sindoor-rash+odia"></td><td><img src="queue/auto-20261212-150-kumkum-sindoor-rash/1.jpg" width="220" alt="auto-20261212-150-kumkum-sindoor-rash"></td></tr>
+<tr><td><img src="queue/auto-20261212-149-acne-face-mapping%2Bodia/1.jpg" width="220" alt="auto-20261212-149-acne-face-mapping+odia"></td><td><img src="queue/auto-20261212-149-acne-face-mapping/1.jpg" width="220" alt="auto-20261212-149-acne-face-mapping"></td><td>🎬</td></tr>
+<tr><td><img src="queue/auto-20261212-148-seborrheic-dermatitis%2Bodia/1.jpg" width="220" alt="auto-20261212-148-seborrheic-dermatitis+odia"></td><td><img src="queue/auto-20261212-148-seborrheic-dermatitis/1.jpg" width="220" alt="auto-20261212-148-seborrheic-dermatitis"></td><td><img src="queue/auto-20261212-147-mask-strap-acne%2Bodia/1.jpg" width="220" alt="auto-20261212-147-mask-strap-acne+odia"></td></tr>
+<tr><td><img src="queue/auto-20261212-147-mask-strap-acne/1.jpg" width="220" alt="auto-20261212-147-mask-strap-acne"></td><td>🎬</td><td><img src="queue/auto-20261212-146-cracked-fingertips%2Bodia/1.jpg" width="220" alt="auto-20261212-146-cracked-fingertips+odia"></td></tr>
+<tr><td><img src="queue/auto-20261212-146-cracked-fingertips/1.jpg" width="220" alt="auto-20261212-146-cracked-fingertips"></td><td><img src="queue/auto-20261212-145-chronic-urticaria%2Bodia/1.jpg" width="220" alt="auto-20261212-145-chronic-urticaria+odia"></td><td><img src="queue/auto-20261212-145-chronic-urticaria/1.jpg" width="220" alt="auto-20261212-145-chronic-urticaria"></td></tr>
+<tr><td>🎬</td><td><img src="queue/auto-20261212-144-spirit-on-pimples%2Bodia/1.jpg" width="220" alt="auto-20261212-144-spirit-on-pimples+odia"></td><td><img src="queue/auto-20261212-144-spirit-on-pimples/1.jpg" width="220" alt="auto-20261212-144-spirit-on-pimples"></td></tr>
+<tr><td><img src="queue/auto-20261212-143-alcohol-flushing%2Bodia/1.jpg" width="220" alt="auto-20261212-143-alcohol-flushing+odia"></td><td><img src="queue/auto-20261212-143-alcohol-flushing/1.jpg" width="220" alt="auto-20261212-143-alcohol-flushing"></td><td>🎬</td></tr>
+<tr><td><img src="queue/auto-20261212-142-vitiligo-treatment-options%2Bodia/1.jpg" width="220" alt="auto-20261212-142-vitiligo-treatment-options+odia"></td><td><img src="queue/auto-20261212-142-vitiligo-treatment-options/1.jpg" width="220" alt="auto-20261212-142-vitiligo-treatment-options"></td><td><img src="queue/auto-20261212-141-sun-dries-acne%2Bodia/1.jpg" width="220" alt="auto-20261212-141-sun-dries-acne+odia"></td></tr>
+<tr><td><img src="queue/auto-20261212-141-sun-dries-acne/1.jpg" width="220" alt="auto-20261212-141-sun-dries-acne"></td><td>🎬</td><td><img src="queue/auto-20261212-140-no-kitchen-scrubs-acne%2Bodia/1.jpg" width="220" alt="auto-20261212-140-no-kitchen-scrubs-acne+odia"></td></tr>
+<tr><td><img src="queue/auto-20261212-140-no-kitchen-scrubs-acne/1.jpg" width="220" alt="auto-20261212-140-no-kitchen-scrubs-acne"></td><td><img src="queue/auto-20261212-139-papular-urticaria%2Bodia/1.jpg" width="220" alt="auto-20261212-139-papular-urticaria+odia"></td><td><img src="queue/auto-20261212-139-papular-urticaria/1.jpg" width="220" alt="auto-20261212-139-papular-urticaria"></td></tr>
+<tr><td>🎬</td><td><img src="queue/auto-20261212-138-wide-tooth-comb-wet%2Bodia/1.jpg" width="220" alt="auto-20261212-138-wide-tooth-comb-wet+odia"></td><td><img src="queue/auto-20261212-138-wide-tooth-comb-wet/1.jpg" width="220" alt="auto-20261212-138-wide-tooth-comb-wet"></td></tr>
+<tr><td><img src="queue/auto-20261212-137-dermatologist-only-cosmetic%2Bodia/1.jpg" width="220" alt="auto-20261212-137-dermatologist-only-cosmetic+odia"></td><td><img src="queue/auto-20261212-137-dermatologist-only-cosmetic/1.jpg" width="220" alt="auto-20261212-137-dermatologist-only-cosmetic"></td><td>🎬</td></tr>
+<tr><td><img src="queue/auto-20261212-136-hirsutism%2Bodia/1.jpg" width="220" alt="auto-20261212-136-hirsutism+odia"></td><td><img src="queue/auto-20261212-136-hirsutism/1.jpg" width="220" alt="auto-20261212-136-hirsutism"></td><td><img src="queue/auto-20261212-135-coconut-oil-where%2Bodia/1.jpg" width="220" alt="auto-20261212-135-coconut-oil-where+odia"></td></tr>
+<tr><td><img src="queue/auto-20261212-135-coconut-oil-where/1.jpg" width="220" alt="auto-20261212-135-coconut-oil-where"></td><td>🎬</td><td><img src="queue/auto-20261212-134-hundred-brush-strokes%2Bodia/1.jpg" width="220" alt="auto-20261212-134-hundred-brush-strokes+odia"></td></tr>
+<tr><td><img src="queue/auto-20261212-134-hundred-brush-strokes/1.jpg" width="220" alt="auto-20261212-134-hundred-brush-strokes"></td><td><img src="queue/auto-20261212-133-recurring-boils%2Bodia/1.jpg" width="220" alt="auto-20261212-133-recurring-boils+odia"></td><td><img src="queue/auto-20261212-133-recurring-boils/1.jpg" width="220" alt="auto-20261212-133-recurring-boils"></td></tr>
+<tr><td>🎬</td><td><img src="queue/auto-20261212-132-check-kids-hair-lice%2Bodia/1.jpg" width="220" alt="auto-20261212-132-check-kids-hair-lice+odia"></td><td><img src="queue/auto-20261212-132-check-kids-hair-lice/1.jpg" width="220" alt="auto-20261212-132-check-kids-hair-lice"></td></tr>
+<tr><td><img src="queue/auto-20261212-131-write-questions-down%2Bodia/1.jpg" width="220" alt="auto-20261212-131-write-questions-down+odia"></td><td><img src="queue/auto-20261212-131-write-questions-down/1.jpg" width="220" alt="auto-20261212-131-write-questions-down"></td><td>🎬</td></tr>
+<tr><td><img src="queue/auto-20261212-130-minoxidil-explained%2Bodia/1.jpg" width="220" alt="auto-20261212-130-minoxidil-explained+odia"></td><td><img src="queue/auto-20261212-130-minoxidil-explained/1.jpg" width="220" alt="auto-20261212-130-minoxidil-explained"></td><td><img src="queue/auto-20261212-129-fungus-only-summer%2Bodia/1.jpg" width="220" alt="auto-20261212-129-fungus-only-summer+odia"></td></tr>
+<tr><td><img src="queue/auto-20261212-129-fungus-only-summer/1.jpg" width="220" alt="auto-20261212-129-fungus-only-summer"></td><td>🎬</td><td><img src="queue/auto-20261212-128-mole-self-check%2Bodia/1.jpg" width="220" alt="auto-20261212-128-mole-self-check+odia"></td></tr>
+<tr><td><img src="queue/auto-20261212-128-mole-self-check/1.jpg" width="220" alt="auto-20261212-128-mole-self-check"></td><td><img src="queue/auto-20261212-127-scabies-treatment-steps%2Bodia/1.jpg" width="220" alt="auto-20261212-127-scabies-treatment-steps+odia"></td><td><img src="queue/auto-20261212-127-scabies-treatment-steps/1.jpg" width="220" alt="auto-20261212-127-scabies-treatment-steps"></td></tr>
+<tr><td>🎬</td><td><img src="queue/auto-20261212-126-onion-juice-regrows%2Bodia/1.jpg" width="220" alt="auto-20261212-126-onion-juice-regrows+odia"></td><td><img src="queue/auto-20261212-126-onion-juice-regrows/1.jpg" width="220" alt="auto-20261212-126-onion-juice-regrows"></td></tr>
+<tr><td><img src="queue/auto-20261212-125-mild-body-cleanser%2Bodia/1.jpg" width="220" alt="auto-20261212-125-mild-body-cleanser+odia"></td><td><img src="queue/auto-20261212-125-mild-body-cleanser/1.jpg" width="220" alt="auto-20261212-125-mild-body-cleanser"></td><td>🎬</td></tr>
+<tr><td><img src="queue/auto-20261212-124-vitiligo-grafting%2Bodia/1.jpg" width="220" alt="auto-20261212-124-vitiligo-grafting+odia"></td><td><img src="queue/auto-20261212-124-vitiligo-grafting/1.jpg" width="220" alt="auto-20261212-124-vitiligo-grafting"></td><td><img src="queue/auto-20261212-123-remove-makeup-gently%2Bodia/1.jpg" width="220" alt="auto-20261212-123-remove-makeup-gently+odia"></td></tr>
+<tr><td><img src="queue/auto-20261212-123-remove-makeup-gently/1.jpg" width="220" alt="auto-20261212-123-remove-makeup-gently"></td><td>🎬</td><td><img src="queue/auto-20261212-122-hair-serum-regrowth%2Bodia/1.jpg" width="220" alt="auto-20261212-122-hair-serum-regrowth+odia"></td></tr>
+<tr><td><img src="queue/auto-20261212-122-hair-serum-regrowth/1.jpg" width="220" alt="auto-20261212-122-hair-serum-regrowth"></td><td><img src="queue/auto-20261212-121-fixed-drug-eruption%2Bodia/1.jpg" width="220" alt="auto-20261212-121-fixed-drug-eruption+odia"></td><td><img src="queue/auto-20261212-121-fixed-drug-eruption/1.jpg" width="220" alt="auto-20261212-121-fixed-drug-eruption"></td></tr>
+<tr><td>🎬</td><td><img src="queue/auto-20261212-120-ringworm-pets%2Bodia/1.jpg" width="220" alt="auto-20261212-120-ringworm-pets+odia"></td><td><img src="queue/auto-20261212-120-ringworm-pets/1.jpg" width="220" alt="auto-20261212-120-ringworm-pets"></td></tr>
+<tr><td><img src="queue/auto-20261212-119-tingling-means-working%2Bodia/1.jpg" width="220" alt="auto-20261212-119-tingling-means-working+odia"></td><td><img src="queue/auto-20261212-119-tingling-means-working/1.jpg" width="220" alt="auto-20261212-119-tingling-means-working"></td><td>🎬</td></tr>
+<tr><td><img src="queue/auto-20261212-118-b12-deficiency-skin%2Bodia/1.jpg" width="220" alt="auto-20261212-118-b12-deficiency-skin+odia"></td><td><img src="queue/auto-20261212-118-b12-deficiency-skin/1.jpg" width="220" alt="auto-20261212-118-b12-deficiency-skin"></td><td><img src="queue/auto-20261212-117-clean-spectacle-pads%2Bodia/1.jpg" width="220" alt="auto-20261212-117-clean-spectacle-pads+odia"></td></tr>
+<tr><td><img src="queue/auto-20261212-117-clean-spectacle-pads/1.jpg" width="220" alt="auto-20261212-117-clean-spectacle-pads"></td><td>🎬</td><td><img src="queue/auto-20261212-116-dandruff-shampoo-contact%2Bodia/1.jpg" width="220" alt="auto-20261212-116-dandruff-shampoo-contact+odia"></td></tr>
+<tr><td><img src="queue/auto-20261212-116-dandruff-shampoo-contact/1.jpg" width="220" alt="auto-20261212-116-dandruff-shampoo-contact"></td><td><img src="queue/auto-20261212-115-childhood-eczema%2Bodia/1.jpg" width="220" alt="auto-20261212-115-childhood-eczema+odia"></td><td><img src="queue/auto-20261212-115-childhood-eczema/1.jpg" width="220" alt="auto-20261212-115-childhood-eczema"></td></tr>
+<tr><td>🎬</td><td><img src="queue/auto-20261212-114-blood-test-skin-allergy%2Bodia/1.jpg" width="220" alt="auto-20261212-114-blood-test-skin-allergy+odia"></td><td><img src="queue/auto-20261212-114-blood-test-skin-allergy/1.jpg" width="220" alt="auto-20261212-114-blood-test-skin-allergy"></td></tr>
+<tr><td><img src="queue/auto-20261212-113-corn-pads-caution%2Bodia/1.jpg" width="220" alt="auto-20261212-113-corn-pads-caution+odia"></td><td><img src="queue/auto-20261212-113-corn-pads-caution/1.jpg" width="220" alt="auto-20261212-113-corn-pads-caution"></td><td>🎬</td></tr>
+<tr><td><img src="queue/auto-20261212-112-woods-lamp%2Bodia/1.jpg" width="220" alt="auto-20261212-112-woods-lamp+odia"></td><td><img src="queue/auto-20261212-112-woods-lamp/1.jpg" width="220" alt="auto-20261212-112-woods-lamp"></td><td><img src="queue/auto-20261212-111-dandruff-causes-baldness%2Bodia/1.jpg" width="220" alt="auto-20261212-111-dandruff-causes-baldness+odia"></td></tr>
+<tr><td><img src="queue/auto-20261212-111-dandruff-causes-baldness/1.jpg" width="220" alt="auto-20261212-111-dandruff-causes-baldness"></td><td>🎬</td><td><img src="queue/auto-20261212-110-skin-tags-friction%2Bodia/1.jpg" width="220" alt="auto-20261212-110-skin-tags-friction+odia"></td></tr>
+<tr><td><img src="queue/auto-20261212-110-skin-tags-friction/1.jpg" width="220" alt="auto-20261212-110-skin-tags-friction"></td><td><img src="queue/auto-20261212-109-hair-transplant-basics%2Bodia/1.jpg" width="220" alt="auto-20261212-109-hair-transplant-basics+odia"></td><td><img src="queue/auto-20261212-109-hair-transplant-basics/1.jpg" width="220" alt="auto-20261212-109-hair-transplant-basics"></td></tr>
+<tr><td>🎬</td><td><img src="queue/auto-20261212-108-sunscreen-and-acne-meds%2Bodia/1.jpg" width="220" alt="auto-20261212-108-sunscreen-and-acne-meds+odia"></td><td><img src="queue/auto-20261212-108-sunscreen-and-acne-meds/1.jpg" width="220" alt="auto-20261212-108-sunscreen-and-acne-meds"></td></tr>
+<tr><td><img src="queue/auto-20261212-107-lip-balm-addiction%2Bodia/1.jpg" width="220" alt="auto-20261212-107-lip-balm-addiction+odia"></td><td><img src="queue/auto-20261212-107-lip-balm-addiction/1.jpg" width="220" alt="auto-20261212-107-lip-balm-addiction"></td><td>🎬</td></tr>
+<tr><td><img src="queue/auto-20261212-106-xanthelasma%2Bodia/1.jpg" width="220" alt="auto-20261212-106-xanthelasma+odia"></td><td><img src="queue/auto-20261212-106-xanthelasma/1.jpg" width="220" alt="auto-20261212-106-xanthelasma"></td><td><img src="queue/auto-20261212-105-hair-oil-off-forehead%2Bodia/1.jpg" width="220" alt="auto-20261212-105-hair-oil-off-forehead+odia"></td></tr>
+<tr><td><img src="queue/auto-20261212-105-hair-oil-off-forehead/1.jpg" width="220" alt="auto-20261212-105-hair-oil-off-forehead"></td><td>🎬</td><td><img src="queue/auto-20261212-104-allergy-after-years%2Bodia/1.jpg" width="220" alt="auto-20261212-104-allergy-after-years+odia"></td></tr>
+<tr><td><img src="queue/auto-20261212-104-allergy-after-years/1.jpg" width="220" alt="auto-20261212-104-allergy-after-years"></td><td><img src="queue/auto-20261212-103-microneedling-aftercare%2Bodia/1.jpg" width="220" alt="auto-20261212-103-microneedling-aftercare+odia"></td><td><img src="queue/auto-20261212-103-microneedling-aftercare/1.jpg" width="220" alt="auto-20261212-103-microneedling-aftercare"></td></tr>
+<tr><td>🎬</td><td><img src="queue/auto-20261212-102-lip-scrub-skip%2Bodia/1.jpg" width="220" alt="auto-20261212-102-lip-scrub-skip+odia"></td><td><img src="queue/auto-20261212-102-lip-scrub-skip/1.jpg" width="220" alt="auto-20261212-102-lip-scrub-skip"></td></tr>
+<tr><td><img src="queue/auto-20261212-101-glycerin-budget%2Bodia/1.jpg" width="220" alt="auto-20261212-101-glycerin-budget+odia"></td><td><img src="queue/auto-20261212-101-glycerin-budget/1.jpg" width="220" alt="auto-20261212-101-glycerin-budget"></td><td>🎬</td></tr>
+<tr><td><img src="queue/auto-20261212-100-hair-pulling-habit%2Bodia/1.jpg" width="220" alt="auto-20261212-100-hair-pulling-habit+odia"></td><td><img src="queue/auto-20261212-100-hair-pulling-habit/1.jpg" width="220" alt="auto-20261212-100-hair-pulling-habit"></td><td><img src="queue/auto-20261212-099-hydrogen-peroxide-wounds%2Bodia/1.jpg" width="220" alt="auto-20261212-099-hydrogen-peroxide-wounds+odia"></td></tr>
+<tr><td><img src="queue/auto-20261212-099-hydrogen-peroxide-wounds/1.jpg" width="220" alt="auto-20261212-099-hydrogen-peroxide-wounds"></td><td>🎬</td><td><img src="queue/auto-20261212-098-treat-whole-area-acne%2Bodia/1.jpg" width="220" alt="auto-20261212-098-treat-whole-area-acne+odia"></td></tr>
+<tr><td><img src="queue/auto-20261212-098-treat-whole-area-acne/1.jpg" width="220" alt="auto-20261212-098-treat-whole-area-acne"></td><td><img src="queue/auto-20261212-097-lichen-planus-pigmentosus%2Bodia/1.jpg" width="220" alt="auto-20261212-097-lichen-planus-pigmentosus+odia"></td><td><img src="queue/auto-20261212-097-lichen-planus-pigmentosus/1.jpg" width="220" alt="auto-20261212-097-lichen-planus-pigmentosus"></td></tr>
+<tr><td>🎬</td><td><img src="queue/auto-20261212-096-leprosy-spreads-by-touch%2Bodia/1.jpg" width="220" alt="auto-20261212-096-leprosy-spreads-by-touch+odia"></td><td><img src="queue/auto-20261212-096-leprosy-spreads-by-touch/1.jpg" width="220" alt="auto-20261212-096-leprosy-spreads-by-touch"></td></tr>
+<tr><td><img src="queue/auto-20261212-095-rinse-detergent-well%2Bodia/1.jpg" width="220" alt="auto-20261212-095-rinse-detergent-well+odia"></td><td><img src="queue/auto-20261212-095-rinse-detergent-well/1.jpg" width="220" alt="auto-20261212-095-rinse-detergent-well"></td><td>🎬</td></tr>
+<tr><td><img src="queue/auto-20261212-094-retinoid-types%2Bodia/1.jpg" width="220" alt="auto-20261212-094-retinoid-types+odia"></td><td><img src="queue/auto-20261212-094-retinoid-types/1.jpg" width="220" alt="auto-20261212-094-retinoid-types"></td><td><img src="queue/auto-20261212-093-wash-stored-blankets%2Bodia/1.jpg" width="220" alt="auto-20261212-093-wash-stored-blankets+odia"></td></tr>
+<tr><td><img src="queue/auto-20261212-093-wash-stored-blankets/1.jpg" width="220" alt="auto-20261212-093-wash-stored-blankets"></td><td>🎬</td><td><img src="queue/auto-20261212-092-raw-garlic-cures%2Bodia/1.jpg" width="220" alt="auto-20261212-092-raw-garlic-cures+odia"></td></tr>
+<tr><td><img src="queue/auto-20261212-092-raw-garlic-cures/1.jpg" width="220" alt="auto-20261212-092-raw-garlic-cures"></td><td><img src="queue/auto-20261212-091-hand-eczema%2Bodia/1.jpg" width="220" alt="auto-20261212-091-hand-eczema+odia"></td><td><img src="queue/auto-20261212-091-hand-eczema/1.jpg" width="220" alt="auto-20261212-091-hand-eczema"></td></tr>
+<tr><td>🎬</td><td><img src="queue/auto-20261212-090-dont-scratch-warts%2Bodia/1.jpg" width="220" alt="auto-20261212-090-dont-scratch-warts+odia"></td><td><img src="queue/auto-20261212-090-dont-scratch-warts/1.jpg" width="220" alt="auto-20261212-090-dont-scratch-warts"></td></tr>
+<tr><td><img src="queue/auto-20261212-089-pure-gold-no-rash%2Bodia/1.jpg" width="220" alt="auto-20261212-089-pure-gold-no-rash+odia"></td><td><img src="queue/auto-20261212-089-pure-gold-no-rash/1.jpg" width="220" alt="auto-20261212-089-pure-gold-no-rash"></td><td>🎬</td></tr>
+<tr><td><img src="queue/auto-20261212-088-pityriasis-rosea%2Bodia/1.jpg" width="220" alt="auto-20261212-088-pityriasis-rosea+odia"></td><td><img src="queue/auto-20261212-088-pityriasis-rosea/1.jpg" width="220" alt="auto-20261212-088-pityriasis-rosea"></td><td><img src="queue/auto-20261212-087-elderly-nail-help%2Bodia/1.jpg" width="220" alt="auto-20261212-087-elderly-nail-help+odia"></td></tr>
+<tr><td><img src="queue/auto-20261212-087-elderly-nail-help/1.jpg" width="220" alt="auto-20261212-087-elderly-nail-help"></td><td>🎬</td><td><img src="queue/auto-20261212-086-salon-tool-hygiene%2Bodia/1.jpg" width="220" alt="auto-20261212-086-salon-tool-hygiene+odia"></td></tr>
+<tr><td><img src="queue/auto-20261212-086-salon-tool-hygiene/1.jpg" width="220" alt="auto-20261212-086-salon-tool-hygiene"></td><td><img src="queue/auto-20261212-085-perioral-dermatitis%2Bodia/1.jpg" width="220" alt="auto-20261212-085-perioral-dermatitis+odia"></td><td><img src="queue/auto-20261212-085-perioral-dermatitis/1.jpg" width="220" alt="auto-20261212-085-perioral-dermatitis"></td></tr>
+<tr><td>🎬</td><td><img src="queue/auto-20261212-084-apple-cider-vinegar-toner%2Bodia/1.jpg" width="220" alt="auto-20261212-084-apple-cider-vinegar-toner+odia"></td><td><img src="queue/auto-20261212-084-apple-cider-vinegar-toner/1.jpg" width="220" alt="auto-20261212-084-apple-cider-vinegar-toner"></td></tr>
+<tr><td><img src="queue/auto-20261212-083-eyelid-gentle-products%2Bodia/1.jpg" width="220" alt="auto-20261212-083-eyelid-gentle-products+odia"></td><td><img src="queue/auto-20261212-083-eyelid-gentle-products/1.jpg" width="220" alt="auto-20261212-083-eyelid-gentle-products"></td><td>🎬</td></tr>
+<tr><td><img src="queue/auto-20261212-082-paronychia%2Bodia/1.jpg" width="220" alt="auto-20261212-082-paronychia+odia"></td><td><img src="queue/auto-20261212-082-paronychia/1.jpg" width="220" alt="auto-20261212-082-paronychia"></td><td><img src="queue/auto-20261212-081-petroleum-jelly-clogs%2Bodia/1.jpg" width="220" alt="auto-20261212-081-petroleum-jelly-clogs+odia"></td></tr>
+<tr><td><img src="queue/auto-20261212-081-petroleum-jelly-clogs/1.jpg" width="220" alt="auto-20261212-081-petroleum-jelly-clogs"></td><td>🎬</td><td><img src="queue/auto-20261212-080-count-not-panic-shedding%2Bodia/1.jpg" width="220" alt="auto-20261212-080-count-not-panic-shedding+odia"></td></tr>
+<tr><td><img src="queue/auto-20261212-080-count-not-panic-shedding/1.jpg" width="220" alt="auto-20261212-080-count-not-panic-shedding"></td><td><img src="queue/auto-20261212-079-ichthyosis%2Bodia/1.jpg" width="220" alt="auto-20261212-079-ichthyosis+odia"></td><td><img src="queue/auto-20261212-079-ichthyosis/1.jpg" width="220" alt="auto-20261212-079-ichthyosis"></td></tr>
+<tr><td>🎬</td><td><img src="queue/auto-20261212-078-holy-dip-skin-care%2Bodia/1.jpg" width="220" alt="auto-20261212-078-holy-dip-skin-care+odia"></td><td><img src="queue/auto-20261212-078-holy-dip-skin-care/1.jpg" width="220" alt="auto-20261212-078-holy-dip-skin-care"></td></tr>
+<tr><td><img src="queue/auto-20261212-077-dark-skin-no-cancer%2Bodia/1.jpg" width="220" alt="auto-20261212-077-dark-skin-no-cancer+odia"></td><td><img src="queue/auto-20261212-077-dark-skin-no-cancer/1.jpg" width="220" alt="auto-20261212-077-dark-skin-no-cancer"></td><td>🎬</td></tr>
+<tr><td><img src="queue/auto-20261212-076-ceramides-barrier%2Bodia/1.jpg" width="220" alt="auto-20261212-076-ceramides-barrier+odia"></td><td><img src="queue/auto-20261212-076-ceramides-barrier/1.jpg" width="220" alt="auto-20261212-076-ceramides-barrier"></td><td><img src="queue/auto-20261212-075-moisturise-nails%2Bodia/1.jpg" width="220" alt="auto-20261212-075-moisturise-nails+odia"></td></tr>
+<tr><td><img src="queue/auto-20261212-075-moisturise-nails/1.jpg" width="220" alt="auto-20261212-075-moisturise-nails"></td><td>🎬</td><td><img src="queue/auto-20261212-074-steroid-phobia%2Bodia/1.jpg" width="220" alt="auto-20261212-074-steroid-phobia+odia"></td></tr>
+<tr><td><img src="queue/auto-20261212-074-steroid-phobia/1.jpg" width="220" alt="auto-20261212-074-steroid-phobia"></td><td><img src="queue/auto-20261212-073-piercing-aftercare%2Bodia/1.jpg" width="220" alt="auto-20261212-073-piercing-aftercare+odia"></td><td><img src="queue/auto-20261212-073-piercing-aftercare/1.jpg" width="220" alt="auto-20261212-073-piercing-aftercare"></td></tr>
+<tr><td>🎬</td><td><img src="queue/auto-20261212-072-kite-flying-sun%2Bodia/1.jpg" width="220" alt="auto-20261212-072-kite-flying-sun+odia"></td><td><img src="queue/auto-20261212-072-kite-flying-sun/1.jpg" width="220" alt="auto-20261212-072-kite-flying-sun"></td></tr>
+<tr><td><img src="queue/auto-20261212-071-heat-tool-lowest%2Bodia/1.jpg" width="220" alt="auto-20261212-071-heat-tool-lowest+odia"></td><td><img src="queue/auto-20261212-071-heat-tool-lowest/1.jpg" width="220" alt="auto-20261212-071-heat-tool-lowest"></td><td>🎬</td></tr>
+<tr><td><img src="queue/auto-20261212-070-shingles%2Bodia/1.jpg" width="220" alt="auto-20261212-070-shingles+odia"></td><td><img src="queue/auto-20261212-070-shingles/1.jpg" width="220" alt="auto-20261212-070-shingles"></td><td><img src="queue/auto-20261212-069-blue-spot-baby%2Bodia/1.jpg" width="220" alt="auto-20261212-069-blue-spot-baby+odia"></td></tr>
+<tr><td><img src="queue/auto-20261212-069-blue-spot-baby/1.jpg" width="220" alt="auto-20261212-069-blue-spot-baby"></td><td>🎬</td><td><img src="queue/auto-20261212-068-photos-of-flares%2Bodia/1.jpg" width="220" alt="auto-20261212-068-photos-of-flares+odia"></td></tr>
+<tr><td><img src="queue/auto-20261212-068-photos-of-flares/1.jpg" width="220" alt="auto-20261212-068-photos-of-flares"></td><td><img src="queue/auto-20261212-067-female-pattern-hair-loss%2Bodia/1.jpg" width="220" alt="auto-20261212-067-female-pattern-hair-loss+odia"></td><td><img src="queue/auto-20261212-067-female-pattern-hair-loss/1.jpg" width="220" alt="auto-20261212-067-female-pattern-hair-loss"></td></tr>
+<tr><td>🎬</td><td><img src="queue/auto-20261212-066-sunscreen-vitamin-d%2Bodia/1.jpg" width="220" alt="auto-20261212-066-sunscreen-vitamin-d+odia"></td><td><img src="queue/auto-20261212-066-sunscreen-vitamin-d/1.jpg" width="220" alt="auto-20261212-066-sunscreen-vitamin-d"></td></tr>
+<tr><td><img src="queue/auto-20261212-065-urgent-swelling-sign%2Bodia/1.jpg" width="220" alt="auto-20261212-065-urgent-swelling-sign+odia"></td><td><img src="queue/auto-20261212-065-urgent-swelling-sign/1.jpg" width="220" alt="auto-20261212-065-urgent-swelling-sign"></td><td>🎬</td></tr>
+<tr><td><img src="queue/auto-20261212-064-scalp-psoriasis%2Bodia/1.jpg" width="220" alt="auto-20261212-064-scalp-psoriasis+odia"></td><td><img src="queue/auto-20261212-064-scalp-psoriasis/1.jpg" width="220" alt="auto-20261212-064-scalp-psoriasis"></td><td><img src="queue/auto-20261212-063-lip-balm-plain%2Bodia/1.jpg" width="220" alt="auto-20261212-063-lip-balm-plain+odia"></td></tr>
+<tr><td><img src="queue/auto-20261212-063-lip-balm-plain/1.jpg" width="220" alt="auto-20261212-063-lip-balm-plain"></td><td>🎬</td><td><img src="queue/auto-20261212-062-minoxidil-dependence%2Bodia/1.jpg" width="220" alt="auto-20261212-062-minoxidil-dependence+odia"></td></tr>
+<tr><td><img src="queue/auto-20261212-062-minoxidil-dependence/1.jpg" width="220" alt="auto-20261212-062-minoxidil-dependence"></td><td><img src="queue/auto-20261212-061-burns-first-aid%2Bodia/1.jpg" width="220" alt="auto-20261212-061-burns-first-aid+odia"></td><td><img src="queue/auto-20261212-061-burns-first-aid/1.jpg" width="220" alt="auto-20261212-061-burns-first-aid"></td></tr>
+<tr><td>🎬</td><td><img src="queue/auto-20261212-060-dont-mix-actives-start%2Bodia/1.jpg" width="220" alt="auto-20261212-060-dont-mix-actives-start+odia"></td><td><img src="queue/auto-20261212-060-dont-mix-actives-start/1.jpg" width="220" alt="auto-20261212-060-dont-mix-actives-start"></td></tr>
+<tr><td><img src="queue/auto-20261212-059-lice-dirty-hair%2Bodia/1.jpg" width="220" alt="auto-20261212-059-lice-dirty-hair+odia"></td><td><img src="queue/auto-20261212-059-lice-dirty-hair/1.jpg" width="220" alt="auto-20261212-059-lice-dirty-hair"></td><td>🎬</td></tr>
+<tr><td><img src="queue/auto-20261212-058-acne-in-pregnancy%2Bodia/1.jpg" width="220" alt="auto-20261212-058-acne-in-pregnancy+odia"></td><td><img src="queue/auto-20261212-058-acne-in-pregnancy/1.jpg" width="220" alt="auto-20261212-058-acne-in-pregnancy"></td><td><img src="queue/auto-20261212-057-hot-water-bottle-care%2Bodia/1.jpg" width="220" alt="auto-20261212-057-hot-water-bottle-care+odia"></td></tr>
+<tr><td><img src="queue/auto-20261212-057-hot-water-bottle-care/1.jpg" width="220" alt="auto-20261212-057-hot-water-bottle-care"></td><td>🎬</td><td><img src="queue/auto-20261212-056-wait-for-acne-cream%2Bodia/1.jpg" width="220" alt="auto-20261212-056-wait-for-acne-cream+odia"></td></tr>
+<tr><td><img src="queue/auto-20261212-056-wait-for-acne-cream/1.jpg" width="220" alt="auto-20261212-056-wait-for-acne-cream"></td><td><img src="queue/auto-20261212-055-rosacea%2Bodia/1.jpg" width="220" alt="auto-20261212-055-rosacea+odia"></td><td><img src="queue/auto-20261212-055-rosacea/1.jpg" width="220" alt="auto-20261212-055-rosacea"></td></tr>
+<tr><td>🎬</td><td><img src="queue/auto-20261212-054-wipes-replace-washing%2Bodia/1.jpg" width="220" alt="auto-20261212-054-wipes-replace-washing+odia"></td><td><img src="queue/auto-20261212-054-wipes-replace-washing/1.jpg" width="220" alt="auto-20261212-054-wipes-replace-washing"></td></tr>
+<tr><td><img src="queue/auto-20261212-053-no-baking-soda-face%2Bodia/1.jpg" width="220" alt="auto-20261212-053-no-baking-soda-face+odia"></td><td><img src="queue/auto-20261212-053-no-baking-soda-face/1.jpg" width="220" alt="auto-20261212-053-no-baking-soda-face"></td><td>🎬</td></tr>
+<tr><td><img src="queue/auto-20261212-052-keratosis-pilaris%2Bodia/1.jpg" width="220" alt="auto-20261212-052-keratosis-pilaris+odia"></td><td><img src="queue/auto-20261212-052-keratosis-pilaris/1.jpg" width="220" alt="auto-20261212-052-keratosis-pilaris"></td><td><img src="queue/auto-20261212-051-scratching-helps-itch%2Bodia/1.jpg" width="220" alt="auto-20261212-051-scratching-helps-itch+odia"></td></tr>
+<tr><td><img src="queue/auto-20261212-051-scratching-helps-itch/1.jpg" width="220" alt="auto-20261212-051-scratching-helps-itch"></td><td>🎬</td><td><img src="queue/auto-20261212-050-psoriasis-winter-care%2Bodia/1.jpg" width="220" alt="auto-20261212-050-psoriasis-winter-care+odia"></td></tr>
+<tr><td><img src="queue/auto-20261212-050-psoriasis-winter-care/1.jpg" width="220" alt="auto-20261212-050-psoriasis-winter-care"></td><td><img src="queue/auto-20261212-049-pregnancy-itching%2Bodia/1.jpg" width="220" alt="auto-20261212-049-pregnancy-itching+odia"></td><td><img src="queue/auto-20261212-049-pregnancy-itching/1.jpg" width="220" alt="auto-20261212-049-pregnancy-itching"></td></tr>
+<tr><td>🎬</td><td><img src="queue/auto-20261212-048-psoriasis-from-diet%2Bodia/1.jpg" width="220" alt="auto-20261212-048-psoriasis-from-diet+odia"></td><td><img src="queue/auto-20261212-048-psoriasis-from-diet/1.jpg" width="220" alt="auto-20261212-048-psoriasis-from-diet"></td></tr>
+<tr><td><img src="queue/auto-20261212-047-moisturise-shins-elderly%2Bodia/1.jpg" width="220" alt="auto-20261212-047-moisturise-shins-elderly+odia"></td><td><img src="queue/auto-20261212-047-moisturise-shins-elderly/1.jpg" width="220" alt="auto-20261212-047-moisturise-shins-elderly"></td><td>🎬</td></tr>
+<tr><td><img src="queue/auto-20261212-046-elderly-skin-infections%2Bodia/1.jpg" width="220" alt="auto-20261212-046-elderly-skin-infections+odia"></td><td><img src="queue/auto-20261212-046-elderly-skin-infections/1.jpg" width="220" alt="auto-20261212-046-elderly-skin-infections"></td><td><img src="queue/auto-20261212-045-erythema-ab-igne%2Bodia/1.jpg" width="220" alt="auto-20261212-045-erythema-ab-igne+odia"></td></tr>
+<tr><td><img src="queue/auto-20261212-045-erythema-ab-igne/1.jpg" width="220" alt="auto-20261212-045-erythema-ab-igne"></td><td>🎬</td><td><img src="queue/auto-20261212-044-skin-type-never-changes%2Bodia/1.jpg" width="220" alt="auto-20261212-044-skin-type-never-changes+odia"></td></tr>
+<tr><td><img src="queue/auto-20261212-044-skin-type-never-changes/1.jpg" width="220" alt="auto-20261212-044-skin-type-never-changes"></td><td><img src="queue/auto-20261212-043-eyelid-dermatitis%2Bodia/1.jpg" width="220" alt="auto-20261212-043-eyelid-dermatitis+odia"></td><td><img src="queue/auto-20261212-043-eyelid-dermatitis/1.jpg" width="220" alt="auto-20261212-043-eyelid-dermatitis"></td></tr>
+<tr><td>🎬</td><td><img src="queue/auto-20261212-042-psoriasis-dont-pick-scales%2Bodia/1.jpg" width="220" alt="auto-20261212-042-psoriasis-dont-pick-scales+odia"></td><td><img src="queue/auto-20261212-042-psoriasis-dont-pick-scales/1.jpg" width="220" alt="auto-20261212-042-psoriasis-dont-pick-scales"></td></tr>
+<tr><td><img src="queue/auto-20261212-041-wrinkles-only-age%2Bodia/1.jpg" width="220" alt="auto-20261212-041-wrinkles-only-age+odia"></td><td><img src="queue/auto-20261212-041-wrinkles-only-age/1.jpg" width="220" alt="auto-20261212-041-wrinkles-only-age"></td><td>🎬</td></tr>
+<tr><td><img src="queue/auto-20261212-040-rash-with-fever%2Bodia/1.jpg" width="220" alt="auto-20261212-040-rash-with-fever+odia"></td><td><img src="queue/auto-20261212-040-rash-with-fever/1.jpg" width="220" alt="auto-20261212-040-rash-with-fever"></td><td><img src="queue/auto-20261212-039-niacinamide-gentle-start%2Bodia/1.jpg" width="220" alt="auto-20261212-039-niacinamide-gentle-start+odia"></td></tr>
+<tr><td><img src="queue/auto-20261212-039-niacinamide-gentle-start/1.jpg" width="220" alt="auto-20261212-039-niacinamide-gentle-start"></td><td>🎬</td><td><img src="queue/auto-20261212-038-replace-eye-makeup%2Bodia/1.jpg" width="220" alt="auto-20261212-038-replace-eye-makeup+odia"></td></tr>
+<tr><td><img src="queue/auto-20261212-038-replace-eye-makeup/1.jpg" width="220" alt="auto-20261212-038-replace-eye-makeup"></td><td><img src="queue/auto-20261212-037-isotretinoin-explained%2Bodia/1.jpg" width="220" alt="auto-20261212-037-isotretinoin-explained+odia"></td><td><img src="queue/auto-20261212-037-isotretinoin-explained/1.jpg" width="220" alt="auto-20261212-037-isotretinoin-explained"></td></tr>
+<tr><td><img src="queue/auto-20261212-036-sindoor-safe-always%2Bodia/1.jpg" width="220" alt="auto-20261212-036-sindoor-safe-always+odia"></td><td><img src="queue/auto-20261212-036-sindoor-safe-always/1.jpg" width="220" alt="auto-20261212-036-sindoor-safe-always"></td></tr>
 </table>
 
 ## Schedule
 
-### Thu 31 Dec 2026, 10:30 — 2026-12-30-2000-reel-winter-dry-scalp.mp4
-
-_reel_
-
-🎬
-
-> White flakes in winter? It may be a dry scalp, not dandruff.
-> 
-> • Tell them apart: dry scalp: small white flakes. Dandruff: larger, oily
-> • Dry scalp: wash less often, lukewarm water
-> • Dandruff: medicated shampoo works better than oil
-> 
-> If the scalp is red, thick or very itchy, see a dermatologist.
-> 
-> #dandruff #dryscalp #scalpcare #haircare #skincaretips #dermatology #reels
-
-- Held until 30 Dec 2026 20:00
-
-### Thu 31 Dec 2026, 14:30 — auto-20261212-036-sindoor-safe-always
+### Thu 31 Dec 2026, 10:30 — auto-20261212-036-sindoor-safe-always
 
 _carousel × 3_
 
@@ -343,7 +325,7 @@ _carousel × 3_
 
 - Alt text: Myth vs fact carousel: All sindoor and kumkum are safe to use every day. Fact: some products may contain dyes or contaminants that irritate the skin.
 
-### Thu 31 Dec 2026, 14:30 — auto-20261212-036-sindoor-safe-always+odia
+### Thu 31 Dec 2026, 10:30 — auto-20261212-036-sindoor-safe-always+odia
 
 _carousel × 3_
 
@@ -357,7 +339,7 @@ _carousel × 3_
 
 - Alt text: Myth vs fact carousel: All sindoor and kumkum are safe to use every day. Fact: some products may contain dyes or contaminants that irritate the skin. (Odia version)
 
-### Thu 31 Dec 2026, 19:00 — auto-20261212-037-isotretinoin-explained
+### Thu 31 Dec 2026, 14:30 — auto-20261212-037-isotretinoin-explained
 
 _carousel × 5_
 
@@ -369,7 +351,7 @@ _carousel × 5_
 
 - Alt text: Five-slide explainer on isotretinoin: who it is for, what to expect, the pregnancy warning and suitability.
 
-### Thu 31 Dec 2026, 19:00 — auto-20261212-037-isotretinoin-explained+odia
+### Thu 31 Dec 2026, 14:30 — auto-20261212-037-isotretinoin-explained+odia
 
 _carousel × 5_
 
@@ -382,6 +364,32 @@ _carousel × 5_
 > #isotretinoin #acnetreatment #severeacne #acne #skincare #skincaretips #healthyskin #dermatology #dermatologist #odia
 
 - Alt text: Five-slide explainer on isotretinoin: who it is for, what to expect, the pregnancy warning and suitability. (Odia version)
+
+### Thu 31 Dec 2026, 19:00 — auto-20261212-038-replace-eye-makeup
+
+_carousel × 3_
+
+<img src="queue/auto-20261212-038-replace-eye-makeup/1.jpg" width="320" alt="auto-20261212-038-replace-eye-makeup">
+
+> Eye make-up is used right next to the eyes, and over time it can collect bacteria. Replace mascara, kajal and eyeliner every few months, never share them, and throw away anything you used during an eye infection. If a product makes your eyelids itchy or swollen, stop it and see a doctor if it does not settle.
+> 
+> #eyemakeup #makeuphygiene #kajal #eyecare #skincare #skincaretips #healthyskin #dermatology #dermatologist
+
+- Alt text: Skin tip carousel: Replace eye make-up every few months. Photograph of an unbranded mascara, kajal pencil and eyeliner on a marble tray.
+
+### Thu 31 Dec 2026, 19:00 — auto-20261212-038-replace-eye-makeup+odia
+
+_carousel × 3_
+
+<img src="queue/auto-20261212-038-replace-eye-makeup%2Bodia/1.jpg" width="320" alt="auto-20261212-038-replace-eye-makeup+odia">
+
+> ଆଖି ମେକଅପ୍ କିଛି ମାସରେ ଥରେ ବଦଳାନ୍ତୁ ଓ କାହା ସହ ବାଣ୍ଟନ୍ତୁ ନାହିଁ।
+> 
+> Eye make-up is used right next to the eyes, and over time it can collect bacteria. Replace mascara, kajal and eyeliner every few months, never share them, and throw away anything you used during an eye infection. If a product makes your eyelids itchy or swollen, stop it and see a doctor if it does not settle.
+> 
+> #eyemakeup #makeuphygiene #kajal #eyecare #skincare #skincaretips #healthyskin #dermatology #dermatologist #odia
+
+- Alt text: Skin tip carousel: Replace eye make-up every few months. Photograph of an unbranded mascara, kajal pencil and eyeliner on a marble tray. (Odia version)
 
 ### Fri 01 Jan 2027, 10:30 — 2026-12-31-2000-reel-hand-care.mp4
 
@@ -401,33 +409,7 @@ _reel_
 
 - Held until 31 Dec 2026 20:00
 
-### Fri 01 Jan 2027, 14:30 — auto-20261212-038-replace-eye-makeup
-
-_carousel × 3_
-
-<img src="queue/auto-20261212-038-replace-eye-makeup/1.jpg" width="320" alt="auto-20261212-038-replace-eye-makeup">
-
-> Eye make-up is used right next to the eyes, and over time it can collect bacteria. Replace mascara, kajal and eyeliner every few months, never share them, and throw away anything you used during an eye infection. If a product makes your eyelids itchy or swollen, stop it and see a doctor if it does not settle.
-> 
-> #eyemakeup #makeuphygiene #kajal #eyecare #skincare #skincaretips #healthyskin #dermatology #dermatologist
-
-- Alt text: Skin tip carousel: Replace eye make-up every few months. Photograph of an unbranded mascara, kajal pencil and eyeliner on a marble tray.
-
-### Fri 01 Jan 2027, 14:30 — auto-20261212-038-replace-eye-makeup+odia
-
-_carousel × 3_
-
-<img src="queue/auto-20261212-038-replace-eye-makeup%2Bodia/1.jpg" width="320" alt="auto-20261212-038-replace-eye-makeup+odia">
-
-> ଆଖି ମେକଅପ୍ କିଛି ମାସରେ ଥରେ ବଦଳାନ୍ତୁ ଓ କାହା ସହ ବାଣ୍ଟନ୍ତୁ ନାହିଁ।
-> 
-> Eye make-up is used right next to the eyes, and over time it can collect bacteria. Replace mascara, kajal and eyeliner every few months, never share them, and throw away anything you used during an eye infection. If a product makes your eyelids itchy or swollen, stop it and see a doctor if it does not settle.
-> 
-> #eyemakeup #makeuphygiene #kajal #eyecare #skincare #skincaretips #healthyskin #dermatology #dermatologist #odia
-
-- Alt text: Skin tip carousel: Replace eye make-up every few months. Photograph of an unbranded mascara, kajal pencil and eyeliner on a marble tray. (Odia version)
-
-### Fri 01 Jan 2027, 19:00 — auto-20261212-039-niacinamide-gentle-start
+### Fri 01 Jan 2027, 14:30 — auto-20261212-039-niacinamide-gentle-start
 
 _carousel × 3_
 
@@ -439,7 +421,7 @@ _carousel × 3_
 
 - Alt text: Skin tip carousel: Start niacinamide with a modest strength. Photograph of an unbranded serum dropper bottle on a stone dish.
 
-### Fri 01 Jan 2027, 19:00 — auto-20261212-039-niacinamide-gentle-start+odia
+### Fri 01 Jan 2027, 14:30 — auto-20261212-039-niacinamide-gentle-start+odia
 
 _carousel × 3_
 
@@ -452,6 +434,32 @@ _carousel × 3_
 > #niacinamide #skincareingredients #oilyskin #skincareroutine #skincare #skincaretips #healthyskin #dermatology #dermatologist #odia
 
 - Alt text: Skin tip carousel: Start niacinamide with a modest strength. Photograph of an unbranded serum dropper bottle on a stone dish. (Odia version)
+
+### Fri 01 Jan 2027, 19:00 — auto-20261212-040-rash-with-fever
+
+_carousel × 5_
+
+<img src="queue/auto-20261212-040-rash-with-fever/1.jpg" width="320" alt="auto-20261212-040-rash-with-fever">
+
+> A rash with fever can come from viral infections such as dengue, measles or chickenpox, or from a reaction to a medicine. Some signs mean the person needs urgent care, including spots that do not fade when pressed, blisters, mouth sores, peeling skin, drowsiness or breathing difficulty. Swipe through for the causes and warning signs. Avoid self-medicating and have a doctor or dermatologist assess the rash promptly.
+> 
+> #rash #fever #dengue #skinrash #skincare #skincaretips #healthyskin #dermatology #dermatologist
+
+- Alt text: Five-slide explainer on rash with fever: common causes, urgent warning signs, avoiding self-medication and when to seek care.
+
+### Fri 01 Jan 2027, 19:00 — auto-20261212-040-rash-with-fever+odia
+
+_carousel × 5_
+
+<img src="queue/auto-20261212-040-rash-with-fever%2Bodia/1.jpg" width="320" alt="auto-20261212-040-rash-with-fever+odia">
+
+> ଜ୍ୱର ସହ ଫୁଟୁକା: କେବେ ତୁରନ୍ତ ଯିବେ
+> 
+> A rash with fever can come from viral infections such as dengue, measles or chickenpox, or from a reaction to a medicine. Some signs mean the person needs urgent care, including spots that do not fade when pressed, blisters, mouth sores, peeling skin, drowsiness or breathing difficulty. Swipe through for the causes and warning signs. Avoid self-medicating and have a doctor or dermatologist assess the rash promptly.
+> 
+> #rash #fever #dengue #skinrash #skincare #skincaretips #healthyskin #dermatology #dermatologist #odia
+
+- Alt text: Five-slide explainer on rash with fever: common causes, urgent warning signs, avoiding self-medication and when to seek care. (Odia version)
 
 ### Sat 02 Jan 2027, 10:30 — 2027-01-01-2000-reel-new-year-skin-resolutions.mp4
 
@@ -471,33 +479,7 @@ _reel_
 
 - Held until 01 Jan 2027 20:00
 
-### Sat 02 Jan 2027, 14:30 — auto-20261212-040-rash-with-fever
-
-_carousel × 5_
-
-<img src="queue/auto-20261212-040-rash-with-fever/1.jpg" width="320" alt="auto-20261212-040-rash-with-fever">
-
-> A rash with fever can come from viral infections such as dengue, measles or chickenpox, or from a reaction to a medicine. Some signs mean the person needs urgent care, including spots that do not fade when pressed, blisters, mouth sores, peeling skin, drowsiness or breathing difficulty. Swipe through for the causes and warning signs. Avoid self-medicating and have a doctor or dermatologist assess the rash promptly.
-> 
-> #rash #fever #dengue #skinrash #skincare #skincaretips #healthyskin #dermatology #dermatologist
-
-- Alt text: Five-slide explainer on rash with fever: common causes, urgent warning signs, avoiding self-medication and when to seek care.
-
-### Sat 02 Jan 2027, 14:30 — auto-20261212-040-rash-with-fever+odia
-
-_carousel × 5_
-
-<img src="queue/auto-20261212-040-rash-with-fever%2Bodia/1.jpg" width="320" alt="auto-20261212-040-rash-with-fever+odia">
-
-> ଜ୍ୱର ସହ ଫୁଟୁକା: କେବେ ତୁରନ୍ତ ଯିବେ
-> 
-> A rash with fever can come from viral infections such as dengue, measles or chickenpox, or from a reaction to a medicine. Some signs mean the person needs urgent care, including spots that do not fade when pressed, blisters, mouth sores, peeling skin, drowsiness or breathing difficulty. Swipe through for the causes and warning signs. Avoid self-medicating and have a doctor or dermatologist assess the rash promptly.
-> 
-> #rash #fever #dengue #skinrash #skincare #skincaretips #healthyskin #dermatology #dermatologist #odia
-
-- Alt text: Five-slide explainer on rash with fever: common causes, urgent warning signs, avoiding self-medication and when to seek care. (Odia version)
-
-### Sat 02 Jan 2027, 19:00 — auto-20261212-041-wrinkles-only-age
+### Sat 02 Jan 2027, 14:30 — auto-20261212-041-wrinkles-only-age
 
 _carousel × 3_
 
@@ -509,7 +491,7 @@ _carousel × 3_
 
 - Alt text: Myth vs fact carousel: Wrinkles are caused only by age. Fact: sun exposure is a major cause of early wrinkles, along with smoking and genes.
 
-### Sat 02 Jan 2027, 19:00 — auto-20261212-041-wrinkles-only-age+odia
+### Sat 02 Jan 2027, 14:30 — auto-20261212-041-wrinkles-only-age+odia
 
 _carousel × 3_
 
@@ -522,6 +504,32 @@ _carousel × 3_
 > #wrinkles #antiageing #sunprotection #mythvsfact #skincare #skincaretips #healthyskin #dermatology #dermatologist #odia
 
 - Alt text: Myth vs fact carousel: Wrinkles are caused only by age. Fact: sun exposure is a major cause of early wrinkles, along with smoking and genes. (Odia version)
+
+### Sat 02 Jan 2027, 19:00 — auto-20261212-042-psoriasis-dont-pick-scales
+
+_carousel × 3_
+
+<img src="queue/auto-20261212-042-psoriasis-dont-pick-scales/1.jpg" width="320" alt="auto-20261212-042-psoriasis-dont-pick-scales">
+
+> Psoriasis scales can be tempting to pick, but injuring the skin can cause bleeding and even trigger new patches at that spot. Soften the scales with a moisturiser or the scale-softening product your doctor prescribed instead. Keep nails short and follow your treatment plan. Your dermatologist can adjust it if scaling is troublesome.
+> 
+> #psoriasis #psoriasiscare #psoriasistips #skincarehabits #skincare #skincaretips #healthyskin #dermatology #dermatologist
+
+- Alt text: Skin tip carousel: Soften psoriasis scales, don't pick them. Photograph of an unbranded moisturiser jar and nail clipper on a towel.
+
+### Sat 02 Jan 2027, 19:00 — auto-20261212-042-psoriasis-dont-pick-scales+odia
+
+_carousel × 3_
+
+<img src="queue/auto-20261212-042-psoriasis-dont-pick-scales%2Bodia/1.jpg" width="320" alt="auto-20261212-042-psoriasis-dont-pick-scales+odia">
+
+> ସୋରିଆସିସ୍ ଚୋପା ଖୋଳନ୍ତୁ ନାହିଁ, ନରମ କରନ୍ତୁ।
+> 
+> Psoriasis scales can be tempting to pick, but injuring the skin can cause bleeding and even trigger new patches at that spot. Soften the scales with a moisturiser or the scale-softening product your doctor prescribed instead. Keep nails short and follow your treatment plan. Your dermatologist can adjust it if scaling is troublesome.
+> 
+> #psoriasis #psoriasiscare #psoriasistips #skincarehabits #skincare #skincaretips #healthyskin #dermatology #dermatologist #odia
+
+- Alt text: Skin tip carousel: Soften psoriasis scales, don't pick them. Photograph of an unbranded moisturiser jar and nail clipper on a towel. (Odia version)
 
 ### Sun 03 Jan 2027, 10:30 — 2027-01-02-2000-reel-sunscreen-two-finger-rule.mp4
 
@@ -541,33 +549,7 @@ _reel_
 
 - Held until 02 Jan 2027 20:00
 
-### Sun 03 Jan 2027, 14:30 — auto-20261212-042-psoriasis-dont-pick-scales
-
-_carousel × 3_
-
-<img src="queue/auto-20261212-042-psoriasis-dont-pick-scales/1.jpg" width="320" alt="auto-20261212-042-psoriasis-dont-pick-scales">
-
-> Psoriasis scales can be tempting to pick, but injuring the skin can cause bleeding and even trigger new patches at that spot. Soften the scales with a moisturiser or the scale-softening product your doctor prescribed instead. Keep nails short and follow your treatment plan. Your dermatologist can adjust it if scaling is troublesome.
-> 
-> #psoriasis #psoriasiscare #psoriasistips #skincarehabits #skincare #skincaretips #healthyskin #dermatology #dermatologist
-
-- Alt text: Skin tip carousel: Soften psoriasis scales, don't pick them. Photograph of an unbranded moisturiser jar and nail clipper on a towel.
-
-### Sun 03 Jan 2027, 14:30 — auto-20261212-042-psoriasis-dont-pick-scales+odia
-
-_carousel × 3_
-
-<img src="queue/auto-20261212-042-psoriasis-dont-pick-scales%2Bodia/1.jpg" width="320" alt="auto-20261212-042-psoriasis-dont-pick-scales+odia">
-
-> ସୋରିଆସିସ୍ ଚୋପା ଖୋଳନ୍ତୁ ନାହିଁ, ନରମ କରନ୍ତୁ।
-> 
-> Psoriasis scales can be tempting to pick, but injuring the skin can cause bleeding and even trigger new patches at that spot. Soften the scales with a moisturiser or the scale-softening product your doctor prescribed instead. Keep nails short and follow your treatment plan. Your dermatologist can adjust it if scaling is troublesome.
-> 
-> #psoriasis #psoriasiscare #psoriasistips #skincarehabits #skincare #skincaretips #healthyskin #dermatology #dermatologist #odia
-
-- Alt text: Skin tip carousel: Soften psoriasis scales, don't pick them. Photograph of an unbranded moisturiser jar and nail clipper on a towel. (Odia version)
-
-### Sun 03 Jan 2027, 19:00 — auto-20261212-043-eyelid-dermatitis
+### Sun 03 Jan 2027, 14:30 — auto-20261212-043-eyelid-dermatitis
 
 _carousel × 5_
 
@@ -579,7 +561,7 @@ _carousel × 5_
 
 - Alt text: Five-slide explainer on eyelid dermatitis: why eyelids react, what helps, care with creams and when to see a dermatologist.
 
-### Sun 03 Jan 2027, 19:00 — auto-20261212-043-eyelid-dermatitis+odia
+### Sun 03 Jan 2027, 14:30 — auto-20261212-043-eyelid-dermatitis+odia
 
 _carousel × 5_
 
@@ -592,6 +574,32 @@ _carousel × 5_
 > #eyelideczema #eyelids #contactdermatitis #sensitiveskin #skincare #skincaretips #healthyskin #dermatology #dermatologist #odia
 
 - Alt text: Five-slide explainer on eyelid dermatitis: why eyelids react, what helps, care with creams and when to see a dermatologist. (Odia version)
+
+### Sun 03 Jan 2027, 19:00 — auto-20261212-044-skin-type-never-changes
+
+_carousel × 3_
+
+<img src="queue/auto-20261212-044-skin-type-never-changes/1.jpg" width="320" alt="auto-20261212-044-skin-type-never-changes">
+
+> Your skin type is not fixed for life. Age, seasons, hormones, pregnancy, medicines and climate can all change how your skin behaves, and oily teenage skin often becomes drier later. Adjust your products when your skin feels different. A dermatologist can help you choose what suits your skin now.
+> 
+> #skintype #skinmyths #mythvsfact #skincareroutine #skincare #skincaretips #healthyskin #dermatology #dermatologist
+
+- Alt text: Myth vs fact carousel: Your skin type never changes. Fact: skin type can change with age, season, hormones, pregnancy, medicines and climate.
+
+### Sun 03 Jan 2027, 19:00 — auto-20261212-044-skin-type-never-changes+odia
+
+_carousel × 3_
+
+<img src="queue/auto-20261212-044-skin-type-never-changes%2Bodia/1.jpg" width="320" alt="auto-20261212-044-skin-type-never-changes+odia">
+
+> ଚର୍ମର ପ୍ରକାର ସମୟ ସହ ବଦଳିପାରେ।
+> 
+> Your skin type is not fixed for life. Age, seasons, hormones, pregnancy, medicines and climate can all change how your skin behaves, and oily teenage skin often becomes drier later. Adjust your products when your skin feels different. A dermatologist can help you choose what suits your skin now.
+> 
+> #skintype #skinmyths #mythvsfact #skincareroutine #skincare #skincaretips #healthyskin #dermatology #dermatologist #odia
+
+- Alt text: Myth vs fact carousel: Your skin type never changes. Fact: skin type can change with age, season, hormones, pregnancy, medicines and climate. (Odia version)
 
 ### Mon 04 Jan 2027, 10:30 — 2027-01-03-2000-reel-sunscreen-indoors-winter.mp4
 
@@ -611,33 +619,7 @@ _reel_
 
 - Held until 03 Jan 2027 20:00
 
-### Mon 04 Jan 2027, 14:30 — auto-20261212-044-skin-type-never-changes
-
-_carousel × 3_
-
-<img src="queue/auto-20261212-044-skin-type-never-changes/1.jpg" width="320" alt="auto-20261212-044-skin-type-never-changes">
-
-> Your skin type is not fixed for life. Age, seasons, hormones, pregnancy, medicines and climate can all change how your skin behaves, and oily teenage skin often becomes drier later. Adjust your products when your skin feels different. A dermatologist can help you choose what suits your skin now.
-> 
-> #skintype #skinmyths #mythvsfact #skincareroutine #skincare #skincaretips #healthyskin #dermatology #dermatologist
-
-- Alt text: Myth vs fact carousel: Your skin type never changes. Fact: skin type can change with age, season, hormones, pregnancy, medicines and climate.
-
-### Mon 04 Jan 2027, 14:30 — auto-20261212-044-skin-type-never-changes+odia
-
-_carousel × 3_
-
-<img src="queue/auto-20261212-044-skin-type-never-changes%2Bodia/1.jpg" width="320" alt="auto-20261212-044-skin-type-never-changes+odia">
-
-> ଚର୍ମର ପ୍ରକାର ସମୟ ସହ ବଦଳିପାରେ।
-> 
-> Your skin type is not fixed for life. Age, seasons, hormones, pregnancy, medicines and climate can all change how your skin behaves, and oily teenage skin often becomes drier later. Adjust your products when your skin feels different. A dermatologist can help you choose what suits your skin now.
-> 
-> #skintype #skinmyths #mythvsfact #skincareroutine #skincare #skincaretips #healthyskin #dermatology #dermatologist #odia
-
-- Alt text: Myth vs fact carousel: Your skin type never changes. Fact: skin type can change with age, season, hormones, pregnancy, medicines and climate. (Odia version)
-
-### Mon 04 Jan 2027, 19:00 — auto-20261212-045-erythema-ab-igne
+### Mon 04 Jan 2027, 14:30 — auto-20261212-045-erythema-ab-igne
 
 _carousel × 3_
 
@@ -649,7 +631,7 @@ _carousel × 3_
 
 - Alt text: Skin tip carousel: Keep a safe distance from heat. Photograph of a small room heater at a distance from an empty chair.
 
-### Mon 04 Jan 2027, 19:00 — auto-20261212-045-erythema-ab-igne+odia
+### Mon 04 Jan 2027, 14:30 — auto-20261212-045-erythema-ab-igne+odia
 
 _carousel × 3_
 
@@ -662,6 +644,32 @@ _carousel × 3_
 > #wintersafety #heaterrash #erythemaabigne #skinhealth #skincare #skincaretips #healthyskin #dermatology #dermatologist #odia
 
 - Alt text: Skin tip carousel: Keep a safe distance from heat. Photograph of a small room heater at a distance from an empty chair. (Odia version)
+
+### Mon 04 Jan 2027, 19:00 — auto-20261212-046-elderly-skin-infections
+
+_carousel × 5_
+
+<img src="queue/auto-20261212-046-elderly-skin-infections/1.jpg" width="320" alt="auto-20261212-046-elderly-skin-infections">
+
+> Older people, those who are bedridden and people with diabetes are more prone to fungal infections in skin folds and to infections in cracked heels. Simple daily care makes a big difference: keep folds clean and dry, change damp clothes and pads quickly and moisturise dry skin. Swipe through for practical tips for carers. Show any rash or wound to a doctor early.
+> 
+> #elderlycare #skininfection #fungalinfection #caregiving #skincare #skincaretips #healthyskin #dermatology #dermatologist
+
+- Alt text: Five-slide explainer on skin infections in elderly and bedridden people: who is at risk, keeping folds dry, daily checks and when to see a doctor.
+
+### Mon 04 Jan 2027, 19:00 — auto-20261212-046-elderly-skin-infections+odia
+
+_carousel × 5_
+
+<img src="queue/auto-20261212-046-elderly-skin-infections%2Bodia/1.jpg" width="320" alt="auto-20261212-046-elderly-skin-infections+odia">
+
+> ବୟସ୍କ ଓ ଶଯ୍ୟାଶାୟୀ ଲୋକଙ୍କ ଚର୍ମ ସଂକ୍ରମଣ
+> 
+> Older people, those who are bedridden and people with diabetes are more prone to fungal infections in skin folds and to infections in cracked heels. Simple daily care makes a big difference: keep folds clean and dry, change damp clothes and pads quickly and moisturise dry skin. Swipe through for practical tips for carers. Show any rash or wound to a doctor early.
+> 
+> #elderlycare #skininfection #fungalinfection #caregiving #skincare #skincaretips #healthyskin #dermatology #dermatologist #odia
+
+- Alt text: Five-slide explainer on skin infections in elderly and bedridden people: who is at risk, keeping folds dry, daily checks and when to see a doctor. (Odia version)
 
 ### Tue 05 Jan 2027, 10:30 — 2027-01-04-2000-reel-spf-numbers-explained.mp4
 
@@ -681,33 +689,7 @@ _reel_
 
 - Held until 04 Jan 2027 20:00
 
-### Tue 05 Jan 2027, 14:30 — auto-20261212-046-elderly-skin-infections
-
-_carousel × 5_
-
-<img src="queue/auto-20261212-046-elderly-skin-infections/1.jpg" width="320" alt="auto-20261212-046-elderly-skin-infections">
-
-> Older people, those who are bedridden and people with diabetes are more prone to fungal infections in skin folds and to infections in cracked heels. Simple daily care makes a big difference: keep folds clean and dry, change damp clothes and pads quickly and moisturise dry skin. Swipe through for practical tips for carers. Show any rash or wound to a doctor early.
-> 
-> #elderlycare #skininfection #fungalinfection #caregiving #skincare #skincaretips #healthyskin #dermatology #dermatologist
-
-- Alt text: Five-slide explainer on skin infections in elderly and bedridden people: who is at risk, keeping folds dry, daily checks and when to see a doctor.
-
-### Tue 05 Jan 2027, 14:30 — auto-20261212-046-elderly-skin-infections+odia
-
-_carousel × 5_
-
-<img src="queue/auto-20261212-046-elderly-skin-infections%2Bodia/1.jpg" width="320" alt="auto-20261212-046-elderly-skin-infections+odia">
-
-> ବୟସ୍କ ଓ ଶଯ୍ୟାଶାୟୀ ଲୋକଙ୍କ ଚର୍ମ ସଂକ୍ରମଣ
-> 
-> Older people, those who are bedridden and people with diabetes are more prone to fungal infections in skin folds and to infections in cracked heels. Simple daily care makes a big difference: keep folds clean and dry, change damp clothes and pads quickly and moisturise dry skin. Swipe through for practical tips for carers. Show any rash or wound to a doctor early.
-> 
-> #elderlycare #skininfection #fungalinfection #caregiving #skincare #skincaretips #healthyskin #dermatology #dermatologist #odia
-
-- Alt text: Five-slide explainer on skin infections in elderly and bedridden people: who is at risk, keeping folds dry, daily checks and when to see a doctor. (Odia version)
-
-### Tue 05 Jan 2027, 19:00 — auto-20261212-047-moisturise-shins-elderly
+### Tue 05 Jan 2027, 14:30 — auto-20261212-047-moisturise-shins-elderly
 
 _carousel × 3_
 
@@ -719,7 +701,7 @@ _carousel × 3_
 
 - Alt text: Skin tip carousel: Moisturise the shins and back. Photograph of an unbranded moisturiser jar and towel on a wooden stool.
 
-### Tue 05 Jan 2027, 19:00 — auto-20261212-047-moisturise-shins-elderly+odia
+### Tue 05 Jan 2027, 14:30 — auto-20261212-047-moisturise-shins-elderly+odia
 
 _carousel × 3_
 
@@ -732,6 +714,32 @@ _carousel × 3_
 > #elderlycare #dryskin #winterskincare #itchyskin #skincare #skincaretips #healthyskin #dermatology #dermatologist #odia
 
 - Alt text: Skin tip carousel: Moisturise the shins and back. Photograph of an unbranded moisturiser jar and towel on a wooden stool. (Odia version)
+
+### Tue 05 Jan 2027, 19:00 — auto-20261212-048-psoriasis-from-diet
+
+_carousel × 3_
+
+<img src="queue/auto-20261212-048-psoriasis-from-diet/1.jpg" width="320" alt="auto-20261212-048-psoriasis-from-diet">
+
+> Many people with psoriasis are told to cut out one food after another, but specific foods do not cause it. Psoriasis is an immune-related condition with genetic factors. Keeping a healthy weight and avoiding alcohol and smoking can help control it, and most people also need medical treatment. A dermatologist can plan the right care.
+> 
+> #psoriasis #psoriasisawareness #skinmyths #mythvsfact #skincare #skincaretips #healthyskin #dermatology #dermatologist
+
+- Alt text: Myth vs fact carousel: Psoriasis is caused by eating certain foods. Fact: psoriasis is an immune-related condition with genetic factors.
+
+### Tue 05 Jan 2027, 19:00 — auto-20261212-048-psoriasis-from-diet+odia
+
+_carousel × 3_
+
+<img src="queue/auto-20261212-048-psoriasis-from-diet%2Bodia/1.jpg" width="320" alt="auto-20261212-048-psoriasis-from-diet+odia">
+
+> କୌଣସି ନିର୍ଦ୍ଦିଷ୍ଟ ଖାଦ୍ୟ ସୋରିଆସିସ୍‌ର କାରଣ ନୁହେଁ।
+> 
+> Many people with psoriasis are told to cut out one food after another, but specific foods do not cause it. Psoriasis is an immune-related condition with genetic factors. Keeping a healthy weight and avoiding alcohol and smoking can help control it, and most people also need medical treatment. A dermatologist can plan the right care.
+> 
+> #psoriasis #psoriasisawareness #skinmyths #mythvsfact #skincare #skincaretips #healthyskin #dermatology #dermatologist #odia
+
+- Alt text: Myth vs fact carousel: Psoriasis is caused by eating certain foods. Fact: psoriasis is an immune-related condition with genetic factors. (Odia version)
 
 ### Wed 06 Jan 2027, 10:30 — 2027-01-05-2000-reel-tanning-what-helps.mp4
 
@@ -751,33 +759,7 @@ _reel_
 
 - Held until 05 Jan 2027 20:00
 
-### Wed 06 Jan 2027, 14:30 — auto-20261212-048-psoriasis-from-diet
-
-_carousel × 3_
-
-<img src="queue/auto-20261212-048-psoriasis-from-diet/1.jpg" width="320" alt="auto-20261212-048-psoriasis-from-diet">
-
-> Many people with psoriasis are told to cut out one food after another, but specific foods do not cause it. Psoriasis is an immune-related condition with genetic factors. Keeping a healthy weight and avoiding alcohol and smoking can help control it, and most people also need medical treatment. A dermatologist can plan the right care.
-> 
-> #psoriasis #psoriasisawareness #skinmyths #mythvsfact #skincare #skincaretips #healthyskin #dermatology #dermatologist
-
-- Alt text: Myth vs fact carousel: Psoriasis is caused by eating certain foods. Fact: psoriasis is an immune-related condition with genetic factors.
-
-### Wed 06 Jan 2027, 14:30 — auto-20261212-048-psoriasis-from-diet+odia
-
-_carousel × 3_
-
-<img src="queue/auto-20261212-048-psoriasis-from-diet%2Bodia/1.jpg" width="320" alt="auto-20261212-048-psoriasis-from-diet+odia">
-
-> କୌଣସି ନିର୍ଦ୍ଦିଷ୍ଟ ଖାଦ୍ୟ ସୋରିଆସିସ୍‌ର କାରଣ ନୁହେଁ।
-> 
-> Many people with psoriasis are told to cut out one food after another, but specific foods do not cause it. Psoriasis is an immune-related condition with genetic factors. Keeping a healthy weight and avoiding alcohol and smoking can help control it, and most people also need medical treatment. A dermatologist can plan the right care.
-> 
-> #psoriasis #psoriasisawareness #skinmyths #mythvsfact #skincare #skincaretips #healthyskin #dermatology #dermatologist #odia
-
-- Alt text: Myth vs fact carousel: Psoriasis is caused by eating certain foods. Fact: psoriasis is an immune-related condition with genetic factors. (Odia version)
-
-### Wed 06 Jan 2027, 19:00 — auto-20261212-049-pregnancy-itching
+### Wed 06 Jan 2027, 14:30 — auto-20261212-049-pregnancy-itching
 
 _carousel × 5_
 
@@ -789,7 +771,7 @@ _carousel × 5_
 
 - Alt text: Five-slide explainer on itching in pregnancy: mild itch, the warning sign of obstetric cholestasis, what happens next and when to tell your doctor.
 
-### Wed 06 Jan 2027, 19:00 — auto-20261212-049-pregnancy-itching+odia
+### Wed 06 Jan 2027, 14:30 — auto-20261212-049-pregnancy-itching+odia
 
 _carousel × 5_
 
@@ -802,6 +784,32 @@ _carousel × 5_
 > #pregnancy #pregnancyskin #itching #momtobe #skincare #skincaretips #healthyskin #dermatology #dermatologist #odia
 
 - Alt text: Five-slide explainer on itching in pregnancy: mild itch, the warning sign of obstetric cholestasis, what happens next and when to tell your doctor. (Odia version)
+
+### Wed 06 Jan 2027, 19:00 — auto-20261212-050-psoriasis-winter-care
+
+_carousel × 3_
+
+<img src="queue/auto-20261212-050-psoriasis-winter-care/1.jpg" width="320" alt="auto-20261212-050-psoriasis-winter-care">
+
+> Psoriasis often gets worse in cool, dry weather. Moisturise generously after bathing, use lukewarm rather than hot water and keep up your prescribed treatment. Stress, infections such as a sore throat and some medicines can also trigger flares, so mention them to your dermatologist.
+> 
+> #psoriasis #winterskincare #psoriasiscare #dryskin #skincare #skincaretips #healthyskin #dermatology #dermatologist
+
+- Alt text: Skin tip carousel: Give psoriasis extra winter care. Photograph of a bucket of water, a mug, a towel and an unbranded moisturiser in a bathroom.
+
+### Wed 06 Jan 2027, 19:00 — auto-20261212-050-psoriasis-winter-care+odia
+
+_carousel × 3_
+
+<img src="queue/auto-20261212-050-psoriasis-winter-care%2Bodia/1.jpg" width="320" alt="auto-20261212-050-psoriasis-winter-care+odia">
+
+> ଶୀତରେ ସୋରିଆସିସ୍‌ର ଅଧିକ ଯତ୍ନ ନିଅନ୍ତୁ।
+> 
+> Psoriasis often gets worse in cool, dry weather. Moisturise generously after bathing, use lukewarm rather than hot water and keep up your prescribed treatment. Stress, infections such as a sore throat and some medicines can also trigger flares, so mention them to your dermatologist.
+> 
+> #psoriasis #winterskincare #psoriasiscare #dryskin #skincare #skincaretips #healthyskin #dermatology #dermatologist #odia
+
+- Alt text: Skin tip carousel: Give psoriasis extra winter care. Photograph of a bucket of water, a mug, a towel and an unbranded moisturiser in a bathroom. (Odia version)
 
 ### Thu 07 Jan 2027, 10:30 — 2027-01-06-2000-reel-melasma-triggers.mp4
 
@@ -821,33 +829,7 @@ _reel_
 
 - Held until 06 Jan 2027 20:00
 
-### Thu 07 Jan 2027, 14:30 — auto-20261212-050-psoriasis-winter-care
-
-_carousel × 3_
-
-<img src="queue/auto-20261212-050-psoriasis-winter-care/1.jpg" width="320" alt="auto-20261212-050-psoriasis-winter-care">
-
-> Psoriasis often gets worse in cool, dry weather. Moisturise generously after bathing, use lukewarm rather than hot water and keep up your prescribed treatment. Stress, infections such as a sore throat and some medicines can also trigger flares, so mention them to your dermatologist.
-> 
-> #psoriasis #winterskincare #psoriasiscare #dryskin #skincare #skincaretips #healthyskin #dermatology #dermatologist
-
-- Alt text: Skin tip carousel: Give psoriasis extra winter care. Photograph of a bucket of water, a mug, a towel and an unbranded moisturiser in a bathroom.
-
-### Thu 07 Jan 2027, 14:30 — auto-20261212-050-psoriasis-winter-care+odia
-
-_carousel × 3_
-
-<img src="queue/auto-20261212-050-psoriasis-winter-care%2Bodia/1.jpg" width="320" alt="auto-20261212-050-psoriasis-winter-care+odia">
-
-> ଶୀତରେ ସୋରିଆସିସ୍‌ର ଅଧିକ ଯତ୍ନ ନିଅନ୍ତୁ।
-> 
-> Psoriasis often gets worse in cool, dry weather. Moisturise generously after bathing, use lukewarm rather than hot water and keep up your prescribed treatment. Stress, infections such as a sore throat and some medicines can also trigger flares, so mention them to your dermatologist.
-> 
-> #psoriasis #winterskincare #psoriasiscare #dryskin #skincare #skincaretips #healthyskin #dermatology #dermatologist #odia
-
-- Alt text: Skin tip carousel: Give psoriasis extra winter care. Photograph of a bucket of water, a mug, a towel and an unbranded moisturiser in a bathroom. (Odia version)
-
-### Thu 07 Jan 2027, 19:00 — auto-20261212-051-scratching-helps-itch
+### Thu 07 Jan 2027, 14:30 — auto-20261212-051-scratching-helps-itch
 
 _carousel × 3_
 
@@ -859,7 +841,7 @@ _carousel × 3_
 
 - Alt text: Myth vs fact carousel: Scratching helps an itch go away. Fact: it gives short relief but damages the skin and makes the itch worse.
 
-### Thu 07 Jan 2027, 19:00 — auto-20261212-051-scratching-helps-itch+odia
+### Thu 07 Jan 2027, 14:30 — auto-20261212-051-scratching-helps-itch+odia
 
 _carousel × 3_
 
@@ -872,6 +854,32 @@ _carousel × 3_
 > #itchyskin #itching #skinmyths #mythvsfact #skincare #skincaretips #healthyskin #dermatology #dermatologist #odia
 
 - Alt text: Myth vs fact carousel: Scratching helps an itch go away. Fact: it gives short relief but damages the skin and makes the itch worse. (Odia version)
+
+### Thu 07 Jan 2027, 19:00 — auto-20261212-052-keratosis-pilaris
+
+_carousel × 5_
+
+<img src="queue/auto-20261212-052-keratosis-pilaris/1.jpg" width="320" alt="auto-20261212-052-keratosis-pilaris">
+
+> Small rough bumps on the backs of the arms, thighs or cheeks are often keratosis pilaris, sometimes called chicken skin. It is harmless and common, especially in people with dry skin. Swipe through for what it is and what helps: gentle moisturisers with urea, lactic acid or salicylic acid work better than scrubbing. A dermatologist can confirm the diagnosis if you are unsure.
+> 
+> #keratosispilaris #chickenskin #dryskin #bodyskincare #skincare #skincaretips #healthyskin #dermatology #dermatologist
+
+- Alt text: Five-slide explainer on keratosis pilaris: what it is, whether it is harmful, what helps and when to see a dermatologist.
+
+### Thu 07 Jan 2027, 19:00 — auto-20261212-052-keratosis-pilaris+odia
+
+_carousel × 5_
+
+<img src="queue/auto-20261212-052-keratosis-pilaris%2Bodia/1.jpg" width="320" alt="auto-20261212-052-keratosis-pilaris+odia">
+
+> ଖସଖସିଆ ଛୋଟ ଫୁଟୁକା: କେରାଟୋସିସ୍ ପିଲାରିସ୍
+> 
+> Small rough bumps on the backs of the arms, thighs or cheeks are often keratosis pilaris, sometimes called chicken skin. It is harmless and common, especially in people with dry skin. Swipe through for what it is and what helps: gentle moisturisers with urea, lactic acid or salicylic acid work better than scrubbing. A dermatologist can confirm the diagnosis if you are unsure.
+> 
+> #keratosispilaris #chickenskin #dryskin #bodyskincare #skincare #skincaretips #healthyskin #dermatology #dermatologist #odia
+
+- Alt text: Five-slide explainer on keratosis pilaris: what it is, whether it is harmful, what helps and when to see a dermatologist. (Odia version)
 
 ### Fri 08 Jan 2027, 10:30 — 2027-01-07-2000-reel-steroid-fairness-creams.mp4
 
@@ -891,33 +899,7 @@ _reel_
 
 - Held until 07 Jan 2027 20:00
 
-### Fri 08 Jan 2027, 14:30 — auto-20261212-052-keratosis-pilaris
-
-_carousel × 5_
-
-<img src="queue/auto-20261212-052-keratosis-pilaris/1.jpg" width="320" alt="auto-20261212-052-keratosis-pilaris">
-
-> Small rough bumps on the backs of the arms, thighs or cheeks are often keratosis pilaris, sometimes called chicken skin. It is harmless and common, especially in people with dry skin. Swipe through for what it is and what helps: gentle moisturisers with urea, lactic acid or salicylic acid work better than scrubbing. A dermatologist can confirm the diagnosis if you are unsure.
-> 
-> #keratosispilaris #chickenskin #dryskin #bodyskincare #skincare #skincaretips #healthyskin #dermatology #dermatologist
-
-- Alt text: Five-slide explainer on keratosis pilaris: what it is, whether it is harmful, what helps and when to see a dermatologist.
-
-### Fri 08 Jan 2027, 14:30 — auto-20261212-052-keratosis-pilaris+odia
-
-_carousel × 5_
-
-<img src="queue/auto-20261212-052-keratosis-pilaris%2Bodia/1.jpg" width="320" alt="auto-20261212-052-keratosis-pilaris+odia">
-
-> ଖସଖସିଆ ଛୋଟ ଫୁଟୁକା: କେରାଟୋସିସ୍ ପିଲାରିସ୍
-> 
-> Small rough bumps on the backs of the arms, thighs or cheeks are often keratosis pilaris, sometimes called chicken skin. It is harmless and common, especially in people with dry skin. Swipe through for what it is and what helps: gentle moisturisers with urea, lactic acid or salicylic acid work better than scrubbing. A dermatologist can confirm the diagnosis if you are unsure.
-> 
-> #keratosispilaris #chickenskin #dryskin #bodyskincare #skincare #skincaretips #healthyskin #dermatology #dermatologist #odia
-
-- Alt text: Five-slide explainer on keratosis pilaris: what it is, whether it is harmful, what helps and when to see a dermatologist. (Odia version)
-
-### Fri 08 Jan 2027, 19:00 — auto-20261212-053-no-baking-soda-face
+### Fri 08 Jan 2027, 14:30 — auto-20261212-053-no-baking-soda-face
 
 _carousel × 3_
 
@@ -929,7 +911,7 @@ _carousel × 3_
 
 - Alt text: Skin tip carousel: Keep baking soda off your face. Photograph of a dish of baking soda beside an unbranded cleanser bottle.
 
-### Fri 08 Jan 2027, 19:00 — auto-20261212-053-no-baking-soda-face+odia
+### Fri 08 Jan 2027, 14:30 — auto-20261212-053-no-baking-soda-face+odia
 
 _carousel × 3_
 
@@ -942,6 +924,32 @@ _carousel × 3_
 > #homeremedies #acne #gentleskincare #skincaretips #skincare #skincaretips #healthyskin #dermatology #dermatologist #odia
 
 - Alt text: Skin tip carousel: Keep baking soda off your face. Photograph of a dish of baking soda beside an unbranded cleanser bottle. (Odia version)
+
+### Fri 08 Jan 2027, 19:00 — auto-20261212-054-wipes-replace-washing
+
+_carousel × 3_
+
+<img src="queue/auto-20261212-054-wipes-replace-washing/1.jpg" width="320" alt="auto-20261212-054-wipes-replace-washing">
+
+> Face wipes are convenient, but they often leave make-up, sunscreen and residue on the skin. Repeated rubbing, along with fragrance or preservatives, can also irritate. Keep them for travel, and wash with a gentle cleanser or at least rinse afterwards when you can. A dermatologist can advise if your skin stays irritated.
+> 
+> #facewipes #cleansing #skinmyths #mythvsfact #skincare #skincaretips #healthyskin #dermatology #dermatologist
+
+- Alt text: Myth vs fact carousel: Face wipes can replace washing your face. Fact: wipes leave residue behind and can irritate the skin.
+
+### Fri 08 Jan 2027, 19:00 — auto-20261212-054-wipes-replace-washing+odia
+
+_carousel × 3_
+
+<img src="queue/auto-20261212-054-wipes-replace-washing%2Bodia/1.jpg" width="320" alt="auto-20261212-054-wipes-replace-washing+odia">
+
+> ଫେସ୍ ୱାଇପ୍ ମୁହଁ ଧୋଇବାର ବିକଳ୍ପ ନୁହେଁ।
+> 
+> Face wipes are convenient, but they often leave make-up, sunscreen and residue on the skin. Repeated rubbing, along with fragrance or preservatives, can also irritate. Keep them for travel, and wash with a gentle cleanser or at least rinse afterwards when you can. A dermatologist can advise if your skin stays irritated.
+> 
+> #facewipes #cleansing #skinmyths #mythvsfact #skincare #skincaretips #healthyskin #dermatology #dermatologist #odia
+
+- Alt text: Myth vs fact carousel: Face wipes can replace washing your face. Fact: wipes leave residue behind and can irritate the skin. (Odia version)
 
 ### Sat 09 Jan 2027, 10:30 — 2027-01-08-2000-reel-dark-neck-insulin.mp4
 
@@ -961,33 +969,7 @@ _reel_
 
 - Held until 08 Jan 2027 20:00
 
-### Sat 09 Jan 2027, 14:30 — auto-20261212-054-wipes-replace-washing
-
-_carousel × 3_
-
-<img src="queue/auto-20261212-054-wipes-replace-washing/1.jpg" width="320" alt="auto-20261212-054-wipes-replace-washing">
-
-> Face wipes are convenient, but they often leave make-up, sunscreen and residue on the skin. Repeated rubbing, along with fragrance or preservatives, can also irritate. Keep them for travel, and wash with a gentle cleanser or at least rinse afterwards when you can. A dermatologist can advise if your skin stays irritated.
-> 
-> #facewipes #cleansing #skinmyths #mythvsfact #skincare #skincaretips #healthyskin #dermatology #dermatologist
-
-- Alt text: Myth vs fact carousel: Face wipes can replace washing your face. Fact: wipes leave residue behind and can irritate the skin.
-
-### Sat 09 Jan 2027, 14:30 — auto-20261212-054-wipes-replace-washing+odia
-
-_carousel × 3_
-
-<img src="queue/auto-20261212-054-wipes-replace-washing%2Bodia/1.jpg" width="320" alt="auto-20261212-054-wipes-replace-washing+odia">
-
-> ଫେସ୍ ୱାଇପ୍ ମୁହଁ ଧୋଇବାର ବିକଳ୍ପ ନୁହେଁ।
-> 
-> Face wipes are convenient, but they often leave make-up, sunscreen and residue on the skin. Repeated rubbing, along with fragrance or preservatives, can also irritate. Keep them for travel, and wash with a gentle cleanser or at least rinse afterwards when you can. A dermatologist can advise if your skin stays irritated.
-> 
-> #facewipes #cleansing #skinmyths #mythvsfact #skincare #skincaretips #healthyskin #dermatology #dermatologist #odia
-
-- Alt text: Myth vs fact carousel: Face wipes can replace washing your face. Fact: wipes leave residue behind and can irritate the skin. (Odia version)
-
-### Sat 09 Jan 2027, 19:00 — auto-20261212-055-rosacea
+### Sat 09 Jan 2027, 14:30 — auto-20261212-055-rosacea
 
 _carousel × 5_
 
@@ -999,7 +981,7 @@ _carousel × 5_
 
 - Alt text: Five-slide explainer on rosacea: what it is, common triggers, how it is controlled and when to see a dermatologist.
 
-### Sat 09 Jan 2027, 19:00 — auto-20261212-055-rosacea+odia
+### Sat 09 Jan 2027, 14:30 — auto-20261212-055-rosacea+odia
 
 _carousel × 5_
 
@@ -1012,6 +994,32 @@ _carousel × 5_
 > #rosacea #facialredness #sensitiveskin #flushing #skincare #skincaretips #healthyskin #dermatology #dermatologist #odia
 
 - Alt text: Five-slide explainer on rosacea: what it is, common triggers, how it is controlled and when to see a dermatologist. (Odia version)
+
+### Sat 09 Jan 2027, 19:00 — auto-20261212-056-wait-for-acne-cream
+
+_carousel × 3_
+
+<img src="queue/auto-20261212-056-wait-for-acne-cream/1.jpg" width="320" alt="auto-20261212-056-wait-for-acne-cream">
+
+> Most acne treatments need about eight to twelve weeks to show clear improvement, and some cause mild dryness in the first weeks. Switching creams every few days makes it hard to tell what is working. Use your plan consistently and review it with your dermatologist rather than changing it on your own.
+> 
+> #acne #acnetreatment #acnetips #patience #skincare #skincaretips #healthyskin #dermatology #dermatologist
+
+- Alt text: Skin tip carousel: Give an acne cream 8 to 12 weeks. Photograph of an unbranded cream tube beside a small hourglass.
+
+### Sat 09 Jan 2027, 19:00 — auto-20261212-056-wait-for-acne-cream+odia
+
+_carousel × 3_
+
+<img src="queue/auto-20261212-056-wait-for-acne-cream%2Bodia/1.jpg" width="320" alt="auto-20261212-056-wait-for-acne-cream+odia">
+
+> ବ୍ରଣ କ୍ରିମ୍‌କୁ ୮ରୁ ୧୨ ସପ୍ତାହ ସମୟ ଦିଅନ୍ତୁ।
+> 
+> Most acne treatments need about eight to twelve weeks to show clear improvement, and some cause mild dryness in the first weeks. Switching creams every few days makes it hard to tell what is working. Use your plan consistently and review it with your dermatologist rather than changing it on your own.
+> 
+> #acne #acnetreatment #acnetips #patience #skincare #skincaretips #healthyskin #dermatology #dermatologist #odia
+
+- Alt text: Skin tip carousel: Give an acne cream 8 to 12 weeks. Photograph of an unbranded cream tube beside a small hourglass. (Odia version)
 
 ### Sun 10 Jan 2027, 10:30 — 2027-01-09-2000-reel-simple-acne-routine.mp4
 
@@ -1031,33 +1039,7 @@ _reel_
 
 - Held until 09 Jan 2027 20:00
 
-### Sun 10 Jan 2027, 14:30 — auto-20261212-056-wait-for-acne-cream
-
-_carousel × 3_
-
-<img src="queue/auto-20261212-056-wait-for-acne-cream/1.jpg" width="320" alt="auto-20261212-056-wait-for-acne-cream">
-
-> Most acne treatments need about eight to twelve weeks to show clear improvement, and some cause mild dryness in the first weeks. Switching creams every few days makes it hard to tell what is working. Use your plan consistently and review it with your dermatologist rather than changing it on your own.
-> 
-> #acne #acnetreatment #acnetips #patience #skincare #skincaretips #healthyskin #dermatology #dermatologist
-
-- Alt text: Skin tip carousel: Give an acne cream 8 to 12 weeks. Photograph of an unbranded cream tube beside a small hourglass.
-
-### Sun 10 Jan 2027, 14:30 — auto-20261212-056-wait-for-acne-cream+odia
-
-_carousel × 3_
-
-<img src="queue/auto-20261212-056-wait-for-acne-cream%2Bodia/1.jpg" width="320" alt="auto-20261212-056-wait-for-acne-cream+odia">
-
-> ବ୍ରଣ କ୍ରିମ୍‌କୁ ୮ରୁ ୧୨ ସପ୍ତାହ ସମୟ ଦିଅନ୍ତୁ।
-> 
-> Most acne treatments need about eight to twelve weeks to show clear improvement, and some cause mild dryness in the first weeks. Switching creams every few days makes it hard to tell what is working. Use your plan consistently and review it with your dermatologist rather than changing it on your own.
-> 
-> #acne #acnetreatment #acnetips #patience #skincare #skincaretips #healthyskin #dermatology #dermatologist #odia
-
-- Alt text: Skin tip carousel: Give an acne cream 8 to 12 weeks. Photograph of an unbranded cream tube beside a small hourglass. (Odia version)
-
-### Sun 10 Jan 2027, 19:00 — auto-20261212-057-hot-water-bottle-care
+### Sun 10 Jan 2027, 14:30 — auto-20261212-057-hot-water-bottle-care
 
 _carousel × 3_
 
@@ -1069,7 +1051,7 @@ _carousel × 3_
 
 - Alt text: Skin tip carousel: Heat can burn without you feeling it. Photograph of a hot water bottle in a knitted cover on a blanket.
 
-### Sun 10 Jan 2027, 19:00 — auto-20261212-057-hot-water-bottle-care+odia
+### Sun 10 Jan 2027, 14:30 — auto-20261212-057-hot-water-bottle-care+odia
 
 _carousel × 3_
 
@@ -1082,6 +1064,32 @@ _carousel × 3_
 > #diabetes #footcare #wintersafety #burns #skincare #skincaretips #healthyskin #dermatology #dermatologist #odia
 
 - Alt text: Skin tip carousel: Heat can burn without you feeling it. Photograph of a hot water bottle in a knitted cover on a blanket. (Odia version)
+
+### Sun 10 Jan 2027, 19:00 — auto-20261212-058-acne-in-pregnancy
+
+_carousel × 5_
+
+<img src="queue/auto-20261212-058-acne-in-pregnancy/1.jpg" width="320" alt="auto-20261212-058-acne-in-pregnancy">
+
+> Hormonal changes in pregnancy can bring on acne, but some common acne medicines, including isotretinoin, tetracycline antibiotics and topical retinoids, should be avoided. Swipe through for why acne appears, which medicines to avoid and how safer options are chosen. Always tell your dermatologist if you are pregnant, breastfeeding or planning a pregnancy before starting any acne treatment.
+> 
+> #pregnancyacne #pregnancyskincare #acne #momtobe #skincare #skincaretips #healthyskin #dermatology #dermatologist
+
+- Alt text: Five-slide explainer on acne in pregnancy: why it happens, medicines to avoid, safer options and telling your doctor.
+
+### Sun 10 Jan 2027, 19:00 — auto-20261212-058-acne-in-pregnancy+odia
+
+_carousel × 5_
+
+<img src="queue/auto-20261212-058-acne-in-pregnancy%2Bodia/1.jpg" width="320" alt="auto-20261212-058-acne-in-pregnancy+odia">
+
+> ଗର୍ଭାବସ୍ଥାରେ ବ୍ରଣ: ସୁରକ୍ଷିତ ଚିକିତ୍ସା ବାଛିବା
+> 
+> Hormonal changes in pregnancy can bring on acne, but some common acne medicines, including isotretinoin, tetracycline antibiotics and topical retinoids, should be avoided. Swipe through for why acne appears, which medicines to avoid and how safer options are chosen. Always tell your dermatologist if you are pregnant, breastfeeding or planning a pregnancy before starting any acne treatment.
+> 
+> #pregnancyacne #pregnancyskincare #acne #momtobe #skincare #skincaretips #healthyskin #dermatology #dermatologist #odia
+
+- Alt text: Five-slide explainer on acne in pregnancy: why it happens, medicines to avoid, safer options and telling your doctor. (Odia version)
 
 ### Mon 11 Jan 2027, 10:30 — 2027-01-10-2000-reel-pimple-quick-fixes.mp4
 
@@ -1101,33 +1109,7 @@ _reel_
 
 - Held until 10 Jan 2027 20:00
 
-### Mon 11 Jan 2027, 14:30 — auto-20261212-058-acne-in-pregnancy
-
-_carousel × 5_
-
-<img src="queue/auto-20261212-058-acne-in-pregnancy/1.jpg" width="320" alt="auto-20261212-058-acne-in-pregnancy">
-
-> Hormonal changes in pregnancy can bring on acne, but some common acne medicines, including isotretinoin, tetracycline antibiotics and topical retinoids, should be avoided. Swipe through for why acne appears, which medicines to avoid and how safer options are chosen. Always tell your dermatologist if you are pregnant, breastfeeding or planning a pregnancy before starting any acne treatment.
-> 
-> #pregnancyacne #pregnancyskincare #acne #momtobe #skincare #skincaretips #healthyskin #dermatology #dermatologist
-
-- Alt text: Five-slide explainer on acne in pregnancy: why it happens, medicines to avoid, safer options and telling your doctor.
-
-### Mon 11 Jan 2027, 14:30 — auto-20261212-058-acne-in-pregnancy+odia
-
-_carousel × 5_
-
-<img src="queue/auto-20261212-058-acne-in-pregnancy%2Bodia/1.jpg" width="320" alt="auto-20261212-058-acne-in-pregnancy+odia">
-
-> ଗର୍ଭାବସ୍ଥାରେ ବ୍ରଣ: ସୁରକ୍ଷିତ ଚିକିତ୍ସା ବାଛିବା
-> 
-> Hormonal changes in pregnancy can bring on acne, but some common acne medicines, including isotretinoin, tetracycline antibiotics and topical retinoids, should be avoided. Swipe through for why acne appears, which medicines to avoid and how safer options are chosen. Always tell your dermatologist if you are pregnant, breastfeeding or planning a pregnancy before starting any acne treatment.
-> 
-> #pregnancyacne #pregnancyskincare #acne #momtobe #skincare #skincaretips #healthyskin #dermatology #dermatologist #odia
-
-- Alt text: Five-slide explainer on acne in pregnancy: why it happens, medicines to avoid, safer options and telling your doctor. (Odia version)
-
-### Mon 11 Jan 2027, 19:00 — auto-20261212-059-lice-dirty-hair
+### Mon 11 Jan 2027, 14:30 — auto-20261212-059-lice-dirty-hair
 
 _carousel × 3_
 
@@ -1139,7 +1121,7 @@ _carousel × 3_
 
 - Alt text: Myth vs fact carousel: Lice only infest dirty hair. Fact: lice spread through head-to-head contact and live in clean hair too.
 
-### Mon 11 Jan 2027, 19:00 — auto-20261212-059-lice-dirty-hair+odia
+### Mon 11 Jan 2027, 14:30 — auto-20261212-059-lice-dirty-hair+odia
 
 _carousel × 3_
 
@@ -1152,6 +1134,32 @@ _carousel × 3_
 > #headlice #lice #haircare #mythvsfact #skincare #skincaretips #healthyskin #dermatology #dermatologist #odia
 
 - Alt text: Myth vs fact carousel: Lice only infest dirty hair. Fact: lice spread through head-to-head contact and live in clean hair too. (Odia version)
+
+### Mon 11 Jan 2027, 19:00 — auto-20261212-060-dont-mix-actives-start
+
+_carousel × 3_
+
+<img src="queue/auto-20261212-060-dont-mix-actives-start/1.jpg" width="320" alt="auto-20261212-060-dont-mix-actives-start">
+
+> It is tempting to start a retinoid, an exfoliating acid and vitamin C all at once, but together they can irritate the skin barrier. Introduce one active at a time, start with a few nights a week and watch how your skin responds over a few weeks. Your dermatologist can tell you which combinations suit you.
+> 
+> #skincareactives #retinoid #skincareroutine #sensitiveskin #skincare #skincaretips #healthyskin #dermatology #dermatologist
+
+- Alt text: Skin tip carousel: Introduce one active at a time. Photograph of three unbranded serum bottles with one placed forward.
+
+### Mon 11 Jan 2027, 19:00 — auto-20261212-060-dont-mix-actives-start+odia
+
+_carousel × 3_
+
+<img src="queue/auto-20261212-060-dont-mix-actives-start%2Bodia/1.jpg" width="320" alt="auto-20261212-060-dont-mix-actives-start+odia">
+
+> ନୂଆ ଆକ୍ଟିଭ୍ ଗୋଟିଏ ଗୋଟିଏ କରି ଆରମ୍ଭ କରନ୍ତୁ।
+> 
+> It is tempting to start a retinoid, an exfoliating acid and vitamin C all at once, but together they can irritate the skin barrier. Introduce one active at a time, start with a few nights a week and watch how your skin responds over a few weeks. Your dermatologist can tell you which combinations suit you.
+> 
+> #skincareactives #retinoid #skincareroutine #sensitiveskin #skincare #skincaretips #healthyskin #dermatology #dermatologist #odia
+
+- Alt text: Skin tip carousel: Introduce one active at a time. Photograph of three unbranded serum bottles with one placed forward. (Odia version)
 
 ### Tue 12 Jan 2027, 10:30 — 2027-01-11-2000-reel-phone-helmet-pillowcase.mp4
 
@@ -1171,33 +1179,7 @@ _reel_
 
 - Held until 11 Jan 2027 20:00
 
-### Tue 12 Jan 2027, 14:30 — auto-20261212-060-dont-mix-actives-start
-
-_carousel × 3_
-
-<img src="queue/auto-20261212-060-dont-mix-actives-start/1.jpg" width="320" alt="auto-20261212-060-dont-mix-actives-start">
-
-> It is tempting to start a retinoid, an exfoliating acid and vitamin C all at once, but together they can irritate the skin barrier. Introduce one active at a time, start with a few nights a week and watch how your skin responds over a few weeks. Your dermatologist can tell you which combinations suit you.
-> 
-> #skincareactives #retinoid #skincareroutine #sensitiveskin #skincare #skincaretips #healthyskin #dermatology #dermatologist
-
-- Alt text: Skin tip carousel: Introduce one active at a time. Photograph of three unbranded serum bottles with one placed forward.
-
-### Tue 12 Jan 2027, 14:30 — auto-20261212-060-dont-mix-actives-start+odia
-
-_carousel × 3_
-
-<img src="queue/auto-20261212-060-dont-mix-actives-start%2Bodia/1.jpg" width="320" alt="auto-20261212-060-dont-mix-actives-start+odia">
-
-> ନୂଆ ଆକ୍ଟିଭ୍ ଗୋଟିଏ ଗୋଟିଏ କରି ଆରମ୍ଭ କରନ୍ତୁ।
-> 
-> It is tempting to start a retinoid, an exfoliating acid and vitamin C all at once, but together they can irritate the skin barrier. Introduce one active at a time, start with a few nights a week and watch how your skin responds over a few weeks. Your dermatologist can tell you which combinations suit you.
-> 
-> #skincareactives #retinoid #skincareroutine #sensitiveskin #skincare #skincaretips #healthyskin #dermatology #dermatologist #odia
-
-- Alt text: Skin tip carousel: Introduce one active at a time. Photograph of three unbranded serum bottles with one placed forward. (Odia version)
-
-### Tue 12 Jan 2027, 19:00 — auto-20261212-061-burns-first-aid
+### Tue 12 Jan 2027, 14:30 — auto-20261212-061-burns-first-aid
 
 _carousel × 5_
 
@@ -1209,7 +1191,7 @@ _carousel × 5_
 
 - Alt text: Five-slide explainer on first aid for kitchen burns: cooling, covering, what not to apply and when to get medical care.
 
-### Tue 12 Jan 2027, 19:00 — auto-20261212-061-burns-first-aid+odia
+### Tue 12 Jan 2027, 14:30 — auto-20261212-061-burns-first-aid+odia
 
 _carousel × 5_
 
@@ -1222,6 +1204,32 @@ _carousel × 5_
 > #burns #firstaid #kitchensafety #burncare #skincare #skincaretips #healthyskin #dermatology #dermatologist #odia
 
 - Alt text: Five-slide explainer on first aid for kitchen burns: cooling, covering, what not to apply and when to get medical care. (Odia version)
+
+### Tue 12 Jan 2027, 19:00 — auto-20261212-062-minoxidil-dependence
+
+_carousel × 3_
+
+<img src="queue/auto-20261212-062-minoxidil-dependence/1.jpg" width="320" alt="auto-20261212-062-minoxidil-dependence">
+
+> Minoxidil helps hair only while it is being used. If you stop, the hair it helped regrow gradually sheds over a few months and your hair returns to how it would have been without it. It does not make hair loss worse than before. Discuss with your dermatologist before stopping or changing treatment.
+> 
+> #minoxidil #hairloss #hairmyths #mythvsfact #skincare #skincaretips #healthyskin #dermatology #dermatologist
+
+- Alt text: Myth vs fact carousel: Minoxidil makes your hair dependent on it. Fact: it helps only while used, and stopping does not make hair loss worse than before.
+
+### Tue 12 Jan 2027, 19:00 — auto-20261212-062-minoxidil-dependence+odia
+
+_carousel × 3_
+
+<img src="queue/auto-20261212-062-minoxidil-dependence%2Bodia/1.jpg" width="320" alt="auto-20261212-062-minoxidil-dependence+odia">
+
+> ମିନୋକ୍ସିଡିଲ୍ ବନ୍ଦ କଲେ କେଶ ଝଡ଼ିବା ପୂର୍ବଠାରୁ ଖରାପ ହୁଏ ନାହିଁ।
+> 
+> Minoxidil helps hair only while it is being used. If you stop, the hair it helped regrow gradually sheds over a few months and your hair returns to how it would have been without it. It does not make hair loss worse than before. Discuss with your dermatologist before stopping or changing treatment.
+> 
+> #minoxidil #hairloss #hairmyths #mythvsfact #skincare #skincaretips #healthyskin #dermatology #dermatologist #odia
+
+- Alt text: Myth vs fact carousel: Minoxidil makes your hair dependent on it. Fact: it helps only while used, and stopping does not make hair loss worse than before. (Odia version)
 
 ### Wed 13 Jan 2027, 10:30 — 2027-01-12-2000-reel-back-and-chest-acne.mp4
 
@@ -1241,33 +1249,7 @@ _reel_
 
 - Held until 12 Jan 2027 20:00
 
-### Wed 13 Jan 2027, 14:30 — auto-20261212-062-minoxidil-dependence
-
-_carousel × 3_
-
-<img src="queue/auto-20261212-062-minoxidil-dependence/1.jpg" width="320" alt="auto-20261212-062-minoxidil-dependence">
-
-> Minoxidil helps hair only while it is being used. If you stop, the hair it helped regrow gradually sheds over a few months and your hair returns to how it would have been without it. It does not make hair loss worse than before. Discuss with your dermatologist before stopping or changing treatment.
-> 
-> #minoxidil #hairloss #hairmyths #mythvsfact #skincare #skincaretips #healthyskin #dermatology #dermatologist
-
-- Alt text: Myth vs fact carousel: Minoxidil makes your hair dependent on it. Fact: it helps only while used, and stopping does not make hair loss worse than before.
-
-### Wed 13 Jan 2027, 14:30 — auto-20261212-062-minoxidil-dependence+odia
-
-_carousel × 3_
-
-<img src="queue/auto-20261212-062-minoxidil-dependence%2Bodia/1.jpg" width="320" alt="auto-20261212-062-minoxidil-dependence+odia">
-
-> ମିନୋକ୍ସିଡିଲ୍ ବନ୍ଦ କଲେ କେଶ ଝଡ଼ିବା ପୂର୍ବଠାରୁ ଖରାପ ହୁଏ ନାହିଁ।
-> 
-> Minoxidil helps hair only while it is being used. If you stop, the hair it helped regrow gradually sheds over a few months and your hair returns to how it would have been without it. It does not make hair loss worse than before. Discuss with your dermatologist before stopping or changing treatment.
-> 
-> #minoxidil #hairloss #hairmyths #mythvsfact #skincare #skincaretips #healthyskin #dermatology #dermatologist #odia
-
-- Alt text: Myth vs fact carousel: Minoxidil makes your hair dependent on it. Fact: it helps only while used, and stopping does not make hair loss worse than before. (Odia version)
-
-### Wed 13 Jan 2027, 19:00 — auto-20261212-063-lip-balm-plain
+### Wed 13 Jan 2027, 14:30 — auto-20261212-063-lip-balm-plain
 
 _carousel × 3_
 
@@ -1279,7 +1261,7 @@ _carousel × 3_
 
 - Alt text: Skin tip carousel: Pick a plain lip balm. Photograph of an unbranded tin of lip balm beside a cotton scarf.
 
-### Wed 13 Jan 2027, 19:00 — auto-20261212-063-lip-balm-plain+odia
+### Wed 13 Jan 2027, 14:30 — auto-20261212-063-lip-balm-plain+odia
 
 _carousel × 3_
 
@@ -1292,6 +1274,32 @@ _carousel × 3_
 > #lipcare #drylips #winterskincare #chappedlips #skincare #skincaretips #healthyskin #dermatology #dermatologist #odia
 
 - Alt text: Skin tip carousel: Pick a plain lip balm. Photograph of an unbranded tin of lip balm beside a cotton scarf. (Odia version)
+
+### Wed 13 Jan 2027, 19:00 — auto-20261212-064-scalp-psoriasis
+
+_carousel × 5_
+
+<img src="queue/auto-20261212-064-scalp-psoriasis/1.jpg" width="320" alt="auto-20261212-064-scalp-psoriasis">
+
+> Scalp psoriasis is often mistaken for dandruff, but its scales are thicker and silvery and often spread beyond the hairline and behind the ears. It is managed with medicated shampoos, scale-softening products and prescription scalp lotions used as directed. Swipe through for how it differs from dandruff and how to care for it gently. A dermatologist can tailor the plan to you.
+> 
+> #scalppsoriasis #psoriasis #scalpcare #dandruff #skincare #skincaretips #healthyskin #dermatology #dermatologist
+
+- Alt text: Five-slide explainer on scalp psoriasis: how it differs from dandruff, how it is managed, gentle care and when to see a dermatologist.
+
+### Wed 13 Jan 2027, 19:00 — auto-20261212-064-scalp-psoriasis+odia
+
+_carousel × 5_
+
+<img src="queue/auto-20261212-064-scalp-psoriasis%2Bodia/1.jpg" width="320" alt="auto-20261212-064-scalp-psoriasis+odia">
+
+> ମୁଣ୍ଡର ସୋରିଆସିସ୍: ମୋଟା ଚୋପା ପାଇଁ ଯତ୍ନ
+> 
+> Scalp psoriasis is often mistaken for dandruff, but its scales are thicker and silvery and often spread beyond the hairline and behind the ears. It is managed with medicated shampoos, scale-softening products and prescription scalp lotions used as directed. Swipe through for how it differs from dandruff and how to care for it gently. A dermatologist can tailor the plan to you.
+> 
+> #scalppsoriasis #psoriasis #scalpcare #dandruff #skincare #skincaretips #healthyskin #dermatology #dermatologist #odia
+
+- Alt text: Five-slide explainer on scalp psoriasis: how it differs from dandruff, how it is managed, gentle care and when to see a dermatologist. (Odia version)
 
 ### Thu 14 Jan 2027, 10:30 — 2027-01-13-2000-reel-makeup-and-acne.mp4
 
@@ -1311,33 +1319,7 @@ _reel_
 
 - Held until 13 Jan 2027 20:00
 
-### Thu 14 Jan 2027, 14:30 — auto-20261212-064-scalp-psoriasis
-
-_carousel × 5_
-
-<img src="queue/auto-20261212-064-scalp-psoriasis/1.jpg" width="320" alt="auto-20261212-064-scalp-psoriasis">
-
-> Scalp psoriasis is often mistaken for dandruff, but its scales are thicker and silvery and often spread beyond the hairline and behind the ears. It is managed with medicated shampoos, scale-softening products and prescription scalp lotions used as directed. Swipe through for how it differs from dandruff and how to care for it gently. A dermatologist can tailor the plan to you.
-> 
-> #scalppsoriasis #psoriasis #scalpcare #dandruff #skincare #skincaretips #healthyskin #dermatology #dermatologist
-
-- Alt text: Five-slide explainer on scalp psoriasis: how it differs from dandruff, how it is managed, gentle care and when to see a dermatologist.
-
-### Thu 14 Jan 2027, 14:30 — auto-20261212-064-scalp-psoriasis+odia
-
-_carousel × 5_
-
-<img src="queue/auto-20261212-064-scalp-psoriasis%2Bodia/1.jpg" width="320" alt="auto-20261212-064-scalp-psoriasis+odia">
-
-> ମୁଣ୍ଡର ସୋରିଆସିସ୍: ମୋଟା ଚୋପା ପାଇଁ ଯତ୍ନ
-> 
-> Scalp psoriasis is often mistaken for dandruff, but its scales are thicker and silvery and often spread beyond the hairline and behind the ears. It is managed with medicated shampoos, scale-softening products and prescription scalp lotions used as directed. Swipe through for how it differs from dandruff and how to care for it gently. A dermatologist can tailor the plan to you.
-> 
-> #scalppsoriasis #psoriasis #scalpcare #dandruff #skincare #skincaretips #healthyskin #dermatology #dermatologist #odia
-
-- Alt text: Five-slide explainer on scalp psoriasis: how it differs from dandruff, how it is managed, gentle care and when to see a dermatologist. (Odia version)
-
-### Thu 14 Jan 2027, 19:00 — auto-20261212-065-urgent-swelling-sign
+### Thu 14 Jan 2027, 14:30 — auto-20261212-065-urgent-swelling-sign
 
 _carousel × 3_
 
@@ -1349,7 +1331,7 @@ _carousel × 3_
 
 - Alt text: Skin tip carousel: Sudden swelling of the lips or throat can be an emergency. Photograph of keys and a medical folder by an open door.
 
-### Thu 14 Jan 2027, 19:00 — auto-20261212-065-urgent-swelling-sign+odia
+### Thu 14 Jan 2027, 14:30 — auto-20261212-065-urgent-swelling-sign+odia
 
 _carousel × 3_
 
@@ -1362,6 +1344,32 @@ _carousel × 3_
 > #allergy #anaphylaxis #emergency #skinhealth #skincare #skincaretips #healthyskin #dermatology #dermatologist #odia
 
 - Alt text: Skin tip carousel: Sudden swelling of the lips or throat can be an emergency. Photograph of keys and a medical folder by an open door. (Odia version)
+
+### Thu 14 Jan 2027, 19:00 — auto-20261212-066-sunscreen-vitamin-d
+
+_carousel × 3_
+
+<img src="queue/auto-20261212-066-sunscreen-vitamin-d/1.jpg" width="320" alt="auto-20261212-066-sunscreen-vitamin-d">
+
+> Many people skip sunscreen for fear of low vitamin D, but in everyday life sunscreen use has not been shown to cause deficiency, because protection is never complete. Low vitamin D is common in India for many reasons, including diet and time spent indoors. If you are worried, ask your doctor about testing rather than giving up sun protection.
+> 
+> #vitamind #sunscreen #skinmyths #mythvsfact #skincare #skincaretips #healthyskin #dermatology #dermatologist
+
+- Alt text: Myth vs fact carousel: Sunscreen causes vitamin D deficiency. Fact: in everyday use it has not been shown to cause deficiency.
+
+### Thu 14 Jan 2027, 19:00 — auto-20261212-066-sunscreen-vitamin-d+odia
+
+_carousel × 3_
+
+<img src="queue/auto-20261212-066-sunscreen-vitamin-d%2Bodia/1.jpg" width="320" alt="auto-20261212-066-sunscreen-vitamin-d+odia">
+
+> ସନସ୍କ୍ରିନ୍ ଭିଟାମିନ୍ D ଅଭାବର କାରଣ ନୁହେଁ।
+> 
+> Many people skip sunscreen for fear of low vitamin D, but in everyday life sunscreen use has not been shown to cause deficiency, because protection is never complete. Low vitamin D is common in India for many reasons, including diet and time spent indoors. If you are worried, ask your doctor about testing rather than giving up sun protection.
+> 
+> #vitamind #sunscreen #skinmyths #mythvsfact #skincare #skincaretips #healthyskin #dermatology #dermatologist #odia
+
+- Alt text: Myth vs fact carousel: Sunscreen causes vitamin D deficiency. Fact: in everyday use it has not been shown to cause deficiency. (Odia version)
 
 ### Fri 15 Jan 2027, 10:30 — 2027-01-14-2000-reel-acne-scars-prevention.mp4
 
@@ -1381,33 +1389,7 @@ _reel_
 
 - Held until 14 Jan 2027 20:00
 
-### Fri 15 Jan 2027, 14:30 — auto-20261212-066-sunscreen-vitamin-d
-
-_carousel × 3_
-
-<img src="queue/auto-20261212-066-sunscreen-vitamin-d/1.jpg" width="320" alt="auto-20261212-066-sunscreen-vitamin-d">
-
-> Many people skip sunscreen for fear of low vitamin D, but in everyday life sunscreen use has not been shown to cause deficiency, because protection is never complete. Low vitamin D is common in India for many reasons, including diet and time spent indoors. If you are worried, ask your doctor about testing rather than giving up sun protection.
-> 
-> #vitamind #sunscreen #skinmyths #mythvsfact #skincare #skincaretips #healthyskin #dermatology #dermatologist
-
-- Alt text: Myth vs fact carousel: Sunscreen causes vitamin D deficiency. Fact: in everyday use it has not been shown to cause deficiency.
-
-### Fri 15 Jan 2027, 14:30 — auto-20261212-066-sunscreen-vitamin-d+odia
-
-_carousel × 3_
-
-<img src="queue/auto-20261212-066-sunscreen-vitamin-d%2Bodia/1.jpg" width="320" alt="auto-20261212-066-sunscreen-vitamin-d+odia">
-
-> ସନସ୍କ୍ରିନ୍ ଭିଟାମିନ୍ D ଅଭାବର କାରଣ ନୁହେଁ।
-> 
-> Many people skip sunscreen for fear of low vitamin D, but in everyday life sunscreen use has not been shown to cause deficiency, because protection is never complete. Low vitamin D is common in India for many reasons, including diet and time spent indoors. If you are worried, ask your doctor about testing rather than giving up sun protection.
-> 
-> #vitamind #sunscreen #skinmyths #mythvsfact #skincare #skincaretips #healthyskin #dermatology #dermatologist #odia
-
-- Alt text: Myth vs fact carousel: Sunscreen causes vitamin D deficiency. Fact: in everyday use it has not been shown to cause deficiency. (Odia version)
-
-### Fri 15 Jan 2027, 19:00 — auto-20261212-067-female-pattern-hair-loss
+### Fri 15 Jan 2027, 14:30 — auto-20261212-067-female-pattern-hair-loss
 
 _carousel × 5_
 
@@ -1419,7 +1401,7 @@ _carousel × 5_
 
 - Alt text: Five-slide explainer on female pattern hair loss: what it looks like, tests that may help, treatment and when to see a dermatologist.
 
-### Fri 15 Jan 2027, 19:00 — auto-20261212-067-female-pattern-hair-loss+odia
+### Fri 15 Jan 2027, 14:30 — auto-20261212-067-female-pattern-hair-loss+odia
 
 _carousel × 5_
 
@@ -1432,6 +1414,32 @@ _carousel × 5_
 > #femalehairloss #hairthinning #hairloss #haircare #skincare #skincaretips #healthyskin #dermatology #dermatologist #odia
 
 - Alt text: Five-slide explainer on female pattern hair loss: what it looks like, tests that may help, treatment and when to see a dermatologist. (Odia version)
+
+### Fri 15 Jan 2027, 19:00 — auto-20261212-068-photos-of-flares
+
+_carousel × 3_
+
+<img src="queue/auto-20261212-068-photos-of-flares/1.jpg" width="320" alt="auto-20261212-068-photos-of-flares">
+
+> Some rashes, such as hives or flares of eczema, come and go and may have faded by the day of your appointment. Take clear, well-lit photos when the rash is at its worst, note the date and show them to your dermatologist. Photos also help you both track progress over time.
+> 
+> #skinrash #hives #eczema #dermatologyvisit #skincare #skincaretips #healthyskin #dermatology #dermatologist
+
+- Alt text: Skin tip carousel: Photograph your rash when it flares. Photograph of a smartphone face down beside a desk lamp.
+
+### Fri 15 Jan 2027, 19:00 — auto-20261212-068-photos-of-flares+odia
+
+_carousel × 3_
+
+<img src="queue/auto-20261212-068-photos-of-flares%2Bodia/1.jpg" width="320" alt="auto-20261212-068-photos-of-flares+odia">
+
+> ଫୁଟୁକା ବଢ଼ିଲେ ତାରିଖ ସହ ଫଟୋ ଉଠାଇ ଚର୍ମରୋଗ ବିଶେଷଜ୍ଞଙ୍କୁ ଦେଖାନ୍ତୁ।
+> 
+> Some rashes, such as hives or flares of eczema, come and go and may have faded by the day of your appointment. Take clear, well-lit photos when the rash is at its worst, note the date and show them to your dermatologist. Photos also help you both track progress over time.
+> 
+> #skinrash #hives #eczema #dermatologyvisit #skincare #skincaretips #healthyskin #dermatology #dermatologist #odia
+
+- Alt text: Skin tip carousel: Photograph your rash when it flares. Photograph of a smartphone face down beside a desk lamp. (Odia version)
 
 ### Sat 16 Jan 2027, 10:30 — 2027-01-15-2000-reel-when-acne-needs-a-doctor.mp4
 
@@ -1451,33 +1459,7 @@ _reel_
 
 - Held until 15 Jan 2027 20:00
 
-### Sat 16 Jan 2027, 14:30 — auto-20261212-068-photos-of-flares
-
-_carousel × 3_
-
-<img src="queue/auto-20261212-068-photos-of-flares/1.jpg" width="320" alt="auto-20261212-068-photos-of-flares">
-
-> Some rashes, such as hives or flares of eczema, come and go and may have faded by the day of your appointment. Take clear, well-lit photos when the rash is at its worst, note the date and show them to your dermatologist. Photos also help you both track progress over time.
-> 
-> #skinrash #hives #eczema #dermatologyvisit #skincare #skincaretips #healthyskin #dermatology #dermatologist
-
-- Alt text: Skin tip carousel: Photograph your rash when it flares. Photograph of a smartphone face down beside a desk lamp.
-
-### Sat 16 Jan 2027, 14:30 — auto-20261212-068-photos-of-flares+odia
-
-_carousel × 3_
-
-<img src="queue/auto-20261212-068-photos-of-flares%2Bodia/1.jpg" width="320" alt="auto-20261212-068-photos-of-flares+odia">
-
-> ଫୁଟୁକା ବଢ଼ିଲେ ତାରିଖ ସହ ଫଟୋ ଉଠାଇ ଚର୍ମରୋଗ ବିଶେଷଜ୍ଞଙ୍କୁ ଦେଖାନ୍ତୁ।
-> 
-> Some rashes, such as hives or flares of eczema, come and go and may have faded by the day of your appointment. Take clear, well-lit photos when the rash is at its worst, note the date and show them to your dermatologist. Photos also help you both track progress over time.
-> 
-> #skinrash #hives #eczema #dermatologyvisit #skincare #skincaretips #healthyskin #dermatology #dermatologist #odia
-
-- Alt text: Skin tip carousel: Photograph your rash when it flares. Photograph of a smartphone face down beside a desk lamp. (Odia version)
-
-### Sat 16 Jan 2027, 19:00 — auto-20261212-069-blue-spot-baby
+### Sat 16 Jan 2027, 14:30 — auto-20261212-069-blue-spot-baby
 
 _carousel × 3_
 
@@ -1489,7 +1471,7 @@ _carousel × 3_
 
 - Alt text: Myth vs fact carousel: A blue-grey patch on a baby's lower back is a bruise. Fact: it is often a Mongolian spot, a harmless birthmark.
 
-### Sat 16 Jan 2027, 19:00 — auto-20261212-069-blue-spot-baby+odia
+### Sat 16 Jan 2027, 14:30 — auto-20261212-069-blue-spot-baby+odia
 
 _carousel × 3_
 
@@ -1502,6 +1484,32 @@ _carousel × 3_
 > #mongolianspot #birthmark #babyskin #mythvsfact #skincare #skincaretips #healthyskin #dermatology #dermatologist #odia
 
 - Alt text: Myth vs fact carousel: A blue-grey patch on a baby's lower back is a bruise. Fact: it is often a Mongolian spot, a harmless birthmark. (Odia version)
+
+### Sat 16 Jan 2027, 19:00 — auto-20261212-070-shingles
+
+_carousel × 5_
+
+<img src="queue/auto-20261212-070-shingles/1.jpg" width="320" alt="auto-20261212-070-shingles">
+
+> Shingles is a painful rash of blisters on one side of the body, caused by the chickenpox virus becoming active again. Starting antiviral medicine early, ideally within three days of the rash, can reduce pain and complications. Swipe through for what it is, why timing matters and when it is urgent. See a dermatologist as soon as the rash appears.
+> 
+> #shingles #herpeszoster #skininfection #nervepain #skincare #skincaretips #healthyskin #dermatology #dermatologist
+
+- Alt text: Five-slide explainer on shingles: what it is, why early treatment matters, rash near the eye and when to see a dermatologist.
+
+### Sat 16 Jan 2027, 19:00 — auto-20261212-070-shingles+odia
+
+_carousel × 5_
+
+<img src="queue/auto-20261212-070-shingles%2Bodia/1.jpg" width="320" alt="auto-20261212-070-shingles+odia">
+
+> ନାଗେଣି (ଶିଙ୍ଗଲ୍ସ): ଶୀଘ୍ର ଚିକିତ୍ସା କାହିଁକି ଜରୁରୀ
+> 
+> Shingles is a painful rash of blisters on one side of the body, caused by the chickenpox virus becoming active again. Starting antiviral medicine early, ideally within three days of the rash, can reduce pain and complications. Swipe through for what it is, why timing matters and when it is urgent. See a dermatologist as soon as the rash appears.
+> 
+> #shingles #herpeszoster #skininfection #nervepain #skincare #skincaretips #healthyskin #dermatology #dermatologist #odia
+
+- Alt text: Five-slide explainer on shingles: what it is, why early treatment matters, rash near the eye and when to see a dermatologist. (Odia version)
 
 ### Sun 17 Jan 2027, 10:30 — 2027-01-16-2000-reel-how-often-to-wash-hair.mp4
 
@@ -1521,33 +1529,7 @@ _reel_
 
 - Held until 16 Jan 2027 20:00
 
-### Sun 17 Jan 2027, 14:30 — auto-20261212-070-shingles
-
-_carousel × 5_
-
-<img src="queue/auto-20261212-070-shingles/1.jpg" width="320" alt="auto-20261212-070-shingles">
-
-> Shingles is a painful rash of blisters on one side of the body, caused by the chickenpox virus becoming active again. Starting antiviral medicine early, ideally within three days of the rash, can reduce pain and complications. Swipe through for what it is, why timing matters and when it is urgent. See a dermatologist as soon as the rash appears.
-> 
-> #shingles #herpeszoster #skininfection #nervepain #skincare #skincaretips #healthyskin #dermatology #dermatologist
-
-- Alt text: Five-slide explainer on shingles: what it is, why early treatment matters, rash near the eye and when to see a dermatologist.
-
-### Sun 17 Jan 2027, 14:30 — auto-20261212-070-shingles+odia
-
-_carousel × 5_
-
-<img src="queue/auto-20261212-070-shingles%2Bodia/1.jpg" width="320" alt="auto-20261212-070-shingles+odia">
-
-> ନାଗେଣି (ଶିଙ୍ଗଲ୍ସ): ଶୀଘ୍ର ଚିକିତ୍ସା କାହିଁକି ଜରୁରୀ
-> 
-> Shingles is a painful rash of blisters on one side of the body, caused by the chickenpox virus becoming active again. Starting antiviral medicine early, ideally within three days of the rash, can reduce pain and complications. Swipe through for what it is, why timing matters and when it is urgent. See a dermatologist as soon as the rash appears.
-> 
-> #shingles #herpeszoster #skininfection #nervepain #skincare #skincaretips #healthyskin #dermatology #dermatologist #odia
-
-- Alt text: Five-slide explainer on shingles: what it is, why early treatment matters, rash near the eye and when to see a dermatologist. (Odia version)
-
-### Sun 17 Jan 2027, 19:00 — auto-20261212-071-heat-tool-lowest
+### Sun 17 Jan 2027, 14:30 — auto-20261212-071-heat-tool-lowest
 
 _carousel × 3_
 
@@ -1559,7 +1541,7 @@ _carousel × 3_
 
 - Alt text: Skin tip carousel: Use the lowest heat that works. Photograph of a hair straightener on a heat-proof mat beside a comb.
 
-### Sun 17 Jan 2027, 19:00 — auto-20261212-071-heat-tool-lowest+odia
+### Sun 17 Jan 2027, 14:30 — auto-20261212-071-heat-tool-lowest+odia
 
 _carousel × 3_
 
@@ -1572,6 +1554,32 @@ _carousel × 3_
 > #hairstraightener #heatdamage #haircare #hairbreakage #skincare #skincaretips #healthyskin #dermatology #dermatologist #odia
 
 - Alt text: Skin tip carousel: Use the lowest heat that works. Photograph of a hair straightener on a heat-proof mat beside a comb. (Odia version)
+
+### Sun 17 Jan 2027, 19:00 — auto-20261212-072-kite-flying-sun
+
+_carousel × 3_
+
+<img src="queue/auto-20261212-072-kite-flying-sun/1.jpg" width="320" alt="auto-20261212-072-kite-flying-sun">
+
+> Festive days spent flying kites on the terrace or walking around fairs mean hours in the sun, even in winter. Put sunscreen on the face, ears and neck, wear a cap and sunglasses, and keep drinking water. Reapply sunscreen if you stay out for long.
+> 
+> #sunprotection #wintersun #sunscreen #festivalskincare #skincare #skincaretips #healthyskin #dermatology #dermatologist
+
+- Alt text: Skin tip carousel: Winter sun still counts. Photograph of a paper kite, a cap and sunglasses on a sunny terrace wall.
+
+### Sun 17 Jan 2027, 19:00 — auto-20261212-072-kite-flying-sun+odia
+
+_carousel × 3_
+
+<img src="queue/auto-20261212-072-kite-flying-sun%2Bodia/1.jpg" width="320" alt="auto-20261212-072-kite-flying-sun+odia">
+
+> ପର୍ବ ଦିନ ବାହାରେ ରହିଲେ ମଧ୍ୟ ସନସ୍କ୍ରିନ୍, ଟୋପି ଓ ପାଣି ଭୁଲନ୍ତୁ ନାହିଁ।
+> 
+> Festive days spent flying kites on the terrace or walking around fairs mean hours in the sun, even in winter. Put sunscreen on the face, ears and neck, wear a cap and sunglasses, and keep drinking water. Reapply sunscreen if you stay out for long.
+> 
+> #sunprotection #wintersun #sunscreen #festivalskincare #skincare #skincaretips #healthyskin #dermatology #dermatologist #odia
+
+- Alt text: Skin tip carousel: Winter sun still counts. Photograph of a paper kite, a cap and sunglasses on a sunny terrace wall. (Odia version)
 
 ### Mon 18 Jan 2027, 10:30 — 2027-01-17-2000-reel-hair-oiling-facts.mp4
 
@@ -1591,33 +1599,7 @@ _reel_
 
 - Held until 17 Jan 2027 20:00
 
-### Mon 18 Jan 2027, 14:30 — auto-20261212-072-kite-flying-sun
-
-_carousel × 3_
-
-<img src="queue/auto-20261212-072-kite-flying-sun/1.jpg" width="320" alt="auto-20261212-072-kite-flying-sun">
-
-> Festive days spent flying kites on the terrace or walking around fairs mean hours in the sun, even in winter. Put sunscreen on the face, ears and neck, wear a cap and sunglasses, and keep drinking water. Reapply sunscreen if you stay out for long.
-> 
-> #sunprotection #wintersun #sunscreen #festivalskincare #skincare #skincaretips #healthyskin #dermatology #dermatologist
-
-- Alt text: Skin tip carousel: Winter sun still counts. Photograph of a paper kite, a cap and sunglasses on a sunny terrace wall.
-
-### Mon 18 Jan 2027, 14:30 — auto-20261212-072-kite-flying-sun+odia
-
-_carousel × 3_
-
-<img src="queue/auto-20261212-072-kite-flying-sun%2Bodia/1.jpg" width="320" alt="auto-20261212-072-kite-flying-sun+odia">
-
-> ପର୍ବ ଦିନ ବାହାରେ ରହିଲେ ମଧ୍ୟ ସନସ୍କ୍ରିନ୍, ଟୋପି ଓ ପାଣି ଭୁଲନ୍ତୁ ନାହିଁ।
-> 
-> Festive days spent flying kites on the terrace or walking around fairs mean hours in the sun, even in winter. Put sunscreen on the face, ears and neck, wear a cap and sunglasses, and keep drinking water. Reapply sunscreen if you stay out for long.
-> 
-> #sunprotection #wintersun #sunscreen #festivalskincare #skincare #skincaretips #healthyskin #dermatology #dermatologist #odia
-
-- Alt text: Skin tip carousel: Winter sun still counts. Photograph of a paper kite, a cap and sunglasses on a sunny terrace wall. (Odia version)
-
-### Mon 18 Jan 2027, 19:00 — auto-20261212-073-piercing-aftercare
+### Mon 18 Jan 2027, 14:30 — auto-20261212-073-piercing-aftercare
 
 _carousel × 5_
 
@@ -1629,7 +1611,7 @@ _carousel × 5_
 
 - Alt text: Five-slide explainer on piercing aftercare: keeping it clean, leaving the jewellery alone, warning signs and when to see a dermatologist.
 
-### Mon 18 Jan 2027, 19:00 — auto-20261212-073-piercing-aftercare+odia
+### Mon 18 Jan 2027, 14:30 — auto-20261212-073-piercing-aftercare+odia
 
 _carousel × 5_
 
@@ -1642,6 +1624,32 @@ _carousel × 5_
 > #piercing #earpiercing #nosepiercing #aftercare #skincare #skincaretips #healthyskin #dermatology #dermatologist #odia
 
 - Alt text: Five-slide explainer on piercing aftercare: keeping it clean, leaving the jewellery alone, warning signs and when to see a dermatologist. (Odia version)
+
+### Mon 18 Jan 2027, 19:00 — auto-20261212-074-steroid-phobia
+
+_carousel × 3_
+
+<img src="queue/auto-20261212-074-steroid-phobia/1.jpg" width="320" alt="auto-20261212-074-steroid-phobia">
+
+> Steroid creams have a bad name because they are often misused, for example as fairness creams or without a doctor's advice. When a dermatologist prescribes the right strength for a specific condition and duration, they are safe and very useful. Do not avoid or stop a prescribed cream out of fear; ask your doctor instead.
+> 
+> #steroidcream #topicalsteroids #skinmyths #mythvsfact #skincare #skincaretips #healthyskin #dermatology #dermatologist
+
+- Alt text: Myth vs fact carousel: Every steroid cream is harmful and should be avoided. Fact: they harm when misused, but are safe and useful when prescribed correctly.
+
+### Mon 18 Jan 2027, 19:00 — auto-20261212-074-steroid-phobia+odia
+
+_carousel × 3_
+
+<img src="queue/auto-20261212-074-steroid-phobia%2Bodia/1.jpg" width="320" alt="auto-20261212-074-steroid-phobia+odia">
+
+> ଡାକ୍ତରଙ୍କ ପରାମର୍ଶରେ ଠିକ୍ ଭାବେ ବ୍ୟବହାର କଲେ ଷ୍ଟେରଏଡ୍ କ୍ରିମ୍ ସୁରକ୍ଷିତ ଓ ଉପଯୋଗୀ।
+> 
+> Steroid creams have a bad name because they are often misused, for example as fairness creams or without a doctor's advice. When a dermatologist prescribes the right strength for a specific condition and duration, they are safe and very useful. Do not avoid or stop a prescribed cream out of fear; ask your doctor instead.
+> 
+> #steroidcream #topicalsteroids #skinmyths #mythvsfact #skincare #skincaretips #healthyskin #dermatology #dermatologist #odia
+
+- Alt text: Myth vs fact carousel: Every steroid cream is harmful and should be avoided. Fact: they harm when misused, but are safe and useful when prescribed correctly. (Odia version)
 
 ### Tue 19 Jan 2027, 10:30 — 2027-01-18-2000-reel-hair-fall-after-illness.mp4
 
@@ -1661,33 +1669,7 @@ _reel_
 
 - Held until 18 Jan 2027 20:00
 
-### Tue 19 Jan 2027, 14:30 — auto-20261212-074-steroid-phobia
-
-_carousel × 3_
-
-<img src="queue/auto-20261212-074-steroid-phobia/1.jpg" width="320" alt="auto-20261212-074-steroid-phobia">
-
-> Steroid creams have a bad name because they are often misused, for example as fairness creams or without a doctor's advice. When a dermatologist prescribes the right strength for a specific condition and duration, they are safe and very useful. Do not avoid or stop a prescribed cream out of fear; ask your doctor instead.
-> 
-> #steroidcream #topicalsteroids #skinmyths #mythvsfact #skincare #skincaretips #healthyskin #dermatology #dermatologist
-
-- Alt text: Myth vs fact carousel: Every steroid cream is harmful and should be avoided. Fact: they harm when misused, but are safe and useful when prescribed correctly.
-
-### Tue 19 Jan 2027, 14:30 — auto-20261212-074-steroid-phobia+odia
-
-_carousel × 3_
-
-<img src="queue/auto-20261212-074-steroid-phobia%2Bodia/1.jpg" width="320" alt="auto-20261212-074-steroid-phobia+odia">
-
-> ଡାକ୍ତରଙ୍କ ପରାମର୍ଶରେ ଠିକ୍ ଭାବେ ବ୍ୟବହାର କଲେ ଷ୍ଟେରଏଡ୍ କ୍ରିମ୍ ସୁରକ୍ଷିତ ଓ ଉପଯୋଗୀ।
-> 
-> Steroid creams have a bad name because they are often misused, for example as fairness creams or without a doctor's advice. When a dermatologist prescribes the right strength for a specific condition and duration, they are safe and very useful. Do not avoid or stop a prescribed cream out of fear; ask your doctor instead.
-> 
-> #steroidcream #topicalsteroids #skinmyths #mythvsfact #skincare #skincaretips #healthyskin #dermatology #dermatologist #odia
-
-- Alt text: Myth vs fact carousel: Every steroid cream is harmful and should be avoided. Fact: they harm when misused, but are safe and useful when prescribed correctly. (Odia version)
-
-### Tue 19 Jan 2027, 19:00 — auto-20261212-075-moisturise-nails
+### Tue 19 Jan 2027, 14:30 — auto-20261212-075-moisturise-nails
 
 _carousel × 3_
 
@@ -1699,7 +1681,7 @@ _carousel × 3_
 
 - Alt text: Skin tip carousel: Rub moisturiser into your nails. Photograph of a hand cream jar, oil drops and a nail file on a towel.
 
-### Tue 19 Jan 2027, 19:00 — auto-20261212-075-moisturise-nails+odia
+### Tue 19 Jan 2027, 14:30 — auto-20261212-075-moisturise-nails+odia
 
 _carousel × 3_
 
@@ -1712,6 +1694,32 @@ _carousel × 3_
 > #nailcare #brittlenails #winterskincare #handcare #skincare #skincaretips #healthyskin #dermatology #dermatologist #odia
 
 - Alt text: Skin tip carousel: Rub moisturiser into your nails. Photograph of a hand cream jar, oil drops and a nail file on a towel. (Odia version)
+
+### Tue 19 Jan 2027, 19:00 — auto-20261212-076-ceramides-barrier
+
+_carousel × 5_
+
+<img src="queue/auto-20261212-076-ceramides-barrier/1.jpg" width="320" alt="auto-20261212-076-ceramides-barrier">
+
+> Ceramides are fats that the skin makes naturally to hold its cells together and keep moisture in. Moisturisers with ceramides can help dry, eczema-prone or irritated skin settle. Swipe through for what they are, who they help and how to use them. If your skin stays dry or itchy, see a dermatologist.
+> 
+> #ceramides #skinbarrier #moisturiser #dryskin #skincare #skincaretips #healthyskin #dermatology #dermatologist
+
+- Alt text: Five-slide explainer on ceramides: what they are, who they help, how to use them and when to see a dermatologist.
+
+### Tue 19 Jan 2027, 19:00 — auto-20261212-076-ceramides-barrier+odia
+
+_carousel × 5_
+
+<img src="queue/auto-20261212-076-ceramides-barrier%2Bodia/1.jpg" width="320" alt="auto-20261212-076-ceramides-barrier+odia">
+
+> ସେରାମାଇଡ୍: ଚର୍ମର ସୁରକ୍ଷା ସ୍ତରର ମରାମତି
+> 
+> Ceramides are fats that the skin makes naturally to hold its cells together and keep moisture in. Moisturisers with ceramides can help dry, eczema-prone or irritated skin settle. Swipe through for what they are, who they help and how to use them. If your skin stays dry or itchy, see a dermatologist.
+> 
+> #ceramides #skinbarrier #moisturiser #dryskin #skincare #skincaretips #healthyskin #dermatology #dermatologist #odia
+
+- Alt text: Five-slide explainer on ceramides: what they are, who they help, how to use them and when to see a dermatologist. (Odia version)
 
 ### Wed 20 Jan 2027, 10:30 — 2027-01-19-2000-reel-hair-dye-patch-test.mp4
 
@@ -1731,33 +1739,7 @@ _reel_
 
 - Held until 19 Jan 2027 20:00
 
-### Wed 20 Jan 2027, 14:30 — auto-20261212-076-ceramides-barrier
-
-_carousel × 5_
-
-<img src="queue/auto-20261212-076-ceramides-barrier/1.jpg" width="320" alt="auto-20261212-076-ceramides-barrier">
-
-> Ceramides are fats that the skin makes naturally to hold its cells together and keep moisture in. Moisturisers with ceramides can help dry, eczema-prone or irritated skin settle. Swipe through for what they are, who they help and how to use them. If your skin stays dry or itchy, see a dermatologist.
-> 
-> #ceramides #skinbarrier #moisturiser #dryskin #skincare #skincaretips #healthyskin #dermatology #dermatologist
-
-- Alt text: Five-slide explainer on ceramides: what they are, who they help, how to use them and when to see a dermatologist.
-
-### Wed 20 Jan 2027, 14:30 — auto-20261212-076-ceramides-barrier+odia
-
-_carousel × 5_
-
-<img src="queue/auto-20261212-076-ceramides-barrier%2Bodia/1.jpg" width="320" alt="auto-20261212-076-ceramides-barrier+odia">
-
-> ସେରାମାଇଡ୍: ଚର୍ମର ସୁରକ୍ଷା ସ୍ତରର ମରାମତି
-> 
-> Ceramides are fats that the skin makes naturally to hold its cells together and keep moisture in. Moisturisers with ceramides can help dry, eczema-prone or irritated skin settle. Swipe through for what they are, who they help and how to use them. If your skin stays dry or itchy, see a dermatologist.
-> 
-> #ceramides #skinbarrier #moisturiser #dryskin #skincare #skincaretips #healthyskin #dermatology #dermatologist #odia
-
-- Alt text: Five-slide explainer on ceramides: what they are, who they help, how to use them and when to see a dermatologist. (Odia version)
-
-### Wed 20 Jan 2027, 19:00 — auto-20261212-077-dark-skin-no-cancer
+### Wed 20 Jan 2027, 14:30 — auto-20261212-077-dark-skin-no-cancer
 
 _carousel × 3_
 
@@ -1769,7 +1751,7 @@ _carousel × 3_
 
 - Alt text: Myth vs fact carousel: People with brown skin cannot get skin cancer. Fact: it is less common but can still occur, often on palms, soles or nails.
 
-### Wed 20 Jan 2027, 19:00 — auto-20261212-077-dark-skin-no-cancer+odia
+### Wed 20 Jan 2027, 14:30 — auto-20261212-077-dark-skin-no-cancer+odia
 
 _carousel × 3_
 
@@ -1782,6 +1764,32 @@ _carousel × 3_
 > #skincancer #skincancerawareness #brownskin #mythvsfact #skincare #skincaretips #healthyskin #dermatology #dermatologist #odia
 
 - Alt text: Myth vs fact carousel: People with brown skin cannot get skin cancer. Fact: it is less common but can still occur, often on palms, soles or nails. (Odia version)
+
+### Wed 20 Jan 2027, 19:00 — auto-20261212-078-holy-dip-skin-care
+
+_carousel × 3_
+
+<img src="queue/auto-20261212-078-holy-dip-skin-care/1.jpg" width="320" alt="auto-20261212-078-holy-dip-skin-care">
+
+> A festival dip in a river, pond or the sea is special, but damp skin afterwards can invite fungal infection. Rinse with clean water when you can, change into dry clothes quickly and dry the groin, skin folds and toes well. Avoid dipping with open wounds. An itchy rash that does not settle should be seen by a dermatologist.
+> 
+> #fungalinfection #festivalskincare #skinfolds #hygiene #skincare #skincaretips #healthyskin #dermatology #dermatologist
+
+- Alt text: Skin tip carousel: Rinse and dry the skin folds. Photograph of a dry towel and fresh clothes on a stone step beside a brass pot.
+
+### Wed 20 Jan 2027, 19:00 — auto-20261212-078-holy-dip-skin-care+odia
+
+_carousel × 3_
+
+<img src="queue/auto-20261212-078-holy-dip-skin-care%2Bodia/1.jpg" width="320" alt="auto-20261212-078-holy-dip-skin-care+odia">
+
+> ପବିତ୍ର ସ୍ନାନ ପରେ ଶୀଘ୍ର ଶୁଖିଲା ଲୁଗା ପିନ୍ଧି ଚର୍ମ ଭାଙ୍ଗ ଭଲ ଭାବେ ଶୁଖାନ୍ତୁ।
+> 
+> A festival dip in a river, pond or the sea is special, but damp skin afterwards can invite fungal infection. Rinse with clean water when you can, change into dry clothes quickly and dry the groin, skin folds and toes well. Avoid dipping with open wounds. An itchy rash that does not settle should be seen by a dermatologist.
+> 
+> #fungalinfection #festivalskincare #skinfolds #hygiene #skincare #skincaretips #healthyskin #dermatology #dermatologist #odia
+
+- Alt text: Skin tip carousel: Rinse and dry the skin folds. Photograph of a dry towel and fresh clothes on a stone step beside a brass pot. (Odia version)
 
 ### Thu 21 Jan 2027, 10:30 — 2027-01-20-2000-reel-nail-biting-and-cuticles.mp4
 
@@ -1801,33 +1809,7 @@ _reel_
 
 - Held until 20 Jan 2027 20:00
 
-### Thu 21 Jan 2027, 14:30 — auto-20261212-078-holy-dip-skin-care
-
-_carousel × 3_
-
-<img src="queue/auto-20261212-078-holy-dip-skin-care/1.jpg" width="320" alt="auto-20261212-078-holy-dip-skin-care">
-
-> A festival dip in a river, pond or the sea is special, but damp skin afterwards can invite fungal infection. Rinse with clean water when you can, change into dry clothes quickly and dry the groin, skin folds and toes well. Avoid dipping with open wounds. An itchy rash that does not settle should be seen by a dermatologist.
-> 
-> #fungalinfection #festivalskincare #skinfolds #hygiene #skincare #skincaretips #healthyskin #dermatology #dermatologist
-
-- Alt text: Skin tip carousel: Rinse and dry the skin folds. Photograph of a dry towel and fresh clothes on a stone step beside a brass pot.
-
-### Thu 21 Jan 2027, 14:30 — auto-20261212-078-holy-dip-skin-care+odia
-
-_carousel × 3_
-
-<img src="queue/auto-20261212-078-holy-dip-skin-care%2Bodia/1.jpg" width="320" alt="auto-20261212-078-holy-dip-skin-care+odia">
-
-> ପବିତ୍ର ସ୍ନାନ ପରେ ଶୀଘ୍ର ଶୁଖିଲା ଲୁଗା ପିନ୍ଧି ଚର୍ମ ଭାଙ୍ଗ ଭଲ ଭାବେ ଶୁଖାନ୍ତୁ।
-> 
-> A festival dip in a river, pond or the sea is special, but damp skin afterwards can invite fungal infection. Rinse with clean water when you can, change into dry clothes quickly and dry the groin, skin folds and toes well. Avoid dipping with open wounds. An itchy rash that does not settle should be seen by a dermatologist.
-> 
-> #fungalinfection #festivalskincare #skinfolds #hygiene #skincare #skincaretips #healthyskin #dermatology #dermatologist #odia
-
-- Alt text: Skin tip carousel: Rinse and dry the skin folds. Photograph of a dry towel and fresh clothes on a stone step beside a brass pot. (Odia version)
-
-### Thu 21 Jan 2027, 19:00 — auto-20261212-079-ichthyosis
+### Thu 21 Jan 2027, 14:30 — auto-20261212-079-ichthyosis
 
 _carousel × 5_
 
@@ -1839,7 +1821,7 @@ _carousel × 5_
 
 - Alt text: Five-slide explainer on ichthyosis: what it is, how it is managed, good to know and when to see a dermatologist.
 
-### Thu 21 Jan 2027, 19:00 — auto-20261212-079-ichthyosis+odia
+### Thu 21 Jan 2027, 14:30 — auto-20261212-079-ichthyosis+odia
 
 _carousel × 5_
 
@@ -1852,6 +1834,32 @@ _carousel × 5_
 > #ichthyosis #dryskin #scalyskin #winterskincare #skincare #skincaretips #healthyskin #dermatology #dermatologist #odia
 
 - Alt text: Five-slide explainer on ichthyosis: what it is, how it is managed, good to know and when to see a dermatologist. (Odia version)
+
+### Thu 21 Jan 2027, 19:00 — auto-20261212-080-count-not-panic-shedding
+
+_carousel × 3_
+
+<img src="queue/auto-20261212-080-count-not-panic-shedding/1.jpg" width="320" alt="auto-20261212-080-count-not-panic-shedding">
+
+> Losing some hair every day is normal, especially on wash days. If you notice much more hair fall than usual for several weeks, thinning patches or a widening parting, note when it started and any recent illness or stress. Share these notes with your dermatologist to help find the cause.
+> 
+> #hairfall #hairshedding #hairloss #haircare #skincare #skincaretips #healthyskin #dermatology #dermatologist
+
+- Alt text: Skin tip carousel: Some daily shedding is normal. Photograph of a wooden comb with a few loose hairs beside a notebook.
+
+### Thu 21 Jan 2027, 19:00 — auto-20261212-080-count-not-panic-shedding+odia
+
+_carousel × 3_
+
+<img src="queue/auto-20261212-080-count-not-panic-shedding%2Bodia/1.jpg" width="320" alt="auto-20261212-080-count-not-panic-shedding+odia">
+
+> କିଛି କେଶ ଝଡ଼ିବା ସାଧାରଣ; ଅଧିକ ଝଡ଼ିଲେ କେବେ ଆରମ୍ଭ ହେଲା ଲେଖି ଡାକ୍ତରଙ୍କୁ ଦେଖାନ୍ତୁ।
+> 
+> Losing some hair every day is normal, especially on wash days. If you notice much more hair fall than usual for several weeks, thinning patches or a widening parting, note when it started and any recent illness or stress. Share these notes with your dermatologist to help find the cause.
+> 
+> #hairfall #hairshedding #hairloss #haircare #skincare #skincaretips #healthyskin #dermatology #dermatologist #odia
+
+- Alt text: Skin tip carousel: Some daily shedding is normal. Photograph of a wooden comb with a few loose hairs beside a notebook. (Odia version)
 
 ### Fri 22 Jan 2027, 10:30 — 2027-01-21-2000-reel-fungal-nail-infection.mp4
 
@@ -1871,33 +1879,7 @@ _reel_
 
 - Held until 21 Jan 2027 20:00
 
-### Fri 22 Jan 2027, 14:30 — auto-20261212-080-count-not-panic-shedding
-
-_carousel × 3_
-
-<img src="queue/auto-20261212-080-count-not-panic-shedding/1.jpg" width="320" alt="auto-20261212-080-count-not-panic-shedding">
-
-> Losing some hair every day is normal, especially on wash days. If you notice much more hair fall than usual for several weeks, thinning patches or a widening parting, note when it started and any recent illness or stress. Share these notes with your dermatologist to help find the cause.
-> 
-> #hairfall #hairshedding #hairloss #haircare #skincare #skincaretips #healthyskin #dermatology #dermatologist
-
-- Alt text: Skin tip carousel: Some daily shedding is normal. Photograph of a wooden comb with a few loose hairs beside a notebook.
-
-### Fri 22 Jan 2027, 14:30 — auto-20261212-080-count-not-panic-shedding+odia
-
-_carousel × 3_
-
-<img src="queue/auto-20261212-080-count-not-panic-shedding%2Bodia/1.jpg" width="320" alt="auto-20261212-080-count-not-panic-shedding+odia">
-
-> କିଛି କେଶ ଝଡ଼ିବା ସାଧାରଣ; ଅଧିକ ଝଡ଼ିଲେ କେବେ ଆରମ୍ଭ ହେଲା ଲେଖି ଡାକ୍ତରଙ୍କୁ ଦେଖାନ୍ତୁ।
-> 
-> Losing some hair every day is normal, especially on wash days. If you notice much more hair fall than usual for several weeks, thinning patches or a widening parting, note when it started and any recent illness or stress. Share these notes with your dermatologist to help find the cause.
-> 
-> #hairfall #hairshedding #hairloss #haircare #skincare #skincaretips #healthyskin #dermatology #dermatologist #odia
-
-- Alt text: Skin tip carousel: Some daily shedding is normal. Photograph of a wooden comb with a few loose hairs beside a notebook. (Odia version)
-
-### Fri 22 Jan 2027, 19:00 — auto-20261212-081-petroleum-jelly-clogs
+### Fri 22 Jan 2027, 14:30 — auto-20261212-081-petroleum-jelly-clogs
 
 _carousel × 3_
 
@@ -1909,7 +1891,7 @@ _carousel × 3_
 
 - Alt text: Myth vs fact carousel: Petroleum jelly clogs pores and causes pimples. Fact: pure petroleum jelly is generally non-comedogenic and safe on most skin.
 
-### Fri 22 Jan 2027, 19:00 — auto-20261212-081-petroleum-jelly-clogs+odia
+### Fri 22 Jan 2027, 14:30 — auto-20261212-081-petroleum-jelly-clogs+odia
 
 _carousel × 3_
 
@@ -1922,6 +1904,32 @@ _carousel × 3_
 > #petroleumjelly #dryskin #skinmyths #mythvsfact #skincare #skincaretips #healthyskin #dermatology #dermatologist #odia
 
 - Alt text: Myth vs fact carousel: Petroleum jelly clogs pores and causes pimples. Fact: pure petroleum jelly is generally non-comedogenic and safe on most skin. (Odia version)
+
+### Fri 22 Jan 2027, 19:00 — auto-20261212-082-paronychia
+
+_carousel × 5_
+
+<img src="queue/auto-20261212-082-paronychia/1.jpg" width="320" alt="auto-20261212-082-paronychia">
+
+> Redness and swelling of the skin around a nail is called paronychia. A sudden painful swelling with pus is usually bacterial, while long-lasting swelling in people whose hands are often wet is usually linked to yeast and irritation. Swipe through for both types and how to prevent them. Do not prick it at home; see a dermatologist.
+> 
+> #paronychia #nailinfection #nailcare #handcare #skincare #skincaretips #healthyskin #dermatology #dermatologist
+
+- Alt text: Five-slide explainer on paronychia: sudden and long-lasting types, prevention and when to see a dermatologist.
+
+### Fri 22 Jan 2027, 19:00 — auto-20261212-082-paronychia+odia
+
+_carousel × 5_
+
+<img src="queue/auto-20261212-082-paronychia%2Bodia/1.jpg" width="320" alt="auto-20261212-082-paronychia+odia">
+
+> ନଖ ପାଖ ଫୁଲି ଯନ୍ତ୍ରଣା: ପାରୋନିକିଆ
+> 
+> Redness and swelling of the skin around a nail is called paronychia. A sudden painful swelling with pus is usually bacterial, while long-lasting swelling in people whose hands are often wet is usually linked to yeast and irritation. Swipe through for both types and how to prevent them. Do not prick it at home; see a dermatologist.
+> 
+> #paronychia #nailinfection #nailcare #handcare #skincare #skincaretips #healthyskin #dermatology #dermatologist #odia
+
+- Alt text: Five-slide explainer on paronychia: sudden and long-lasting types, prevention and when to see a dermatologist. (Odia version)
 
 ### Sat 23 Jan 2027, 10:30 — 2027-01-22-2000-reel-ringworm-steroid-creams.mp4
 
@@ -1941,33 +1949,7 @@ _reel_
 
 - Held until 22 Jan 2027 20:00
 
-### Sat 23 Jan 2027, 14:30 — auto-20261212-082-paronychia
-
-_carousel × 5_
-
-<img src="queue/auto-20261212-082-paronychia/1.jpg" width="320" alt="auto-20261212-082-paronychia">
-
-> Redness and swelling of the skin around a nail is called paronychia. A sudden painful swelling with pus is usually bacterial, while long-lasting swelling in people whose hands are often wet is usually linked to yeast and irritation. Swipe through for both types and how to prevent them. Do not prick it at home; see a dermatologist.
-> 
-> #paronychia #nailinfection #nailcare #handcare #skincare #skincaretips #healthyskin #dermatology #dermatologist
-
-- Alt text: Five-slide explainer on paronychia: sudden and long-lasting types, prevention and when to see a dermatologist.
-
-### Sat 23 Jan 2027, 14:30 — auto-20261212-082-paronychia+odia
-
-_carousel × 5_
-
-<img src="queue/auto-20261212-082-paronychia%2Bodia/1.jpg" width="320" alt="auto-20261212-082-paronychia+odia">
-
-> ନଖ ପାଖ ଫୁଲି ଯନ୍ତ୍ରଣା: ପାରୋନିକିଆ
-> 
-> Redness and swelling of the skin around a nail is called paronychia. A sudden painful swelling with pus is usually bacterial, while long-lasting swelling in people whose hands are often wet is usually linked to yeast and irritation. Swipe through for both types and how to prevent them. Do not prick it at home; see a dermatologist.
-> 
-> #paronychia #nailinfection #nailcare #handcare #skincare #skincaretips #healthyskin #dermatology #dermatologist #odia
-
-- Alt text: Five-slide explainer on paronychia: sudden and long-lasting types, prevention and when to see a dermatologist. (Odia version)
-
-### Sat 23 Jan 2027, 19:00 — auto-20261212-083-eyelid-gentle-products
+### Sat 23 Jan 2027, 14:30 — auto-20261212-083-eyelid-gentle-products
 
 _carousel × 3_
 
@@ -1979,7 +1961,7 @@ _carousel × 3_
 
 - Alt text: Skin tip carousel: Be gentle around the eyes. Photograph of a cotton pad and a gentle cleanser bottle on linen.
 
-### Sat 23 Jan 2027, 19:00 — auto-20261212-083-eyelid-gentle-products+odia
+### Sat 23 Jan 2027, 14:30 — auto-20261212-083-eyelid-gentle-products+odia
 
 _carousel × 3_
 
@@ -1992,6 +1974,32 @@ _carousel × 3_
 > #eyelids #sensitiveskin #eyecare #gentleskincare #skincare #skincaretips #healthyskin #dermatology #dermatologist #odia
 
 - Alt text: Skin tip carousel: Be gentle around the eyes. Photograph of a cotton pad and a gentle cleanser bottle on linen. (Odia version)
+
+### Sat 23 Jan 2027, 19:00 — auto-20261212-084-apple-cider-vinegar-toner
+
+_carousel × 3_
+
+<img src="queue/auto-20261212-084-apple-cider-vinegar-toner/1.jpg" width="320" alt="auto-20261212-084-apple-cider-vinegar-toner">
+
+> Apple cider vinegar is often shared online as a natural toner, but undiluted it is acidic enough to burn and irritate the skin. There is no good evidence that it helps acne or pigmentation. Skin does well without harsh toners, and a dermatologist can suggest treatment that is proven to work.
+> 
+> #applecidervinegar #diyskincare #skinmyths #mythvsfact #skincare #skincaretips #healthyskin #dermatology #dermatologist
+
+- Alt text: Myth vs fact carousel: Apple cider vinegar is a good toner for acne and dark spots. Fact: undiluted vinegar can burn the skin and has no proven benefit.
+
+### Sat 23 Jan 2027, 19:00 — auto-20261212-084-apple-cider-vinegar-toner+odia
+
+_carousel × 3_
+
+<img src="queue/auto-20261212-084-apple-cider-vinegar-toner%2Bodia/1.jpg" width="320" alt="auto-20261212-084-apple-cider-vinegar-toner+odia">
+
+> ଆପଲ୍ ସାଇଡର୍ ଭିନେଗାର୍ ଟୋନର୍ ଭାବେ ଚର୍ମକୁ ପୋଡ଼ିପାରେ।
+> 
+> Apple cider vinegar is often shared online as a natural toner, but undiluted it is acidic enough to burn and irritate the skin. There is no good evidence that it helps acne or pigmentation. Skin does well without harsh toners, and a dermatologist can suggest treatment that is proven to work.
+> 
+> #applecidervinegar #diyskincare #skinmyths #mythvsfact #skincare #skincaretips #healthyskin #dermatology #dermatologist #odia
+
+- Alt text: Myth vs fact carousel: Apple cider vinegar is a good toner for acne and dark spots. Fact: undiluted vinegar can burn the skin and has no proven benefit. (Odia version)
 
 ### Sun 24 Jan 2027, 10:30 — 2027-01-23-2000-reel-shaving-bumps.mp4
 
@@ -2011,33 +2019,7 @@ _reel_
 
 - Held until 23 Jan 2027 20:00
 
-### Sun 24 Jan 2027, 14:30 — auto-20261212-084-apple-cider-vinegar-toner
-
-_carousel × 3_
-
-<img src="queue/auto-20261212-084-apple-cider-vinegar-toner/1.jpg" width="320" alt="auto-20261212-084-apple-cider-vinegar-toner">
-
-> Apple cider vinegar is often shared online as a natural toner, but undiluted it is acidic enough to burn and irritate the skin. There is no good evidence that it helps acne or pigmentation. Skin does well without harsh toners, and a dermatologist can suggest treatment that is proven to work.
-> 
-> #applecidervinegar #diyskincare #skinmyths #mythvsfact #skincare #skincaretips #healthyskin #dermatology #dermatologist
-
-- Alt text: Myth vs fact carousel: Apple cider vinegar is a good toner for acne and dark spots. Fact: undiluted vinegar can burn the skin and has no proven benefit.
-
-### Sun 24 Jan 2027, 14:30 — auto-20261212-084-apple-cider-vinegar-toner+odia
-
-_carousel × 3_
-
-<img src="queue/auto-20261212-084-apple-cider-vinegar-toner%2Bodia/1.jpg" width="320" alt="auto-20261212-084-apple-cider-vinegar-toner+odia">
-
-> ଆପଲ୍ ସାଇଡର୍ ଭିନେଗାର୍ ଟୋନର୍ ଭାବେ ଚର୍ମକୁ ପୋଡ଼ିପାରେ।
-> 
-> Apple cider vinegar is often shared online as a natural toner, but undiluted it is acidic enough to burn and irritate the skin. There is no good evidence that it helps acne or pigmentation. Skin does well without harsh toners, and a dermatologist can suggest treatment that is proven to work.
-> 
-> #applecidervinegar #diyskincare #skinmyths #mythvsfact #skincare #skincaretips #healthyskin #dermatology #dermatologist #odia
-
-- Alt text: Myth vs fact carousel: Apple cider vinegar is a good toner for acne and dark spots. Fact: undiluted vinegar can burn the skin and has no proven benefit. (Odia version)
-
-### Sun 24 Jan 2027, 19:00 — auto-20261212-085-perioral-dermatitis
+### Sun 24 Jan 2027, 14:30 — auto-20261212-085-perioral-dermatitis
 
 _carousel × 5_
 
@@ -2049,7 +2031,7 @@ _carousel × 5_
 
 - Alt text: Five-slide explainer on perioral dermatitis: how it looks, common triggers, treatment and when to see a dermatologist.
 
-### Sun 24 Jan 2027, 19:00 — auto-20261212-085-perioral-dermatitis+odia
+### Sun 24 Jan 2027, 14:30 — auto-20261212-085-perioral-dermatitis+odia
 
 _carousel × 5_
 
@@ -2062,6 +2044,32 @@ _carousel × 5_
 > #perioraldermatitis #facialrash #steroidcream #sensitiveskin #skincare #skincaretips #healthyskin #dermatology #dermatologist #odia
 
 - Alt text: Five-slide explainer on perioral dermatitis: how it looks, common triggers, treatment and when to see a dermatologist. (Odia version)
+
+### Sun 24 Jan 2027, 19:00 — auto-20261212-086-salon-tool-hygiene
+
+_carousel × 3_
+
+<img src="queue/auto-20261212-086-salon-tool-hygiene/1.jpg" width="320" alt="auto-20261212-086-salon-tool-hygiene">
+
+> A manicure or pedicure should be relaxing, not the start of an infection. Nail tools that are shared without sterilising can spread fungal and bacterial infections, and even blood-borne infections if they cause cuts. Choose a salon that sterilises its instruments, or carry your own. Redness or swelling around a nail afterwards should be seen by a dermatologist.
+> 
+> #manicure #pedicure #nailhygiene #nailinfection #skincare #skincaretips #healthyskin #dermatology #dermatologist
+
+- Alt text: Skin tip carousel: Choose sterilised tools. Photograph of steel manicure tools in a sealed sterilisation pouch.
+
+### Sun 24 Jan 2027, 19:00 — auto-20261212-086-salon-tool-hygiene+odia
+
+_carousel × 3_
+
+<img src="queue/auto-20261212-086-salon-tool-hygiene%2Bodia/1.jpg" width="320" alt="auto-20261212-086-salon-tool-hygiene+odia">
+
+> ମାନିକ୍ୟୁର୍ ବା ପେଡିକ୍ୟୁର୍‌ରେ କେବଳ ଜୀବାଣୁମୁକ୍ତ ଯନ୍ତ୍ର ବା ନିଜ କିଟ୍ ବ୍ୟବହାର କରନ୍ତୁ।
+> 
+> A manicure or pedicure should be relaxing, not the start of an infection. Nail tools that are shared without sterilising can spread fungal and bacterial infections, and even blood-borne infections if they cause cuts. Choose a salon that sterilises its instruments, or carry your own. Redness or swelling around a nail afterwards should be seen by a dermatologist.
+> 
+> #manicure #pedicure #nailhygiene #nailinfection #skincare #skincaretips #healthyskin #dermatology #dermatologist #odia
+
+- Alt text: Skin tip carousel: Choose sterilised tools. Photograph of steel manicure tools in a sealed sterilisation pouch. (Odia version)
 
 ### Mon 25 Jan 2027, 10:30 — 2027-01-24-2000-reel-body-odour-and-sweat.mp4
 
@@ -2081,33 +2089,7 @@ _reel_
 
 - Held until 24 Jan 2027 20:00
 
-### Mon 25 Jan 2027, 14:30 — auto-20261212-086-salon-tool-hygiene
-
-_carousel × 3_
-
-<img src="queue/auto-20261212-086-salon-tool-hygiene/1.jpg" width="320" alt="auto-20261212-086-salon-tool-hygiene">
-
-> A manicure or pedicure should be relaxing, not the start of an infection. Nail tools that are shared without sterilising can spread fungal and bacterial infections, and even blood-borne infections if they cause cuts. Choose a salon that sterilises its instruments, or carry your own. Redness or swelling around a nail afterwards should be seen by a dermatologist.
-> 
-> #manicure #pedicure #nailhygiene #nailinfection #skincare #skincaretips #healthyskin #dermatology #dermatologist
-
-- Alt text: Skin tip carousel: Choose sterilised tools. Photograph of steel manicure tools in a sealed sterilisation pouch.
-
-### Mon 25 Jan 2027, 14:30 — auto-20261212-086-salon-tool-hygiene+odia
-
-_carousel × 3_
-
-<img src="queue/auto-20261212-086-salon-tool-hygiene%2Bodia/1.jpg" width="320" alt="auto-20261212-086-salon-tool-hygiene+odia">
-
-> ମାନିକ୍ୟୁର୍ ବା ପେଡିକ୍ୟୁର୍‌ରେ କେବଳ ଜୀବାଣୁମୁକ୍ତ ଯନ୍ତ୍ର ବା ନିଜ କିଟ୍ ବ୍ୟବହାର କରନ୍ତୁ।
-> 
-> A manicure or pedicure should be relaxing, not the start of an infection. Nail tools that are shared without sterilising can spread fungal and bacterial infections, and even blood-borne infections if they cause cuts. Choose a salon that sterilises its instruments, or carry your own. Redness or swelling around a nail afterwards should be seen by a dermatologist.
-> 
-> #manicure #pedicure #nailhygiene #nailinfection #skincare #skincaretips #healthyskin #dermatology #dermatologist #odia
-
-- Alt text: Skin tip carousel: Choose sterilised tools. Photograph of steel manicure tools in a sealed sterilisation pouch. (Odia version)
-
-### Mon 25 Jan 2027, 19:00 — auto-20261212-087-elderly-nail-help
+### Mon 25 Jan 2027, 14:30 — auto-20261212-087-elderly-nail-help
 
 _carousel × 3_
 
@@ -2119,7 +2101,7 @@ _carousel × 3_
 
 - Alt text: Skin tip carousel: Help cut their nails safely. Photograph of a nail clipper, a nail file and a bowl of warm water beside reading glasses.
 
-### Mon 25 Jan 2027, 19:00 — auto-20261212-087-elderly-nail-help+odia
+### Mon 25 Jan 2027, 14:30 — auto-20261212-087-elderly-nail-help+odia
 
 _carousel × 3_
 
@@ -2132,6 +2114,32 @@ _carousel × 3_
 > #eldercare #nailcare #ingrownnail #diabeticfootcare #skincare #skincaretips #healthyskin #dermatology #dermatologist #odia
 
 - Alt text: Skin tip carousel: Help cut their nails safely. Photograph of a nail clipper, a nail file and a bowl of warm water beside reading glasses. (Odia version)
+
+### Mon 25 Jan 2027, 19:00 — auto-20261212-088-pityriasis-rosea
+
+_carousel × 5_
+
+<img src="queue/auto-20261212-088-pityriasis-rosea/1.jpg" width="320" alt="auto-20261212-088-pityriasis-rosea">
+
+> Pityriasis rosea often begins with one larger oval patch, followed a few days later by many smaller scaly patches on the trunk. It usually clears by itself in about six to twelve weeks. Because it can look like ringworm, avoid shop-bought mixed creams. Swipe through, and see a dermatologist to confirm the diagnosis.
+> 
+> #pityriasisrosea #skinrash #ringworm #rash #skincare #skincaretips #healthyskin #dermatology #dermatologist
+
+- Alt text: Five-slide explainer on pityriasis rosea: how it starts, what to expect, why it is not ringworm and when to see a dermatologist.
+
+### Mon 25 Jan 2027, 19:00 — auto-20261212-088-pityriasis-rosea+odia
+
+_carousel × 5_
+
+<img src="queue/auto-20261212-088-pityriasis-rosea%2Bodia/1.jpg" width="320" alt="auto-20261212-088-pityriasis-rosea+odia">
+
+> ଗୋଟିଏ ବଡ଼ ଦାଗରୁ ଆରମ୍ଭ ହେଉଥିବା ଫୁଟୁକା
+> 
+> Pityriasis rosea often begins with one larger oval patch, followed a few days later by many smaller scaly patches on the trunk. It usually clears by itself in about six to twelve weeks. Because it can look like ringworm, avoid shop-bought mixed creams. Swipe through, and see a dermatologist to confirm the diagnosis.
+> 
+> #pityriasisrosea #skinrash #ringworm #rash #skincare #skincaretips #healthyskin #dermatology #dermatologist #odia
+
+- Alt text: Five-slide explainer on pityriasis rosea: how it starts, what to expect, why it is not ringworm and when to see a dermatologist. (Odia version)
 
 ### Tue 26 Jan 2027, 10:30 — 2027-01-25-2000-reel-mole-warning-signs.mp4
 
@@ -2151,33 +2159,7 @@ _reel_
 
 - Held until 25 Jan 2027 20:00
 
-### Tue 26 Jan 2027, 14:30 — auto-20261212-088-pityriasis-rosea
-
-_carousel × 5_
-
-<img src="queue/auto-20261212-088-pityriasis-rosea/1.jpg" width="320" alt="auto-20261212-088-pityriasis-rosea">
-
-> Pityriasis rosea often begins with one larger oval patch, followed a few days later by many smaller scaly patches on the trunk. It usually clears by itself in about six to twelve weeks. Because it can look like ringworm, avoid shop-bought mixed creams. Swipe through, and see a dermatologist to confirm the diagnosis.
-> 
-> #pityriasisrosea #skinrash #ringworm #rash #skincare #skincaretips #healthyskin #dermatology #dermatologist
-
-- Alt text: Five-slide explainer on pityriasis rosea: how it starts, what to expect, why it is not ringworm and when to see a dermatologist.
-
-### Tue 26 Jan 2027, 14:30 — auto-20261212-088-pityriasis-rosea+odia
-
-_carousel × 5_
-
-<img src="queue/auto-20261212-088-pityriasis-rosea%2Bodia/1.jpg" width="320" alt="auto-20261212-088-pityriasis-rosea+odia">
-
-> ଗୋଟିଏ ବଡ଼ ଦାଗରୁ ଆରମ୍ଭ ହେଉଥିବା ଫୁଟୁକା
-> 
-> Pityriasis rosea often begins with one larger oval patch, followed a few days later by many smaller scaly patches on the trunk. It usually clears by itself in about six to twelve weeks. Because it can look like ringworm, avoid shop-bought mixed creams. Swipe through, and see a dermatologist to confirm the diagnosis.
-> 
-> #pityriasisrosea #skinrash #ringworm #rash #skincare #skincaretips #healthyskin #dermatology #dermatologist #odia
-
-- Alt text: Five-slide explainer on pityriasis rosea: how it starts, what to expect, why it is not ringworm and when to see a dermatologist. (Odia version)
-
-### Tue 26 Jan 2027, 19:00 — auto-20261212-089-pure-gold-no-rash
+### Tue 26 Jan 2027, 14:30 — auto-20261212-089-pure-gold-no-rash
 
 _carousel × 3_
 
@@ -2189,7 +2171,7 @@ _carousel × 3_
 
 - Alt text: Myth vs fact carousel: Gold jewellery never causes a rash. Fact: lower-karat and plated jewellery can contain nickel that causes allergy.
 
-### Tue 26 Jan 2027, 19:00 — auto-20261212-089-pure-gold-no-rash+odia
+### Tue 26 Jan 2027, 14:30 — auto-20261212-089-pure-gold-no-rash+odia
 
 _carousel × 3_
 
@@ -2202,6 +2184,32 @@ _carousel × 3_
 > #jewelleryallergy #nickelallergy #contactdermatitis #mythvsfact #skincare #skincaretips #healthyskin #dermatology #dermatologist #odia
 
 - Alt text: Myth vs fact carousel: Gold jewellery never causes a rash. Fact: lower-karat and plated jewellery can contain nickel that causes allergy. (Odia version)
+
+### Tue 26 Jan 2027, 19:00 — auto-20261212-090-dont-scratch-warts
+
+_carousel × 3_
+
+<img src="queue/auto-20261212-090-dont-scratch-warts/1.jpg" width="320" alt="auto-20261212-090-dont-scratch-warts">
+
+> Warts are caused by a virus, and picking, biting or shaving over them can spread it to nearby skin. Keep warts covered, use your own towel and wear slippers in shared bathrooms if you have warts on your feet. A dermatologist can advise on suitable treatment.
+> 
+> #warts #skininfection #wartstreatment #skincarehabits #skincare #skincaretips #healthyskin #dermatology #dermatologist
+
+- Alt text: Skin tip carousel: Don't pick or shave over warts. Photograph of bandage strips, a folded towel and rubber slippers.
+
+### Tue 26 Jan 2027, 19:00 — auto-20261212-090-dont-scratch-warts+odia
+
+_carousel × 3_
+
+<img src="queue/auto-20261212-090-dont-scratch-warts%2Bodia/1.jpg" width="320" alt="auto-20261212-090-dont-scratch-warts+odia">
+
+> ମସା ଖୁଣ୍ଟନ୍ତୁ ନାହିଁ, ଘୋଡ଼ାଇ ରଖନ୍ତୁ ଓ ନିଜ ତଉଲିଆ ବ୍ୟବହାର କରନ୍ତୁ।
+> 
+> Warts are caused by a virus, and picking, biting or shaving over them can spread it to nearby skin. Keep warts covered, use your own towel and wear slippers in shared bathrooms if you have warts on your feet. A dermatologist can advise on suitable treatment.
+> 
+> #warts #skininfection #wartstreatment #skincarehabits #skincare #skincaretips #healthyskin #dermatology #dermatologist #odia
+
+- Alt text: Skin tip carousel: Don't pick or shave over warts. Photograph of bandage strips, a folded towel and rubber slippers. (Odia version)
 
 ### Wed 27 Jan 2027, 10:30 — 2027-01-26-2000-reel-retinol-how-to-start.mp4
 
@@ -2221,33 +2229,7 @@ _reel_
 
 - Held until 26 Jan 2027 20:00
 
-### Wed 27 Jan 2027, 14:30 — auto-20261212-090-dont-scratch-warts
-
-_carousel × 3_
-
-<img src="queue/auto-20261212-090-dont-scratch-warts/1.jpg" width="320" alt="auto-20261212-090-dont-scratch-warts">
-
-> Warts are caused by a virus, and picking, biting or shaving over them can spread it to nearby skin. Keep warts covered, use your own towel and wear slippers in shared bathrooms if you have warts on your feet. A dermatologist can advise on suitable treatment.
-> 
-> #warts #skininfection #wartstreatment #skincarehabits #skincare #skincaretips #healthyskin #dermatology #dermatologist
-
-- Alt text: Skin tip carousel: Don't pick or shave over warts. Photograph of bandage strips, a folded towel and rubber slippers.
-
-### Wed 27 Jan 2027, 14:30 — auto-20261212-090-dont-scratch-warts+odia
-
-_carousel × 3_
-
-<img src="queue/auto-20261212-090-dont-scratch-warts%2Bodia/1.jpg" width="320" alt="auto-20261212-090-dont-scratch-warts+odia">
-
-> ମସା ଖୁଣ୍ଟନ୍ତୁ ନାହିଁ, ଘୋଡ଼ାଇ ରଖନ୍ତୁ ଓ ନିଜ ତଉଲିଆ ବ୍ୟବହାର କରନ୍ତୁ।
-> 
-> Warts are caused by a virus, and picking, biting or shaving over them can spread it to nearby skin. Keep warts covered, use your own towel and wear slippers in shared bathrooms if you have warts on your feet. A dermatologist can advise on suitable treatment.
-> 
-> #warts #skininfection #wartstreatment #skincarehabits #skincare #skincaretips #healthyskin #dermatology #dermatologist #odia
-
-- Alt text: Skin tip carousel: Don't pick or shave over warts. Photograph of bandage strips, a folded towel and rubber slippers. (Odia version)
-
-### Wed 27 Jan 2027, 19:00 — auto-20261212-091-hand-eczema
+### Wed 27 Jan 2027, 14:30 — auto-20261212-091-hand-eczema
 
 _carousel × 5_
 
@@ -2259,7 +2241,7 @@ _carousel × 5_
 
 - Alt text: Five-slide explainer on hand eczema: why it happens, protecting your hands, moisturising and when to see a dermatologist.
 
-### Wed 27 Jan 2027, 19:00 — auto-20261212-091-hand-eczema+odia
+### Wed 27 Jan 2027, 14:30 — auto-20261212-091-hand-eczema+odia
 
 _carousel × 5_
 
@@ -2272,6 +2254,32 @@ _carousel × 5_
 > #handeczema #dryhands #crackedhands #eczema #skincare #skincaretips #healthyskin #dermatology #dermatologist #odia
 
 - Alt text: Five-slide explainer on hand eczema: why it happens, protecting your hands, moisturising and when to see a dermatologist. (Odia version)
+
+### Wed 27 Jan 2027, 19:00 — auto-20261212-092-raw-garlic-cures
+
+_carousel × 3_
+
+<img src="queue/auto-20261212-092-raw-garlic-cures/1.jpg" width="320" alt="auto-20261212-092-raw-garlic-cures">
+
+> Raw garlic, onion and similar pastes are popular home remedies for warts and ringworm, but they can cause chemical burns and blisters, especially when left on under a bandage. They do not reliably treat either condition. A proper diagnosis and treatment from a dermatologist are safer.
+> 
+> #homeremedies #warts #ringworm #mythvsfact #skincare #skincaretips #healthyskin #dermatology #dermatologist
+
+- Alt text: Myth vs fact carousel: Raw garlic paste cures warts and ringworm. Fact: such pastes can cause chemical burns and do not reliably treat them.
+
+### Wed 27 Jan 2027, 19:00 — auto-20261212-092-raw-garlic-cures+odia
+
+_carousel × 3_
+
+<img src="queue/auto-20261212-092-raw-garlic-cures%2Bodia/1.jpg" width="320" alt="auto-20261212-092-raw-garlic-cures+odia">
+
+> କଞ୍ଚା ରସୁଣ ବଟା ଚର୍ମକୁ ପୋଡ଼ିପାରେ, ମସା ବା ଦାଦ ଭଲ କରେ ନାହିଁ।
+> 
+> Raw garlic, onion and similar pastes are popular home remedies for warts and ringworm, but they can cause chemical burns and blisters, especially when left on under a bandage. They do not reliably treat either condition. A proper diagnosis and treatment from a dermatologist are safer.
+> 
+> #homeremedies #warts #ringworm #mythvsfact #skincare #skincaretips #healthyskin #dermatology #dermatologist #odia
+
+- Alt text: Myth vs fact carousel: Raw garlic paste cures warts and ringworm. Fact: such pastes can cause chemical burns and do not reliably treat them. (Odia version)
 
 ### Thu 28 Jan 2027, 10:30 — 2027-01-27-2000-reel-vitamin-c-serum.mp4
 
@@ -2291,33 +2299,7 @@ _reel_
 
 - Held until 27 Jan 2027 20:00
 
-### Thu 28 Jan 2027, 14:30 — auto-20261212-092-raw-garlic-cures
-
-_carousel × 3_
-
-<img src="queue/auto-20261212-092-raw-garlic-cures/1.jpg" width="320" alt="auto-20261212-092-raw-garlic-cures">
-
-> Raw garlic, onion and similar pastes are popular home remedies for warts and ringworm, but they can cause chemical burns and blisters, especially when left on under a bandage. They do not reliably treat either condition. A proper diagnosis and treatment from a dermatologist are safer.
-> 
-> #homeremedies #warts #ringworm #mythvsfact #skincare #skincaretips #healthyskin #dermatology #dermatologist
-
-- Alt text: Myth vs fact carousel: Raw garlic paste cures warts and ringworm. Fact: such pastes can cause chemical burns and do not reliably treat them.
-
-### Thu 28 Jan 2027, 14:30 — auto-20261212-092-raw-garlic-cures+odia
-
-_carousel × 3_
-
-<img src="queue/auto-20261212-092-raw-garlic-cures%2Bodia/1.jpg" width="320" alt="auto-20261212-092-raw-garlic-cures+odia">
-
-> କଞ୍ଚା ରସୁଣ ବଟା ଚର୍ମକୁ ପୋଡ଼ିପାରେ, ମସା ବା ଦାଦ ଭଲ କରେ ନାହିଁ।
-> 
-> Raw garlic, onion and similar pastes are popular home remedies for warts and ringworm, but they can cause chemical burns and blisters, especially when left on under a bandage. They do not reliably treat either condition. A proper diagnosis and treatment from a dermatologist are safer.
-> 
-> #homeremedies #warts #ringworm #mythvsfact #skincare #skincaretips #healthyskin #dermatology #dermatologist #odia
-
-- Alt text: Myth vs fact carousel: Raw garlic paste cures warts and ringworm. Fact: such pastes can cause chemical burns and do not reliably treat them. (Odia version)
-
-### Thu 28 Jan 2027, 19:00 — auto-20261212-093-wash-stored-blankets
+### Thu 28 Jan 2027, 14:30 — auto-20261212-093-wash-stored-blankets
 
 _carousel × 3_
 
@@ -2329,7 +2311,7 @@ _carousel × 3_
 
 - Alt text: Skin tip carousel: Wash or sun stored blankets. Photograph of a folded quilt airing in sunlight on a terrace railing.
 
-### Thu 28 Jan 2027, 19:00 — auto-20261212-093-wash-stored-blankets+odia
+### Thu 28 Jan 2027, 14:30 — auto-20261212-093-wash-stored-blankets+odia
 
 _carousel × 3_
 
@@ -2342,6 +2324,32 @@ _carousel × 3_
 > #dustmites #eczema #winterskincare #allergy #skincare #skincaretips #healthyskin #dermatology #dermatologist #odia
 
 - Alt text: Skin tip carousel: Wash or sun stored blankets. Photograph of a folded quilt airing in sunlight on a terrace railing. (Odia version)
+
+### Thu 28 Jan 2027, 19:00 — auto-20261212-094-retinoid-types
+
+_carousel × 5_
+
+<img src="queue/auto-20261212-094-retinoid-types/1.jpg" width="320" alt="auto-20261212-094-retinoid-types">
+
+> Retinoids are vitamin A-based ingredients used for acne and sun-damaged skin, and they come in different strengths. Retinol is milder and sold in cosmetics, while stronger ones like tretinoin are prescription medicines. All can cause dryness at first and increase sun sensitivity. Swipe through, and let a dermatologist choose the right one for you.
+> 
+> #retinoids #retinol #tretinoin #acnetreatment #skincare #skincaretips #healthyskin #dermatology #dermatologist
+
+- Alt text: Five-slide explainer on retinoids: what they are, stronger prescription ones, side effects and suitability.
+
+### Thu 28 Jan 2027, 19:00 — auto-20261212-094-retinoid-types+odia
+
+_carousel × 5_
+
+<img src="queue/auto-20261212-094-retinoid-types%2Bodia/1.jpg" width="320" alt="auto-20261212-094-retinoid-types+odia">
+
+> ରେଟିନଲ୍, ଆଡାପାଲିନ୍, ଟ୍ରେଟିନୋଇନ୍: ପାର୍ଥକ୍ୟ କ'ଣ
+> 
+> Retinoids are vitamin A-based ingredients used for acne and sun-damaged skin, and they come in different strengths. Retinol is milder and sold in cosmetics, while stronger ones like tretinoin are prescription medicines. All can cause dryness at first and increase sun sensitivity. Swipe through, and let a dermatologist choose the right one for you.
+> 
+> #retinoids #retinol #tretinoin #acnetreatment #skincare #skincaretips #healthyskin #dermatology #dermatologist #odia
+
+- Alt text: Five-slide explainer on retinoids: what they are, stronger prescription ones, side effects and suitability. (Odia version)
 
 ### Fri 29 Jan 2027, 10:30 — 2027-01-28-2000-reel-niacinamide.mp4
 
@@ -2361,33 +2369,7 @@ _reel_
 
 - Held until 28 Jan 2027 20:00
 
-### Fri 29 Jan 2027, 14:30 — auto-20261212-094-retinoid-types
-
-_carousel × 5_
-
-<img src="queue/auto-20261212-094-retinoid-types/1.jpg" width="320" alt="auto-20261212-094-retinoid-types">
-
-> Retinoids are vitamin A-based ingredients used for acne and sun-damaged skin, and they come in different strengths. Retinol is milder and sold in cosmetics, while stronger ones like tretinoin are prescription medicines. All can cause dryness at first and increase sun sensitivity. Swipe through, and let a dermatologist choose the right one for you.
-> 
-> #retinoids #retinol #tretinoin #acnetreatment #skincare #skincaretips #healthyskin #dermatology #dermatologist
-
-- Alt text: Five-slide explainer on retinoids: what they are, stronger prescription ones, side effects and suitability.
-
-### Fri 29 Jan 2027, 14:30 — auto-20261212-094-retinoid-types+odia
-
-_carousel × 5_
-
-<img src="queue/auto-20261212-094-retinoid-types%2Bodia/1.jpg" width="320" alt="auto-20261212-094-retinoid-types+odia">
-
-> ରେଟିନଲ୍, ଆଡାପାଲିନ୍, ଟ୍ରେଟିନୋଇନ୍: ପାର୍ଥକ୍ୟ କ'ଣ
-> 
-> Retinoids are vitamin A-based ingredients used for acne and sun-damaged skin, and they come in different strengths. Retinol is milder and sold in cosmetics, while stronger ones like tretinoin are prescription medicines. All can cause dryness at first and increase sun sensitivity. Swipe through, and let a dermatologist choose the right one for you.
-> 
-> #retinoids #retinol #tretinoin #acnetreatment #skincare #skincaretips #healthyskin #dermatology #dermatologist #odia
-
-- Alt text: Five-slide explainer on retinoids: what they are, stronger prescription ones, side effects and suitability. (Odia version)
-
-### Fri 29 Jan 2027, 19:00 — auto-20261212-095-rinse-detergent-well
+### Fri 29 Jan 2027, 14:30 — auto-20261212-095-rinse-detergent-well
 
 _carousel × 3_
 
@@ -2399,7 +2381,7 @@ _carousel × 3_
 
 - Alt text: Skin tip carousel: Rinse detergent out well. Photograph of freshly washed white cotton clothes beside a scoop of mild detergent.
 
-### Fri 29 Jan 2027, 19:00 — auto-20261212-095-rinse-detergent-well+odia
+### Fri 29 Jan 2027, 14:30 — auto-20261212-095-rinse-detergent-well+odia
 
 _carousel × 3_
 
@@ -2412,6 +2394,32 @@ _carousel × 3_
 > #sensitiveskin #eczema #laundry #contactdermatitis #skincare #skincaretips #healthyskin #dermatology #dermatologist #odia
 
 - Alt text: Skin tip carousel: Rinse detergent out well. Photograph of freshly washed white cotton clothes beside a scoop of mild detergent. (Odia version)
+
+### Fri 29 Jan 2027, 19:00 — auto-20261212-096-leprosy-spreads-by-touch
+
+_carousel × 3_
+
+<img src="queue/auto-20261212-096-leprosy-spreads-by-touch/1.jpg" width="320" alt="auto-20261212-096-leprosy-spreads-by-touch">
+
+> Leprosy does not spread through casual contact such as shaking hands, sitting together or sharing meals. It spreads mainly through prolonged close contact with someone who is untreated, and most people have natural resistance. Once treatment starts, a person quickly stops being infectious. Pale, numb skin patches should be checked early by a dermatologist.
+> 
+> #leprosy #leprosyawareness #endstigma #mythvsfact #skincare #skincaretips #healthyskin #dermatology #dermatologist
+
+- Alt text: Myth vs fact carousel: Leprosy spreads by touching, shaking hands or sharing meals. Fact: it spreads mainly through long, close contact with an untreated person.
+
+### Fri 29 Jan 2027, 19:00 — auto-20261212-096-leprosy-spreads-by-touch+odia
+
+_carousel × 3_
+
+<img src="queue/auto-20261212-096-leprosy-spreads-by-touch%2Bodia/1.jpg" width="320" alt="auto-20261212-096-leprosy-spreads-by-touch+odia">
+
+> ହାତ ମିଳାଇବା ବା ଏକାଠି ଖାଇବାରେ କୁଷ୍ଠ ବ୍ୟାପେ ନାହିଁ।
+> 
+> Leprosy does not spread through casual contact such as shaking hands, sitting together or sharing meals. It spreads mainly through prolonged close contact with someone who is untreated, and most people have natural resistance. Once treatment starts, a person quickly stops being infectious. Pale, numb skin patches should be checked early by a dermatologist.
+> 
+> #leprosy #leprosyawareness #endstigma #mythvsfact #skincare #skincaretips #healthyskin #dermatology #dermatologist #odia
+
+- Alt text: Myth vs fact carousel: Leprosy spreads by touching, shaking hands or sharing meals. Fact: it spreads mainly through long, close contact with an untreated person. (Odia version)
 
 ### Sat 30 Jan 2027, 10:30 — 2027-01-29-2000-reel-salicylic-acid-vs-benzoyl-peroxide.mp4
 
@@ -2431,33 +2439,7 @@ _reel_
 
 - Held until 29 Jan 2027 20:00
 
-### Sat 30 Jan 2027, 14:30 — auto-20261212-096-leprosy-spreads-by-touch
-
-_carousel × 3_
-
-<img src="queue/auto-20261212-096-leprosy-spreads-by-touch/1.jpg" width="320" alt="auto-20261212-096-leprosy-spreads-by-touch">
-
-> Leprosy does not spread through casual contact such as shaking hands, sitting together or sharing meals. It spreads mainly through prolonged close contact with someone who is untreated, and most people have natural resistance. Once treatment starts, a person quickly stops being infectious. Pale, numb skin patches should be checked early by a dermatologist.
-> 
-> #leprosy #leprosyawareness #endstigma #mythvsfact #skincare #skincaretips #healthyskin #dermatology #dermatologist
-
-- Alt text: Myth vs fact carousel: Leprosy spreads by touching, shaking hands or sharing meals. Fact: it spreads mainly through long, close contact with an untreated person.
-
-### Sat 30 Jan 2027, 14:30 — auto-20261212-096-leprosy-spreads-by-touch+odia
-
-_carousel × 3_
-
-<img src="queue/auto-20261212-096-leprosy-spreads-by-touch%2Bodia/1.jpg" width="320" alt="auto-20261212-096-leprosy-spreads-by-touch+odia">
-
-> ହାତ ମିଳାଇବା ବା ଏକାଠି ଖାଇବାରେ କୁଷ୍ଠ ବ୍ୟାପେ ନାହିଁ।
-> 
-> Leprosy does not spread through casual contact such as shaking hands, sitting together or sharing meals. It spreads mainly through prolonged close contact with someone who is untreated, and most people have natural resistance. Once treatment starts, a person quickly stops being infectious. Pale, numb skin patches should be checked early by a dermatologist.
-> 
-> #leprosy #leprosyawareness #endstigma #mythvsfact #skincare #skincaretips #healthyskin #dermatology #dermatologist #odia
-
-- Alt text: Myth vs fact carousel: Leprosy spreads by touching, shaking hands or sharing meals. Fact: it spreads mainly through long, close contact with an untreated person. (Odia version)
-
-### Sat 30 Jan 2027, 19:00 — auto-20261212-097-lichen-planus-pigmentosus
+### Sat 30 Jan 2027, 14:30 — auto-20261212-097-lichen-planus-pigmentosus
 
 _carousel × 5_
 
@@ -2469,7 +2451,7 @@ _carousel × 5_
 
 - Alt text: Five-slide explainer on lichen planus pigmentosus: what it is, possible triggers, what helps and when to see a dermatologist.
 
-### Sat 30 Jan 2027, 19:00 — auto-20261212-097-lichen-planus-pigmentosus+odia
+### Sat 30 Jan 2027, 14:30 — auto-20261212-097-lichen-planus-pigmentosus+odia
 
 _carousel × 5_
 
@@ -2482,6 +2464,32 @@ _carousel × 5_
 > #lichenplanuspigmentosus #pigmentation #darkpatches #indianskin #skincare #skincaretips #healthyskin #dermatology #dermatologist #odia
 
 - Alt text: Five-slide explainer on lichen planus pigmentosus: what it is, possible triggers, what helps and when to see a dermatologist. (Odia version)
+
+### Sat 30 Jan 2027, 19:00 — auto-20261212-098-treat-whole-area-acne
+
+_carousel × 3_
+
+<img src="queue/auto-20261212-098-treat-whole-area-acne/1.jpg" width="320" alt="auto-20261212-098-treat-whole-area-acne">
+
+> Many acne creams, such as retinoids, work by preventing new clogged pores before pimples appear. That is why they are applied thinly over the whole acne-prone area, not dabbed only on spots. Your dermatologist will tell you which creams are for the whole area and which are spot treatments, so follow the plan even on clear days.
+> 
+> #acne #acnetreatment #retinoids #acnetips #skincare #skincaretips #healthyskin #dermatology #dermatologist
+
+- Alt text: Skin tip carousel: Treat the whole area. Photograph of an unbranded cream tube with a pea-sized dot of cream on a glass tray.
+
+### Sat 30 Jan 2027, 19:00 — auto-20261212-098-treat-whole-area-acne+odia
+
+_carousel × 3_
+
+<img src="queue/auto-20261212-098-treat-whole-area-acne%2Bodia/1.jpg" width="320" alt="auto-20261212-098-treat-whole-area-acne+odia">
+
+> ବ୍ରଣ କ୍ରିମ୍ କେବଳ ବ୍ରଣ ଉପରେ ନୁହେଁ, ଡାକ୍ତରଙ୍କ କହିବା ଅନୁଯାୟୀ ପୂରା ସ୍ଥାନରେ ଲଗାନ୍ତୁ।
+> 
+> Many acne creams, such as retinoids, work by preventing new clogged pores before pimples appear. That is why they are applied thinly over the whole acne-prone area, not dabbed only on spots. Your dermatologist will tell you which creams are for the whole area and which are spot treatments, so follow the plan even on clear days.
+> 
+> #acne #acnetreatment #retinoids #acnetips #skincare #skincaretips #healthyskin #dermatology #dermatologist #odia
+
+- Alt text: Skin tip carousel: Treat the whole area. Photograph of an unbranded cream tube with a pea-sized dot of cream on a glass tray. (Odia version)
 
 ### Sun 31 Jan 2027, 10:30 — 2027-01-30-2000-reel-moisturiser-types.mp4
 
@@ -2501,33 +2509,7 @@ _reel_
 
 - Held until 30 Jan 2027 20:00
 
-### Sun 31 Jan 2027, 14:30 — auto-20261212-098-treat-whole-area-acne
-
-_carousel × 3_
-
-<img src="queue/auto-20261212-098-treat-whole-area-acne/1.jpg" width="320" alt="auto-20261212-098-treat-whole-area-acne">
-
-> Many acne creams, such as retinoids, work by preventing new clogged pores before pimples appear. That is why they are applied thinly over the whole acne-prone area, not dabbed only on spots. Your dermatologist will tell you which creams are for the whole area and which are spot treatments, so follow the plan even on clear days.
-> 
-> #acne #acnetreatment #retinoids #acnetips #skincare #skincaretips #healthyskin #dermatology #dermatologist
-
-- Alt text: Skin tip carousel: Treat the whole area. Photograph of an unbranded cream tube with a pea-sized dot of cream on a glass tray.
-
-### Sun 31 Jan 2027, 14:30 — auto-20261212-098-treat-whole-area-acne+odia
-
-_carousel × 3_
-
-<img src="queue/auto-20261212-098-treat-whole-area-acne%2Bodia/1.jpg" width="320" alt="auto-20261212-098-treat-whole-area-acne+odia">
-
-> ବ୍ରଣ କ୍ରିମ୍ କେବଳ ବ୍ରଣ ଉପରେ ନୁହେଁ, ଡାକ୍ତରଙ୍କ କହିବା ଅନୁଯାୟୀ ପୂରା ସ୍ଥାନରେ ଲଗାନ୍ତୁ।
-> 
-> Many acne creams, such as retinoids, work by preventing new clogged pores before pimples appear. That is why they are applied thinly over the whole acne-prone area, not dabbed only on spots. Your dermatologist will tell you which creams are for the whole area and which are spot treatments, so follow the plan even on clear days.
-> 
-> #acne #acnetreatment #retinoids #acnetips #skincare #skincaretips #healthyskin #dermatology #dermatologist #odia
-
-- Alt text: Skin tip carousel: Treat the whole area. Photograph of an unbranded cream tube with a pea-sized dot of cream on a glass tray. (Odia version)
-
-### Sun 31 Jan 2027, 19:00 — auto-20261212-099-hydrogen-peroxide-wounds
+### Sun 31 Jan 2027, 14:30 — auto-20261212-099-hydrogen-peroxide-wounds
 
 _carousel × 3_
 
@@ -2539,7 +2521,7 @@ _carousel × 3_
 
 - Alt text: Myth vs fact carousel: Hydrogen peroxide helps wounds heal faster. Fact: used repeatedly, it can damage healthy cells and slow healing.
 
-### Sun 31 Jan 2027, 19:00 — auto-20261212-099-hydrogen-peroxide-wounds+odia
+### Sun 31 Jan 2027, 14:30 — auto-20261212-099-hydrogen-peroxide-wounds+odia
 
 _carousel × 3_
 
@@ -2552,6 +2534,32 @@ _carousel × 3_
 > #woundcare #firstaid #skinmyths #mythvsfact #skincare #skincaretips #healthyskin #dermatology #dermatologist #odia
 
 - Alt text: Myth vs fact carousel: Hydrogen peroxide helps wounds heal faster. Fact: used repeatedly, it can damage healthy cells and slow healing. (Odia version)
+
+### Sun 31 Jan 2027, 19:00 — auto-20261212-100-hair-pulling-habit
+
+_carousel × 5_
+
+<img src="queue/auto-20261212-100-hair-pulling-habit/1.jpg" width="320" alt="auto-20261212-100-hair-pulling-habit">
+
+> Some people repeatedly pull out their scalp hair, eyebrows or eyelashes, often during stress or boredom. This is a recognised condition called trichotillomania, not a lack of willpower. Swipe through for what it is and what helps. A dermatologist can confirm the diagnosis, and support from a counsellor often makes a real difference.
+> 
+> #trichotillomania #hairpulling #hairloss #mentalhealth #skincare #skincaretips #healthyskin #dermatology #dermatologist
+
+- Alt text: Five-slide explainer on trichotillomania: what it is, why it is not a lack of willpower, what helps and when to see a dermatologist.
+
+### Sun 31 Jan 2027, 19:00 — auto-20261212-100-hair-pulling-habit+odia
+
+_carousel × 5_
+
+<img src="queue/auto-20261212-100-hair-pulling-habit%2Bodia/1.jpg" width="320" alt="auto-20261212-100-hair-pulling-habit+odia">
+
+> ନିଜ କେଶ ଉପାଡ଼ିବା: ଟ୍ରାଇକୋଟିଲୋମାନିଆ
+> 
+> Some people repeatedly pull out their scalp hair, eyebrows or eyelashes, often during stress or boredom. This is a recognised condition called trichotillomania, not a lack of willpower. Swipe through for what it is and what helps. A dermatologist can confirm the diagnosis, and support from a counsellor often makes a real difference.
+> 
+> #trichotillomania #hairpulling #hairloss #mentalhealth #skincare #skincaretips #healthyskin #dermatology #dermatologist #odia
+
+- Alt text: Five-slide explainer on trichotillomania: what it is, why it is not a lack of willpower, what helps and when to see a dermatologist. (Odia version)
 
 ### Mon 01 Feb 2027, 10:30 — 2027-01-31-2000-reel-skincare-layering-order.mp4
 
@@ -2571,33 +2579,7 @@ _reel_
 
 - Held until 31 Jan 2027 20:00
 
-### Mon 01 Feb 2027, 14:30 — auto-20261212-100-hair-pulling-habit
-
-_carousel × 5_
-
-<img src="queue/auto-20261212-100-hair-pulling-habit/1.jpg" width="320" alt="auto-20261212-100-hair-pulling-habit">
-
-> Some people repeatedly pull out their scalp hair, eyebrows or eyelashes, often during stress or boredom. This is a recognised condition called trichotillomania, not a lack of willpower. Swipe through for what it is and what helps. A dermatologist can confirm the diagnosis, and support from a counsellor often makes a real difference.
-> 
-> #trichotillomania #hairpulling #hairloss #mentalhealth #skincare #skincaretips #healthyskin #dermatology #dermatologist
-
-- Alt text: Five-slide explainer on trichotillomania: what it is, why it is not a lack of willpower, what helps and when to see a dermatologist.
-
-### Mon 01 Feb 2027, 14:30 — auto-20261212-100-hair-pulling-habit+odia
-
-_carousel × 5_
-
-<img src="queue/auto-20261212-100-hair-pulling-habit%2Bodia/1.jpg" width="320" alt="auto-20261212-100-hair-pulling-habit+odia">
-
-> ନିଜ କେଶ ଉପାଡ଼ିବା: ଟ୍ରାଇକୋଟିଲୋମାନିଆ
-> 
-> Some people repeatedly pull out their scalp hair, eyebrows or eyelashes, often during stress or boredom. This is a recognised condition called trichotillomania, not a lack of willpower. Swipe through for what it is and what helps. A dermatologist can confirm the diagnosis, and support from a counsellor often makes a real difference.
-> 
-> #trichotillomania #hairpulling #hairloss #mentalhealth #skincare #skincaretips #healthyskin #dermatology #dermatologist #odia
-
-- Alt text: Five-slide explainer on trichotillomania: what it is, why it is not a lack of willpower, what helps and when to see a dermatologist. (Odia version)
-
-### Mon 01 Feb 2027, 19:00 — auto-20261212-101-glycerin-budget
+### Mon 01 Feb 2027, 14:30 — auto-20261212-101-glycerin-budget
 
 _carousel × 3_
 
@@ -2609,7 +2591,7 @@ _carousel × 3_
 
 - Alt text: Skin tip carousel: Glycerin draws water into skin. Photograph of a small glycerin bottle beside a plain lotion pump bottle.
 
-### Mon 01 Feb 2027, 19:00 — auto-20261212-101-glycerin-budget+odia
+### Mon 01 Feb 2027, 14:30 — auto-20261212-101-glycerin-budget+odia
 
 _carousel × 3_
 
@@ -2622,6 +2604,32 @@ _carousel × 3_
 > #glycerin #moisturiser #budgetskincare #dryskin #skincare #skincaretips #healthyskin #dermatology #dermatologist #odia
 
 - Alt text: Skin tip carousel: Glycerin draws water into skin. Photograph of a small glycerin bottle beside a plain lotion pump bottle. (Odia version)
+
+### Mon 01 Feb 2027, 19:00 — auto-20261212-102-lip-scrub-skip
+
+_carousel × 3_
+
+<img src="queue/auto-20261212-102-lip-scrub-skip/1.jpg" width="320" alt="auto-20261212-102-lip-scrub-skip">
+
+> Scrubbing or peeling the flakes off chapped lips may feel satisfying, but it often leaves them bleeding and more cracked. Soften the lips with a plain balm instead and let the flakes come off on their own. Lips that stay cracked or sore for weeks should be checked by a dermatologist.
+> 
+> #chappedlips #lipcare #winterskincare #drylips #skincare #skincaretips #healthyskin #dermatology #dermatologist
+
+- Alt text: Skin tip carousel: Leave the flakes alone. Photograph of an open tin of plain lip balm on knitted fabric.
+
+### Mon 01 Feb 2027, 19:00 — auto-20261212-102-lip-scrub-skip+odia
+
+_carousel × 3_
+
+<img src="queue/auto-20261212-102-lip-scrub-skip%2Bodia/1.jpg" width="320" alt="auto-20261212-102-lip-scrub-skip+odia">
+
+> ଫଟା ଓଠ ଘଷନ୍ତୁ ନାହିଁ, ସାଧା ଲିପ୍ ବାମ୍ ଲଗାନ୍ତୁ।
+> 
+> Scrubbing or peeling the flakes off chapped lips may feel satisfying, but it often leaves them bleeding and more cracked. Soften the lips with a plain balm instead and let the flakes come off on their own. Lips that stay cracked or sore for weeks should be checked by a dermatologist.
+> 
+> #chappedlips #lipcare #winterskincare #drylips #skincare #skincaretips #healthyskin #dermatology #dermatologist #odia
+
+- Alt text: Skin tip carousel: Leave the flakes alone. Photograph of an open tin of plain lip balm on knitted fabric. (Odia version)
 
 ### Tue 02 Feb 2027, 10:30 — 2027-02-01-2000-reel-too-many-actives.mp4
 
@@ -2641,33 +2649,7 @@ _reel_
 
 - Held until 01 Feb 2027 20:00
 
-### Tue 02 Feb 2027, 14:30 — auto-20261212-102-lip-scrub-skip
-
-_carousel × 3_
-
-<img src="queue/auto-20261212-102-lip-scrub-skip/1.jpg" width="320" alt="auto-20261212-102-lip-scrub-skip">
-
-> Scrubbing or peeling the flakes off chapped lips may feel satisfying, but it often leaves them bleeding and more cracked. Soften the lips with a plain balm instead and let the flakes come off on their own. Lips that stay cracked or sore for weeks should be checked by a dermatologist.
-> 
-> #chappedlips #lipcare #winterskincare #drylips #skincare #skincaretips #healthyskin #dermatology #dermatologist
-
-- Alt text: Skin tip carousel: Leave the flakes alone. Photograph of an open tin of plain lip balm on knitted fabric.
-
-### Tue 02 Feb 2027, 14:30 — auto-20261212-102-lip-scrub-skip+odia
-
-_carousel × 3_
-
-<img src="queue/auto-20261212-102-lip-scrub-skip%2Bodia/1.jpg" width="320" alt="auto-20261212-102-lip-scrub-skip+odia">
-
-> ଫଟା ଓଠ ଘଷନ୍ତୁ ନାହିଁ, ସାଧା ଲିପ୍ ବାମ୍ ଲଗାନ୍ତୁ।
-> 
-> Scrubbing or peeling the flakes off chapped lips may feel satisfying, but it often leaves them bleeding and more cracked. Soften the lips with a plain balm instead and let the flakes come off on their own. Lips that stay cracked or sore for weeks should be checked by a dermatologist.
-> 
-> #chappedlips #lipcare #winterskincare #drylips #skincare #skincaretips #healthyskin #dermatology #dermatologist #odia
-
-- Alt text: Skin tip carousel: Leave the flakes alone. Photograph of an open tin of plain lip balm on knitted fabric. (Odia version)
-
-### Tue 02 Feb 2027, 19:00 — auto-20261212-103-microneedling-aftercare
+### Tue 02 Feb 2027, 14:30 — auto-20261212-103-microneedling-aftercare
 
 _carousel × 5_
 
@@ -2679,7 +2661,7 @@ _carousel × 5_
 
 - Alt text: Five-slide explainer on microneedling aftercare: what is normal, what helps healing, what to avoid and when to contact the clinic.
 
-### Tue 02 Feb 2027, 19:00 — auto-20261212-103-microneedling-aftercare+odia
+### Tue 02 Feb 2027, 14:30 — auto-20261212-103-microneedling-aftercare+odia
 
 _carousel × 5_
 
@@ -2692,6 +2674,32 @@ _carousel × 5_
 > #microneedling #acnescars #aftercare #skinhealing #skincare #skincaretips #healthyskin #dermatology #dermatologist #odia
 
 - Alt text: Five-slide explainer on microneedling aftercare: what is normal, what helps healing, what to avoid and when to contact the clinic. (Odia version)
+
+### Tue 02 Feb 2027, 19:00 — auto-20261212-104-allergy-after-years
+
+_carousel × 3_
+
+<img src="queue/auto-20261212-104-allergy-after-years/1.jpg" width="320" alt="auto-20261212-104-allergy-after-years">
+
+> A product that suited you for years can still start causing a rash one day. Contact allergy can build up slowly, and hair dye, fragrance and metals are common examples. A rash exactly where something touches the skin is an important clue. Stop the product and see a dermatologist, who may suggest a patch test.
+> 
+> #contactdermatitis #skinallergy #patchtest #mythvsfact #skincare #skincaretips #healthyskin #dermatology #dermatologist
+
+- Alt text: Myth vs fact carousel: You can't become allergic to a product you've used for years. Fact: contact allergy can develop after months or years.
+
+### Tue 02 Feb 2027, 19:00 — auto-20261212-104-allergy-after-years+odia
+
+_carousel × 3_
+
+<img src="queue/auto-20261212-104-allergy-after-years%2Bodia/1.jpg" width="320" alt="auto-20261212-104-allergy-after-years+odia">
+
+> ବର୍ଷ ବର୍ଷ ବ୍ୟବହାର କରିଥିବା ପ୍ରଡକ୍ଟରେ ମଧ୍ୟ ଆଲର୍ଜି ହୋଇପାରେ।
+> 
+> A product that suited you for years can still start causing a rash one day. Contact allergy can build up slowly, and hair dye, fragrance and metals are common examples. A rash exactly where something touches the skin is an important clue. Stop the product and see a dermatologist, who may suggest a patch test.
+> 
+> #contactdermatitis #skinallergy #patchtest #mythvsfact #skincare #skincaretips #healthyskin #dermatology #dermatologist #odia
+
+- Alt text: Myth vs fact carousel: You can't become allergic to a product you've used for years. Fact: contact allergy can develop after months or years. (Odia version)
 
 ### Wed 03 Feb 2027, 10:30 — 2027-02-02-2000-reel-chemical-peel-what-to-expect.mp4
 
@@ -2711,33 +2719,7 @@ _reel_
 
 - Held until 02 Feb 2027 20:00
 
-### Wed 03 Feb 2027, 14:30 — auto-20261212-104-allergy-after-years
-
-_carousel × 3_
-
-<img src="queue/auto-20261212-104-allergy-after-years/1.jpg" width="320" alt="auto-20261212-104-allergy-after-years">
-
-> A product that suited you for years can still start causing a rash one day. Contact allergy can build up slowly, and hair dye, fragrance and metals are common examples. A rash exactly where something touches the skin is an important clue. Stop the product and see a dermatologist, who may suggest a patch test.
-> 
-> #contactdermatitis #skinallergy #patchtest #mythvsfact #skincare #skincaretips #healthyskin #dermatology #dermatologist
-
-- Alt text: Myth vs fact carousel: You can't become allergic to a product you've used for years. Fact: contact allergy can develop after months or years.
-
-### Wed 03 Feb 2027, 14:30 — auto-20261212-104-allergy-after-years+odia
-
-_carousel × 3_
-
-<img src="queue/auto-20261212-104-allergy-after-years%2Bodia/1.jpg" width="320" alt="auto-20261212-104-allergy-after-years+odia">
-
-> ବର୍ଷ ବର୍ଷ ବ୍ୟବହାର କରିଥିବା ପ୍ରଡକ୍ଟରେ ମଧ୍ୟ ଆଲର୍ଜି ହୋଇପାରେ।
-> 
-> A product that suited you for years can still start causing a rash one day. Contact allergy can build up slowly, and hair dye, fragrance and metals are common examples. A rash exactly where something touches the skin is an important clue. Stop the product and see a dermatologist, who may suggest a patch test.
-> 
-> #contactdermatitis #skinallergy #patchtest #mythvsfact #skincare #skincaretips #healthyskin #dermatology #dermatologist #odia
-
-- Alt text: Myth vs fact carousel: You can't become allergic to a product you've used for years. Fact: contact allergy can develop after months or years. (Odia version)
-
-### Wed 03 Feb 2027, 19:00 — auto-20261212-105-hair-oil-off-forehead
+### Wed 03 Feb 2027, 14:30 — auto-20261212-105-hair-oil-off-forehead
 
 _carousel × 3_
 
@@ -2749,7 +2731,7 @@ _carousel × 3_
 
 - Alt text: Skin tip carousel: Keep hair oil off your face. Photograph of a hair oil bottle, a wooden comb and a folded pillow cover.
 
-### Wed 03 Feb 2027, 19:00 — auto-20261212-105-hair-oil-off-forehead+odia
+### Wed 03 Feb 2027, 14:30 — auto-20261212-105-hair-oil-off-forehead+odia
 
 _carousel × 3_
 
@@ -2762,6 +2744,32 @@ _carousel × 3_
 > #foreheadacne #hairoil #acnetips #pomadeacne #skincare #skincaretips #healthyskin #dermatology #dermatologist #odia
 
 - Alt text: Skin tip carousel: Keep hair oil off your face. Photograph of a hair oil bottle, a wooden comb and a folded pillow cover. (Odia version)
+
+### Wed 03 Feb 2027, 19:00 — auto-20261212-106-xanthelasma
+
+_carousel × 5_
+
+<img src="queue/auto-20261212-106-xanthelasma/1.jpg" width="320" alt="auto-20261212-106-xanthelasma">
+
+> Soft yellow patches near the inner corners of the eyelids are called xanthelasma. They are harmless in themselves, but they can be a clue to raised cholesterol, so a blood test is often worthwhile. Swipe through for what they are, why cholesterol matters and how they can be removed. A dermatologist can confirm the diagnosis and advise you.
+> 
+> #xanthelasma #eyelids #cholesterol #skinhealth #skincare #skincaretips #healthyskin #dermatology #dermatologist
+
+- Alt text: Five-slide explainer on xanthelasma: what it is, why cholesterol is checked, removal and when to see a dermatologist.
+
+### Wed 03 Feb 2027, 19:00 — auto-20261212-106-xanthelasma+odia
+
+_carousel × 5_
+
+<img src="queue/auto-20261212-106-xanthelasma%2Bodia/1.jpg" width="320" alt="auto-20261212-106-xanthelasma+odia">
+
+> ଆଖିପତାରେ ହଳଦିଆ ଦାଗ: ଜାନ୍ଥେଲାଜ୍ମା
+> 
+> Soft yellow patches near the inner corners of the eyelids are called xanthelasma. They are harmless in themselves, but they can be a clue to raised cholesterol, so a blood test is often worthwhile. Swipe through for what they are, why cholesterol matters and how they can be removed. A dermatologist can confirm the diagnosis and advise you.
+> 
+> #xanthelasma #eyelids #cholesterol #skinhealth #skincare #skincaretips #healthyskin #dermatology #dermatologist #odia
+
+- Alt text: Five-slide explainer on xanthelasma: what it is, why cholesterol is checked, removal and when to see a dermatologist. (Odia version)
 
 ### Thu 04 Feb 2027, 10:30 — 2027-02-03-2000-reel-laser-hair-reduction-sessions.mp4
 
@@ -2781,33 +2789,7 @@ _reel_
 
 - Held until 03 Feb 2027 20:00
 
-### Thu 04 Feb 2027, 14:30 — auto-20261212-106-xanthelasma
-
-_carousel × 5_
-
-<img src="queue/auto-20261212-106-xanthelasma/1.jpg" width="320" alt="auto-20261212-106-xanthelasma">
-
-> Soft yellow patches near the inner corners of the eyelids are called xanthelasma. They are harmless in themselves, but they can be a clue to raised cholesterol, so a blood test is often worthwhile. Swipe through for what they are, why cholesterol matters and how they can be removed. A dermatologist can confirm the diagnosis and advise you.
-> 
-> #xanthelasma #eyelids #cholesterol #skinhealth #skincare #skincaretips #healthyskin #dermatology #dermatologist
-
-- Alt text: Five-slide explainer on xanthelasma: what it is, why cholesterol is checked, removal and when to see a dermatologist.
-
-### Thu 04 Feb 2027, 14:30 — auto-20261212-106-xanthelasma+odia
-
-_carousel × 5_
-
-<img src="queue/auto-20261212-106-xanthelasma%2Bodia/1.jpg" width="320" alt="auto-20261212-106-xanthelasma+odia">
-
-> ଆଖିପତାରେ ହଳଦିଆ ଦାଗ: ଜାନ୍ଥେଲାଜ୍ମା
-> 
-> Soft yellow patches near the inner corners of the eyelids are called xanthelasma. They are harmless in themselves, but they can be a clue to raised cholesterol, so a blood test is often worthwhile. Swipe through for what they are, why cholesterol matters and how they can be removed. A dermatologist can confirm the diagnosis and advise you.
-> 
-> #xanthelasma #eyelids #cholesterol #skinhealth #skincare #skincaretips #healthyskin #dermatology #dermatologist #odia
-
-- Alt text: Five-slide explainer on xanthelasma: what it is, why cholesterol is checked, removal and when to see a dermatologist. (Odia version)
-
-### Thu 04 Feb 2027, 19:00 — auto-20261212-107-lip-balm-addiction
+### Thu 04 Feb 2027, 14:30 — auto-20261212-107-lip-balm-addiction
 
 _carousel × 3_
 
@@ -2819,7 +2801,7 @@ _carousel × 3_
 
 - Alt text: Myth vs fact carousel: Lips become addicted to lip balm. Fact: lips do not become dependent, but scented balms can irritate them.
 
-### Thu 04 Feb 2027, 19:00 — auto-20261212-107-lip-balm-addiction+odia
+### Thu 04 Feb 2027, 14:30 — auto-20261212-107-lip-balm-addiction+odia
 
 _carousel × 3_
 
@@ -2832,6 +2814,32 @@ _carousel × 3_
 > #lipcare #drylips #lipbalm #mythvsfact #skincare #skincaretips #healthyskin #dermatology #dermatologist #odia
 
 - Alt text: Myth vs fact carousel: Lips become addicted to lip balm. Fact: lips do not become dependent, but scented balms can irritate them. (Odia version)
+
+### Thu 04 Feb 2027, 19:00 — auto-20261212-108-sunscreen-and-acne-meds
+
+_carousel × 3_
+
+<img src="queue/auto-20261212-108-sunscreen-and-acne-meds/1.jpg" width="320" alt="auto-20261212-108-sunscreen-and-acne-meds">
+
+> Several acne treatments make the skin more sensitive to the sun, and sun exposure also darkens the marks acne leaves behind. A light, non-comedogenic sunscreen every morning protects your progress. Gel or fluid textures often suit oily skin. Ask your dermatologist if you are unsure which one to use.
+> 
+> #acnetreatment #sunscreen #acnemarks #oilyskin #skincare #skincaretips #healthyskin #dermatology #dermatologist
+
+- Alt text: Skin tip carousel: Wear sunscreen every morning during acne treatment. Photograph of a gel sunscreen tube on a sunny tile.
+
+### Thu 04 Feb 2027, 19:00 — auto-20261212-108-sunscreen-and-acne-meds+odia
+
+_carousel × 3_
+
+<img src="queue/auto-20261212-108-sunscreen-and-acne-meds%2Bodia/1.jpg" width="320" alt="auto-20261212-108-sunscreen-and-acne-meds+odia">
+
+> ବ୍ରଣ ଚିକିତ୍ସା ସମୟରେ ପ୍ରତି ସକାଳେ ସନସ୍କ୍ରିନ୍ ଲଗାନ୍ତୁ।
+> 
+> Several acne treatments make the skin more sensitive to the sun, and sun exposure also darkens the marks acne leaves behind. A light, non-comedogenic sunscreen every morning protects your progress. Gel or fluid textures often suit oily skin. Ask your dermatologist if you are unsure which one to use.
+> 
+> #acnetreatment #sunscreen #acnemarks #oilyskin #skincare #skincaretips #healthyskin #dermatology #dermatologist #odia
+
+- Alt text: Skin tip carousel: Wear sunscreen every morning during acne treatment. Photograph of a gel sunscreen tube on a sunny tile. (Odia version)
 
 ### Fri 05 Feb 2027, 10:30 — 2027-02-04-2000-reel-prp-and-gfc-for-hair.mp4
 
@@ -2851,33 +2859,7 @@ _reel_
 
 - Held until 04 Feb 2027 20:00
 
-### Fri 05 Feb 2027, 14:30 — auto-20261212-108-sunscreen-and-acne-meds
-
-_carousel × 3_
-
-<img src="queue/auto-20261212-108-sunscreen-and-acne-meds/1.jpg" width="320" alt="auto-20261212-108-sunscreen-and-acne-meds">
-
-> Several acne treatments make the skin more sensitive to the sun, and sun exposure also darkens the marks acne leaves behind. A light, non-comedogenic sunscreen every morning protects your progress. Gel or fluid textures often suit oily skin. Ask your dermatologist if you are unsure which one to use.
-> 
-> #acnetreatment #sunscreen #acnemarks #oilyskin #skincare #skincaretips #healthyskin #dermatology #dermatologist
-
-- Alt text: Skin tip carousel: Wear sunscreen every morning during acne treatment. Photograph of a gel sunscreen tube on a sunny tile.
-
-### Fri 05 Feb 2027, 14:30 — auto-20261212-108-sunscreen-and-acne-meds+odia
-
-_carousel × 3_
-
-<img src="queue/auto-20261212-108-sunscreen-and-acne-meds%2Bodia/1.jpg" width="320" alt="auto-20261212-108-sunscreen-and-acne-meds+odia">
-
-> ବ୍ରଣ ଚିକିତ୍ସା ସମୟରେ ପ୍ରତି ସକାଳେ ସନସ୍କ୍ରିନ୍ ଲଗାନ୍ତୁ।
-> 
-> Several acne treatments make the skin more sensitive to the sun, and sun exposure also darkens the marks acne leaves behind. A light, non-comedogenic sunscreen every morning protects your progress. Gel or fluid textures often suit oily skin. Ask your dermatologist if you are unsure which one to use.
-> 
-> #acnetreatment #sunscreen #acnemarks #oilyskin #skincare #skincaretips #healthyskin #dermatology #dermatologist #odia
-
-- Alt text: Skin tip carousel: Wear sunscreen every morning during acne treatment. Photograph of a gel sunscreen tube on a sunny tile. (Odia version)
-
-### Fri 05 Feb 2027, 19:00 — auto-20261212-109-hair-transplant-basics
+### Fri 05 Feb 2027, 14:30 — auto-20261212-109-hair-transplant-basics
 
 _carousel × 5_
 
@@ -2889,7 +2871,7 @@ _carousel × 5_
 
 - Alt text: Five-slide explainer on hair transplant: how it works, who may be suitable, when it does not help and assessment.
 
-### Fri 05 Feb 2027, 19:00 — auto-20261212-109-hair-transplant-basics+odia
+### Fri 05 Feb 2027, 14:30 — auto-20261212-109-hair-transplant-basics+odia
 
 _carousel × 5_
 
@@ -2902,6 +2884,32 @@ _carousel × 5_
 > #hairtransplant #hairloss #patternhairloss #hairfall #skincare #skincaretips #healthyskin #dermatology #dermatologist #odia
 
 - Alt text: Five-slide explainer on hair transplant: how it works, who may be suitable, when it does not help and assessment. (Odia version)
+
+### Fri 05 Feb 2027, 19:00 — auto-20261212-110-skin-tags-friction
+
+_carousel × 3_
+
+<img src="queue/auto-20261212-110-skin-tags-friction/1.jpg" width="320" alt="auto-20261212-110-skin-tags-friction">
+
+> Skin tags are small, soft growths that often appear where skin rubs, such as the neck, underarms and groin. They are harmless, but tying a thread around them or cutting them at home can cause bleeding and infection. Removal is a quick procedure for a dermatologist, who can also check any tag that bleeds or changes.
+> 
+> #skintags #neckcare #diabetesskin #skinhealth #skincare #skincaretips #healthyskin #dermatology #dermatologist
+
+- Alt text: Skin tip carousel: Skin tags love friction areas. Photograph of a folded cotton scarf and a measuring tape.
+
+### Fri 05 Feb 2027, 19:00 — auto-20261212-110-skin-tags-friction+odia
+
+_carousel × 3_
+
+<img src="queue/auto-20261212-110-skin-tags-friction%2Bodia/1.jpg" width="320" alt="auto-20261212-110-skin-tags-friction+odia">
+
+> ସ୍କିନ୍ ଟ୍ୟାଗ୍‌ରେ ଘରେ ସୂତା ବାନ୍ଧନ୍ତୁ ନାହିଁ ବା କାଟନ୍ତୁ ନାହିଁ।
+> 
+> Skin tags are small, soft growths that often appear where skin rubs, such as the neck, underarms and groin. They are harmless, but tying a thread around them or cutting them at home can cause bleeding and infection. Removal is a quick procedure for a dermatologist, who can also check any tag that bleeds or changes.
+> 
+> #skintags #neckcare #diabetesskin #skinhealth #skincare #skincaretips #healthyskin #dermatology #dermatologist #odia
+
+- Alt text: Skin tip carousel: Skin tags love friction areas. Photograph of a folded cotton scarf and a measuring tape. (Odia version)
 
 ### Sat 06 Feb 2027, 10:30 — 2027-02-05-2000-reel-wart-mole-skin-tag-removal.mp4
 
@@ -2921,33 +2929,7 @@ _reel_
 
 - Held until 05 Feb 2027 20:00
 
-### Sat 06 Feb 2027, 14:30 — auto-20261212-110-skin-tags-friction
-
-_carousel × 3_
-
-<img src="queue/auto-20261212-110-skin-tags-friction/1.jpg" width="320" alt="auto-20261212-110-skin-tags-friction">
-
-> Skin tags are small, soft growths that often appear where skin rubs, such as the neck, underarms and groin. They are harmless, but tying a thread around them or cutting them at home can cause bleeding and infection. Removal is a quick procedure for a dermatologist, who can also check any tag that bleeds or changes.
-> 
-> #skintags #neckcare #diabetesskin #skinhealth #skincare #skincaretips #healthyskin #dermatology #dermatologist
-
-- Alt text: Skin tip carousel: Skin tags love friction areas. Photograph of a folded cotton scarf and a measuring tape.
-
-### Sat 06 Feb 2027, 14:30 — auto-20261212-110-skin-tags-friction+odia
-
-_carousel × 3_
-
-<img src="queue/auto-20261212-110-skin-tags-friction%2Bodia/1.jpg" width="320" alt="auto-20261212-110-skin-tags-friction+odia">
-
-> ସ୍କିନ୍ ଟ୍ୟାଗ୍‌ରେ ଘରେ ସୂତା ବାନ୍ଧନ୍ତୁ ନାହିଁ ବା କାଟନ୍ତୁ ନାହିଁ।
-> 
-> Skin tags are small, soft growths that often appear where skin rubs, such as the neck, underarms and groin. They are harmless, but tying a thread around them or cutting them at home can cause bleeding and infection. Removal is a quick procedure for a dermatologist, who can also check any tag that bleeds or changes.
-> 
-> #skintags #neckcare #diabetesskin #skinhealth #skincare #skincaretips #healthyskin #dermatology #dermatologist #odia
-
-- Alt text: Skin tip carousel: Skin tags love friction areas. Photograph of a folded cotton scarf and a measuring tape. (Odia version)
-
-### Sat 06 Feb 2027, 19:00 — auto-20261212-111-dandruff-causes-baldness
+### Sat 06 Feb 2027, 14:30 — auto-20261212-111-dandruff-causes-baldness
 
 _carousel × 3_
 
@@ -2959,7 +2941,7 @@ _carousel × 3_
 
 - Alt text: Myth vs fact carousel: Dandruff causes baldness. Fact: dandruff does not usually cause permanent hair loss.
 
-### Sat 06 Feb 2027, 19:00 — auto-20261212-111-dandruff-causes-baldness+odia
+### Sat 06 Feb 2027, 14:30 — auto-20261212-111-dandruff-causes-baldness+odia
 
 _carousel × 3_
 
@@ -2972,6 +2954,32 @@ _carousel × 3_
 > #dandruff #hairloss #scalpcare #mythvsfact #skincare #skincaretips #healthyskin #dermatology #dermatologist #odia
 
 - Alt text: Myth vs fact carousel: Dandruff causes baldness. Fact: dandruff does not usually cause permanent hair loss. (Odia version)
+
+### Sat 06 Feb 2027, 19:00 — auto-20261212-112-woods-lamp
+
+_carousel × 5_
+
+<img src="queue/auto-20261212-112-woods-lamp/1.jpg" width="320" alt="auto-20261212-112-woods-lamp">
+
+> A Wood's lamp is a small ultraviolet light that a dermatologist may shine on the skin in a darkened room. Some fungal infections, vitiligo and pigment changes show up more clearly under it, which helps with diagnosis. Swipe through for what it is, what it shows and how safe it is. Your dermatologist decides whether you need it.
+> 
+> #woodslamp #skindiagnosis #vitiligo #fungalinfection #skincare #skincaretips #healthyskin #dermatology #dermatologist
+
+- Alt text: Five-slide explainer on the Wood's lamp test: what it is, what it shows, safety and when to see a dermatologist.
+
+### Sat 06 Feb 2027, 19:00 — auto-20261212-112-woods-lamp+odia
+
+_carousel × 5_
+
+<img src="queue/auto-20261212-112-woods-lamp%2Bodia/1.jpg" width="320" alt="auto-20261212-112-woods-lamp+odia">
+
+> ଉଡ୍‌ସ ଲ୍ୟାମ୍ପ: ୟୁଭି ଆଲୋକ ପରୀକ୍ଷା
+> 
+> A Wood's lamp is a small ultraviolet light that a dermatologist may shine on the skin in a darkened room. Some fungal infections, vitiligo and pigment changes show up more clearly under it, which helps with diagnosis. Swipe through for what it is, what it shows and how safe it is. Your dermatologist decides whether you need it.
+> 
+> #woodslamp #skindiagnosis #vitiligo #fungalinfection #skincare #skincaretips #healthyskin #dermatology #dermatologist #odia
+
+- Alt text: Five-slide explainer on the Wood's lamp test: what it is, what it shows, safety and when to see a dermatologist. (Odia version)
 
 ### Sun 07 Feb 2027, 10:30 — 2027-02-06-2000-reel-acne-scar-treatment-options.mp4
 
@@ -2991,33 +2999,7 @@ _reel_
 
 - Held until 06 Feb 2027 20:00
 
-### Sun 07 Feb 2027, 14:30 — auto-20261212-112-woods-lamp
-
-_carousel × 5_
-
-<img src="queue/auto-20261212-112-woods-lamp/1.jpg" width="320" alt="auto-20261212-112-woods-lamp">
-
-> A Wood's lamp is a small ultraviolet light that a dermatologist may shine on the skin in a darkened room. Some fungal infections, vitiligo and pigment changes show up more clearly under it, which helps with diagnosis. Swipe through for what it is, what it shows and how safe it is. Your dermatologist decides whether you need it.
-> 
-> #woodslamp #skindiagnosis #vitiligo #fungalinfection #skincare #skincaretips #healthyskin #dermatology #dermatologist
-
-- Alt text: Five-slide explainer on the Wood's lamp test: what it is, what it shows, safety and when to see a dermatologist.
-
-### Sun 07 Feb 2027, 14:30 — auto-20261212-112-woods-lamp+odia
-
-_carousel × 5_
-
-<img src="queue/auto-20261212-112-woods-lamp%2Bodia/1.jpg" width="320" alt="auto-20261212-112-woods-lamp+odia">
-
-> ଉଡ୍‌ସ ଲ୍ୟାମ୍ପ: ୟୁଭି ଆଲୋକ ପରୀକ୍ଷା
-> 
-> A Wood's lamp is a small ultraviolet light that a dermatologist may shine on the skin in a darkened room. Some fungal infections, vitiligo and pigment changes show up more clearly under it, which helps with diagnosis. Swipe through for what it is, what it shows and how safe it is. Your dermatologist decides whether you need it.
-> 
-> #woodslamp #skindiagnosis #vitiligo #fungalinfection #skincare #skincaretips #healthyskin #dermatology #dermatologist #odia
-
-- Alt text: Five-slide explainer on the Wood's lamp test: what it is, what it shows, safety and when to see a dermatologist. (Odia version)
-
-### Sun 07 Feb 2027, 19:00 — auto-20261212-113-corn-pads-caution
+### Sun 07 Feb 2027, 14:30 — auto-20261212-113-corn-pads-caution
 
 _carousel × 3_
 
@@ -3029,7 +3011,7 @@ _carousel × 3_
 
 - Alt text: Skin tip carousel: Ask before using medicated corn pads. Photograph of cushioned walking shoes and cotton socks.
 
-### Sun 07 Feb 2027, 19:00 — auto-20261212-113-corn-pads-caution+odia
+### Sun 07 Feb 2027, 14:30 — auto-20261212-113-corn-pads-caution+odia
 
 _carousel × 3_
 
@@ -3042,6 +3024,32 @@ _carousel × 3_
 > #footcare #diabeticfoot #corns #diabetescare #skincare #skincaretips #healthyskin #dermatology #dermatologist #odia
 
 - Alt text: Skin tip carousel: Ask before using medicated corn pads. Photograph of cushioned walking shoes and cotton socks. (Odia version)
+
+### Sun 07 Feb 2027, 19:00 — auto-20261212-114-blood-test-skin-allergy
+
+_carousel × 3_
+
+<img src="queue/auto-20261212-114-blood-test-skin-allergy/1.jpg" width="320" alt="auto-20261212-114-blood-test-skin-allergy">
+
+> Many people expect one blood test to reveal every allergy. Blood tests can help with certain allergies, such as to foods or pollen, but rashes caused by products touching the skin are usually diagnosed with patch testing. The right test depends on your reaction, and your dermatologist will decide which one you need.
+> 
+> #skinallergy #patchtest #allergytest #mythvsfact #skincare #skincaretips #healthyskin #dermatology #dermatologist
+
+- Alt text: Myth vs fact carousel: A blood test can find all skin allergies. Fact: product rashes are usually diagnosed by patch testing.
+
+### Sun 07 Feb 2027, 19:00 — auto-20261212-114-blood-test-skin-allergy+odia
+
+_carousel × 3_
+
+<img src="queue/auto-20261212-114-blood-test-skin-allergy%2Bodia/1.jpg" width="320" alt="auto-20261212-114-blood-test-skin-allergy+odia">
+
+> ସବୁ ଚର୍ମ ଆଲର୍ଜି ରକ୍ତ ପରୀକ୍ଷାରେ ଜଣାପଡ଼େ ନାହିଁ।
+> 
+> Many people expect one blood test to reveal every allergy. Blood tests can help with certain allergies, such as to foods or pollen, but rashes caused by products touching the skin are usually diagnosed with patch testing. The right test depends on your reaction, and your dermatologist will decide which one you need.
+> 
+> #skinallergy #patchtest #allergytest #mythvsfact #skincare #skincaretips #healthyskin #dermatology #dermatologist #odia
+
+- Alt text: Myth vs fact carousel: A blood test can find all skin allergies. Fact: product rashes are usually diagnosed by patch testing. (Odia version)
 
 ### Mon 08 Feb 2027, 10:30 — 2027-02-07-2000-reel-laser-toning-for-pigmentation.mp4
 
@@ -3061,33 +3069,7 @@ _reel_
 
 - Held until 07 Feb 2027 20:00
 
-### Mon 08 Feb 2027, 14:30 — auto-20261212-114-blood-test-skin-allergy
-
-_carousel × 3_
-
-<img src="queue/auto-20261212-114-blood-test-skin-allergy/1.jpg" width="320" alt="auto-20261212-114-blood-test-skin-allergy">
-
-> Many people expect one blood test to reveal every allergy. Blood tests can help with certain allergies, such as to foods or pollen, but rashes caused by products touching the skin are usually diagnosed with patch testing. The right test depends on your reaction, and your dermatologist will decide which one you need.
-> 
-> #skinallergy #patchtest #allergytest #mythvsfact #skincare #skincaretips #healthyskin #dermatology #dermatologist
-
-- Alt text: Myth vs fact carousel: A blood test can find all skin allergies. Fact: product rashes are usually diagnosed by patch testing.
-
-### Mon 08 Feb 2027, 14:30 — auto-20261212-114-blood-test-skin-allergy+odia
-
-_carousel × 3_
-
-<img src="queue/auto-20261212-114-blood-test-skin-allergy%2Bodia/1.jpg" width="320" alt="auto-20261212-114-blood-test-skin-allergy+odia">
-
-> ସବୁ ଚର୍ମ ଆଲର୍ଜି ରକ୍ତ ପରୀକ୍ଷାରେ ଜଣାପଡ଼େ ନାହିଁ।
-> 
-> Many people expect one blood test to reveal every allergy. Blood tests can help with certain allergies, such as to foods or pollen, but rashes caused by products touching the skin are usually diagnosed with patch testing. The right test depends on your reaction, and your dermatologist will decide which one you need.
-> 
-> #skinallergy #patchtest #allergytest #mythvsfact #skincare #skincaretips #healthyskin #dermatology #dermatologist #odia
-
-- Alt text: Myth vs fact carousel: A blood test can find all skin allergies. Fact: product rashes are usually diagnosed by patch testing. (Odia version)
-
-### Mon 08 Feb 2027, 19:00 — auto-20261212-115-childhood-eczema
+### Mon 08 Feb 2027, 14:30 — auto-20261212-115-childhood-eczema
 
 _carousel × 5_
 
@@ -3099,7 +3081,7 @@ _carousel × 5_
 
 - Alt text: Five-slide explainer on eczema in children: what it looks like, daily care, prescribed creams and when to see a doctor.
 
-### Mon 08 Feb 2027, 19:00 — auto-20261212-115-childhood-eczema+odia
+### Mon 08 Feb 2027, 14:30 — auto-20261212-115-childhood-eczema+odia
 
 _carousel × 5_
 
@@ -3112,6 +3094,32 @@ _carousel × 5_
 > #childeczema #atopicdermatitis #babyskin #eczemacare #skincare #skincaretips #healthyskin #dermatology #dermatologist #odia
 
 - Alt text: Five-slide explainer on eczema in children: what it looks like, daily care, prescribed creams and when to see a doctor. (Odia version)
+
+### Mon 08 Feb 2027, 19:00 — auto-20261212-116-dandruff-shampoo-contact
+
+_carousel × 3_
+
+<img src="queue/auto-20261212-116-dandruff-shampoo-contact/1.jpg" width="320" alt="auto-20261212-116-dandruff-shampoo-contact">
+
+> Medicated dandruff shampoos need time on the scalp to work. Massage it into the scalp, leave it for a few minutes as directed, then rinse, and use it as often as advised, sometimes alternating with a regular shampoo. If flakes come with redness, thick scales or hair loss, see a dermatologist.
+> 
+> #dandruff #antidandruff #scalpcare #haircare #skincare #skincaretips #healthyskin #dermatology #dermatologist
+
+- Alt text: Skin tip carousel: Leave dandruff shampoo on for a few minutes. Photograph of a shampoo bottle and a sand timer on a bathtub edge.
+
+### Mon 08 Feb 2027, 19:00 — auto-20261212-116-dandruff-shampoo-contact+odia
+
+_carousel × 3_
+
+<img src="queue/auto-20261212-116-dandruff-shampoo-contact%2Bodia/1.jpg" width="320" alt="auto-20261212-116-dandruff-shampoo-contact+odia">
+
+> ରୂସି ଶାମ୍ପୁ ମୁଣ୍ଡ ଚର୍ମରେ କିଛି ମିନିଟ୍ ରଖି ତା'ପରେ ଧୁଅନ୍ତୁ।
+> 
+> Medicated dandruff shampoos need time on the scalp to work. Massage it into the scalp, leave it for a few minutes as directed, then rinse, and use it as often as advised, sometimes alternating with a regular shampoo. If flakes come with redness, thick scales or hair loss, see a dermatologist.
+> 
+> #dandruff #antidandruff #scalpcare #haircare #skincare #skincaretips #healthyskin #dermatology #dermatologist #odia
+
+- Alt text: Skin tip carousel: Leave dandruff shampoo on for a few minutes. Photograph of a shampoo bottle and a sand timer on a bathtub edge. (Odia version)
 
 ### Tue 09 Feb 2027, 10:30 — 2027-02-08-2000-reel-procedure-aftercare.mp4
 
@@ -3131,33 +3139,7 @@ _reel_
 
 - Held until 08 Feb 2027 20:00
 
-### Tue 09 Feb 2027, 14:30 — auto-20261212-116-dandruff-shampoo-contact
-
-_carousel × 3_
-
-<img src="queue/auto-20261212-116-dandruff-shampoo-contact/1.jpg" width="320" alt="auto-20261212-116-dandruff-shampoo-contact">
-
-> Medicated dandruff shampoos need time on the scalp to work. Massage it into the scalp, leave it for a few minutes as directed, then rinse, and use it as often as advised, sometimes alternating with a regular shampoo. If flakes come with redness, thick scales or hair loss, see a dermatologist.
-> 
-> #dandruff #antidandruff #scalpcare #haircare #skincare #skincaretips #healthyskin #dermatology #dermatologist
-
-- Alt text: Skin tip carousel: Leave dandruff shampoo on for a few minutes. Photograph of a shampoo bottle and a sand timer on a bathtub edge.
-
-### Tue 09 Feb 2027, 14:30 — auto-20261212-116-dandruff-shampoo-contact+odia
-
-_carousel × 3_
-
-<img src="queue/auto-20261212-116-dandruff-shampoo-contact%2Bodia/1.jpg" width="320" alt="auto-20261212-116-dandruff-shampoo-contact+odia">
-
-> ରୂସି ଶାମ୍ପୁ ମୁଣ୍ଡ ଚର୍ମରେ କିଛି ମିନିଟ୍ ରଖି ତା'ପରେ ଧୁଅନ୍ତୁ।
-> 
-> Medicated dandruff shampoos need time on the scalp to work. Massage it into the scalp, leave it for a few minutes as directed, then rinse, and use it as often as advised, sometimes alternating with a regular shampoo. If flakes come with redness, thick scales or hair loss, see a dermatologist.
-> 
-> #dandruff #antidandruff #scalpcare #haircare #skincare #skincaretips #healthyskin #dermatology #dermatologist #odia
-
-- Alt text: Skin tip carousel: Leave dandruff shampoo on for a few minutes. Photograph of a shampoo bottle and a sand timer on a bathtub edge. (Odia version)
-
-### Tue 09 Feb 2027, 19:00 — auto-20261212-117-clean-spectacle-pads
+### Tue 09 Feb 2027, 14:30 — auto-20261212-117-clean-spectacle-pads
 
 _carousel × 3_
 
@@ -3169,7 +3151,7 @@ _carousel × 3_
 
 - Alt text: Skin tip carousel: Clean the nose pads of your glasses. Photograph of spectacles, a cleaning cloth and soapy water.
 
-### Tue 09 Feb 2027, 19:00 — auto-20261212-117-clean-spectacle-pads+odia
+### Tue 09 Feb 2027, 14:30 — auto-20261212-117-clean-spectacle-pads+odia
 
 _carousel × 3_
 
@@ -3182,6 +3164,32 @@ _carousel × 3_
 > #spectacles #acnetips #metalallergy #skincarehabits #skincare #skincaretips #healthyskin #dermatology #dermatologist #odia
 
 - Alt text: Skin tip carousel: Clean the nose pads of your glasses. Photograph of spectacles, a cleaning cloth and soapy water. (Odia version)
+
+### Tue 09 Feb 2027, 19:00 — auto-20261212-118-b12-deficiency-skin
+
+_carousel × 5_
+
+<img src="queue/auto-20261212-118-b12-deficiency-skin/1.jpg" width="320" alt="auto-20261212-118-b12-deficiency-skin">
+
+> Low vitamin B12 can show on the skin before it is noticed anywhere else. Dark knuckles and fingers, early greying and mouth sores, especially with tiredness, are worth a blood test, particularly for strict vegetarians. Swipe through for who is at risk, the signs and how it is corrected. A doctor or dermatologist should confirm it before treatment.
+> 
+> #vitaminb12 #b12deficiency #hyperpigmentation #skinhealth #skincare #skincaretips #healthyskin #dermatology #dermatologist
+
+- Alt text: Five-slide explainer on skin signs of low vitamin B12: who is at risk, signs, correction and when to see a doctor.
+
+### Tue 09 Feb 2027, 19:00 — auto-20261212-118-b12-deficiency-skin+odia
+
+_carousel × 5_
+
+<img src="queue/auto-20261212-118-b12-deficiency-skin%2Bodia/1.jpg" width="320" alt="auto-20261212-118-b12-deficiency-skin+odia">
+
+> ଭିଟାମିନ୍ B12 ଅଭାବ: ଚର୍ମରେ ଦେଖାଯାଉଥିବା ଲକ୍ଷଣ
+> 
+> Low vitamin B12 can show on the skin before it is noticed anywhere else. Dark knuckles and fingers, early greying and mouth sores, especially with tiredness, are worth a blood test, particularly for strict vegetarians. Swipe through for who is at risk, the signs and how it is corrected. A doctor or dermatologist should confirm it before treatment.
+> 
+> #vitaminb12 #b12deficiency #hyperpigmentation #skinhealth #skincare #skincaretips #healthyskin #dermatology #dermatologist #odia
+
+- Alt text: Five-slide explainer on skin signs of low vitamin B12: who is at risk, signs, correction and when to see a doctor. (Odia version)
 
 ### Wed 10 Feb 2027, 10:30 — 2027-02-09-2000-reel-baby-skin-care.mp4
 
@@ -3201,33 +3209,7 @@ _reel_
 
 - Held until 09 Feb 2027 20:00
 
-### Wed 10 Feb 2027, 14:30 — auto-20261212-118-b12-deficiency-skin
-
-_carousel × 5_
-
-<img src="queue/auto-20261212-118-b12-deficiency-skin/1.jpg" width="320" alt="auto-20261212-118-b12-deficiency-skin">
-
-> Low vitamin B12 can show on the skin before it is noticed anywhere else. Dark knuckles and fingers, early greying and mouth sores, especially with tiredness, are worth a blood test, particularly for strict vegetarians. Swipe through for who is at risk, the signs and how it is corrected. A doctor or dermatologist should confirm it before treatment.
-> 
-> #vitaminb12 #b12deficiency #hyperpigmentation #skinhealth #skincare #skincaretips #healthyskin #dermatology #dermatologist
-
-- Alt text: Five-slide explainer on skin signs of low vitamin B12: who is at risk, signs, correction and when to see a doctor.
-
-### Wed 10 Feb 2027, 14:30 — auto-20261212-118-b12-deficiency-skin+odia
-
-_carousel × 5_
-
-<img src="queue/auto-20261212-118-b12-deficiency-skin%2Bodia/1.jpg" width="320" alt="auto-20261212-118-b12-deficiency-skin+odia">
-
-> ଭିଟାମିନ୍ B12 ଅଭାବ: ଚର୍ମରେ ଦେଖାଯାଉଥିବା ଲକ୍ଷଣ
-> 
-> Low vitamin B12 can show on the skin before it is noticed anywhere else. Dark knuckles and fingers, early greying and mouth sores, especially with tiredness, are worth a blood test, particularly for strict vegetarians. Swipe through for who is at risk, the signs and how it is corrected. A doctor or dermatologist should confirm it before treatment.
-> 
-> #vitaminb12 #b12deficiency #hyperpigmentation #skinhealth #skincare #skincaretips #healthyskin #dermatology #dermatologist #odia
-
-- Alt text: Five-slide explainer on skin signs of low vitamin B12: who is at risk, signs, correction and when to see a doctor. (Odia version)
-
-### Wed 10 Feb 2027, 19:00 — auto-20261212-119-tingling-means-working
+### Wed 10 Feb 2027, 14:30 — auto-20261212-119-tingling-means-working
 
 _carousel × 3_
 
@@ -3239,7 +3221,7 @@ _carousel × 3_
 
 - Alt text: Myth vs fact carousel: Tingling means a product is working. Fact: burning or tingling is a sign of irritation.
 
-### Wed 10 Feb 2027, 19:00 — auto-20261212-119-tingling-means-working+odia
+### Wed 10 Feb 2027, 14:30 — auto-20261212-119-tingling-means-working+odia
 
 _carousel × 3_
 
@@ -3252,6 +3234,32 @@ _carousel × 3_
 > #sensitiveskin #skinirritation #skinmyths #mythvsfact #skincare #skincaretips #healthyskin #dermatology #dermatologist #odia
 
 - Alt text: Myth vs fact carousel: Tingling means a product is working. Fact: burning or tingling is a sign of irritation. (Odia version)
+
+### Wed 10 Feb 2027, 19:00 — auto-20261212-120-ringworm-pets
+
+_carousel × 3_
+
+<img src="queue/auto-20261212-120-ringworm-pets/1.jpg" width="320" alt="auto-20261212-120-ringworm-pets">
+
+> Not all ringworm comes from other people. Cats, dogs and cattle can carry fungal infections that spread to us, often as round itchy patches on the arms or face. If your pet has patches of hair loss, take it to a vet, and wash your hands after handling animals. A dermatologist can confirm and treat the infection.
+> 
+> #ringworm #fungalinfection #petsandskin #tinea #skincare #skincaretips #healthyskin #dermatology #dermatologist
+
+- Alt text: Skin tip carousel: Ringworm can come from pets. Photograph of a sleeping cat on a blanket beside soap and a towel.
+
+### Wed 10 Feb 2027, 19:00 — auto-20261212-120-ringworm-pets+odia
+
+_carousel × 3_
+
+<img src="queue/auto-20261212-120-ringworm-pets%2Bodia/1.jpg" width="320" alt="auto-20261212-120-ringworm-pets+odia">
+
+> ଦାଦ ପୋଷା ପଶୁଙ୍କଠାରୁ ମଧ୍ୟ ଆସିପାରେ।
+> 
+> Not all ringworm comes from other people. Cats, dogs and cattle can carry fungal infections that spread to us, often as round itchy patches on the arms or face. If your pet has patches of hair loss, take it to a vet, and wash your hands after handling animals. A dermatologist can confirm and treat the infection.
+> 
+> #ringworm #fungalinfection #petsandskin #tinea #skincare #skincaretips #healthyskin #dermatology #dermatologist #odia
+
+- Alt text: Skin tip carousel: Ringworm can come from pets. Photograph of a sleeping cat on a blanket beside soap and a towel. (Odia version)
 
 ### Thu 11 Feb 2027, 10:30 — 2027-02-10-2000-reel-nappy-rash.mp4
 
@@ -3271,33 +3279,7 @@ _reel_
 
 - Held until 10 Feb 2027 20:00
 
-### Thu 11 Feb 2027, 14:30 — auto-20261212-120-ringworm-pets
-
-_carousel × 3_
-
-<img src="queue/auto-20261212-120-ringworm-pets/1.jpg" width="320" alt="auto-20261212-120-ringworm-pets">
-
-> Not all ringworm comes from other people. Cats, dogs and cattle can carry fungal infections that spread to us, often as round itchy patches on the arms or face. If your pet has patches of hair loss, take it to a vet, and wash your hands after handling animals. A dermatologist can confirm and treat the infection.
-> 
-> #ringworm #fungalinfection #petsandskin #tinea #skincare #skincaretips #healthyskin #dermatology #dermatologist
-
-- Alt text: Skin tip carousel: Ringworm can come from pets. Photograph of a sleeping cat on a blanket beside soap and a towel.
-
-### Thu 11 Feb 2027, 14:30 — auto-20261212-120-ringworm-pets+odia
-
-_carousel × 3_
-
-<img src="queue/auto-20261212-120-ringworm-pets%2Bodia/1.jpg" width="320" alt="auto-20261212-120-ringworm-pets+odia">
-
-> ଦାଦ ପୋଷା ପଶୁଙ୍କଠାରୁ ମଧ୍ୟ ଆସିପାରେ।
-> 
-> Not all ringworm comes from other people. Cats, dogs and cattle can carry fungal infections that spread to us, often as round itchy patches on the arms or face. If your pet has patches of hair loss, take it to a vet, and wash your hands after handling animals. A dermatologist can confirm and treat the infection.
-> 
-> #ringworm #fungalinfection #petsandskin #tinea #skincare #skincaretips #healthyskin #dermatology #dermatologist #odia
-
-- Alt text: Skin tip carousel: Ringworm can come from pets. Photograph of a sleeping cat on a blanket beside soap and a towel. (Odia version)
-
-### Thu 11 Feb 2027, 19:00 — auto-20261212-121-fixed-drug-eruption
+### Thu 11 Feb 2027, 14:30 — auto-20261212-121-fixed-drug-eruption
 
 _carousel × 5_
 
@@ -3309,7 +3291,7 @@ _carousel × 5_
 
 - Alt text: Five-slide explainer on fixed drug eruption: what it is, common culprits, what helps and when to seek care.
 
-### Thu 11 Feb 2027, 19:00 — auto-20261212-121-fixed-drug-eruption+odia
+### Thu 11 Feb 2027, 14:30 — auto-20261212-121-fixed-drug-eruption+odia
 
 _carousel × 5_
 
@@ -3322,6 +3304,32 @@ _carousel × 5_
 > #fixeddrugeruption #drugallergy #darkpatches #medicinesafety #skincare #skincaretips #healthyskin #dermatology #dermatologist #odia
 
 - Alt text: Five-slide explainer on fixed drug eruption: what it is, common culprits, what helps and when to seek care. (Odia version)
+
+### Thu 11 Feb 2027, 19:00 — auto-20261212-122-hair-serum-regrowth
+
+_carousel × 3_
+
+<img src="queue/auto-20261212-122-hair-serum-regrowth/1.jpg" width="320" alt="auto-20261212-122-hair-serum-regrowth">
+
+> Hair growth serums are widely advertised, but many have little scientific evidence and cannot replace medical treatment. Hair fall has many causes, such as deficiency, thyroid problems or pattern hair loss, and each needs different care. Have the cause checked by a dermatologist before spending on serums.
+> 
+> #hairfall #hairserum #hairloss #mythvsfact #skincare #skincaretips #healthyskin #dermatology #dermatologist
+
+- Alt text: Myth vs fact carousel: Hair growth serums regrow hair like medicines. Fact: many have limited evidence and cannot replace medical treatment.
+
+### Thu 11 Feb 2027, 19:00 — auto-20261212-122-hair-serum-regrowth+odia
+
+_carousel × 3_
+
+<img src="queue/auto-20261212-122-hair-serum-regrowth%2Bodia/1.jpg" width="320" alt="auto-20261212-122-hair-serum-regrowth+odia">
+
+> ସେରମ୍ ଔଷଧ ଭଳି କେଶ ପୁଣି ଉଠାଏ ନାହିଁ, ପ୍ରଥମେ କାରଣ ଖୋଜନ୍ତୁ।
+> 
+> Hair growth serums are widely advertised, but many have little scientific evidence and cannot replace medical treatment. Hair fall has many causes, such as deficiency, thyroid problems or pattern hair loss, and each needs different care. Have the cause checked by a dermatologist before spending on serums.
+> 
+> #hairfall #hairserum #hairloss #mythvsfact #skincare #skincaretips #healthyskin #dermatology #dermatologist #odia
+
+- Alt text: Myth vs fact carousel: Hair growth serums regrow hair like medicines. Fact: many have limited evidence and cannot replace medical treatment. (Odia version)
 
 ### Fri 12 Feb 2027, 10:30 — 2027-02-11-2000-reel-teen-first-routine.mp4
 
@@ -3341,33 +3349,7 @@ _reel_
 
 - Held until 11 Feb 2027 20:00
 
-### Fri 12 Feb 2027, 14:30 — auto-20261212-122-hair-serum-regrowth
-
-_carousel × 3_
-
-<img src="queue/auto-20261212-122-hair-serum-regrowth/1.jpg" width="320" alt="auto-20261212-122-hair-serum-regrowth">
-
-> Hair growth serums are widely advertised, but many have little scientific evidence and cannot replace medical treatment. Hair fall has many causes, such as deficiency, thyroid problems or pattern hair loss, and each needs different care. Have the cause checked by a dermatologist before spending on serums.
-> 
-> #hairfall #hairserum #hairloss #mythvsfact #skincare #skincaretips #healthyskin #dermatology #dermatologist
-
-- Alt text: Myth vs fact carousel: Hair growth serums regrow hair like medicines. Fact: many have limited evidence and cannot replace medical treatment.
-
-### Fri 12 Feb 2027, 14:30 — auto-20261212-122-hair-serum-regrowth+odia
-
-_carousel × 3_
-
-<img src="queue/auto-20261212-122-hair-serum-regrowth%2Bodia/1.jpg" width="320" alt="auto-20261212-122-hair-serum-regrowth+odia">
-
-> ସେରମ୍ ଔଷଧ ଭଳି କେଶ ପୁଣି ଉଠାଏ ନାହିଁ, ପ୍ରଥମେ କାରଣ ଖୋଜନ୍ତୁ।
-> 
-> Hair growth serums are widely advertised, but many have little scientific evidence and cannot replace medical treatment. Hair fall has many causes, such as deficiency, thyroid problems or pattern hair loss, and each needs different care. Have the cause checked by a dermatologist before spending on serums.
-> 
-> #hairfall #hairserum #hairloss #mythvsfact #skincare #skincaretips #healthyskin #dermatology #dermatologist #odia
-
-- Alt text: Myth vs fact carousel: Hair growth serums regrow hair like medicines. Fact: many have limited evidence and cannot replace medical treatment. (Odia version)
-
-### Fri 12 Feb 2027, 19:00 — auto-20261212-123-remove-makeup-gently
+### Fri 12 Feb 2027, 14:30 — auto-20261212-123-remove-makeup-gently
 
 _carousel × 3_
 
@@ -3379,7 +3361,7 @@ _carousel × 3_
 
 - Alt text: Skin tip carousel: Let the remover do the work. Photograph of cotton pads and a cleansing oil bottle on a marble counter.
 
-### Fri 12 Feb 2027, 19:00 — auto-20261212-123-remove-makeup-gently+odia
+### Fri 12 Feb 2027, 14:30 — auto-20261212-123-remove-makeup-gently+odia
 
 _carousel × 3_
 
@@ -3392,6 +3374,32 @@ _carousel × 3_
 > #makeupremoval #nightskincare #gentleskincare #skincarehabits #skincare #skincaretips #healthyskin #dermatology #dermatologist #odia
 
 - Alt text: Skin tip carousel: Let the remover do the work. Photograph of cotton pads and a cleansing oil bottle on a marble counter. (Odia version)
+
+### Fri 12 Feb 2027, 19:00 — auto-20261212-124-vitiligo-grafting
+
+_carousel × 5_
+
+<img src="queue/auto-20261212-124-vitiligo-grafting/1.jpg" width="320" alt="auto-20261212-124-vitiligo-grafting">
+
+> For some people with vitiligo, patches that have stayed the same for a long time may be treated with surgical methods that move pigment cells from normal skin. These are not used while vitiligo is still spreading, and colour returns slowly over weeks to months. Swipe through for what it is, who may be suitable and what to expect. A dermatologist decides whether it is an option for you.
+> 
+> #vitiligo #vitiligotreatment #whitepatches #skingrafting #skincare #skincaretips #healthyskin #dermatology #dermatologist
+
+- Alt text: Five-slide explainer on vitiligo surgery: what it is, who may be suitable, what to expect and assessment.
+
+### Fri 12 Feb 2027, 19:00 — auto-20261212-124-vitiligo-grafting+odia
+
+_carousel × 5_
+
+<img src="queue/auto-20261212-124-vitiligo-grafting%2Bodia/1.jpg" width="320" alt="auto-20261212-124-vitiligo-grafting+odia">
+
+> ଭିଟିଲିଗୋ ସର୍ଜରି: ସ୍ଥିର ଦାଗରେ ଗ୍ରାଫ୍ଟିଂ
+> 
+> For some people with vitiligo, patches that have stayed the same for a long time may be treated with surgical methods that move pigment cells from normal skin. These are not used while vitiligo is still spreading, and colour returns slowly over weeks to months. Swipe through for what it is, who may be suitable and what to expect. A dermatologist decides whether it is an option for you.
+> 
+> #vitiligo #vitiligotreatment #whitepatches #skingrafting #skincare #skincaretips #healthyskin #dermatology #dermatologist #odia
+
+- Alt text: Five-slide explainer on vitiligo surgery: what it is, who may be suitable, what to expect and assessment. (Odia version)
 
 ### Sat 13 Feb 2027, 10:30 — 2027-02-12-2000-reel-pregnancy-skin-changes.mp4
 
@@ -3411,33 +3419,7 @@ _reel_
 
 - Held until 12 Feb 2027 20:00
 
-### Sat 13 Feb 2027, 14:30 — auto-20261212-124-vitiligo-grafting
-
-_carousel × 5_
-
-<img src="queue/auto-20261212-124-vitiligo-grafting/1.jpg" width="320" alt="auto-20261212-124-vitiligo-grafting">
-
-> For some people with vitiligo, patches that have stayed the same for a long time may be treated with surgical methods that move pigment cells from normal skin. These are not used while vitiligo is still spreading, and colour returns slowly over weeks to months. Swipe through for what it is, who may be suitable and what to expect. A dermatologist decides whether it is an option for you.
-> 
-> #vitiligo #vitiligotreatment #whitepatches #skingrafting #skincare #skincaretips #healthyskin #dermatology #dermatologist
-
-- Alt text: Five-slide explainer on vitiligo surgery: what it is, who may be suitable, what to expect and assessment.
-
-### Sat 13 Feb 2027, 14:30 — auto-20261212-124-vitiligo-grafting+odia
-
-_carousel × 5_
-
-<img src="queue/auto-20261212-124-vitiligo-grafting%2Bodia/1.jpg" width="320" alt="auto-20261212-124-vitiligo-grafting+odia">
-
-> ଭିଟିଲିଗୋ ସର୍ଜରି: ସ୍ଥିର ଦାଗରେ ଗ୍ରାଫ୍ଟିଂ
-> 
-> For some people with vitiligo, patches that have stayed the same for a long time may be treated with surgical methods that move pigment cells from normal skin. These are not used while vitiligo is still spreading, and colour returns slowly over weeks to months. Swipe through for what it is, who may be suitable and what to expect. A dermatologist decides whether it is an option for you.
-> 
-> #vitiligo #vitiligotreatment #whitepatches #skingrafting #skincare #skincaretips #healthyskin #dermatology #dermatologist #odia
-
-- Alt text: Five-slide explainer on vitiligo surgery: what it is, who may be suitable, what to expect and assessment. (Odia version)
-
-### Sat 13 Feb 2027, 19:00 — auto-20261212-125-mild-body-cleanser
+### Sat 13 Feb 2027, 14:30 — auto-20261212-125-mild-body-cleanser
 
 _carousel × 3_
 
@@ -3449,7 +3431,7 @@ _carousel × 3_
 
 - Alt text: Skin tip carousel: Choose a mild soap. Photograph of a plain soap bar, a towel and a jar of body cream.
 
-### Sat 13 Feb 2027, 19:00 — auto-20261212-125-mild-body-cleanser+odia
+### Sat 13 Feb 2027, 14:30 — auto-20261212-125-mild-body-cleanser+odia
 
 _carousel × 3_
 
@@ -3462,6 +3444,32 @@ _carousel × 3_
 > #winterskincare #dryskin #itchyskin #bodycare #skincare #skincaretips #healthyskin #dermatology #dermatologist #odia
 
 - Alt text: Skin tip carousel: Choose a mild soap. Photograph of a plain soap bar, a towel and a jar of body cream. (Odia version)
+
+### Sat 13 Feb 2027, 19:00 — auto-20261212-126-onion-juice-regrows
+
+_carousel × 3_
+
+<img src="queue/auto-20261212-126-onion-juice-regrows/1.jpg" width="320" alt="auto-20261212-126-onion-juice-regrows">
+
+> Onion juice is a popular home remedy for hair loss, but the evidence behind it is very limited, and it can irritate the scalp. Hair loss has many causes, from deficiency to pattern hair loss, and each needs its own treatment. See a dermatologist for a proper diagnosis.
+> 
+> #hairloss #homeremedies #onionjuice #mythvsfact #skincare #skincaretips #healthyskin #dermatology #dermatologist
+
+- Alt text: Myth vs fact carousel: Onion juice regrows lost hair. Fact: the evidence is very limited and it can irritate the scalp.
+
+### Sat 13 Feb 2027, 19:00 — auto-20261212-126-onion-juice-regrows+odia
+
+_carousel × 3_
+
+<img src="queue/auto-20261212-126-onion-juice-regrows%2Bodia/1.jpg" width="320" alt="auto-20261212-126-onion-juice-regrows+odia">
+
+> ପିଆଜ ରସରେ ଝଡ଼ିଯାଇଥିବା କେଶ ପୁଣି ଉଠେ ବୋଲି ପ୍ରମାଣ ବହୁତ କମ୍।
+> 
+> Onion juice is a popular home remedy for hair loss, but the evidence behind it is very limited, and it can irritate the scalp. Hair loss has many causes, from deficiency to pattern hair loss, and each needs its own treatment. See a dermatologist for a proper diagnosis.
+> 
+> #hairloss #homeremedies #onionjuice #mythvsfact #skincare #skincaretips #healthyskin #dermatology #dermatologist #odia
+
+- Alt text: Myth vs fact carousel: Onion juice regrows lost hair. Fact: the evidence is very limited and it can irritate the scalp. (Odia version)
 
 ### Sun 14 Feb 2027, 10:30 — 2027-02-13-2000-reel-skin-after-40.mp4
 
@@ -3481,33 +3489,7 @@ _reel_
 
 - Held until 13 Feb 2027 20:00
 
-### Sun 14 Feb 2027, 14:30 — auto-20261212-126-onion-juice-regrows
-
-_carousel × 3_
-
-<img src="queue/auto-20261212-126-onion-juice-regrows/1.jpg" width="320" alt="auto-20261212-126-onion-juice-regrows">
-
-> Onion juice is a popular home remedy for hair loss, but the evidence behind it is very limited, and it can irritate the scalp. Hair loss has many causes, from deficiency to pattern hair loss, and each needs its own treatment. See a dermatologist for a proper diagnosis.
-> 
-> #hairloss #homeremedies #onionjuice #mythvsfact #skincare #skincaretips #healthyskin #dermatology #dermatologist
-
-- Alt text: Myth vs fact carousel: Onion juice regrows lost hair. Fact: the evidence is very limited and it can irritate the scalp.
-
-### Sun 14 Feb 2027, 14:30 — auto-20261212-126-onion-juice-regrows+odia
-
-_carousel × 3_
-
-<img src="queue/auto-20261212-126-onion-juice-regrows%2Bodia/1.jpg" width="320" alt="auto-20261212-126-onion-juice-regrows+odia">
-
-> ପିଆଜ ରସରେ ଝଡ଼ିଯାଇଥିବା କେଶ ପୁଣି ଉଠେ ବୋଲି ପ୍ରମାଣ ବହୁତ କମ୍।
-> 
-> Onion juice is a popular home remedy for hair loss, but the evidence behind it is very limited, and it can irritate the scalp. Hair loss has many causes, from deficiency to pattern hair loss, and each needs its own treatment. See a dermatologist for a proper diagnosis.
-> 
-> #hairloss #homeremedies #onionjuice #mythvsfact #skincare #skincaretips #healthyskin #dermatology #dermatologist #odia
-
-- Alt text: Myth vs fact carousel: Onion juice regrows lost hair. Fact: the evidence is very limited and it can irritate the scalp. (Odia version)
-
-### Sun 14 Feb 2027, 19:00 — auto-20261212-127-scabies-treatment-steps
+### Sun 14 Feb 2027, 14:30 — auto-20261212-127-scabies-treatment-steps
 
 _carousel × 5_
 
@@ -3519,7 +3501,7 @@ _carousel × 5_
 
 - Alt text: Five-slide explainer on scabies treatment: applying it properly, treating everyone, washing clothes and bedding, and follow-up.
 
-### Sun 14 Feb 2027, 19:00 — auto-20261212-127-scabies-treatment-steps+odia
+### Sun 14 Feb 2027, 14:30 — auto-20261212-127-scabies-treatment-steps+odia
 
 _carousel × 5_
 
@@ -3532,6 +3514,32 @@ _carousel × 5_
 > #scabies #itchyskin #skininfection #familyhealth #skincare #skincaretips #healthyskin #dermatology #dermatologist #odia
 
 - Alt text: Five-slide explainer on scabies treatment: applying it properly, treating everyone, washing clothes and bedding, and follow-up. (Odia version)
+
+### Sun 14 Feb 2027, 19:00 — auto-20261212-128-mole-self-check
+
+_carousel × 3_
+
+<img src="queue/auto-20261212-128-mole-self-check/1.jpg" width="320" alt="auto-20261212-128-mole-self-check">
+
+> A quick monthly look at your skin helps you notice new or changing spots early. Use a mirror or ask a family member to help with your back, and remember the palms, soles, nails and scalp. Show any spot that changes, bleeds or looks different from the others to a dermatologist.
+> 
+> #skincheck #moles #skinawareness #earlydetection #skincare #skincaretips #healthyskin #dermatology #dermatologist
+
+- Alt text: Skin tip carousel: Check your skin once a month. Photograph of a round hand mirror on a white towel by a window.
+
+### Sun 14 Feb 2027, 19:00 — auto-20261212-128-mole-self-check+odia
+
+_carousel × 3_
+
+<img src="queue/auto-20261212-128-mole-self-check%2Bodia/1.jpg" width="320" alt="auto-20261212-128-mole-self-check+odia">
+
+> ମାସକୁ ଥରେ ନିଜ ଚର୍ମ ଯାଞ୍ଚ କରି ବଦଳୁଥିବା ଦାଗ ଚର୍ମରୋଗ ବିଶେଷଜ୍ଞଙ୍କୁ ଦେଖାନ୍ତୁ।
+> 
+> A quick monthly look at your skin helps you notice new or changing spots early. Use a mirror or ask a family member to help with your back, and remember the palms, soles, nails and scalp. Show any spot that changes, bleeds or looks different from the others to a dermatologist.
+> 
+> #skincheck #moles #skinawareness #earlydetection #skincare #skincaretips #healthyskin #dermatology #dermatologist #odia
+
+- Alt text: Skin tip carousel: Check your skin once a month. Photograph of a round hand mirror on a white towel by a window. (Odia version)
 
 ### Mon 15 Feb 2027, 10:30 — 2027-02-14-2000-reel-mens-skin-three-habits.mp4
 
@@ -3551,33 +3559,7 @@ _reel_
 
 - Held until 14 Feb 2027 20:00
 
-### Mon 15 Feb 2027, 14:30 — auto-20261212-128-mole-self-check
-
-_carousel × 3_
-
-<img src="queue/auto-20261212-128-mole-self-check/1.jpg" width="320" alt="auto-20261212-128-mole-self-check">
-
-> A quick monthly look at your skin helps you notice new or changing spots early. Use a mirror or ask a family member to help with your back, and remember the palms, soles, nails and scalp. Show any spot that changes, bleeds or looks different from the others to a dermatologist.
-> 
-> #skincheck #moles #skinawareness #earlydetection #skincare #skincaretips #healthyskin #dermatology #dermatologist
-
-- Alt text: Skin tip carousel: Check your skin once a month. Photograph of a round hand mirror on a white towel by a window.
-
-### Mon 15 Feb 2027, 14:30 — auto-20261212-128-mole-self-check+odia
-
-_carousel × 3_
-
-<img src="queue/auto-20261212-128-mole-self-check%2Bodia/1.jpg" width="320" alt="auto-20261212-128-mole-self-check+odia">
-
-> ମାସକୁ ଥରେ ନିଜ ଚର୍ମ ଯାଞ୍ଚ କରି ବଦଳୁଥିବା ଦାଗ ଚର୍ମରୋଗ ବିଶେଷଜ୍ଞଙ୍କୁ ଦେଖାନ୍ତୁ।
-> 
-> A quick monthly look at your skin helps you notice new or changing spots early. Use a mirror or ask a family member to help with your back, and remember the palms, soles, nails and scalp. Show any spot that changes, bleeds or looks different from the others to a dermatologist.
-> 
-> #skincheck #moles #skinawareness #earlydetection #skincare #skincaretips #healthyskin #dermatology #dermatologist #odia
-
-- Alt text: Skin tip carousel: Check your skin once a month. Photograph of a round hand mirror on a white towel by a window. (Odia version)
-
-### Mon 15 Feb 2027, 19:00 — auto-20261212-129-fungus-only-summer
+### Mon 15 Feb 2027, 14:30 — auto-20261212-129-fungus-only-summer
 
 _carousel × 3_
 
@@ -3589,7 +3571,7 @@ _carousel × 3_
 
 - Alt text: Myth vs fact carousel: Fungal infections only happen in summer. Fact: they also occur in winter, when people sweat under woollens.
 
-### Mon 15 Feb 2027, 19:00 — auto-20261212-129-fungus-only-summer+odia
+### Mon 15 Feb 2027, 14:30 — auto-20261212-129-fungus-only-summer+odia
 
 _carousel × 3_
 
@@ -3602,6 +3584,32 @@ _carousel × 3_
 > #fungalinfection #ringworm #winterskincare #mythvsfact #skincare #skincaretips #healthyskin #dermatology #dermatologist #odia
 
 - Alt text: Myth vs fact carousel: Fungal infections only happen in summer. Fact: they also occur in winter, when people sweat under woollens. (Odia version)
+
+### Mon 15 Feb 2027, 19:00 — auto-20261212-130-minoxidil-explained
+
+_carousel × 5_
+
+<img src="queue/auto-20261212-130-minoxidil-explained/1.jpg" width="320" alt="auto-20261212-130-minoxidil-explained">
+
+> Minoxidil is a common scalp treatment for pattern hair loss, and knowing what to expect helps you stick with it. Some extra shedding in the first weeks can happen, results take several months, and they last only while it is used regularly. Swipe through for what to expect and how to use it well. A dermatologist should confirm the cause of your hair loss and advise the right strength.
+> 
+> #minoxidil #hairloss #patternhairloss #hairregrowth #skincare #skincaretips #healthyskin #dermatology #dermatologist
+
+- Alt text: Five-slide explainer on starting minoxidil: early shedding, results take time, using it well and when to report side effects.
+
+### Mon 15 Feb 2027, 19:00 — auto-20261212-130-minoxidil-explained+odia
+
+_carousel × 5_
+
+<img src="queue/auto-20261212-130-minoxidil-explained%2Bodia/1.jpg" width="320" alt="auto-20261212-130-minoxidil-explained+odia">
+
+> ମିନୋକ୍ସିଡିଲ୍: ଆରମ୍ଭ କଲେ କ'ଣ ଆଶା କରିବେ
+> 
+> Minoxidil is a common scalp treatment for pattern hair loss, and knowing what to expect helps you stick with it. Some extra shedding in the first weeks can happen, results take several months, and they last only while it is used regularly. Swipe through for what to expect and how to use it well. A dermatologist should confirm the cause of your hair loss and advise the right strength.
+> 
+> #minoxidil #hairloss #patternhairloss #hairregrowth #skincare #skincaretips #healthyskin #dermatology #dermatologist #odia
+
+- Alt text: Five-slide explainer on starting minoxidil: early shedding, results take time, using it well and when to report side effects. (Odia version)
 
 ### Tue 16 Feb 2027, 10:30 — 2027-02-15-2000-reel-elderly-skin-care.mp4
 
@@ -3621,33 +3629,7 @@ _reel_
 
 - Held until 15 Feb 2027 20:00
 
-### Tue 16 Feb 2027, 14:30 — auto-20261212-130-minoxidil-explained
-
-_carousel × 5_
-
-<img src="queue/auto-20261212-130-minoxidil-explained/1.jpg" width="320" alt="auto-20261212-130-minoxidil-explained">
-
-> Minoxidil is a common scalp treatment for pattern hair loss, and knowing what to expect helps you stick with it. Some extra shedding in the first weeks can happen, results take several months, and they last only while it is used regularly. Swipe through for what to expect and how to use it well. A dermatologist should confirm the cause of your hair loss and advise the right strength.
-> 
-> #minoxidil #hairloss #patternhairloss #hairregrowth #skincare #skincaretips #healthyskin #dermatology #dermatologist
-
-- Alt text: Five-slide explainer on starting minoxidil: early shedding, results take time, using it well and when to report side effects.
-
-### Tue 16 Feb 2027, 14:30 — auto-20261212-130-minoxidil-explained+odia
-
-_carousel × 5_
-
-<img src="queue/auto-20261212-130-minoxidil-explained%2Bodia/1.jpg" width="320" alt="auto-20261212-130-minoxidil-explained+odia">
-
-> ମିନୋକ୍ସିଡିଲ୍: ଆରମ୍ଭ କଲେ କ'ଣ ଆଶା କରିବେ
-> 
-> Minoxidil is a common scalp treatment for pattern hair loss, and knowing what to expect helps you stick with it. Some extra shedding in the first weeks can happen, results take several months, and they last only while it is used regularly. Swipe through for what to expect and how to use it well. A dermatologist should confirm the cause of your hair loss and advise the right strength.
-> 
-> #minoxidil #hairloss #patternhairloss #hairregrowth #skincare #skincaretips #healthyskin #dermatology #dermatologist #odia
-
-- Alt text: Five-slide explainer on starting minoxidil: early shedding, results take time, using it well and when to report side effects. (Odia version)
-
-### Tue 16 Feb 2027, 19:00 — auto-20261212-131-write-questions-down
+### Tue 16 Feb 2027, 14:30 — auto-20261212-131-write-questions-down
 
 _carousel × 3_
 
@@ -3659,7 +3641,7 @@ _carousel × 3_
 
 - Alt text: Skin tip carousel: Write your questions down before the visit. Photograph of a blank notebook, a pen and reading glasses.
 
-### Tue 16 Feb 2027, 19:00 — auto-20261212-131-write-questions-down+odia
+### Tue 16 Feb 2027, 14:30 — auto-20261212-131-write-questions-down+odia
 
 _carousel × 3_
 
@@ -3672,6 +3654,32 @@ _carousel × 3_
 > #doctorvisit #patienttips #skintreatment #healthyhabits #skincare #skincaretips #healthyskin #dermatology #dermatologist #odia
 
 - Alt text: Skin tip carousel: Write your questions down before the visit. Photograph of a blank notebook, a pen and reading glasses. (Odia version)
+
+### Tue 16 Feb 2027, 19:00 — auto-20261212-132-check-kids-hair-lice
+
+_carousel × 3_
+
+<img src="queue/auto-20261212-132-check-kids-hair-lice/1.jpg" width="320" alt="auto-20261212-132-check-kids-hair-lice">
+
+> When lice are going around in your child's class, a quick weekly check helps you catch them early. Part the hair close to the scalp in good light, especially behind the ears and at the nape, and use a fine lice comb on wet, conditioned hair. Treat only when live lice are found, and tell the school so other families can check too.
+> 
+> #headlice #kidshair #schoolhealth #parentingtips #skincare #skincaretips #healthyskin #dermatology #dermatologist
+
+- Alt text: Skin tip carousel: Check your child's hair weekly for lice. Photograph of a lice comb, a hair clip and a conditioner bottle.
+
+### Tue 16 Feb 2027, 19:00 — auto-20261212-132-check-kids-hair-lice+odia
+
+_carousel × 3_
+
+<img src="queue/auto-20261212-132-check-kids-hair-lice%2Bodia/1.jpg" width="320" alt="auto-20261212-132-check-kids-hair-lice+odia">
+
+> ଉକୁଣି ବ୍ୟାପୁଥିଲେ ପିଲାର କେଶ ପ୍ରତି ସପ୍ତାହ ଯାଞ୍ଚ କରନ୍ତୁ।
+> 
+> When lice are going around in your child's class, a quick weekly check helps you catch them early. Part the hair close to the scalp in good light, especially behind the ears and at the nape, and use a fine lice comb on wet, conditioned hair. Treat only when live lice are found, and tell the school so other families can check too.
+> 
+> #headlice #kidshair #schoolhealth #parentingtips #skincare #skincaretips #healthyskin #dermatology #dermatologist #odia
+
+- Alt text: Skin tip carousel: Check your child's hair weekly for lice. Photograph of a lice comb, a hair clip and a conditioner bottle. (Odia version)
 
 ### Wed 17 Feb 2027, 10:30 — 2027-02-16-2000-reel-prickly-heat.mp4
 
@@ -3691,33 +3699,7 @@ _reel_
 
 - Held until 16 Feb 2027 20:00
 
-### Wed 17 Feb 2027, 14:30 — auto-20261212-132-check-kids-hair-lice
-
-_carousel × 3_
-
-<img src="queue/auto-20261212-132-check-kids-hair-lice/1.jpg" width="320" alt="auto-20261212-132-check-kids-hair-lice">
-
-> When lice are going around in your child's class, a quick weekly check helps you catch them early. Part the hair close to the scalp in good light, especially behind the ears and at the nape, and use a fine lice comb on wet, conditioned hair. Treat only when live lice are found, and tell the school so other families can check too.
-> 
-> #headlice #kidshair #schoolhealth #parentingtips #skincare #skincaretips #healthyskin #dermatology #dermatologist
-
-- Alt text: Skin tip carousel: Check your child's hair weekly for lice. Photograph of a lice comb, a hair clip and a conditioner bottle.
-
-### Wed 17 Feb 2027, 14:30 — auto-20261212-132-check-kids-hair-lice+odia
-
-_carousel × 3_
-
-<img src="queue/auto-20261212-132-check-kids-hair-lice%2Bodia/1.jpg" width="320" alt="auto-20261212-132-check-kids-hair-lice+odia">
-
-> ଉକୁଣି ବ୍ୟାପୁଥିଲେ ପିଲାର କେଶ ପ୍ରତି ସପ୍ତାହ ଯାଞ୍ଚ କରନ୍ତୁ।
-> 
-> When lice are going around in your child's class, a quick weekly check helps you catch them early. Part the hair close to the scalp in good light, especially behind the ears and at the nape, and use a fine lice comb on wet, conditioned hair. Treat only when live lice are found, and tell the school so other families can check too.
-> 
-> #headlice #kidshair #schoolhealth #parentingtips #skincare #skincaretips #healthyskin #dermatology #dermatologist #odia
-
-- Alt text: Skin tip carousel: Check your child's hair weekly for lice. Photograph of a lice comb, a hair clip and a conditioner bottle. (Odia version)
-
-### Wed 17 Feb 2027, 19:00 — auto-20261212-133-recurring-boils
+### Wed 17 Feb 2027, 14:30 — auto-20261212-133-recurring-boils
 
 _carousel × 5_
 
@@ -3729,7 +3711,7 @@ _carousel × 5_
 
 - Alt text: Five-slide explainer on recurring boils: possible causes, what a doctor may do, why not to squeeze and when to seek care.
 
-### Wed 17 Feb 2027, 19:00 — auto-20261212-133-recurring-boils+odia
+### Wed 17 Feb 2027, 14:30 — auto-20261212-133-recurring-boils+odia
 
 _carousel × 5_
 
@@ -3742,6 +3724,32 @@ _carousel × 5_
 > #boils #skininfection #diabetesskin #recurringboils #skincare #skincaretips #healthyskin #dermatology #dermatologist #odia
 
 - Alt text: Five-slide explainer on recurring boils: possible causes, what a doctor may do, why not to squeeze and when to seek care. (Odia version)
+
+### Wed 17 Feb 2027, 19:00 — auto-20261212-134-hundred-brush-strokes
+
+_carousel × 3_
+
+<img src="queue/auto-20261212-134-hundred-brush-strokes/1.jpg" width="320" alt="auto-20261212-134-hundred-brush-strokes">
+
+> The old advice to brush a hundred strokes a day does hair more harm than good. Extra brushing adds friction, which leads to breakage and split ends. Comb gently, only as much as needed to detangle and style, and use a wide-tooth comb on wet hair, which breaks more easily. Hair breakage that persists can be checked by a dermatologist.
+> 
+> #haircare #hairbreakage #hairmyths #mythvsfact #skincare #skincaretips #healthyskin #dermatology #dermatologist
+
+- Alt text: Myth vs fact carousel: Brushing 100 strokes a day is good for hair. Fact: excessive brushing causes breakage and split ends.
+
+### Wed 17 Feb 2027, 19:00 — auto-20261212-134-hundred-brush-strokes+odia
+
+_carousel × 3_
+
+<img src="queue/auto-20261212-134-hundred-brush-strokes%2Bodia/1.jpg" width="320" alt="auto-20261212-134-hundred-brush-strokes+odia">
+
+> ଦିନକୁ ୧୦୦ ଥର ପାନିଆ କରିବା କେଶ ପାଇଁ ଭଲ ନୁହେଁ।
+> 
+> The old advice to brush a hundred strokes a day does hair more harm than good. Extra brushing adds friction, which leads to breakage and split ends. Comb gently, only as much as needed to detangle and style, and use a wide-tooth comb on wet hair, which breaks more easily. Hair breakage that persists can be checked by a dermatologist.
+> 
+> #haircare #hairbreakage #hairmyths #mythvsfact #skincare #skincaretips #healthyskin #dermatology #dermatologist #odia
+
+- Alt text: Myth vs fact carousel: Brushing 100 strokes a day is good for hair. Fact: excessive brushing causes breakage and split ends. (Odia version)
 
 ### Thu 18 Feb 2027, 10:30 — 2027-02-17-2000-reel-fungal-infection-skin-folds.mp4
 
@@ -3761,33 +3769,7 @@ _reel_
 
 - Held until 17 Feb 2027 20:00
 
-### Thu 18 Feb 2027, 14:30 — auto-20261212-134-hundred-brush-strokes
-
-_carousel × 3_
-
-<img src="queue/auto-20261212-134-hundred-brush-strokes/1.jpg" width="320" alt="auto-20261212-134-hundred-brush-strokes">
-
-> The old advice to brush a hundred strokes a day does hair more harm than good. Extra brushing adds friction, which leads to breakage and split ends. Comb gently, only as much as needed to detangle and style, and use a wide-tooth comb on wet hair, which breaks more easily. Hair breakage that persists can be checked by a dermatologist.
-> 
-> #haircare #hairbreakage #hairmyths #mythvsfact #skincare #skincaretips #healthyskin #dermatology #dermatologist
-
-- Alt text: Myth vs fact carousel: Brushing 100 strokes a day is good for hair. Fact: excessive brushing causes breakage and split ends.
-
-### Thu 18 Feb 2027, 14:30 — auto-20261212-134-hundred-brush-strokes+odia
-
-_carousel × 3_
-
-<img src="queue/auto-20261212-134-hundred-brush-strokes%2Bodia/1.jpg" width="320" alt="auto-20261212-134-hundred-brush-strokes+odia">
-
-> ଦିନକୁ ୧୦୦ ଥର ପାନିଆ କରିବା କେଶ ପାଇଁ ଭଲ ନୁହେଁ।
-> 
-> The old advice to brush a hundred strokes a day does hair more harm than good. Extra brushing adds friction, which leads to breakage and split ends. Comb gently, only as much as needed to detangle and style, and use a wide-tooth comb on wet hair, which breaks more easily. Hair breakage that persists can be checked by a dermatologist.
-> 
-> #haircare #hairbreakage #hairmyths #mythvsfact #skincare #skincaretips #healthyskin #dermatology #dermatologist #odia
-
-- Alt text: Myth vs fact carousel: Brushing 100 strokes a day is good for hair. Fact: excessive brushing causes breakage and split ends. (Odia version)
-
-### Thu 18 Feb 2027, 19:00 — auto-20261212-135-coconut-oil-where
+### Thu 18 Feb 2027, 14:30 — auto-20261212-135-coconut-oil-where
 
 _carousel × 3_
 
@@ -3799,7 +3781,7 @@ _carousel × 3_
 
 - Alt text: Skin tip carousel: Use coconut oil where it suits. Photograph of a jar of coconut oil beside half a coconut.
 
-### Thu 18 Feb 2027, 19:00 — auto-20261212-135-coconut-oil-where+odia
+### Thu 18 Feb 2027, 14:30 — auto-20261212-135-coconut-oil-where+odia
 
 _carousel × 3_
 
@@ -3812,6 +3794,32 @@ _carousel × 3_
 > #coconutoil #acneproneskin #moisturiser #skincaretips #skincare #skincaretips #healthyskin #dermatology #dermatologist #odia
 
 - Alt text: Skin tip carousel: Use coconut oil where it suits. Photograph of a jar of coconut oil beside half a coconut. (Odia version)
+
+### Thu 18 Feb 2027, 19:00 — auto-20261212-136-hirsutism
+
+_carousel × 5_
+
+<img src="queue/auto-20261212-136-hirsutism/1.jpg" width="320" alt="auto-20261212-136-hirsutism">
+
+> Coarse, dark hair on the chin, upper lip or body is common in women and is sometimes simply inherited. When it comes with irregular periods or acne, it may be a sign of PCOS or another hormonal cause worth testing for. Swipe through for causes and care options. A dermatologist can find the cause and plan care, often together with other doctors.
+> 
+> #hirsutism #pcos #facialhair #hormonalhealth #skincare #skincaretips #healthyskin #dermatology #dermatologist
+
+- Alt text: Five-slide explainer on excess facial hair in women: what it is, hormonal causes, care options and when to see a doctor.
+
+### Thu 18 Feb 2027, 19:00 — auto-20261212-136-hirsutism+odia
+
+_carousel × 5_
+
+<img src="queue/auto-20261212-136-hirsutism%2Bodia/1.jpg" width="320" alt="auto-20261212-136-hirsutism+odia">
+
+> ମହିଳାଙ୍କ ମୁହଁରେ ଅଧିକ କେଶ: କାରଣ ଓ ଯତ୍ନ
+> 
+> Coarse, dark hair on the chin, upper lip or body is common in women and is sometimes simply inherited. When it comes with irregular periods or acne, it may be a sign of PCOS or another hormonal cause worth testing for. Swipe through for causes and care options. A dermatologist can find the cause and plan care, often together with other doctors.
+> 
+> #hirsutism #pcos #facialhair #hormonalhealth #skincare #skincaretips #healthyskin #dermatology #dermatologist #odia
+
+- Alt text: Five-slide explainer on excess facial hair in women: what it is, hormonal causes, care options and when to see a doctor. (Odia version)
 
 ### Fri 19 Feb 2027, 10:30 — 2027-02-18-2000-reel-scabies-treat-the-family.mp4
 
@@ -3831,33 +3839,7 @@ _reel_
 
 - Held until 18 Feb 2027 20:00
 
-### Fri 19 Feb 2027, 14:30 — auto-20261212-136-hirsutism
-
-_carousel × 5_
-
-<img src="queue/auto-20261212-136-hirsutism/1.jpg" width="320" alt="auto-20261212-136-hirsutism">
-
-> Coarse, dark hair on the chin, upper lip or body is common in women and is sometimes simply inherited. When it comes with irregular periods or acne, it may be a sign of PCOS or another hormonal cause worth testing for. Swipe through for causes and care options. A dermatologist can find the cause and plan care, often together with other doctors.
-> 
-> #hirsutism #pcos #facialhair #hormonalhealth #skincare #skincaretips #healthyskin #dermatology #dermatologist
-
-- Alt text: Five-slide explainer on excess facial hair in women: what it is, hormonal causes, care options and when to see a doctor.
-
-### Fri 19 Feb 2027, 14:30 — auto-20261212-136-hirsutism+odia
-
-_carousel × 5_
-
-<img src="queue/auto-20261212-136-hirsutism%2Bodia/1.jpg" width="320" alt="auto-20261212-136-hirsutism+odia">
-
-> ମହିଳାଙ୍କ ମୁହଁରେ ଅଧିକ କେଶ: କାରଣ ଓ ଯତ୍ନ
-> 
-> Coarse, dark hair on the chin, upper lip or body is common in women and is sometimes simply inherited. When it comes with irregular periods or acne, it may be a sign of PCOS or another hormonal cause worth testing for. Swipe through for causes and care options. A dermatologist can find the cause and plan care, often together with other doctors.
-> 
-> #hirsutism #pcos #facialhair #hormonalhealth #skincare #skincaretips #healthyskin #dermatology #dermatologist #odia
-
-- Alt text: Five-slide explainer on excess facial hair in women: what it is, hormonal causes, care options and when to see a doctor. (Odia version)
-
-### Fri 19 Feb 2027, 19:00 — auto-20261212-137-dermatologist-only-cosmetic
+### Fri 19 Feb 2027, 14:30 — auto-20261212-137-dermatologist-only-cosmetic
 
 _carousel × 3_
 
@@ -3869,7 +3851,7 @@ _carousel × 3_
 
 - Alt text: Myth vs fact carousel: Dermatologists only do cosmetic treatments. Fact: they diagnose and treat diseases of the skin, hair and nails too.
 
-### Fri 19 Feb 2027, 19:00 — auto-20261212-137-dermatologist-only-cosmetic+odia
+### Fri 19 Feb 2027, 14:30 — auto-20261212-137-dermatologist-only-cosmetic+odia
 
 _carousel × 3_
 
@@ -3882,6 +3864,32 @@ _carousel × 3_
 > #dermatologist #skindisease #skinmyths #mythvsfact #skincare #skincaretips #healthyskin #dermatology #dermatologist #odia
 
 - Alt text: Myth vs fact carousel: Dermatologists only do cosmetic treatments. Fact: they diagnose and treat diseases of the skin, hair and nails too. (Odia version)
+
+### Fri 19 Feb 2027, 19:00 — auto-20261212-138-wide-tooth-comb-wet
+
+_carousel × 3_
+
+<img src="queue/auto-20261212-138-wide-tooth-comb-wet/1.jpg" width="320" alt="auto-20261212-138-wide-tooth-comb-wet">
+
+> Hair is at its weakest when it is wet, so pulling and rubbing at this time causes breakage. A wide-tooth comb used gently from the ends upward, with conditioner if needed, keeps strands intact. Squeeze water out with a towel instead of rubbing. Hair fall that seems heavy or sudden can be assessed by a dermatologist.
+> 
+> #haircare #hairbreakage #wethair #hairtips #skincare #skincaretips #healthyskin #dermatology #dermatologist
+
+- Alt text: Skin tip carousel: Use a wide-tooth comb on wet hair. Photograph of a wooden wide-tooth comb on a folded towel.
+
+### Fri 19 Feb 2027, 19:00 — auto-20261212-138-wide-tooth-comb-wet+odia
+
+_carousel × 3_
+
+<img src="queue/auto-20261212-138-wide-tooth-comb-wet%2Bodia/1.jpg" width="320" alt="auto-20261212-138-wide-tooth-comb-wet+odia">
+
+> ଓଦା କେଶରେ ଚଉଡ଼ା ଦାନ୍ତିଆ ପାନିଆ ଧୀରେ ଚଳାନ୍ତୁ।
+> 
+> Hair is at its weakest when it is wet, so pulling and rubbing at this time causes breakage. A wide-tooth comb used gently from the ends upward, with conditioner if needed, keeps strands intact. Squeeze water out with a towel instead of rubbing. Hair fall that seems heavy or sudden can be assessed by a dermatologist.
+> 
+> #haircare #hairbreakage #wethair #hairtips #skincare #skincaretips #healthyskin #dermatology #dermatologist #odia
+
+- Alt text: Skin tip carousel: Use a wide-tooth comb on wet hair. Photograph of a wooden wide-tooth comb on a folded towel. (Odia version)
 
 ### Sat 20 Feb 2027, 10:30 — 2027-02-19-2000-reel-vitiligo-myths.mp4
 
@@ -3901,33 +3909,7 @@ _reel_
 
 - Held until 19 Feb 2027 20:00
 
-### Sat 20 Feb 2027, 14:30 — auto-20261212-138-wide-tooth-comb-wet
-
-_carousel × 3_
-
-<img src="queue/auto-20261212-138-wide-tooth-comb-wet/1.jpg" width="320" alt="auto-20261212-138-wide-tooth-comb-wet">
-
-> Hair is at its weakest when it is wet, so pulling and rubbing at this time causes breakage. A wide-tooth comb used gently from the ends upward, with conditioner if needed, keeps strands intact. Squeeze water out with a towel instead of rubbing. Hair fall that seems heavy or sudden can be assessed by a dermatologist.
-> 
-> #haircare #hairbreakage #wethair #hairtips #skincare #skincaretips #healthyskin #dermatology #dermatologist
-
-- Alt text: Skin tip carousel: Use a wide-tooth comb on wet hair. Photograph of a wooden wide-tooth comb on a folded towel.
-
-### Sat 20 Feb 2027, 14:30 — auto-20261212-138-wide-tooth-comb-wet+odia
-
-_carousel × 3_
-
-<img src="queue/auto-20261212-138-wide-tooth-comb-wet%2Bodia/1.jpg" width="320" alt="auto-20261212-138-wide-tooth-comb-wet+odia">
-
-> ଓଦା କେଶରେ ଚଉଡ଼ା ଦାନ୍ତିଆ ପାନିଆ ଧୀରେ ଚଳାନ୍ତୁ।
-> 
-> Hair is at its weakest when it is wet, so pulling and rubbing at this time causes breakage. A wide-tooth comb used gently from the ends upward, with conditioner if needed, keeps strands intact. Squeeze water out with a towel instead of rubbing. Hair fall that seems heavy or sudden can be assessed by a dermatologist.
-> 
-> #haircare #hairbreakage #wethair #hairtips #skincare #skincaretips #healthyskin #dermatology #dermatologist #odia
-
-- Alt text: Skin tip carousel: Use a wide-tooth comb on wet hair. Photograph of a wooden wide-tooth comb on a folded towel. (Odia version)
-
-### Sat 20 Feb 2027, 19:00 — auto-20261212-139-papular-urticaria
+### Sat 20 Feb 2027, 14:30 — auto-20261212-139-papular-urticaria
 
 _carousel × 5_
 
@@ -3939,7 +3921,7 @@ _carousel × 5_
 
 - Alt text: Five-slide explainer on papular urticaria in children: what it is, why it happens, what helps and when to see a dermatologist.
 
-### Sat 20 Feb 2027, 19:00 — auto-20261212-139-papular-urticaria+odia
+### Sat 20 Feb 2027, 14:30 — auto-20261212-139-papular-urticaria+odia
 
 _carousel × 5_
 
@@ -3952,6 +3934,32 @@ _carousel × 5_
 > #papularurticaria #insectbites #childskin #itchyskin #skincare #skincaretips #healthyskin #dermatology #dermatologist #odia
 
 - Alt text: Five-slide explainer on papular urticaria in children: what it is, why it happens, what helps and when to see a dermatologist. (Odia version)
+
+### Sat 20 Feb 2027, 19:00 — auto-20261212-140-no-kitchen-scrubs-acne
+
+_carousel × 3_
+
+<img src="queue/auto-20261212-140-no-kitchen-scrubs-acne/1.jpg" width="320" alt="auto-20261212-140-no-kitchen-scrubs-acne">
+
+> Homemade scrubs of sugar, salt or crushed shells may feel cleansing, but on inflamed acne they cause tiny tears that can spread infection and leave darker marks. Acne skin does better with gentle cleansing and proper treatment. Ask your dermatologist which exfoliant, if any, suits your skin.
+> 
+> #acne #acnetips #diyskincare #pimples #skincare #skincaretips #healthyskin #dermatology #dermatologist
+
+- Alt text: Skin tip carousel: No kitchen scrubs on acne. Photograph of a bowl of sugar and a bowl of salt on a kitchen counter.
+
+### Sat 20 Feb 2027, 19:00 — auto-20261212-140-no-kitchen-scrubs-acne+odia
+
+_carousel × 3_
+
+<img src="queue/auto-20261212-140-no-kitchen-scrubs-acne%2Bodia/1.jpg" width="320" alt="auto-20261212-140-no-kitchen-scrubs-acne+odia">
+
+> ବ୍ରଣ ଉପରେ ଚିନି, ଲୁଣ ବା ଘରୋଇ ସ୍କ୍ରବ୍ ଘଷନ୍ତୁ ନାହିଁ।
+> 
+> Homemade scrubs of sugar, salt or crushed shells may feel cleansing, but on inflamed acne they cause tiny tears that can spread infection and leave darker marks. Acne skin does better with gentle cleansing and proper treatment. Ask your dermatologist which exfoliant, if any, suits your skin.
+> 
+> #acne #acnetips #diyskincare #pimples #skincare #skincaretips #healthyskin #dermatology #dermatologist #odia
+
+- Alt text: Skin tip carousel: No kitchen scrubs on acne. Photograph of a bowl of sugar and a bowl of salt on a kitchen counter. (Odia version)
 
 ### Sun 21 Feb 2027, 10:30 — 2027-02-20-2000-reel-insect-bites-itching.mp4
 
@@ -3971,33 +3979,7 @@ _reel_
 
 - Held until 20 Feb 2027 20:00
 
-### Sun 21 Feb 2027, 14:30 — auto-20261212-140-no-kitchen-scrubs-acne
-
-_carousel × 3_
-
-<img src="queue/auto-20261212-140-no-kitchen-scrubs-acne/1.jpg" width="320" alt="auto-20261212-140-no-kitchen-scrubs-acne">
-
-> Homemade scrubs of sugar, salt or crushed shells may feel cleansing, but on inflamed acne they cause tiny tears that can spread infection and leave darker marks. Acne skin does better with gentle cleansing and proper treatment. Ask your dermatologist which exfoliant, if any, suits your skin.
-> 
-> #acne #acnetips #diyskincare #pimples #skincare #skincaretips #healthyskin #dermatology #dermatologist
-
-- Alt text: Skin tip carousel: No kitchen scrubs on acne. Photograph of a bowl of sugar and a bowl of salt on a kitchen counter.
-
-### Sun 21 Feb 2027, 14:30 — auto-20261212-140-no-kitchen-scrubs-acne+odia
-
-_carousel × 3_
-
-<img src="queue/auto-20261212-140-no-kitchen-scrubs-acne%2Bodia/1.jpg" width="320" alt="auto-20261212-140-no-kitchen-scrubs-acne+odia">
-
-> ବ୍ରଣ ଉପରେ ଚିନି, ଲୁଣ ବା ଘରୋଇ ସ୍କ୍ରବ୍ ଘଷନ୍ତୁ ନାହିଁ।
-> 
-> Homemade scrubs of sugar, salt or crushed shells may feel cleansing, but on inflamed acne they cause tiny tears that can spread infection and leave darker marks. Acne skin does better with gentle cleansing and proper treatment. Ask your dermatologist which exfoliant, if any, suits your skin.
-> 
-> #acne #acnetips #diyskincare #pimples #skincare #skincaretips #healthyskin #dermatology #dermatologist #odia
-
-- Alt text: Skin tip carousel: No kitchen scrubs on acne. Photograph of a bowl of sugar and a bowl of salt on a kitchen counter. (Odia version)
-
-### Sun 21 Feb 2027, 19:00 — auto-20261212-141-sun-dries-acne
+### Sun 21 Feb 2027, 14:30 — auto-20261212-141-sun-dries-acne
 
 _carousel × 3_
 
@@ -4009,7 +3991,7 @@ _carousel × 3_
 
 - Alt text: Myth vs fact carousel: Sun exposure dries out and clears pimples. Fact: sun does not treat acne and can darken acne marks.
 
-### Sun 21 Feb 2027, 19:00 — auto-20261212-141-sun-dries-acne+odia
+### Sun 21 Feb 2027, 14:30 — auto-20261212-141-sun-dries-acne+odia
 
 _carousel × 3_
 
@@ -4022,6 +4004,32 @@ _carousel × 3_
 > #acne #acnemarks #sunscreen #mythvsfact #skincare #skincaretips #healthyskin #dermatology #dermatologist #odia
 
 - Alt text: Myth vs fact carousel: Sun exposure dries out and clears pimples. Fact: sun does not treat acne and can darken acne marks. (Odia version)
+
+### Sun 21 Feb 2027, 19:00 — auto-20261212-142-vitiligo-treatment-options
+
+_carousel × 5_
+
+<img src="queue/auto-20261212-142-vitiligo-treatment-options/1.jpg" width="320" alt="auto-20261212-142-vitiligo-treatment-options">
+
+> Vitiligo treatment aims to stop the white patches from spreading and to bring colour back. The choice depends on how active and widespread the patches are, and may include creams, phototherapy, tablets or surgery for stable patches. Swipe through for the aim, the options and how long it takes. A dermatologist should assess you before treatment is chosen.
+> 
+> #vitiligo #whitepatches #leucoderma #vitiligotreatment #skincare #skincaretips #healthyskin #dermatology #dermatologist
+
+- Alt text: Five-slide explainer on vitiligo treatment: the aim, the options, how long it takes and suitability.
+
+### Sun 21 Feb 2027, 19:00 — auto-20261212-142-vitiligo-treatment-options+odia
+
+_carousel × 5_
+
+<img src="queue/auto-20261212-142-vitiligo-treatment-options%2Bodia/1.jpg" width="320" alt="auto-20261212-142-vitiligo-treatment-options+odia">
+
+> ଧଳା ଦାଗ (ଭିଟିଲିଗୋ): ଚିକିତ୍ସାର ଉପାୟ
+> 
+> Vitiligo treatment aims to stop the white patches from spreading and to bring colour back. The choice depends on how active and widespread the patches are, and may include creams, phototherapy, tablets or surgery for stable patches. Swipe through for the aim, the options and how long it takes. A dermatologist should assess you before treatment is chosen.
+> 
+> #vitiligo #whitepatches #leucoderma #vitiligotreatment #skincare #skincaretips #healthyskin #dermatology #dermatologist #odia
+
+- Alt text: Five-slide explainer on vitiligo treatment: the aim, the options, how long it takes and suitability. (Odia version)
 
 ### Mon 22 Feb 2027, 10:30 — 2027-02-21-2000-reel-summer-acne.mp4
 
@@ -4041,33 +4049,7 @@ _reel_
 
 - Held until 21 Feb 2027 20:00
 
-### Mon 22 Feb 2027, 14:30 — auto-20261212-142-vitiligo-treatment-options
-
-_carousel × 5_
-
-<img src="queue/auto-20261212-142-vitiligo-treatment-options/1.jpg" width="320" alt="auto-20261212-142-vitiligo-treatment-options">
-
-> Vitiligo treatment aims to stop the white patches from spreading and to bring colour back. The choice depends on how active and widespread the patches are, and may include creams, phototherapy, tablets or surgery for stable patches. Swipe through for the aim, the options and how long it takes. A dermatologist should assess you before treatment is chosen.
-> 
-> #vitiligo #whitepatches #leucoderma #vitiligotreatment #skincare #skincaretips #healthyskin #dermatology #dermatologist
-
-- Alt text: Five-slide explainer on vitiligo treatment: the aim, the options, how long it takes and suitability.
-
-### Mon 22 Feb 2027, 14:30 — auto-20261212-142-vitiligo-treatment-options+odia
-
-_carousel × 5_
-
-<img src="queue/auto-20261212-142-vitiligo-treatment-options%2Bodia/1.jpg" width="320" alt="auto-20261212-142-vitiligo-treatment-options+odia">
-
-> ଧଳା ଦାଗ (ଭିଟିଲିଗୋ): ଚିକିତ୍ସାର ଉପାୟ
-> 
-> Vitiligo treatment aims to stop the white patches from spreading and to bring colour back. The choice depends on how active and widespread the patches are, and may include creams, phototherapy, tablets or surgery for stable patches. Swipe through for the aim, the options and how long it takes. A dermatologist should assess you before treatment is chosen.
-> 
-> #vitiligo #whitepatches #leucoderma #vitiligotreatment #skincare #skincaretips #healthyskin #dermatology #dermatologist #odia
-
-- Alt text: Five-slide explainer on vitiligo treatment: the aim, the options, how long it takes and suitability. (Odia version)
-
-### Mon 22 Feb 2027, 19:00 — auto-20261212-143-alcohol-flushing
+### Mon 22 Feb 2027, 14:30 — auto-20261212-143-alcohol-flushing
 
 _carousel × 3_
 
@@ -4079,7 +4061,7 @@ _carousel × 3_
 
 - Alt text: Skin tip carousel: Alcohol shows on your skin. Photograph of an empty wine glass beside a glass of water.
 
-### Mon 22 Feb 2027, 19:00 — auto-20261212-143-alcohol-flushing+odia
+### Mon 22 Feb 2027, 14:30 — auto-20261212-143-alcohol-flushing+odia
 
 _carousel × 3_
 
@@ -4092,6 +4074,32 @@ _carousel × 3_
 > #alcohol #rosacea #flushing #healthyhabits #skincare #skincaretips #healthyskin #dermatology #dermatologist #odia
 
 - Alt text: Skin tip carousel: Alcohol shows on your skin. Photograph of an empty wine glass beside a glass of water. (Odia version)
+
+### Mon 22 Feb 2027, 19:00 — auto-20261212-144-spirit-on-pimples
+
+_carousel × 3_
+
+<img src="queue/auto-20261212-144-spirit-on-pimples/1.jpg" width="320" alt="auto-20261212-144-spirit-on-pimples">
+
+> Spirit, aftershave and other alcohol-based liquids may seem to dry a pimple, but they mostly irritate the skin around it. They sting open spots and can make redness and dark marks worse, without treating the causes of acne. Proper acne treatments work without damaging the skin, and a dermatologist can suggest what suits you.
+> 
+> #acne #pimples #acnemyths #mythvsfact #skincare #skincaretips #healthyskin #dermatology #dermatologist
+
+- Alt text: Myth vs fact carousel: Dabbing spirit or aftershave dries pimples away. Fact: alcohol liquids irritate the skin and can worsen redness and marks.
+
+### Mon 22 Feb 2027, 19:00 — auto-20261212-144-spirit-on-pimples+odia
+
+_carousel × 3_
+
+<img src="queue/auto-20261212-144-spirit-on-pimples%2Bodia/1.jpg" width="320" alt="auto-20261212-144-spirit-on-pimples+odia">
+
+> ସ୍ପିରିଟ୍ ବା ଆଫ୍ଟରସେଭ୍ ବ୍ରଣର ଚିକିତ୍ସା ନୁହେଁ।
+> 
+> Spirit, aftershave and other alcohol-based liquids may seem to dry a pimple, but they mostly irritate the skin around it. They sting open spots and can make redness and dark marks worse, without treating the causes of acne. Proper acne treatments work without damaging the skin, and a dermatologist can suggest what suits you.
+> 
+> #acne #pimples #acnemyths #mythvsfact #skincare #skincaretips #healthyskin #dermatology #dermatologist #odia
+
+- Alt text: Myth vs fact carousel: Dabbing spirit or aftershave dries pimples away. Fact: alcohol liquids irritate the skin and can worsen redness and marks. (Odia version)
 
 ### Tue 23 Feb 2027, 10:30 — 2027-02-22-2000-reel-summer-scalp-care.mp4
 
@@ -4111,33 +4119,7 @@ _reel_
 
 - Held until 22 Feb 2027 20:00
 
-### Tue 23 Feb 2027, 14:30 — auto-20261212-144-spirit-on-pimples
-
-_carousel × 3_
-
-<img src="queue/auto-20261212-144-spirit-on-pimples/1.jpg" width="320" alt="auto-20261212-144-spirit-on-pimples">
-
-> Spirit, aftershave and other alcohol-based liquids may seem to dry a pimple, but they mostly irritate the skin around it. They sting open spots and can make redness and dark marks worse, without treating the causes of acne. Proper acne treatments work without damaging the skin, and a dermatologist can suggest what suits you.
-> 
-> #acne #pimples #acnemyths #mythvsfact #skincare #skincaretips #healthyskin #dermatology #dermatologist
-
-- Alt text: Myth vs fact carousel: Dabbing spirit or aftershave dries pimples away. Fact: alcohol liquids irritate the skin and can worsen redness and marks.
-
-### Tue 23 Feb 2027, 14:30 — auto-20261212-144-spirit-on-pimples+odia
-
-_carousel × 3_
-
-<img src="queue/auto-20261212-144-spirit-on-pimples%2Bodia/1.jpg" width="320" alt="auto-20261212-144-spirit-on-pimples+odia">
-
-> ସ୍ପିରିଟ୍ ବା ଆଫ୍ଟରସେଭ୍ ବ୍ରଣର ଚିକିତ୍ସା ନୁହେଁ।
-> 
-> Spirit, aftershave and other alcohol-based liquids may seem to dry a pimple, but they mostly irritate the skin around it. They sting open spots and can make redness and dark marks worse, without treating the causes of acne. Proper acne treatments work without damaging the skin, and a dermatologist can suggest what suits you.
-> 
-> #acne #pimples #acnemyths #mythvsfact #skincare #skincaretips #healthyskin #dermatology #dermatologist #odia
-
-- Alt text: Myth vs fact carousel: Dabbing spirit or aftershave dries pimples away. Fact: alcohol liquids irritate the skin and can worsen redness and marks. (Odia version)
-
-### Tue 23 Feb 2027, 19:00 — auto-20261212-145-chronic-urticaria
+### Tue 23 Feb 2027, 14:30 — auto-20261212-145-chronic-urticaria
 
 _carousel × 5_
 
@@ -4149,7 +4131,7 @@ _carousel × 5_
 
 - Alt text: Five-slide explainer on chronic urticaria: what it is, what causes it, how it is controlled and warning signs.
 
-### Tue 23 Feb 2027, 19:00 — auto-20261212-145-chronic-urticaria+odia
+### Tue 23 Feb 2027, 14:30 — auto-20261212-145-chronic-urticaria+odia
 
 _carousel × 5_
 
@@ -4162,6 +4144,32 @@ _carousel × 5_
 > #urticaria #hives #chronichives #itchyskin #skincare #skincaretips #healthyskin #dermatology #dermatologist #odia
 
 - Alt text: Five-slide explainer on chronic urticaria: what it is, what causes it, how it is controlled and warning signs. (Odia version)
+
+### Tue 23 Feb 2027, 19:00 — auto-20261212-146-cracked-fingertips
+
+_carousel × 3_
+
+<img src="queue/auto-20261212-146-cracked-fingertips/1.jpg" width="320" alt="auto-20261212-146-cracked-fingertips">
+
+> Winter dryness and frequent hand washing can split the skin on the fingertips, making everyday tasks painful. A thick moisturiser or petroleum jelly at night under cotton gloves helps the cracks heal. Cracks that do not heal or keep returning may be hand eczema and should be checked by a dermatologist.
+> 
+> #crackedskin #handcare #winterskincare #dryhands #skincare #skincaretips #healthyskin #dermatology #dermatologist
+
+- Alt text: Skin tip carousel: Seal in moisture overnight. Photograph of white cotton gloves beside a tub of thick balm.
+
+### Tue 23 Feb 2027, 19:00 — auto-20261212-146-cracked-fingertips+odia
+
+_carousel × 3_
+
+<img src="queue/auto-20261212-146-cracked-fingertips%2Bodia/1.jpg" width="320" alt="auto-20261212-146-cracked-fingertips+odia">
+
+> ରାତିରେ ମୋଟା ମଏଶ୍ଚରାଇଜର ଲଗାଇ ସୁତା ଗ୍ଲୋଭ୍ସ ପିନ୍ଧନ୍ତୁ।
+> 
+> Winter dryness and frequent hand washing can split the skin on the fingertips, making everyday tasks painful. A thick moisturiser or petroleum jelly at night under cotton gloves helps the cracks heal. Cracks that do not heal or keep returning may be hand eczema and should be checked by a dermatologist.
+> 
+> #crackedskin #handcare #winterskincare #dryhands #skincare #skincaretips #healthyskin #dermatology #dermatologist #odia
+
+- Alt text: Skin tip carousel: Seal in moisture overnight. Photograph of white cotton gloves beside a tub of thick balm. (Odia version)
 
 ### Wed 24 Feb 2027, 10:30 — 2027-02-23-2000-reel-prepare-for-dermatologist-visit.mp4
 
@@ -4181,33 +4189,7 @@ _reel_
 
 - Held until 23 Feb 2027 20:00
 
-### Wed 24 Feb 2027, 14:30 — auto-20261212-146-cracked-fingertips
-
-_carousel × 3_
-
-<img src="queue/auto-20261212-146-cracked-fingertips/1.jpg" width="320" alt="auto-20261212-146-cracked-fingertips">
-
-> Winter dryness and frequent hand washing can split the skin on the fingertips, making everyday tasks painful. A thick moisturiser or petroleum jelly at night under cotton gloves helps the cracks heal. Cracks that do not heal or keep returning may be hand eczema and should be checked by a dermatologist.
-> 
-> #crackedskin #handcare #winterskincare #dryhands #skincare #skincaretips #healthyskin #dermatology #dermatologist
-
-- Alt text: Skin tip carousel: Seal in moisture overnight. Photograph of white cotton gloves beside a tub of thick balm.
-
-### Wed 24 Feb 2027, 14:30 — auto-20261212-146-cracked-fingertips+odia
-
-_carousel × 3_
-
-<img src="queue/auto-20261212-146-cracked-fingertips%2Bodia/1.jpg" width="320" alt="auto-20261212-146-cracked-fingertips+odia">
-
-> ରାତିରେ ମୋଟା ମଏଶ୍ଚରାଇଜର ଲଗାଇ ସୁତା ଗ୍ଲୋଭ୍ସ ପିନ୍ଧନ୍ତୁ।
-> 
-> Winter dryness and frequent hand washing can split the skin on the fingertips, making everyday tasks painful. A thick moisturiser or petroleum jelly at night under cotton gloves helps the cracks heal. Cracks that do not heal or keep returning may be hand eczema and should be checked by a dermatologist.
-> 
-> #crackedskin #handcare #winterskincare #dryhands #skincare #skincaretips #healthyskin #dermatology #dermatologist #odia
-
-- Alt text: Skin tip carousel: Seal in moisture overnight. Photograph of white cotton gloves beside a tub of thick balm. (Odia version)
-
-### Wed 24 Feb 2027, 19:00 — auto-20261212-147-mask-strap-acne
+### Wed 24 Feb 2027, 14:30 — auto-20261212-147-mask-strap-acne
 
 _carousel × 3_
 
@@ -4219,7 +4201,7 @@ _carousel × 3_
 
 - Alt text: Skin tip carousel: Keep liners and straps clean. Photograph of a motorcycle helmet with a soft liner beside a cotton mask.
 
-### Wed 24 Feb 2027, 19:00 — auto-20261212-147-mask-strap-acne+odia
+### Wed 24 Feb 2027, 14:30 — auto-20261212-147-mask-strap-acne+odia
 
 _carousel × 3_
 
@@ -4232,6 +4214,32 @@ _carousel × 3_
 > #acnemechanica #acne #helmet #pimples #skincare #skincaretips #healthyskin #dermatology #dermatologist #odia
 
 - Alt text: Skin tip carousel: Keep liners and straps clean. Photograph of a motorcycle helmet with a soft liner beside a cotton mask. (Odia version)
+
+### Wed 24 Feb 2027, 19:00 — auto-20261212-148-seborrheic-dermatitis
+
+_carousel × 5_
+
+<img src="queue/auto-20261212-148-seborrheic-dermatitis/1.jpg" width="320" alt="auto-20261212-148-seborrheic-dermatitis">
+
+> Greasy flakes with redness on the scalp, eyebrows, sides of the nose or behind the ears are typical of seborrheic dermatitis. It often flares in winter and with stress, and it is linked to a yeast that normally lives on the skin. Swipe through for where it shows, what is behind it and how it is managed. It can be controlled but may return, so a dermatologist should guide treatment.
+> 
+> #seborrheicdermatitis #dandruff #flakyskin #scalpcare #skincare #skincaretips #healthyskin #dermatology #dermatologist
+
+- Alt text: Five-slide explainer on seborrheic dermatitis: where it shows, what is behind it, how it is managed and suitability.
+
+### Wed 24 Feb 2027, 19:00 — auto-20261212-148-seborrheic-dermatitis+odia
+
+_carousel × 5_
+
+<img src="queue/auto-20261212-148-seborrheic-dermatitis%2Bodia/1.jpg" width="320" alt="auto-20261212-148-seborrheic-dermatitis+odia">
+
+> ଲାଲ ଦାଗରେ ଚମଡ଼ା ଝଡ଼ିବା: ସେବୋରିକ୍ ଡର୍ମାଟାଇଟିସ୍
+> 
+> Greasy flakes with redness on the scalp, eyebrows, sides of the nose or behind the ears are typical of seborrheic dermatitis. It often flares in winter and with stress, and it is linked to a yeast that normally lives on the skin. Swipe through for where it shows, what is behind it and how it is managed. It can be controlled but may return, so a dermatologist should guide treatment.
+> 
+> #seborrheicdermatitis #dandruff #flakyskin #scalpcare #skincare #skincaretips #healthyskin #dermatology #dermatologist #odia
+
+- Alt text: Five-slide explainer on seborrheic dermatitis: where it shows, what is behind it, how it is managed and suitability. (Odia version)
 
 ### Thu 25 Feb 2027, 10:30 — 2027-02-24-2000-reel-never-self-treat.mp4
 
@@ -4251,33 +4259,7 @@ _reel_
 
 - Held until 24 Feb 2027 20:00
 
-### Thu 25 Feb 2027, 14:30 — auto-20261212-148-seborrheic-dermatitis
-
-_carousel × 5_
-
-<img src="queue/auto-20261212-148-seborrheic-dermatitis/1.jpg" width="320" alt="auto-20261212-148-seborrheic-dermatitis">
-
-> Greasy flakes with redness on the scalp, eyebrows, sides of the nose or behind the ears are typical of seborrheic dermatitis. It often flares in winter and with stress, and it is linked to a yeast that normally lives on the skin. Swipe through for where it shows, what is behind it and how it is managed. It can be controlled but may return, so a dermatologist should guide treatment.
-> 
-> #seborrheicdermatitis #dandruff #flakyskin #scalpcare #skincare #skincaretips #healthyskin #dermatology #dermatologist
-
-- Alt text: Five-slide explainer on seborrheic dermatitis: where it shows, what is behind it, how it is managed and suitability.
-
-### Thu 25 Feb 2027, 14:30 — auto-20261212-148-seborrheic-dermatitis+odia
-
-_carousel × 5_
-
-<img src="queue/auto-20261212-148-seborrheic-dermatitis%2Bodia/1.jpg" width="320" alt="auto-20261212-148-seborrheic-dermatitis+odia">
-
-> ଲାଲ ଦାଗରେ ଚମଡ଼ା ଝଡ଼ିବା: ସେବୋରିକ୍ ଡର୍ମାଟାଇଟିସ୍
-> 
-> Greasy flakes with redness on the scalp, eyebrows, sides of the nose or behind the ears are typical of seborrheic dermatitis. It often flares in winter and with stress, and it is linked to a yeast that normally lives on the skin. Swipe through for where it shows, what is behind it and how it is managed. It can be controlled but may return, so a dermatologist should guide treatment.
-> 
-> #seborrheicdermatitis #dandruff #flakyskin #scalpcare #skincare #skincaretips #healthyskin #dermatology #dermatologist #odia
-
-- Alt text: Five-slide explainer on seborrheic dermatitis: where it shows, what is behind it, how it is managed and suitability. (Odia version)
-
-### Thu 25 Feb 2027, 19:00 — auto-20261212-149-acne-face-mapping
+### Thu 25 Feb 2027, 14:30 — auto-20261212-149-acne-face-mapping
 
 _carousel × 3_
 
@@ -4289,7 +4271,7 @@ _carousel × 3_
 
 - Alt text: Myth vs fact carousel: Where a pimple appears tells which organ is sick. Fact: face mapping charts are not supported by evidence.
 
-### Thu 25 Feb 2027, 19:00 — auto-20261212-149-acne-face-mapping+odia
+### Thu 25 Feb 2027, 14:30 — auto-20261212-149-acne-face-mapping+odia
 
 _carousel × 3_
 
@@ -4302,6 +4284,32 @@ _carousel × 3_
 > #acne #facemapping #acnemyths #mythvsfact #skincare #skincaretips #healthyskin #dermatology #dermatologist #odia
 
 - Alt text: Myth vs fact carousel: Where a pimple appears tells which organ is sick. Fact: face mapping charts are not supported by evidence. (Odia version)
+
+### Thu 25 Feb 2027, 19:00 — auto-20261212-150-kumkum-sindoor-rash
+
+_carousel × 3_
+
+<img src="queue/auto-20261212-150-kumkum-sindoor-rash/1.jpg" width="320" alt="auto-20261212-150-kumkum-sindoor-rash">
+
+> Kumkum, sindoor and bindis are part of daily life for many women, but some contain dyes or adhesives that the skin reacts to. This can cause an itchy rash or dark patches on the forehead or hair parting. Stop using the product and try a different kind if your skin reacts. Patches that persist should be checked by a dermatologist.
+> 
+> #contactdermatitis #bindi #skinallergy #pigmentation #skincare #skincaretips #healthyskin #dermatology #dermatologist
+
+- Alt text: Skin tip carousel: Watch for a forehead rash. Photograph of a brass dish of kumkum powder beside plain bindis on a silk cloth.
+
+### Thu 25 Feb 2027, 19:00 — auto-20261212-150-kumkum-sindoor-rash+odia
+
+_carousel × 3_
+
+<img src="queue/auto-20261212-150-kumkum-sindoor-rash%2Bodia/1.jpg" width="320" alt="auto-20261212-150-kumkum-sindoor-rash+odia">
+
+> କୁଙ୍କୁମ, ସିନ୍ଦୂର ବା ଟିପାରେ କପାଳ କୁଣ୍ଡାଇଲେ ତାହା ବ୍ୟବହାର ବନ୍ଦ କରନ୍ତୁ।
+> 
+> Kumkum, sindoor and bindis are part of daily life for many women, but some contain dyes or adhesives that the skin reacts to. This can cause an itchy rash or dark patches on the forehead or hair parting. Stop using the product and try a different kind if your skin reacts. Patches that persist should be checked by a dermatologist.
+> 
+> #contactdermatitis #bindi #skinallergy #pigmentation #skincare #skincaretips #healthyskin #dermatology #dermatologist #odia
+
+- Alt text: Skin tip carousel: Watch for a forehead rash. Photograph of a brass dish of kumkum powder beside plain bindis on a silk cloth. (Odia version)
 
 ### Fri 26 Feb 2027, 10:30 — 2027-02-25-2000-reel-sunburn-first-aid.mp4
 
@@ -4321,33 +4329,7 @@ _reel_
 
 - Held until 25 Feb 2027 20:00
 
-### Fri 26 Feb 2027, 14:30 — auto-20261212-150-kumkum-sindoor-rash
-
-_carousel × 3_
-
-<img src="queue/auto-20261212-150-kumkum-sindoor-rash/1.jpg" width="320" alt="auto-20261212-150-kumkum-sindoor-rash">
-
-> Kumkum, sindoor and bindis are part of daily life for many women, but some contain dyes or adhesives that the skin reacts to. This can cause an itchy rash or dark patches on the forehead or hair parting. Stop using the product and try a different kind if your skin reacts. Patches that persist should be checked by a dermatologist.
-> 
-> #contactdermatitis #bindi #skinallergy #pigmentation #skincare #skincaretips #healthyskin #dermatology #dermatologist
-
-- Alt text: Skin tip carousel: Watch for a forehead rash. Photograph of a brass dish of kumkum powder beside plain bindis on a silk cloth.
-
-### Fri 26 Feb 2027, 14:30 — auto-20261212-150-kumkum-sindoor-rash+odia
-
-_carousel × 3_
-
-<img src="queue/auto-20261212-150-kumkum-sindoor-rash%2Bodia/1.jpg" width="320" alt="auto-20261212-150-kumkum-sindoor-rash+odia">
-
-> କୁଙ୍କୁମ, ସିନ୍ଦୂର ବା ଟିପାରେ କପାଳ କୁଣ୍ଡାଇଲେ ତାହା ବ୍ୟବହାର ବନ୍ଦ କରନ୍ତୁ।
-> 
-> Kumkum, sindoor and bindis are part of daily life for many women, but some contain dyes or adhesives that the skin reacts to. This can cause an itchy rash or dark patches on the forehead or hair parting. Stop using the product and try a different kind if your skin reacts. Patches that persist should be checked by a dermatologist.
-> 
-> #contactdermatitis #bindi #skinallergy #pigmentation #skincare #skincaretips #healthyskin #dermatology #dermatologist #odia
-
-- Alt text: Skin tip carousel: Watch for a forehead rash. Photograph of a brass dish of kumkum powder beside plain bindis on a silk cloth. (Odia version)
-
-### Fri 26 Feb 2027, 19:00 — auto-20261212-151-nevus-of-ota
+### Fri 26 Feb 2027, 14:30 — auto-20261212-151-nevus-of-ota
 
 _carousel × 5_
 
@@ -4359,7 +4341,7 @@ _carousel × 5_
 
 - Alt text: Five-slide explainer on naevus of Ota: what it looks like, who gets it, how it can be lightened and suitability.
 
-### Fri 26 Feb 2027, 19:00 — auto-20261212-151-nevus-of-ota+odia
+### Fri 26 Feb 2027, 14:30 — auto-20261212-151-nevus-of-ota+odia
 
 _carousel × 5_
 
@@ -4372,6 +4354,32 @@ _carousel × 5_
 > #nevusofota #pigmentation #birthmark #laserskincare #skincare #skincaretips #healthyskin #dermatology #dermatologist #odia
 
 - Alt text: Five-slide explainer on naevus of Ota: what it looks like, who gets it, how it can be lightened and suitability. (Odia version)
+
+### Fri 26 Feb 2027, 19:00 — auto-20261212-152-neem-bath-cures
+
+_carousel × 3_
+
+<img src="queue/auto-20261212-152-neem-bath-cures/1.jpg" width="320" alt="auto-20261212-152-neem-bath-cures">
+
+> Neem has a long place in home remedies and some antimicrobial properties, but a neem bath does not reliably cure scabies or ringworm. While the itch continues, the infection can spread to everyone in the house. A dermatologist can prescribe effective treatment, often for the whole family at once.
+> 
+> #scabies #ringworm #fungalinfection #mythvsfact #skincare #skincaretips #healthyskin #dermatology #dermatologist
+
+- Alt text: Myth vs fact carousel: A neem water bath cures scabies and ringworm. Fact: neem baths do not reliably cure these infections.
+
+### Fri 26 Feb 2027, 19:00 — auto-20261212-152-neem-bath-cures+odia
+
+_carousel × 3_
+
+<img src="queue/auto-20261212-152-neem-bath-cures%2Bodia/1.jpg" width="320" alt="auto-20261212-152-neem-bath-cures+odia">
+
+> ନିମ୍ବ ପାଣି ସ୍ନାନ ସ୍କାବିଜ୍ ବା ଦାଦର ଚିକିତ୍ସା ନୁହେଁ।
+> 
+> Neem has a long place in home remedies and some antimicrobial properties, but a neem bath does not reliably cure scabies or ringworm. While the itch continues, the infection can spread to everyone in the house. A dermatologist can prescribe effective treatment, often for the whole family at once.
+> 
+> #scabies #ringworm #fungalinfection #mythvsfact #skincare #skincaretips #healthyskin #dermatology #dermatologist #odia
+
+- Alt text: Myth vs fact carousel: A neem water bath cures scabies and ringworm. Fact: neem baths do not reliably cure these infections. (Odia version)
 
 ### Sat 27 Feb 2027, 10:30 — 2027-02-26-2000-reel-sunscreen-for-oily-skin.mp4
 
@@ -4391,33 +4399,7 @@ _reel_
 
 - Held until 26 Feb 2027 20:00
 
-### Sat 27 Feb 2027, 14:30 — auto-20261212-152-neem-bath-cures
-
-_carousel × 3_
-
-<img src="queue/auto-20261212-152-neem-bath-cures/1.jpg" width="320" alt="auto-20261212-152-neem-bath-cures">
-
-> Neem has a long place in home remedies and some antimicrobial properties, but a neem bath does not reliably cure scabies or ringworm. While the itch continues, the infection can spread to everyone in the house. A dermatologist can prescribe effective treatment, often for the whole family at once.
-> 
-> #scabies #ringworm #fungalinfection #mythvsfact #skincare #skincaretips #healthyskin #dermatology #dermatologist
-
-- Alt text: Myth vs fact carousel: A neem water bath cures scabies and ringworm. Fact: neem baths do not reliably cure these infections.
-
-### Sat 27 Feb 2027, 14:30 — auto-20261212-152-neem-bath-cures+odia
-
-_carousel × 3_
-
-<img src="queue/auto-20261212-152-neem-bath-cures%2Bodia/1.jpg" width="320" alt="auto-20261212-152-neem-bath-cures+odia">
-
-> ନିମ୍ବ ପାଣି ସ୍ନାନ ସ୍କାବିଜ୍ ବା ଦାଦର ଚିକିତ୍ସା ନୁହେଁ।
-> 
-> Neem has a long place in home remedies and some antimicrobial properties, but a neem bath does not reliably cure scabies or ringworm. While the itch continues, the infection can spread to everyone in the house. A dermatologist can prescribe effective treatment, often for the whole family at once.
-> 
-> #scabies #ringworm #fungalinfection #mythvsfact #skincare #skincaretips #healthyskin #dermatology #dermatologist #odia
-
-- Alt text: Myth vs fact carousel: A neem water bath cures scabies and ringworm. Fact: neem baths do not reliably cure these infections. (Odia version)
-
-### Sat 27 Feb 2027, 19:00 — auto-20261212-153-sunscreen-texture-choice
+### Sat 27 Feb 2027, 14:30 — auto-20261212-153-sunscreen-texture-choice
 
 _carousel × 3_
 
@@ -4429,7 +4411,7 @@ _carousel × 3_
 
 - Alt text: Skin tip carousel: Pick a sunscreen texture you like. Photograph of a gel tube, a lotion bottle and a cream jar with small swatches.
 
-### Sat 27 Feb 2027, 19:00 — auto-20261212-153-sunscreen-texture-choice+odia
+### Sat 27 Feb 2027, 14:30 — auto-20261212-153-sunscreen-texture-choice+odia
 
 _carousel × 3_
 
@@ -4442,6 +4424,32 @@ _carousel × 3_
 > #sunscreen #spf #oilyskin #dryskin #skincare #skincaretips #healthyskin #dermatology #dermatologist #odia
 
 - Alt text: Skin tip carousel: Pick a sunscreen texture you like. Photograph of a gel tube, a lotion bottle and a cream jar with small swatches. (Odia version)
+
+### Sat 27 Feb 2027, 19:00 — auto-20261212-154-occupational-dermatitis
+
+_carousel × 5_
+
+<img src="queue/auto-20261212-154-occupational-dermatitis/1.jpg" width="320" alt="auto-20261212-154-occupational-dermatitis">
+
+> People who handle wet cement, chemicals or fuels every day can develop dry, cracked hands, burns or an allergic eczema. Simple protection at work makes a big difference. Swipe through for who is at risk, what can happen and how to protect your hands. A hand rash that keeps returning should be checked by a dermatologist, who may suggest a patch test.
+> 
+> #handeczema #contactdermatitis #workersafety #handcare #skincare #skincaretips #healthyskin #dermatology #dermatologist
+
+- Alt text: Five-slide explainer on work-related hand dermatitis: who is at risk, what can happen, how to protect and when to see a dermatologist.
+
+### Sat 27 Feb 2027, 19:00 — auto-20261212-154-occupational-dermatitis+odia
+
+_carousel × 5_
+
+<img src="queue/auto-20261212-154-occupational-dermatitis%2Bodia/1.jpg" width="320" alt="auto-20261212-154-occupational-dermatitis+odia">
+
+> ସିମେଣ୍ଟ, ରାସାୟନିକ ଓ ଆପଣଙ୍କ ହାତ
+> 
+> People who handle wet cement, chemicals or fuels every day can develop dry, cracked hands, burns or an allergic eczema. Simple protection at work makes a big difference. Swipe through for who is at risk, what can happen and how to protect your hands. A hand rash that keeps returning should be checked by a dermatologist, who may suggest a patch test.
+> 
+> #handeczema #contactdermatitis #workersafety #handcare #skincare #skincaretips #healthyskin #dermatology #dermatologist #odia
+
+- Alt text: Five-slide explainer on work-related hand dermatitis: who is at risk, what can happen, how to protect and when to see a dermatologist. (Odia version)
 
 ### Sun 28 Feb 2027, 10:30 — 2027-02-27-2000-reel-sunscreen-and-pimples.mp4
 
@@ -4461,33 +4469,7 @@ _reel_
 
 - Held until 27 Feb 2027 20:00
 
-### Sun 28 Feb 2027, 14:30 — auto-20261212-154-occupational-dermatitis
-
-_carousel × 5_
-
-<img src="queue/auto-20261212-154-occupational-dermatitis/1.jpg" width="320" alt="auto-20261212-154-occupational-dermatitis">
-
-> People who handle wet cement, chemicals or fuels every day can develop dry, cracked hands, burns or an allergic eczema. Simple protection at work makes a big difference. Swipe through for who is at risk, what can happen and how to protect your hands. A hand rash that keeps returning should be checked by a dermatologist, who may suggest a patch test.
-> 
-> #handeczema #contactdermatitis #workersafety #handcare #skincare #skincaretips #healthyskin #dermatology #dermatologist
-
-- Alt text: Five-slide explainer on work-related hand dermatitis: who is at risk, what can happen, how to protect and when to see a dermatologist.
-
-### Sun 28 Feb 2027, 14:30 — auto-20261212-154-occupational-dermatitis+odia
-
-_carousel × 5_
-
-<img src="queue/auto-20261212-154-occupational-dermatitis%2Bodia/1.jpg" width="320" alt="auto-20261212-154-occupational-dermatitis+odia">
-
-> ସିମେଣ୍ଟ, ରାସାୟନିକ ଓ ଆପଣଙ୍କ ହାତ
-> 
-> People who handle wet cement, chemicals or fuels every day can develop dry, cracked hands, burns or an allergic eczema. Simple protection at work makes a big difference. Swipe through for who is at risk, what can happen and how to protect your hands. A hand rash that keeps returning should be checked by a dermatologist, who may suggest a patch test.
-> 
-> #handeczema #contactdermatitis #workersafety #handcare #skincare #skincaretips #healthyskin #dermatology #dermatologist #odia
-
-- Alt text: Five-slide explainer on work-related hand dermatitis: who is at risk, what can happen, how to protect and when to see a dermatologist. (Odia version)
-
-### Sun 28 Feb 2027, 19:00 — auto-20261212-155-facials-cure-acne
+### Sun 28 Feb 2027, 14:30 — auto-20261212-155-facials-cure-acne
 
 _carousel × 3_
 
@@ -4499,7 +4481,7 @@ _carousel × 3_
 
 - Alt text: Myth vs fact carousel: Salon facials cure acne. Fact: facials do not treat the causes of acne and can make inflamed acne worse.
 
-### Sun 28 Feb 2027, 19:00 — auto-20261212-155-facials-cure-acne+odia
+### Sun 28 Feb 2027, 14:30 — auto-20261212-155-facials-cure-acne+odia
 
 _carousel × 3_
 
@@ -4512,6 +4494,32 @@ _carousel × 3_
 > #acne #facial #acnemyths #mythvsfact #skincare #skincaretips #healthyskin #dermatology #dermatologist #odia
 
 - Alt text: Myth vs fact carousel: Salon facials cure acne. Fact: facials do not treat the causes of acne and can make inflamed acne worse. (Odia version)
+
+### Sun 28 Feb 2027, 19:00 — auto-20261212-156-men-need-moisturiser
+
+_carousel × 3_
+
+<img src="queue/auto-20261212-156-men-need-moisturiser/1.jpg" width="320" alt="auto-20261212-156-men-need-moisturiser">
+
+> Many men skip moisturiser, but shaving, sun and winter air leave the face dry, tight and flaky. A simple fragrance-free moisturiser after washing and shaving makes a real difference. Skincare for men can stay short: cleanse, moisturise and protect from the sun.
+> 
+> #mensskincare #dryskin #shaving #skincareroutine #skincare #skincaretips #healthyskin #dermatology #dermatologist
+
+- Alt text: Skin tip carousel: Men need moisturiser too. Photograph of a razor, a moisturiser tube and a folded towel on a shelf.
+
+### Sun 28 Feb 2027, 19:00 — auto-20261212-156-men-need-moisturiser+odia
+
+_carousel × 3_
+
+<img src="queue/auto-20261212-156-men-need-moisturiser%2Bodia/1.jpg" width="320" alt="auto-20261212-156-men-need-moisturiser+odia">
+
+> ପୁରୁଷମାନେ ମଧ୍ୟ ଧୋଇବା ଓ ସେଭ୍ ପରେ ମଏଶ୍ଚରାଇଜର ଲଗାନ୍ତୁ।
+> 
+> Many men skip moisturiser, but shaving, sun and winter air leave the face dry, tight and flaky. A simple fragrance-free moisturiser after washing and shaving makes a real difference. Skincare for men can stay short: cleanse, moisturise and protect from the sun.
+> 
+> #mensskincare #dryskin #shaving #skincareroutine #skincare #skincaretips #healthyskin #dermatology #dermatologist #odia
+
+- Alt text: Skin tip carousel: Men need moisturiser too. Photograph of a razor, a moisturiser tube and a folded towel on a shelf. (Odia version)
 
 ### Mon 01 Mar 2027, 10:30 — 2027-02-28-2000-reel-sun-protection-beyond-cream.mp4
 
@@ -4531,33 +4539,7 @@ _reel_
 
 - Held until 28 Feb 2027 20:00
 
-### Mon 01 Mar 2027, 14:30 — auto-20261212-156-men-need-moisturiser
-
-_carousel × 3_
-
-<img src="queue/auto-20261212-156-men-need-moisturiser/1.jpg" width="320" alt="auto-20261212-156-men-need-moisturiser">
-
-> Many men skip moisturiser, but shaving, sun and winter air leave the face dry, tight and flaky. A simple fragrance-free moisturiser after washing and shaving makes a real difference. Skincare for men can stay short: cleanse, moisturise and protect from the sun.
-> 
-> #mensskincare #dryskin #shaving #skincareroutine #skincare #skincaretips #healthyskin #dermatology #dermatologist
-
-- Alt text: Skin tip carousel: Men need moisturiser too. Photograph of a razor, a moisturiser tube and a folded towel on a shelf.
-
-### Mon 01 Mar 2027, 14:30 — auto-20261212-156-men-need-moisturiser+odia
-
-_carousel × 3_
-
-<img src="queue/auto-20261212-156-men-need-moisturiser%2Bodia/1.jpg" width="320" alt="auto-20261212-156-men-need-moisturiser+odia">
-
-> ପୁରୁଷମାନେ ମଧ୍ୟ ଧୋଇବା ଓ ସେଭ୍ ପରେ ମଏଶ୍ଚରାଇଜର ଲଗାନ୍ତୁ।
-> 
-> Many men skip moisturiser, but shaving, sun and winter air leave the face dry, tight and flaky. A simple fragrance-free moisturiser after washing and shaving makes a real difference. Skincare for men can stay short: cleanse, moisturise and protect from the sun.
-> 
-> #mensskincare #dryskin #shaving #skincareroutine #skincare #skincaretips #healthyskin #dermatology #dermatologist #odia
-
-- Alt text: Skin tip carousel: Men need moisturiser too. Photograph of a razor, a moisturiser tube and a folded towel on a shelf. (Odia version)
-
-### Mon 01 Mar 2027, 19:00 — auto-20261212-157-skin-and-mind
+### Mon 01 Mar 2027, 14:30 — auto-20261212-157-skin-and-mind
 
 _carousel × 5_
 
@@ -4569,7 +4551,7 @@ _carousel × 5_
 
 - Alt text: Five-slide explainer on skin conditions and mood: why it affects mood, the two-way link, what helps and when to seek help.
 
-### Mon 01 Mar 2027, 19:00 — auto-20261212-157-skin-and-mind+odia
+### Mon 01 Mar 2027, 14:30 — auto-20261212-157-skin-and-mind+odia
 
 _carousel × 5_
 
@@ -4582,6 +4564,32 @@ _carousel × 5_
 > #skinandmind #mentalhealth #psoriasis #vitiligo #skincare #skincaretips #healthyskin #dermatology #dermatologist #odia
 
 - Alt text: Five-slide explainer on skin conditions and mood: why it affects mood, the two-way link, what helps and when to seek help. (Odia version)
+
+### Mon 01 Mar 2027, 19:00 — auto-20261212-158-neem-paste-caution
+
+_carousel × 3_
+
+<img src="queue/auto-20261212-158-neem-paste-caution/1.jpg" width="320" alt="auto-20261212-158-neem-paste-caution">
+
+> Many homes reach for leaf pastes, spices or powders when someone gets a cut, burn or rash. On broken skin these can carry dirt and bacteria or cause an allergy. Clean the wound with clean water and cover it with a simple sterile dressing. See a doctor for wounds that are deep or look infected.
+> 
+> #woundcare #firstaid #burns #skinsafety #skincare #skincaretips #healthyskin #dermatology #dermatologist
+
+- Alt text: Skin tip carousel: Keep broken skin clean. Photograph of sterile gauze, dressings and a bowl of clean water on a tray.
+
+### Mon 01 Mar 2027, 19:00 — auto-20261212-158-neem-paste-caution+odia
+
+_carousel × 3_
+
+<img src="queue/auto-20261212-158-neem-paste-caution%2Bodia/1.jpg" width="320" alt="auto-20261212-158-neem-paste-caution+odia">
+
+> କ୍ଷତ ଉପରେ ଜଡ଼ିବୁଟି ପେଷ୍ଟ ନୁହେଁ, ସଫା ପାଣି ଓ ସଫା ଡ୍ରେସିଂ ବ୍ୟବହାର କରନ୍ତୁ।
+> 
+> Many homes reach for leaf pastes, spices or powders when someone gets a cut, burn or rash. On broken skin these can carry dirt and bacteria or cause an allergy. Clean the wound with clean water and cover it with a simple sterile dressing. See a doctor for wounds that are deep or look infected.
+> 
+> #woundcare #firstaid #burns #skinsafety #skincare #skincaretips #healthyskin #dermatology #dermatologist #odia
+
+- Alt text: Skin tip carousel: Keep broken skin clean. Photograph of sterile gauze, dressings and a bowl of clean water on a tray. (Odia version)
 
 ### Tue 02 Mar 2027, 10:30 — 2027-03-01-2000-reel-dark-lips.mp4
 
@@ -4601,33 +4609,7 @@ _reel_
 
 - Held until 01 Mar 2027 20:00
 
-### Tue 02 Mar 2027, 14:30 — auto-20261212-158-neem-paste-caution
-
-_carousel × 3_
-
-<img src="queue/auto-20261212-158-neem-paste-caution/1.jpg" width="320" alt="auto-20261212-158-neem-paste-caution">
-
-> Many homes reach for leaf pastes, spices or powders when someone gets a cut, burn or rash. On broken skin these can carry dirt and bacteria or cause an allergy. Clean the wound with clean water and cover it with a simple sterile dressing. See a doctor for wounds that are deep or look infected.
-> 
-> #woundcare #firstaid #burns #skinsafety #skincare #skincaretips #healthyskin #dermatology #dermatologist
-
-- Alt text: Skin tip carousel: Keep broken skin clean. Photograph of sterile gauze, dressings and a bowl of clean water on a tray.
-
-### Tue 02 Mar 2027, 14:30 — auto-20261212-158-neem-paste-caution+odia
-
-_carousel × 3_
-
-<img src="queue/auto-20261212-158-neem-paste-caution%2Bodia/1.jpg" width="320" alt="auto-20261212-158-neem-paste-caution+odia">
-
-> କ୍ଷତ ଉପରେ ଜଡ଼ିବୁଟି ପେଷ୍ଟ ନୁହେଁ, ସଫା ପାଣି ଓ ସଫା ଡ୍ରେସିଂ ବ୍ୟବହାର କରନ୍ତୁ।
-> 
-> Many homes reach for leaf pastes, spices or powders when someone gets a cut, burn or rash. On broken skin these can carry dirt and bacteria or cause an allergy. Clean the wound with clean water and cover it with a simple sterile dressing. See a doctor for wounds that are deep or look infected.
-> 
-> #woundcare #firstaid #burns #skinsafety #skincare #skincaretips #healthyskin #dermatology #dermatologist #odia
-
-- Alt text: Skin tip carousel: Keep broken skin clean. Photograph of sterile gauze, dressings and a bowl of clean water on a tray. (Odia version)
-
-### Tue 02 Mar 2027, 19:00 — auto-20261212-159-fungal-poor-hygiene
+### Tue 02 Mar 2027, 14:30 — auto-20261212-159-fungal-poor-hygiene
 
 _carousel × 3_
 
@@ -4639,7 +4621,7 @@ _carousel × 3_
 
 - Alt text: Myth vs fact carousel: Fungal infections come only from poor hygiene. Fact: they are very common in hot, humid places even in people who bathe daily.
 
-### Tue 02 Mar 2027, 19:00 — auto-20261212-159-fungal-poor-hygiene+odia
+### Tue 02 Mar 2027, 14:30 — auto-20261212-159-fungal-poor-hygiene+odia
 
 _carousel × 3_
 
@@ -4652,6 +4634,32 @@ _carousel × 3_
 > #fungalinfection #ringworm #tinea #mythvsfact #skincare #skincaretips #healthyskin #dermatology #dermatologist #odia
 
 - Alt text: Myth vs fact carousel: Fungal infections come only from poor hygiene. Fact: they are very common in hot, humid places even in people who bathe daily. (Odia version)
+
+### Tue 02 Mar 2027, 19:00 — auto-20261212-160-hair-dye-allergy
+
+_carousel × 5_
+
+<img src="queue/auto-20261212-160-hair-dye-allergy/1.jpg" width="320" alt="auto-20261212-160-hair-dye-allergy">
+
+> Some people develop an allergy to an ingredient found in many hair dyes, leading to itching, redness and swelling of the scalp, face and eyelids. The reaction can be severe and may get worse with each use. Swipe through for what happens, what to do at once and how the cause is found. A dermatologist can confirm the allergy with patch testing and advise safer options.
+> 
+> #hairdyeallergy #hairdye #contactdermatitis #skinallergy #skincare #skincaretips #healthyskin #dermatology #dermatologist
+
+- Alt text: Five-slide explainer on hair dye allergy: what happens, what to do at once, finding the cause and when to see a dermatologist.
+
+### Tue 02 Mar 2027, 19:00 — auto-20261212-160-hair-dye-allergy+odia
+
+_carousel × 5_
+
+<img src="queue/auto-20261212-160-hair-dye-allergy%2Bodia/1.jpg" width="320" alt="auto-20261212-160-hair-dye-allergy+odia">
+
+> ହେୟାର ଡାଇ ଆଲର୍ଜି: ରଙ୍ଗ ପରେ ମୁହଁ ଫୁଲିବା
+> 
+> Some people develop an allergy to an ingredient found in many hair dyes, leading to itching, redness and swelling of the scalp, face and eyelids. The reaction can be severe and may get worse with each use. Swipe through for what happens, what to do at once and how the cause is found. A dermatologist can confirm the allergy with patch testing and advise safer options.
+> 
+> #hairdyeallergy #hairdye #contactdermatitis #skinallergy #skincare #skincaretips #healthyskin #dermatology #dermatologist #odia
+
+- Alt text: Five-slide explainer on hair dye allergy: what happens, what to do at once, finding the cause and when to see a dermatologist. (Odia version)
 
 ### Wed 03 Mar 2027, 10:30 — 2027-03-02-2000-reel-medicines-and-sun.mp4
 
@@ -4671,33 +4679,7 @@ _reel_
 
 - Held until 02 Mar 2027 20:00
 
-### Wed 03 Mar 2027, 14:30 — auto-20261212-160-hair-dye-allergy
-
-_carousel × 5_
-
-<img src="queue/auto-20261212-160-hair-dye-allergy/1.jpg" width="320" alt="auto-20261212-160-hair-dye-allergy">
-
-> Some people develop an allergy to an ingredient found in many hair dyes, leading to itching, redness and swelling of the scalp, face and eyelids. The reaction can be severe and may get worse with each use. Swipe through for what happens, what to do at once and how the cause is found. A dermatologist can confirm the allergy with patch testing and advise safer options.
-> 
-> #hairdyeallergy #hairdye #contactdermatitis #skinallergy #skincare #skincaretips #healthyskin #dermatology #dermatologist
-
-- Alt text: Five-slide explainer on hair dye allergy: what happens, what to do at once, finding the cause and when to see a dermatologist.
-
-### Wed 03 Mar 2027, 14:30 — auto-20261212-160-hair-dye-allergy+odia
-
-_carousel × 5_
-
-<img src="queue/auto-20261212-160-hair-dye-allergy%2Bodia/1.jpg" width="320" alt="auto-20261212-160-hair-dye-allergy+odia">
-
-> ହେୟାର ଡାଇ ଆଲର୍ଜି: ରଙ୍ଗ ପରେ ମୁହଁ ଫୁଲିବା
-> 
-> Some people develop an allergy to an ingredient found in many hair dyes, leading to itching, redness and swelling of the scalp, face and eyelids. The reaction can be severe and may get worse with each use. Swipe through for what happens, what to do at once and how the cause is found. A dermatologist can confirm the allergy with patch testing and advise safer options.
-> 
-> #hairdyeallergy #hairdye #contactdermatitis #skinallergy #skincare #skincaretips #healthyskin #dermatology #dermatologist #odia
-
-- Alt text: Five-slide explainer on hair dye allergy: what happens, what to do at once, finding the cause and when to see a dermatologist. (Odia version)
-
-### Wed 03 Mar 2027, 19:00 — auto-20261212-161-dont-pop-blisters
+### Wed 03 Mar 2027, 14:30 — auto-20261212-161-dont-pop-blisters
 
 _carousel × 3_
 
@@ -4709,7 +4691,7 @@ _carousel × 3_
 
 - Alt text: Skin tip carousel: Leave the blister roof on. Photograph of new leather sandals beside soft blister pads.
 
-### Wed 03 Mar 2027, 19:00 — auto-20261212-161-dont-pop-blisters+odia
+### Wed 03 Mar 2027, 14:30 — auto-20261212-161-dont-pop-blisters+odia
 
 _carousel × 3_
 
@@ -4722,6 +4704,32 @@ _carousel × 3_
 > #blisters #footcare #firstaid #skinhealth #skincare #skincaretips #healthyskin #dermatology #dermatologist #odia
 
 - Alt text: Skin tip carousel: Leave the blister roof on. Photograph of new leather sandals beside soft blister pads. (Odia version)
+
+### Wed 03 Mar 2027, 19:00 — auto-20261212-162-warts-from-frogs
+
+_carousel × 3_
+
+<img src="queue/auto-20261212-162-warts-from-frogs/1.jpg" width="320" alt="auto-20261212-162-warts-from-frogs">
+
+> Frogs have rough, bumpy skin, but they do not cause warts. Warts come from the human papillomavirus, which spreads between people and through shared surfaces like bathroom floors. They are more common in children and where the skin has small cuts. A dermatologist can advise on treatment.
+> 
+> #warts #hpv #skinmyths #mythvsfact #skincare #skincaretips #healthyskin #dermatology #dermatologist
+
+- Alt text: Myth vs fact carousel: Touching frogs gives you warts. Fact: warts are caused by human papillomavirus, not by frogs.
+
+### Wed 03 Mar 2027, 19:00 — auto-20261212-162-warts-from-frogs+odia
+
+_carousel × 3_
+
+<img src="queue/auto-20261212-162-warts-from-frogs%2Bodia/1.jpg" width="320" alt="auto-20261212-162-warts-from-frogs+odia">
+
+> ବେଙ୍ଗ ଛୁଇଁଲେ ଆଞ୍ଚିଲି ହୁଏ ନାହିଁ, ଏହା ଏକ ଭାଇରସ୍‌ରୁ ହୁଏ।
+> 
+> Frogs have rough, bumpy skin, but they do not cause warts. Warts come from the human papillomavirus, which spreads between people and through shared surfaces like bathroom floors. They are more common in children and where the skin has small cuts. A dermatologist can advise on treatment.
+> 
+> #warts #hpv #skinmyths #mythvsfact #skincare #skincaretips #healthyskin #dermatology #dermatologist #odia
+
+- Alt text: Myth vs fact carousel: Touching frogs gives you warts. Fact: warts are caused by human papillomavirus, not by frogs. (Odia version)
 
 ### Thu 04 Mar 2027, 10:30 — 2027-03-03-2000-reel-children-in-the-sun.mp4
 
@@ -4741,33 +4749,7 @@ _reel_
 
 - Held until 03 Mar 2027 20:00
 
-### Thu 04 Mar 2027, 14:30 — auto-20261212-162-warts-from-frogs
-
-_carousel × 3_
-
-<img src="queue/auto-20261212-162-warts-from-frogs/1.jpg" width="320" alt="auto-20261212-162-warts-from-frogs">
-
-> Frogs have rough, bumpy skin, but they do not cause warts. Warts come from the human papillomavirus, which spreads between people and through shared surfaces like bathroom floors. They are more common in children and where the skin has small cuts. A dermatologist can advise on treatment.
-> 
-> #warts #hpv #skinmyths #mythvsfact #skincare #skincaretips #healthyskin #dermatology #dermatologist
-
-- Alt text: Myth vs fact carousel: Touching frogs gives you warts. Fact: warts are caused by human papillomavirus, not by frogs.
-
-### Thu 04 Mar 2027, 14:30 — auto-20261212-162-warts-from-frogs+odia
-
-_carousel × 3_
-
-<img src="queue/auto-20261212-162-warts-from-frogs%2Bodia/1.jpg" width="320" alt="auto-20261212-162-warts-from-frogs+odia">
-
-> ବେଙ୍ଗ ଛୁଇଁଲେ ଆଞ୍ଚିଲି ହୁଏ ନାହିଁ, ଏହା ଏକ ଭାଇରସ୍‌ରୁ ହୁଏ।
-> 
-> Frogs have rough, bumpy skin, but they do not cause warts. Warts come from the human papillomavirus, which spreads between people and through shared surfaces like bathroom floors. They are more common in children and where the skin has small cuts. A dermatologist can advise on treatment.
-> 
-> #warts #hpv #skinmyths #mythvsfact #skincare #skincaretips #healthyskin #dermatology #dermatologist #odia
-
-- Alt text: Myth vs fact carousel: Touching frogs gives you warts. Fact: warts are caused by human papillomavirus, not by frogs. (Odia version)
-
-### Thu 04 Mar 2027, 19:00 — auto-20261212-163-filaria-leg-care
+### Thu 04 Mar 2027, 14:30 — auto-20261212-163-filaria-leg-care
 
 _carousel × 5_
 
@@ -4779,7 +4761,7 @@ _carousel × 5_
 
 - Alt text: Five-slide explainer on daily skin care for a leg swollen by filaria: washing and drying, skin care, movement and warning signs.
 
-### Thu 04 Mar 2027, 19:00 — auto-20261212-163-filaria-leg-care+odia
+### Thu 04 Mar 2027, 14:30 — auto-20261212-163-filaria-leg-care+odia
 
 _carousel × 5_
 
@@ -4792,6 +4774,32 @@ _carousel × 5_
 > #filaria #lymphaticfilariasis #legcare #footcare #skincare #skincaretips #healthyskin #dermatology #dermatologist #odia
 
 - Alt text: Five-slide explainer on daily skin care for a leg swollen by filaria: washing and drying, skin care, movement and warning signs. (Odia version)
+
+### Thu 04 Mar 2027, 19:00 — auto-20261212-164-non-comedogenic-label
+
+_carousel × 3_
+
+<img src="queue/auto-20261212-164-non-comedogenic-label/1.jpg" width="320" alt="auto-20261212-164-non-comedogenic-label">
+
+> Non-comedogenic on a label means the product is formulated to be less likely to clog pores, which helps if you have acne-prone skin. It is not a guarantee, because every skin reacts differently. Try one new product at a time and watch your skin for a few weeks. A dermatologist can help if breakouts continue.
+> 
+> #noncomedogenic #acneproneskin #skincarelabels #acne #skincare #skincaretips #healthyskin #dermatology #dermatologist
+
+- Alt text: Skin tip carousel: Read the label. Photograph of a plain moisturiser bottle beside a magnifying glass.
+
+### Thu 04 Mar 2027, 19:00 — auto-20261212-164-non-comedogenic-label+odia
+
+_carousel × 3_
+
+<img src="queue/auto-20261212-164-non-comedogenic-label%2Bodia/1.jpg" width="320" alt="auto-20261212-164-non-comedogenic-label+odia">
+
+> ନନ୍-କମେଡୋଜେନିକ୍ ମାନେ ରୋମକୂପ ବନ୍ଦ କରିବାର ସମ୍ଭାବନା କମ୍, କିନ୍ତୁ ନିଶ୍ଚିତ ନୁହେଁ।
+> 
+> Non-comedogenic on a label means the product is formulated to be less likely to clog pores, which helps if you have acne-prone skin. It is not a guarantee, because every skin reacts differently. Try one new product at a time and watch your skin for a few weeks. A dermatologist can help if breakouts continue.
+> 
+> #noncomedogenic #acneproneskin #skincarelabels #acne #skincare #skincaretips #healthyskin #dermatology #dermatologist #odia
+
+- Alt text: Skin tip carousel: Read the label. Photograph of a plain moisturiser bottle beside a magnifying glass. (Odia version)
 
 ### Fri 05 Mar 2027, 10:30 — 2027-03-04-2000-reel-sweaty-smelly-feet.mp4
 
@@ -4811,33 +4819,7 @@ _reel_
 
 - Held until 04 Mar 2027 20:00
 
-### Fri 05 Mar 2027, 14:30 — auto-20261212-164-non-comedogenic-label
-
-_carousel × 3_
-
-<img src="queue/auto-20261212-164-non-comedogenic-label/1.jpg" width="320" alt="auto-20261212-164-non-comedogenic-label">
-
-> Non-comedogenic on a label means the product is formulated to be less likely to clog pores, which helps if you have acne-prone skin. It is not a guarantee, because every skin reacts differently. Try one new product at a time and watch your skin for a few weeks. A dermatologist can help if breakouts continue.
-> 
-> #noncomedogenic #acneproneskin #skincarelabels #acne #skincare #skincaretips #healthyskin #dermatology #dermatologist
-
-- Alt text: Skin tip carousel: Read the label. Photograph of a plain moisturiser bottle beside a magnifying glass.
-
-### Fri 05 Mar 2027, 14:30 — auto-20261212-164-non-comedogenic-label+odia
-
-_carousel × 3_
-
-<img src="queue/auto-20261212-164-non-comedogenic-label%2Bodia/1.jpg" width="320" alt="auto-20261212-164-non-comedogenic-label+odia">
-
-> ନନ୍-କମେଡୋଜେନିକ୍ ମାନେ ରୋମକୂପ ବନ୍ଦ କରିବାର ସମ୍ଭାବନା କମ୍, କିନ୍ତୁ ନିଶ୍ଚିତ ନୁହେଁ।
-> 
-> Non-comedogenic on a label means the product is formulated to be less likely to clog pores, which helps if you have acne-prone skin. It is not a guarantee, because every skin reacts differently. Try one new product at a time and watch your skin for a few weeks. A dermatologist can help if breakouts continue.
-> 
-> #noncomedogenic #acneproneskin #skincarelabels #acne #skincare #skincaretips #healthyskin #dermatology #dermatologist #odia
-
-- Alt text: Skin tip carousel: Read the label. Photograph of a plain moisturiser bottle beside a magnifying glass. (Odia version)
-
-### Fri 05 Mar 2027, 19:00 — auto-20261212-165-shaving-prep
+### Fri 05 Mar 2027, 14:30 — auto-20261212-165-shaving-prep
 
 _carousel × 3_
 
@@ -4849,7 +4831,7 @@ _carousel × 3_
 
 - Alt text: Skin tip carousel: Soften the beard first. Photograph of a razor, a shaving brush and a bowl of warm foamy water.
 
-### Fri 05 Mar 2027, 19:00 — auto-20261212-165-shaving-prep+odia
+### Fri 05 Mar 2027, 14:30 — auto-20261212-165-shaving-prep+odia
 
 _carousel × 3_
 
@@ -4862,6 +4844,32 @@ _carousel × 3_
 > #shaving #razorburn #mensskincare #beardcare #skincare #skincaretips #healthyskin #dermatology #dermatologist #odia
 
 - Alt text: Skin tip carousel: Soften the beard first. Photograph of a razor, a shaving brush and a bowl of warm foamy water. (Odia version)
+
+### Fri 05 Mar 2027, 19:00 — auto-20261212-166-phototherapy-explained
+
+_carousel × 5_
+
+<img src="queue/auto-20261212-166-phototherapy-explained/1.jpg" width="320" alt="auto-20261212-166-phototherapy-explained">
+
+> Phototherapy uses measured doses of a specific type of ultraviolet light, given in a clinic, to treat conditions such as psoriasis, vitiligo and some eczema. It is carefully controlled and is not the same as sitting in the sun. Swipe through for what it is, how often it is given and how it differs from sunbathing. A dermatologist decides whether it suits you and how many sessions you need.
+> 
+> #phototherapy #psoriasis #vitiligo #eczema #skincare #skincaretips #healthyskin #dermatology #dermatologist
+
+- Alt text: Five-slide explainer on phototherapy: what it is, how often it is given, how it differs from sunbathing and suitability.
+
+### Fri 05 Mar 2027, 19:00 — auto-20261212-166-phototherapy-explained+odia
+
+_carousel × 5_
+
+<img src="queue/auto-20261212-166-phototherapy-explained%2Bodia/1.jpg" width="320" alt="auto-20261212-166-phototherapy-explained+odia">
+
+> ଫୋଟୋଥେରାପି: ଆଲୋକ ଚିକିତ୍ସା ବୁଝନ୍ତୁ
+> 
+> Phototherapy uses measured doses of a specific type of ultraviolet light, given in a clinic, to treat conditions such as psoriasis, vitiligo and some eczema. It is carefully controlled and is not the same as sitting in the sun. Swipe through for what it is, how often it is given and how it differs from sunbathing. A dermatologist decides whether it suits you and how many sessions you need.
+> 
+> #phototherapy #psoriasis #vitiligo #eczema #skincare #skincaretips #healthyskin #dermatology #dermatologist #odia
+
+- Alt text: Five-slide explainer on phototherapy: what it is, how often it is given, how it differs from sunbathing and suitability. (Odia version)
 
 ### Sat 06 Mar 2027, 10:30 — 2027-03-05-2000-reel-underarm-care-summer.mp4
 
@@ -4881,33 +4889,7 @@ _reel_
 
 - Held until 05 Mar 2027 20:00
 
-### Sat 06 Mar 2027, 14:30 — auto-20261212-166-phototherapy-explained
-
-_carousel × 5_
-
-<img src="queue/auto-20261212-166-phototherapy-explained/1.jpg" width="320" alt="auto-20261212-166-phototherapy-explained">
-
-> Phototherapy uses measured doses of a specific type of ultraviolet light, given in a clinic, to treat conditions such as psoriasis, vitiligo and some eczema. It is carefully controlled and is not the same as sitting in the sun. Swipe through for what it is, how often it is given and how it differs from sunbathing. A dermatologist decides whether it suits you and how many sessions you need.
-> 
-> #phototherapy #psoriasis #vitiligo #eczema #skincare #skincaretips #healthyskin #dermatology #dermatologist
-
-- Alt text: Five-slide explainer on phototherapy: what it is, how often it is given, how it differs from sunbathing and suitability.
-
-### Sat 06 Mar 2027, 14:30 — auto-20261212-166-phototherapy-explained+odia
-
-_carousel × 5_
-
-<img src="queue/auto-20261212-166-phototherapy-explained%2Bodia/1.jpg" width="320" alt="auto-20261212-166-phototherapy-explained+odia">
-
-> ଫୋଟୋଥେରାପି: ଆଲୋକ ଚିକିତ୍ସା ବୁଝନ୍ତୁ
-> 
-> Phototherapy uses measured doses of a specific type of ultraviolet light, given in a clinic, to treat conditions such as psoriasis, vitiligo and some eczema. It is carefully controlled and is not the same as sitting in the sun. Swipe through for what it is, how often it is given and how it differs from sunbathing. A dermatologist decides whether it suits you and how many sessions you need.
-> 
-> #phototherapy #psoriasis #vitiligo #eczema #skincare #skincaretips #healthyskin #dermatology #dermatologist #odia
-
-- Alt text: Five-slide explainer on phototherapy: what it is, how often it is given, how it differs from sunbathing and suitability. (Odia version)
-
-### Sat 06 Mar 2027, 19:00 — auto-20261212-167-aloe-cures-all
+### Sat 06 Mar 2027, 14:30 — auto-20261212-167-aloe-cures-all
 
 _carousel × 3_
 
@@ -4919,7 +4901,7 @@ _carousel × 3_
 
 - Alt text: Myth vs fact carousel: Aloe vera heals every skin problem. Fact: it can soothe mild sunburn and dryness but does not cure skin conditions.
 
-### Sat 06 Mar 2027, 19:00 — auto-20261212-167-aloe-cures-all+odia
+### Sat 06 Mar 2027, 14:30 — auto-20261212-167-aloe-cures-all+odia
 
 _carousel × 3_
 
@@ -4932,6 +4914,32 @@ _carousel × 3_
 > #aloevera #homeremedies #skinmyths #mythvsfact #skincare #skincaretips #healthyskin #dermatology #dermatologist #odia
 
 - Alt text: Myth vs fact carousel: Aloe vera heals every skin problem. Fact: it can soothe mild sunburn and dryness but does not cure skin conditions. (Odia version)
+
+### Sat 06 Mar 2027, 19:00 — auto-20261212-168-vitamin-supplements-ask
+
+_carousel × 3_
+
+<img src="queue/auto-20261212-168-vitamin-supplements-ask/1.jpg" width="320" alt="auto-20261212-168-vitamin-supplements-ask">
+
+> Many hair and skin supplements contain high doses of vitamins or minerals that are not needed if you are not deficient, and some can interfere with blood test results. Ask your doctor before taking them, especially in pregnancy. A balanced diet covers most needs, and a dermatologist can check whether hair fall has a cause that needs treatment.
+> 
+> #supplements #hairvitamins #hairfall #nutrition #skincare #skincaretips #healthyskin #dermatology #dermatologist
+
+- Alt text: Skin tip carousel: Ask before taking supplements. Photograph of plain capsules in a dish beside a glass of water and fresh fruit.
+
+### Sat 06 Mar 2027, 19:00 — auto-20261212-168-vitamin-supplements-ask+odia
+
+_carousel × 3_
+
+<img src="queue/auto-20261212-168-vitamin-supplements-ask%2Bodia/1.jpg" width="320" alt="auto-20261212-168-vitamin-supplements-ask+odia">
+
+> ଚର୍ମ ଓ କେଶ ପାଇଁ ସପ୍ଲିମେଣ୍ଟ ନେବା ପୂର୍ବରୁ ଡାକ୍ତରଙ୍କୁ ପଚାରନ୍ତୁ।
+> 
+> Many hair and skin supplements contain high doses of vitamins or minerals that are not needed if you are not deficient, and some can interfere with blood test results. Ask your doctor before taking them, especially in pregnancy. A balanced diet covers most needs, and a dermatologist can check whether hair fall has a cause that needs treatment.
+> 
+> #supplements #hairvitamins #hairfall #nutrition #skincare #skincaretips #healthyskin #dermatology #dermatologist #odia
+
+- Alt text: Skin tip carousel: Ask before taking supplements. Photograph of plain capsules in a dish beside a glass of water and fresh fruit. (Odia version)
 
 ### Sun 07 Mar 2027, 10:30 — 2027-03-06-2000-reel-white-patches-in-summer.mp4
 
@@ -4951,33 +4959,7 @@ _reel_
 
 - Held until 06 Mar 2027 20:00
 
-### Sun 07 Mar 2027, 14:30 — auto-20261212-168-vitamin-supplements-ask
-
-_carousel × 3_
-
-<img src="queue/auto-20261212-168-vitamin-supplements-ask/1.jpg" width="320" alt="auto-20261212-168-vitamin-supplements-ask">
-
-> Many hair and skin supplements contain high doses of vitamins or minerals that are not needed if you are not deficient, and some can interfere with blood test results. Ask your doctor before taking them, especially in pregnancy. A balanced diet covers most needs, and a dermatologist can check whether hair fall has a cause that needs treatment.
-> 
-> #supplements #hairvitamins #hairfall #nutrition #skincare #skincaretips #healthyskin #dermatology #dermatologist
-
-- Alt text: Skin tip carousel: Ask before taking supplements. Photograph of plain capsules in a dish beside a glass of water and fresh fruit.
-
-### Sun 07 Mar 2027, 14:30 — auto-20261212-168-vitamin-supplements-ask+odia
-
-_carousel × 3_
-
-<img src="queue/auto-20261212-168-vitamin-supplements-ask%2Bodia/1.jpg" width="320" alt="auto-20261212-168-vitamin-supplements-ask+odia">
-
-> ଚର୍ମ ଓ କେଶ ପାଇଁ ସପ୍ଲିମେଣ୍ଟ ନେବା ପୂର୍ବରୁ ଡାକ୍ତରଙ୍କୁ ପଚାରନ୍ତୁ।
-> 
-> Many hair and skin supplements contain high doses of vitamins or minerals that are not needed if you are not deficient, and some can interfere with blood test results. Ask your doctor before taking them, especially in pregnancy. A balanced diet covers most needs, and a dermatologist can check whether hair fall has a cause that needs treatment.
-> 
-> #supplements #hairvitamins #hairfall #nutrition #skincare #skincaretips #healthyskin #dermatology #dermatologist #odia
-
-- Alt text: Skin tip carousel: Ask before taking supplements. Photograph of plain capsules in a dish beside a glass of water and fresh fruit. (Odia version)
-
-### Sun 07 Mar 2027, 19:00 — auto-20261212-169-alopecia-areata
+### Sun 07 Mar 2027, 14:30 — auto-20261212-169-alopecia-areata
 
 _carousel × 5_
 
@@ -4989,7 +4971,7 @@ _carousel × 5_
 
 - Alt text: Five-slide explainer on alopecia areata: what it is, whether it is contagious, how it is treated and when to see a dermatologist.
 
-### Sun 07 Mar 2027, 19:00 — auto-20261212-169-alopecia-areata+odia
+### Sun 07 Mar 2027, 14:30 — auto-20261212-169-alopecia-areata+odia
 
 _carousel × 5_
 
@@ -5002,6 +4984,32 @@ _carousel × 5_
 > #alopeciaareata #hairloss #baldpatch #hairfall #skincare #skincaretips #healthyskin #dermatology #dermatologist #odia
 
 - Alt text: Five-slide explainer on alopecia areata: what it is, whether it is contagious, how it is treated and when to see a dermatologist. (Odia version)
+
+### Sun 07 Mar 2027, 19:00 — auto-20261212-170-waxing-darkens-skin
+
+_carousel × 3_
+
+<img src="queue/auto-20261212-170-waxing-darkens-skin/1.jpg" width="320" alt="auto-20261212-170-waxing-darkens-skin">
+
+> Dark marks after waxing are usually caused by repeated irritation, poor technique or ingrown hairs, not by the wax darkening the skin for good. Gentle technique and proper aftercare reduce the risk. Marks that persist can be treated, so ask a dermatologist rather than trying harsh scrubs or bleaching creams.
+> 
+> #waxing #ingrownhair #darkmarks #mythvsfact #skincare #skincaretips #healthyskin #dermatology #dermatologist
+
+- Alt text: Myth vs fact carousel: Waxing permanently darkens the skin. Fact: irritation or poor technique can leave temporary dark marks that can be treated.
+
+### Sun 07 Mar 2027, 19:00 — auto-20261212-170-waxing-darkens-skin+odia
+
+_carousel × 3_
+
+<img src="queue/auto-20261212-170-waxing-darkens-skin%2Bodia/1.jpg" width="320" alt="auto-20261212-170-waxing-darkens-skin+odia">
+
+> ୱାକ୍ସିଂ ଚର୍ମକୁ ସ୍ଥାୟୀ ଭାବେ କଳା କରେ ନାହିଁ; ଦାଗର ଚିକିତ୍ସା ହୋଇପାରେ।
+> 
+> Dark marks after waxing are usually caused by repeated irritation, poor technique or ingrown hairs, not by the wax darkening the skin for good. Gentle technique and proper aftercare reduce the risk. Marks that persist can be treated, so ask a dermatologist rather than trying harsh scrubs or bleaching creams.
+> 
+> #waxing #ingrownhair #darkmarks #mythvsfact #skincare #skincaretips #healthyskin #dermatology #dermatologist #odia
+
+- Alt text: Myth vs fact carousel: Waxing permanently darkens the skin. Fact: irritation or poor technique can leave temporary dark marks that can be treated. (Odia version)
 
 ### Mon 08 Mar 2027, 10:30 — 2027-03-07-2000-reel-thigh-chafing.mp4
 
@@ -5021,33 +5029,7 @@ _reel_
 
 - Held until 07 Mar 2027 20:00
 
-### Mon 08 Mar 2027, 14:30 — auto-20261212-170-waxing-darkens-skin
-
-_carousel × 3_
-
-<img src="queue/auto-20261212-170-waxing-darkens-skin/1.jpg" width="320" alt="auto-20261212-170-waxing-darkens-skin">
-
-> Dark marks after waxing are usually caused by repeated irritation, poor technique or ingrown hairs, not by the wax darkening the skin for good. Gentle technique and proper aftercare reduce the risk. Marks that persist can be treated, so ask a dermatologist rather than trying harsh scrubs or bleaching creams.
-> 
-> #waxing #ingrownhair #darkmarks #mythvsfact #skincare #skincaretips #healthyskin #dermatology #dermatologist
-
-- Alt text: Myth vs fact carousel: Waxing permanently darkens the skin. Fact: irritation or poor technique can leave temporary dark marks that can be treated.
-
-### Mon 08 Mar 2027, 14:30 — auto-20261212-170-waxing-darkens-skin+odia
-
-_carousel × 3_
-
-<img src="queue/auto-20261212-170-waxing-darkens-skin%2Bodia/1.jpg" width="320" alt="auto-20261212-170-waxing-darkens-skin+odia">
-
-> ୱାକ୍ସିଂ ଚର୍ମକୁ ସ୍ଥାୟୀ ଭାବେ କଳା କରେ ନାହିଁ; ଦାଗର ଚିକିତ୍ସା ହୋଇପାରେ।
-> 
-> Dark marks after waxing are usually caused by repeated irritation, poor technique or ingrown hairs, not by the wax darkening the skin for good. Gentle technique and proper aftercare reduce the risk. Marks that persist can be treated, so ask a dermatologist rather than trying harsh scrubs or bleaching creams.
-> 
-> #waxing #ingrownhair #darkmarks #mythvsfact #skincare #skincaretips #healthyskin #dermatology #dermatologist #odia
-
-- Alt text: Myth vs fact carousel: Waxing permanently darkens the skin. Fact: irritation or poor technique can leave temporary dark marks that can be treated. (Odia version)
-
-### Mon 08 Mar 2027, 19:00 — auto-20261212-171-dermatologist-not-salon
+### Mon 08 Mar 2027, 14:30 — auto-20261212-171-dermatologist-not-salon
 
 _carousel × 3_
 
@@ -5059,7 +5041,7 @@ _carousel × 3_
 
 - Alt text: Skin tip carousel: Get a diagnosis first. Photograph of a stethoscope, a hand mirror and a folded towel on a table.
 
-### Mon 08 Mar 2027, 19:00 — auto-20261212-171-dermatologist-not-salon+odia
+### Mon 08 Mar 2027, 14:30 — auto-20261212-171-dermatologist-not-salon+odia
 
 _carousel × 3_
 
@@ -5072,6 +5054,32 @@ _carousel × 3_
 > #dermatologist #skinproblems #salon #skinhealth #skincare #skincaretips #healthyskin #dermatology #dermatologist #odia
 
 - Alt text: Skin tip carousel: Get a diagnosis first. Photograph of a stethoscope, a hand mirror and a folded towel on a table. (Odia version)
+
+### Mon 08 Mar 2027, 19:00 — auto-20261212-172-ringworm-full-course
+
+_carousel × 5_
+
+<img src="queue/auto-20261212-172-ringworm-full-course/1.jpg" width="320" alt="auto-20261212-172-ringworm-full-course">
+
+> Ringworm often seems to clear within days, which is why so many people stop the cream too early and see it return. Apply the antifungal over the patch and a little beyond, keep going for the full period advised, and treat affected family members together. Swipe through for how to make treatment work. A dermatologist can decide whether you need tablets.
+> 
+> #ringworm #fungalinfection #tineacorporis #itchyskin #skincare #skincaretips #healthyskin #dermatology #dermatologist
+
+- Alt text: Five-slide explainer on ringworm treatment: why it returns, how to apply the cream, protecting the family and suitability.
+
+### Mon 08 Mar 2027, 19:00 — auto-20261212-172-ringworm-full-course+odia
+
+_carousel × 5_
+
+<img src="queue/auto-20261212-172-ringworm-full-course%2Bodia/1.jpg" width="320" alt="auto-20261212-172-ringworm-full-course+odia">
+
+> ଦାଦ୍: ପୂରା କୋର୍ସ ଶେଷ କରନ୍ତୁ
+> 
+> Ringworm often seems to clear within days, which is why so many people stop the cream too early and see it return. Apply the antifungal over the patch and a little beyond, keep going for the full period advised, and treat affected family members together. Swipe through for how to make treatment work. A dermatologist can decide whether you need tablets.
+> 
+> #ringworm #fungalinfection #tineacorporis #itchyskin #skincare #skincaretips #healthyskin #dermatology #dermatologist #odia
+
+- Alt text: Five-slide explainer on ringworm treatment: why it returns, how to apply the cream, protecting the family and suitability. (Odia version)
 
 ### Tue 09 Mar 2027, 10:30 — 2027-03-08-2000-reel-summer-skincare-routine.mp4
 
@@ -5091,33 +5099,7 @@ _reel_
 
 - Held until 08 Mar 2027 20:00
 
-### Tue 09 Mar 2027, 14:30 — auto-20261212-172-ringworm-full-course
-
-_carousel × 5_
-
-<img src="queue/auto-20261212-172-ringworm-full-course/1.jpg" width="320" alt="auto-20261212-172-ringworm-full-course">
-
-> Ringworm often seems to clear within days, which is why so many people stop the cream too early and see it return. Apply the antifungal over the patch and a little beyond, keep going for the full period advised, and treat affected family members together. Swipe through for how to make treatment work. A dermatologist can decide whether you need tablets.
-> 
-> #ringworm #fungalinfection #tineacorporis #itchyskin #skincare #skincaretips #healthyskin #dermatology #dermatologist
-
-- Alt text: Five-slide explainer on ringworm treatment: why it returns, how to apply the cream, protecting the family and suitability.
-
-### Tue 09 Mar 2027, 14:30 — auto-20261212-172-ringworm-full-course+odia
-
-_carousel × 5_
-
-<img src="queue/auto-20261212-172-ringworm-full-course%2Bodia/1.jpg" width="320" alt="auto-20261212-172-ringworm-full-course+odia">
-
-> ଦାଦ୍: ପୂରା କୋର୍ସ ଶେଷ କରନ୍ତୁ
-> 
-> Ringworm often seems to clear within days, which is why so many people stop the cream too early and see it return. Apply the antifungal over the patch and a little beyond, keep going for the full period advised, and treat affected family members together. Swipe through for how to make treatment work. A dermatologist can decide whether you need tablets.
-> 
-> #ringworm #fungalinfection #tineacorporis #itchyskin #skincare #skincaretips #healthyskin #dermatology #dermatologist #odia
-
-- Alt text: Five-slide explainer on ringworm treatment: why it returns, how to apply the cream, protecting the family and suitability. (Odia version)
-
-### Tue 09 Mar 2027, 19:00 — auto-20261212-173-gloves-for-dishes
+### Tue 09 Mar 2027, 14:30 — auto-20261212-173-gloves-for-dishes
 
 _carousel × 3_
 
@@ -5129,7 +5111,7 @@ _carousel × 3_
 
 - Alt text: Skin tip carousel: Wear gloves for washing. Photograph of rubber gloves on the edge of a sink beside washed plates.
 
-### Tue 09 Mar 2027, 19:00 — auto-20261212-173-gloves-for-dishes+odia
+### Tue 09 Mar 2027, 14:30 — auto-20261212-173-gloves-for-dishes+odia
 
 _carousel × 3_
 
@@ -5142,6 +5124,32 @@ _carousel × 3_
 > #handcare #dryhands #handeczema #nailcare #skincare #skincaretips #healthyskin #dermatology #dermatologist #odia
 
 - Alt text: Skin tip carousel: Wear gloves for washing. Photograph of rubber gloves on the edge of a sink beside washed plates. (Odia version)
+
+### Tue 09 Mar 2027, 19:00 — auto-20261212-174-dandruff-contagious
+
+_carousel × 3_
+
+<img src="queue/auto-20261212-174-dandruff-contagious/1.jpg" width="320" alt="auto-20261212-174-dandruff-contagious">
+
+> Dandruff and seborrheic dermatitis are linked to a yeast that lives on everyone's skin and to individual skin factors, so you cannot catch them from a comb or a pillow. Scaly patches with hair loss in children are different and may be a fungal infection. A dermatologist can tell them apart.
+> 
+> #dandruff #scalpcare #seborrheicdermatitis #mythvsfact #skincare #skincaretips #healthyskin #dermatology #dermatologist
+
+- Alt text: Myth vs fact carousel: Dandruff spreads from person to person. Fact: it is linked to a yeast everyone has and to your own skin factors.
+
+### Tue 09 Mar 2027, 19:00 — auto-20261212-174-dandruff-contagious+odia
+
+_carousel × 3_
+
+<img src="queue/auto-20261212-174-dandruff-contagious%2Bodia/1.jpg" width="320" alt="auto-20261212-174-dandruff-contagious+odia">
+
+> ରୁସି ଅନ୍ୟଠାରୁ ଲାଗେ ନାହିଁ।
+> 
+> Dandruff and seborrheic dermatitis are linked to a yeast that lives on everyone's skin and to individual skin factors, so you cannot catch them from a comb or a pillow. Scaly patches with hair loss in children are different and may be a fungal infection. A dermatologist can tell them apart.
+> 
+> #dandruff #scalpcare #seborrheicdermatitis #mythvsfact #skincare #skincaretips #healthyskin #dermatology #dermatologist #odia
+
+- Alt text: Myth vs fact carousel: Dandruff spreads from person to person. Fact: it is linked to a yeast everyone has and to your own skin factors. (Odia version)
 
 ### Wed 10 Mar 2027, 10:30 — 2027-03-09-2000-reel-excessive-sweating.mp4
 
@@ -5161,33 +5169,7 @@ _reel_
 
 - Held until 09 Mar 2027 20:00
 
-### Wed 10 Mar 2027, 14:30 — auto-20261212-174-dandruff-contagious
-
-_carousel × 3_
-
-<img src="queue/auto-20261212-174-dandruff-contagious/1.jpg" width="320" alt="auto-20261212-174-dandruff-contagious">
-
-> Dandruff and seborrheic dermatitis are linked to a yeast that lives on everyone's skin and to individual skin factors, so you cannot catch them from a comb or a pillow. Scaly patches with hair loss in children are different and may be a fungal infection. A dermatologist can tell them apart.
-> 
-> #dandruff #scalpcare #seborrheicdermatitis #mythvsfact #skincare #skincaretips #healthyskin #dermatology #dermatologist
-
-- Alt text: Myth vs fact carousel: Dandruff spreads from person to person. Fact: it is linked to a yeast everyone has and to your own skin factors.
-
-### Wed 10 Mar 2027, 14:30 — auto-20261212-174-dandruff-contagious+odia
-
-_carousel × 3_
-
-<img src="queue/auto-20261212-174-dandruff-contagious%2Bodia/1.jpg" width="320" alt="auto-20261212-174-dandruff-contagious+odia">
-
-> ରୁସି ଅନ୍ୟଠାରୁ ଲାଗେ ନାହିଁ।
-> 
-> Dandruff and seborrheic dermatitis are linked to a yeast that lives on everyone's skin and to individual skin factors, so you cannot catch them from a comb or a pillow. Scaly patches with hair loss in children are different and may be a fungal infection. A dermatologist can tell them apart.
-> 
-> #dandruff #scalpcare #seborrheicdermatitis #mythvsfact #skincare #skincaretips #healthyskin #dermatology #dermatologist #odia
-
-- Alt text: Myth vs fact carousel: Dandruff spreads from person to person. Fact: it is linked to a yeast everyone has and to your own skin factors. (Odia version)
-
-### Wed 10 Mar 2027, 19:00 — auto-20261212-175-aha-bha-explained
+### Wed 10 Mar 2027, 14:30 — auto-20261212-175-aha-bha-explained
 
 _carousel × 5_
 
@@ -5199,7 +5181,7 @@ _carousel × 5_
 
 - Alt text: Five-slide explainer on AHA and BHA acids: what AHAs do, what BHA does, safe use and suitability.
 
-### Wed 10 Mar 2027, 19:00 — auto-20261212-175-aha-bha-explained+odia
+### Wed 10 Mar 2027, 14:30 — auto-20261212-175-aha-bha-explained+odia
 
 _carousel × 5_
 
@@ -5212,6 +5194,32 @@ _carousel × 5_
 > #aha #bha #salicylicacid #exfoliation #skincare #skincaretips #healthyskin #dermatology #dermatologist #odia
 
 - Alt text: Five-slide explainer on AHA and BHA acids: what AHAs do, what BHA does, safe use and suitability. (Odia version)
+
+### Wed 10 Mar 2027, 19:00 — auto-20261212-176-hair-removal-cream-test
+
+_carousel × 3_
+
+<img src="queue/auto-20261212-176-hair-removal-cream-test/1.jpg" width="320" alt="auto-20261212-176-hair-removal-cream-test">
+
+> Hair removal creams dissolve hair with chemicals, and the same chemicals can burn or irritate the skin. Test on a small area first, follow the time on the pack exactly and use face-specific products on the face. Never apply them to broken or freshly shaved skin, and see a dermatologist if a rash or burn develops.
+> 
+> #hairremoval #hairremovalcream #sensitiveskin #patchtest #skincare #skincaretips #healthyskin #dermatology #dermatologist
+
+- Alt text: Skin tip carousel: Patch test and time it exactly. Photograph of a plain cream tube and a spatula on a towel.
+
+### Wed 10 Mar 2027, 19:00 — auto-20261212-176-hair-removal-cream-test+odia
+
+_carousel × 3_
+
+<img src="queue/auto-20261212-176-hair-removal-cream-test%2Bodia/1.jpg" width="320" alt="auto-20261212-176-hair-removal-cream-test+odia">
+
+> ହେୟାର ରିମୁଭାଲ୍ କ୍ରିମ୍ ପ୍ରଥମେ ଟେଷ୍ଟ କରି ପ୍ୟାକ୍‌ର ସମୟ ଠିକ୍ ମାନନ୍ତୁ।
+> 
+> Hair removal creams dissolve hair with chemicals, and the same chemicals can burn or irritate the skin. Test on a small area first, follow the time on the pack exactly and use face-specific products on the face. Never apply them to broken or freshly shaved skin, and see a dermatologist if a rash or burn develops.
+> 
+> #hairremoval #hairremovalcream #sensitiveskin #patchtest #skincare #skincaretips #healthyskin #dermatology #dermatologist #odia
+
+- Alt text: Skin tip carousel: Patch test and time it exactly. Photograph of a plain cream tube and a spatula on a towel. (Odia version)
 
 ### Thu 11 Mar 2027, 10:30 — 2027-03-10-2000-reel-boils-in-summer.mp4
 
@@ -5231,33 +5239,7 @@ _reel_
 
 - Held until 10 Mar 2027 20:00
 
-### Thu 11 Mar 2027, 14:30 — auto-20261212-176-hair-removal-cream-test
-
-_carousel × 3_
-
-<img src="queue/auto-20261212-176-hair-removal-cream-test/1.jpg" width="320" alt="auto-20261212-176-hair-removal-cream-test">
-
-> Hair removal creams dissolve hair with chemicals, and the same chemicals can burn or irritate the skin. Test on a small area first, follow the time on the pack exactly and use face-specific products on the face. Never apply them to broken or freshly shaved skin, and see a dermatologist if a rash or burn develops.
-> 
-> #hairremoval #hairremovalcream #sensitiveskin #patchtest #skincare #skincaretips #healthyskin #dermatology #dermatologist
-
-- Alt text: Skin tip carousel: Patch test and time it exactly. Photograph of a plain cream tube and a spatula on a towel.
-
-### Thu 11 Mar 2027, 14:30 — auto-20261212-176-hair-removal-cream-test+odia
-
-_carousel × 3_
-
-<img src="queue/auto-20261212-176-hair-removal-cream-test%2Bodia/1.jpg" width="320" alt="auto-20261212-176-hair-removal-cream-test+odia">
-
-> ହେୟାର ରିମୁଭାଲ୍ କ୍ରିମ୍ ପ୍ରଥମେ ଟେଷ୍ଟ କରି ପ୍ୟାକ୍‌ର ସମୟ ଠିକ୍ ମାନନ୍ତୁ।
-> 
-> Hair removal creams dissolve hair with chemicals, and the same chemicals can burn or irritate the skin. Test on a small area first, follow the time on the pack exactly and use face-specific products on the face. Never apply them to broken or freshly shaved skin, and see a dermatologist if a rash or burn develops.
-> 
-> #hairremoval #hairremovalcream #sensitiveskin #patchtest #skincare #skincaretips #healthyskin #dermatology #dermatologist #odia
-
-- Alt text: Skin tip carousel: Patch test and time it exactly. Photograph of a plain cream tube and a spatula on a towel. (Odia version)
-
-### Thu 11 Mar 2027, 19:00 — auto-20261212-177-baking-soda-brightens
+### Thu 11 Mar 2027, 14:30 — auto-20261212-177-baking-soda-brightens
 
 _carousel × 3_
 
@@ -5269,7 +5251,7 @@ _carousel × 3_
 
 - Alt text: Myth vs fact carousel: Baking soda brightens skin and clears acne. Fact: it is alkaline and damages the skin's protective barrier.
 
-### Thu 11 Mar 2027, 19:00 — auto-20261212-177-baking-soda-brightens+odia
+### Thu 11 Mar 2027, 14:30 — auto-20261212-177-baking-soda-brightens+odia
 
 _carousel × 3_
 
@@ -5282,6 +5264,32 @@ _carousel × 3_
 > #bakingsoda #diyskincare #skinmyths #mythvsfact #skincare #skincaretips #healthyskin #dermatology #dermatologist #odia
 
 - Alt text: Myth vs fact carousel: Baking soda brightens skin and clears acne. Fact: it is alkaline and damages the skin's protective barrier. (Odia version)
+
+### Thu 11 Mar 2027, 19:00 — auto-20261212-178-infantile-hemangioma
+
+_carousel × 5_
+
+<img src="queue/auto-20261212-178-infantile-hemangioma/1.jpg" width="320" alt="auto-20261212-178-infantile-hemangioma">
+
+> A red, raised strawberry mark often appears in a baby's first weeks and can worry new parents. Most of these marks grow for a few months and then slowly fade on their own, but some need early treatment because of where they are or how they behave. Swipe through for what it is, how it changes and when to act. Show any new mark to a doctor early.
+> 
+> #strawberrymark #haemangioma #babyskin #newbornbaby #skincare #skincaretips #healthyskin #dermatology #dermatologist
+
+- Alt text: Five-slide explainer on infantile haemangioma: what it is, how it changes, when early treatment is needed and suitability.
+
+### Thu 11 Mar 2027, 19:00 — auto-20261212-178-infantile-hemangioma+odia
+
+_carousel × 5_
+
+<img src="queue/auto-20261212-178-infantile-hemangioma%2Bodia/1.jpg" width="320" alt="auto-20261212-178-infantile-hemangioma+odia">
+
+> ଶିଶୁର ଲାଲ ଷ୍ଟ୍ରବେରି ଦାଗ: କ'ଣ ଜାଣିବା ଦରକାର
+> 
+> A red, raised strawberry mark often appears in a baby's first weeks and can worry new parents. Most of these marks grow for a few months and then slowly fade on their own, but some need early treatment because of where they are or how they behave. Swipe through for what it is, how it changes and when to act. Show any new mark to a doctor early.
+> 
+> #strawberrymark #haemangioma #babyskin #newbornbaby #skincare #skincaretips #healthyskin #dermatology #dermatologist #odia
+
+- Alt text: Five-slide explainer on infantile haemangioma: what it is, how it changes, when early treatment is needed and suitability. (Odia version)
 
 ### Fri 12 Mar 2027, 10:30 — 2027-03-11-2000-reel-exam-stress-acne.mp4
 
@@ -5301,33 +5309,7 @@ _reel_
 
 - Held until 11 Mar 2027 20:00
 
-### Fri 12 Mar 2027, 14:30 — auto-20261212-178-infantile-hemangioma
-
-_carousel × 5_
-
-<img src="queue/auto-20261212-178-infantile-hemangioma/1.jpg" width="320" alt="auto-20261212-178-infantile-hemangioma">
-
-> A red, raised strawberry mark often appears in a baby's first weeks and can worry new parents. Most of these marks grow for a few months and then slowly fade on their own, but some need early treatment because of where they are or how they behave. Swipe through for what it is, how it changes and when to act. Show any new mark to a doctor early.
-> 
-> #strawberrymark #haemangioma #babyskin #newbornbaby #skincare #skincaretips #healthyskin #dermatology #dermatologist
-
-- Alt text: Five-slide explainer on infantile haemangioma: what it is, how it changes, when early treatment is needed and suitability.
-
-### Fri 12 Mar 2027, 14:30 — auto-20261212-178-infantile-hemangioma+odia
-
-_carousel × 5_
-
-<img src="queue/auto-20261212-178-infantile-hemangioma%2Bodia/1.jpg" width="320" alt="auto-20261212-178-infantile-hemangioma+odia">
-
-> ଶିଶୁର ଲାଲ ଷ୍ଟ୍ରବେରି ଦାଗ: କ'ଣ ଜାଣିବା ଦରକାର
-> 
-> A red, raised strawberry mark often appears in a baby's first weeks and can worry new parents. Most of these marks grow for a few months and then slowly fade on their own, but some need early treatment because of where they are or how they behave. Swipe through for what it is, how it changes and when to act. Show any new mark to a doctor early.
-> 
-> #strawberrymark #haemangioma #babyskin #newbornbaby #skincare #skincaretips #healthyskin #dermatology #dermatologist #odia
-
-- Alt text: Five-slide explainer on infantile haemangioma: what it is, how it changes, when early treatment is needed and suitability. (Odia version)
-
-### Fri 12 Mar 2027, 19:00 — auto-20261212-179-cap-and-umbrella
+### Fri 12 Mar 2027, 14:30 — auto-20261212-179-cap-and-umbrella
 
 _carousel × 3_
 
@@ -5339,7 +5321,7 @@ _carousel × 3_
 
 - Alt text: Skin tip carousel: Shade first with a hat, umbrella and sleeves. Photograph of a straw hat, umbrella and cotton shirt on a sunny bench.
 
-### Fri 12 Mar 2027, 19:00 — auto-20261212-179-cap-and-umbrella+odia
+### Fri 12 Mar 2027, 14:30 — auto-20261212-179-cap-and-umbrella+odia
 
 _carousel × 3_
 
@@ -5352,6 +5334,32 @@ _carousel × 3_
 > #sunprotection #summerskincare #sunsafety #heatwave #skincare #skincaretips #healthyskin #dermatology #dermatologist #odia
 
 - Alt text: Skin tip carousel: Shade first with a hat, umbrella and sleeves. Photograph of a straw hat, umbrella and cotton shirt on a sunny bench. (Odia version)
+
+### Fri 12 Mar 2027, 19:00 — auto-20261212-180-pet-allergy-skin
+
+_carousel × 3_
+
+<img src="queue/auto-20261212-180-pet-allergy-skin/1.jpg" width="320" alt="auto-20261212-180-pet-allergy-skin">
+
+> Pets are family, but some people develop hives or itchy skin after close contact with them, or from flea bites. Washing hands and changing clothes after play, keeping pets off the bed and treating them for fleas all help. See a doctor for repeated rashes or any breathing symptoms.
+> 
+> #petallergy #hives #itchyskin #pets #skincare #skincaretips #healthyskin #dermatology #dermatologist
+
+- Alt text: Skin tip carousel: Wash up after pet cuddles. Photograph of a dog leash, a pet brush and a folded blanket.
+
+### Fri 12 Mar 2027, 19:00 — auto-20261212-180-pet-allergy-skin+odia
+
+_carousel × 3_
+
+<img src="queue/auto-20261212-180-pet-allergy-skin%2Bodia/1.jpg" width="320" alt="auto-20261212-180-pet-allergy-skin+odia">
+
+> ପୋଷା ଜୀବ ସହ ଖେଳିବା ପରେ ହାତ ଧୁଅନ୍ତୁ ଓ ଲୁଗା ବଦଳାନ୍ତୁ।
+> 
+> Pets are family, but some people develop hives or itchy skin after close contact with them, or from flea bites. Washing hands and changing clothes after play, keeping pets off the bed and treating them for fleas all help. See a doctor for repeated rashes or any breathing symptoms.
+> 
+> #petallergy #hives #itchyskin #pets #skincare #skincaretips #healthyskin #dermatology #dermatologist #odia
+
+- Alt text: Skin tip carousel: Wash up after pet cuddles. Photograph of a dog leash, a pet brush and a folded blanket. (Odia version)
 
 ### Sat 13 Mar 2027, 10:30 — 2027-03-12-2000-reel-stress-hair-fall.mp4
 
@@ -5371,33 +5379,7 @@ _reel_
 
 - Held until 12 Mar 2027 20:00
 
-### Sat 13 Mar 2027, 14:30 — auto-20261212-180-pet-allergy-skin
-
-_carousel × 3_
-
-<img src="queue/auto-20261212-180-pet-allergy-skin/1.jpg" width="320" alt="auto-20261212-180-pet-allergy-skin">
-
-> Pets are family, but some people develop hives or itchy skin after close contact with them, or from flea bites. Washing hands and changing clothes after play, keeping pets off the bed and treating them for fleas all help. See a doctor for repeated rashes or any breathing symptoms.
-> 
-> #petallergy #hives #itchyskin #pets #skincare #skincaretips #healthyskin #dermatology #dermatologist
-
-- Alt text: Skin tip carousel: Wash up after pet cuddles. Photograph of a dog leash, a pet brush and a folded blanket.
-
-### Sat 13 Mar 2027, 14:30 — auto-20261212-180-pet-allergy-skin+odia
-
-_carousel × 3_
-
-<img src="queue/auto-20261212-180-pet-allergy-skin%2Bodia/1.jpg" width="320" alt="auto-20261212-180-pet-allergy-skin+odia">
-
-> ପୋଷା ଜୀବ ସହ ଖେଳିବା ପରେ ହାତ ଧୁଅନ୍ତୁ ଓ ଲୁଗା ବଦଳାନ୍ତୁ।
-> 
-> Pets are family, but some people develop hives or itchy skin after close contact with them, or from flea bites. Washing hands and changing clothes after play, keeping pets off the bed and treating them for fleas all help. See a doctor for repeated rashes or any breathing symptoms.
-> 
-> #petallergy #hives #itchyskin #pets #skincare #skincaretips #healthyskin #dermatology #dermatologist #odia
-
-- Alt text: Skin tip carousel: Wash up after pet cuddles. Photograph of a dog leash, a pet brush and a folded blanket. (Odia version)
-
-### Sat 13 Mar 2027, 19:00 — auto-20261212-181-hair-smoothening-risks
+### Sat 13 Mar 2027, 14:30 — auto-20261212-181-hair-smoothening-risks
 
 _carousel × 5_
 
@@ -5409,7 +5391,7 @@ _carousel × 5_
 
 - Alt text: Five-slide explainer on hair smoothening risks: what can go wrong, harmful fumes, lowering the risk and suitability.
 
-### Sat 13 Mar 2027, 19:00 — auto-20261212-181-hair-smoothening-risks+odia
+### Sat 13 Mar 2027, 14:30 — auto-20261212-181-hair-smoothening-risks+odia
 
 _carousel × 5_
 
@@ -5422,6 +5404,32 @@ _carousel × 5_
 > #hairsmoothening #hairstraightening #hairdamage #scalpcare #skincare #skincaretips #healthyskin #dermatology #dermatologist #odia
 
 - Alt text: Five-slide explainer on hair smoothening risks: what can go wrong, harmful fumes, lowering the risk and suitability. (Odia version)
+
+### Sat 13 Mar 2027, 19:00 — auto-20261212-182-every-white-patch-vitiligo
+
+_carousel × 3_
+
+<img src="queue/auto-20261212-182-every-white-patch-vitiligo/1.jpg" width="320" alt="auto-20261212-182-every-white-patch-vitiligo">
+
+> A white or pale patch on the skin is not always vitiligo. Fungal infection, pityriasis alba, marks left by healed rashes, leprosy and other conditions can look similar, and each needs a different treatment. A dermatologist should examine the patch, sometimes with a special Wood's lamp, before any treatment is started.
+> 
+> #vitiligo #whitepatches #skinmyths #mythvsfact #skincare #skincaretips #healthyskin #dermatology #dermatologist
+
+- Alt text: Myth vs fact carousel: Every white patch on the skin is vitiligo. Fact: pale patches have many causes, and each needs different treatment.
+
+### Sat 13 Mar 2027, 19:00 — auto-20261212-182-every-white-patch-vitiligo+odia
+
+_carousel × 3_
+
+<img src="queue/auto-20261212-182-every-white-patch-vitiligo%2Bodia/1.jpg" width="320" alt="auto-20261212-182-every-white-patch-vitiligo+odia">
+
+> ପ୍ରତ୍ୟେକ ଧଳା ଦାଗ ଧବଳ ନୁହେଁ; ଚର୍ମରୋଗ ବିଶେଷଜ୍ଞଙ୍କ ଯାଞ୍ଚ ଦରକାର।
+> 
+> A white or pale patch on the skin is not always vitiligo. Fungal infection, pityriasis alba, marks left by healed rashes, leprosy and other conditions can look similar, and each needs a different treatment. A dermatologist should examine the patch, sometimes with a special Wood's lamp, before any treatment is started.
+> 
+> #vitiligo #whitepatches #skinmyths #mythvsfact #skincare #skincaretips #healthyskin #dermatology #dermatologist #odia
+
+- Alt text: Myth vs fact carousel: Every white patch on the skin is vitiligo. Fact: pale patches have many causes, and each needs different treatment. (Odia version)
 
 ### Sun 14 Mar 2027, 10:30 — 2027-03-13-2000-reel-skin-picking-habit.mp4
 
@@ -5441,33 +5449,7 @@ _reel_
 
 - Held until 13 Mar 2027 20:00
 
-### Sun 14 Mar 2027, 14:30 — auto-20261212-182-every-white-patch-vitiligo
-
-_carousel × 3_
-
-<img src="queue/auto-20261212-182-every-white-patch-vitiligo/1.jpg" width="320" alt="auto-20261212-182-every-white-patch-vitiligo">
-
-> A white or pale patch on the skin is not always vitiligo. Fungal infection, pityriasis alba, marks left by healed rashes, leprosy and other conditions can look similar, and each needs a different treatment. A dermatologist should examine the patch, sometimes with a special Wood's lamp, before any treatment is started.
-> 
-> #vitiligo #whitepatches #skinmyths #mythvsfact #skincare #skincaretips #healthyskin #dermatology #dermatologist
-
-- Alt text: Myth vs fact carousel: Every white patch on the skin is vitiligo. Fact: pale patches have many causes, and each needs different treatment.
-
-### Sun 14 Mar 2027, 14:30 — auto-20261212-182-every-white-patch-vitiligo+odia
-
-_carousel × 3_
-
-<img src="queue/auto-20261212-182-every-white-patch-vitiligo%2Bodia/1.jpg" width="320" alt="auto-20261212-182-every-white-patch-vitiligo+odia">
-
-> ପ୍ରତ୍ୟେକ ଧଳା ଦାଗ ଧବଳ ନୁହେଁ; ଚର୍ମରୋଗ ବିଶେଷଜ୍ଞଙ୍କ ଯାଞ୍ଚ ଦରକାର।
-> 
-> A white or pale patch on the skin is not always vitiligo. Fungal infection, pityriasis alba, marks left by healed rashes, leprosy and other conditions can look similar, and each needs a different treatment. A dermatologist should examine the patch, sometimes with a special Wood's lamp, before any treatment is started.
-> 
-> #vitiligo #whitepatches #skinmyths #mythvsfact #skincare #skincaretips #healthyskin #dermatology #dermatologist #odia
-
-- Alt text: Myth vs fact carousel: Every white patch on the skin is vitiligo. Fact: pale patches have many causes, and each needs different treatment. (Odia version)
-
-### Sun 14 Mar 2027, 19:00 — auto-20261212-183-wound-keep-moist
+### Sun 14 Mar 2027, 14:30 — auto-20261212-183-wound-keep-moist
 
 _carousel × 3_
 
@@ -5479,7 +5461,7 @@ _carousel × 3_
 
 - Alt text: Skin tip carousel: Keep small wounds clean, covered and moist. Photograph of gauze, petroleum jelly and dressings on a tray.
 
-### Sun 14 Mar 2027, 19:00 — auto-20261212-183-wound-keep-moist+odia
+### Sun 14 Mar 2027, 14:30 — auto-20261212-183-wound-keep-moist+odia
 
 _carousel × 3_
 
@@ -5492,6 +5474,32 @@ _carousel × 3_
 > #woundcare #firstaid #scarprevention #skinhealing #skincare #skincaretips #healthyskin #dermatology #dermatologist #odia
 
 - Alt text: Skin tip carousel: Keep small wounds clean, covered and moist. Photograph of gauze, petroleum jelly and dressings on a tray. (Odia version)
+
+### Sun 14 Mar 2027, 19:00 — auto-20261212-184-nail-health-signs
+
+_carousel × 5_
+
+<img src="queue/auto-20261212-184-nail-health-signs/1.jpg" width="320" alt="auto-20261212-184-nail-health-signs">
+
+> Nails can sometimes show signs of skin conditions or general health, but many changes are harmless. Tiny pits, spoon-shaped nails, clubbing and nails lifting from the bed are worth showing a doctor, and a new dark stripe needs prompt attention. Swipe through for what to look out for. A dermatologist can tell you which changes matter.
+> 
+> #nailhealth #nailcare #nails #skinhealth #skincare #skincaretips #healthyskin #dermatology #dermatologist
+
+- Alt text: Five-slide explainer on nail health signs: changes to show a doctor, a new dark stripe, harmless changes and suitability.
+
+### Sun 14 Mar 2027, 19:00 — auto-20261212-184-nail-health-signs+odia
+
+_carousel × 5_
+
+<img src="queue/auto-20261212-184-nail-health-signs%2Bodia/1.jpg" width="320" alt="auto-20261212-184-nail-health-signs+odia">
+
+> ଆପଣଙ୍କ ନଖ: ଯାଞ୍ଚ ଦରକାର ଥିବା ସଙ୍କେତ
+> 
+> Nails can sometimes show signs of skin conditions or general health, but many changes are harmless. Tiny pits, spoon-shaped nails, clubbing and nails lifting from the bed are worth showing a doctor, and a new dark stripe needs prompt attention. Swipe through for what to look out for. A dermatologist can tell you which changes matter.
+> 
+> #nailhealth #nailcare #nails #skinhealth #skincare #skincaretips #healthyskin #dermatology #dermatologist #odia
+
+- Alt text: Five-slide explainer on nail health signs: changes to show a doctor, a new dark stripe, harmless changes and suitability. (Odia version)
 
 ### Mon 15 Mar 2027, 10:30 — 2027-03-14-2000-reel-screens-and-skin.mp4
 
@@ -5511,33 +5519,7 @@ _reel_
 
 - Held until 14 Mar 2027 20:00
 
-### Mon 15 Mar 2027, 14:30 — auto-20261212-184-nail-health-signs
-
-_carousel × 5_
-
-<img src="queue/auto-20261212-184-nail-health-signs/1.jpg" width="320" alt="auto-20261212-184-nail-health-signs">
-
-> Nails can sometimes show signs of skin conditions or general health, but many changes are harmless. Tiny pits, spoon-shaped nails, clubbing and nails lifting from the bed are worth showing a doctor, and a new dark stripe needs prompt attention. Swipe through for what to look out for. A dermatologist can tell you which changes matter.
-> 
-> #nailhealth #nailcare #nails #skinhealth #skincare #skincaretips #healthyskin #dermatology #dermatologist
-
-- Alt text: Five-slide explainer on nail health signs: changes to show a doctor, a new dark stripe, harmless changes and suitability.
-
-### Mon 15 Mar 2027, 14:30 — auto-20261212-184-nail-health-signs+odia
-
-_carousel × 5_
-
-<img src="queue/auto-20261212-184-nail-health-signs%2Bodia/1.jpg" width="320" alt="auto-20261212-184-nail-health-signs+odia">
-
-> ଆପଣଙ୍କ ନଖ: ଯାଞ୍ଚ ଦରକାର ଥିବା ସଙ୍କେତ
-> 
-> Nails can sometimes show signs of skin conditions or general health, but many changes are harmless. Tiny pits, spoon-shaped nails, clubbing and nails lifting from the bed are worth showing a doctor, and a new dark stripe needs prompt attention. Swipe through for what to look out for. A dermatologist can tell you which changes matter.
-> 
-> #nailhealth #nailcare #nails #skinhealth #skincare #skincaretips #healthyskin #dermatology #dermatologist #odia
-
-- Alt text: Five-slide explainer on nail health signs: changes to show a doctor, a new dark stripe, harmless changes and suitability. (Odia version)
-
-### Mon 15 Mar 2027, 19:00 — auto-20261212-185-conditioner-hair-fall
+### Mon 15 Mar 2027, 14:30 — auto-20261212-185-conditioner-hair-fall
 
 _carousel × 3_
 
@@ -5549,7 +5531,7 @@ _carousel × 3_
 
 - Alt text: Myth vs fact carousel: Conditioner makes your hair fall out. Fact: it coats the hair shaft and does not weaken the root.
 
-### Mon 15 Mar 2027, 19:00 — auto-20261212-185-conditioner-hair-fall+odia
+### Mon 15 Mar 2027, 14:30 — auto-20261212-185-conditioner-hair-fall+odia
 
 _carousel × 3_
 
@@ -5562,6 +5544,32 @@ _carousel × 3_
 > #conditioner #hairfall #haircare #mythvsfact #skincare #skincaretips #healthyskin #dermatology #dermatologist #odia
 
 - Alt text: Myth vs fact carousel: Conditioner makes your hair fall out. Fact: it coats the hair shaft and does not weaken the root. (Odia version)
+
+### Mon 15 Mar 2027, 19:00 — auto-20261212-186-rubber-slipper-rash
+
+_carousel × 3_
+
+<img src="queue/auto-20261212-186-rubber-slipper-rash/1.jpg" width="320" alt="auto-20261212-186-rubber-slipper-rash">
+
+> An itchy rash on the top of the feet that follows the strap pattern of your slippers or shoes may be a contact allergy to rubber chemicals or dyes. Switching to a different material, such as cloth, often helps. If the rash persists, see a dermatologist, who can confirm the cause with a patch test.
+> 
+> #contactdermatitis #footrash #rubberallergy #patchtest #skincare #skincaretips #healthyskin #dermatology #dermatologist
+
+- Alt text: Skin tip carousel: Suspect your footwear. Photograph of rubber slippers beside cloth slippers on a tiled floor.
+
+### Mon 15 Mar 2027, 19:00 — auto-20261212-186-rubber-slipper-rash+odia
+
+_carousel × 3_
+
+<img src="queue/auto-20261212-186-rubber-slipper-rash%2Bodia/1.jpg" width="320" alt="auto-20261212-186-rubber-slipper-rash+odia">
+
+> ଚପଲ ଫିତା ଆକାରର ଫୁଟୁକା ରବର ଆଲର୍ଜି ହୋଇପାରେ।
+> 
+> An itchy rash on the top of the feet that follows the strap pattern of your slippers or shoes may be a contact allergy to rubber chemicals or dyes. Switching to a different material, such as cloth, often helps. If the rash persists, see a dermatologist, who can confirm the cause with a patch test.
+> 
+> #contactdermatitis #footrash #rubberallergy #patchtest #skincare #skincaretips #healthyskin #dermatology #dermatologist #odia
+
+- Alt text: Skin tip carousel: Suspect your footwear. Photograph of rubber slippers beside cloth slippers on a tiled floor. (Odia version)
 
 ### Tue 16 Mar 2027, 10:30 — 2027-03-15-2000-reel-cracked-mouth-corners.mp4
 
@@ -5581,33 +5589,7 @@ _reel_
 
 - Held until 15 Mar 2027 20:00
 
-### Tue 16 Mar 2027, 14:30 — auto-20261212-186-rubber-slipper-rash
-
-_carousel × 3_
-
-<img src="queue/auto-20261212-186-rubber-slipper-rash/1.jpg" width="320" alt="auto-20261212-186-rubber-slipper-rash">
-
-> An itchy rash on the top of the feet that follows the strap pattern of your slippers or shoes may be a contact allergy to rubber chemicals or dyes. Switching to a different material, such as cloth, often helps. If the rash persists, see a dermatologist, who can confirm the cause with a patch test.
-> 
-> #contactdermatitis #footrash #rubberallergy #patchtest #skincare #skincaretips #healthyskin #dermatology #dermatologist
-
-- Alt text: Skin tip carousel: Suspect your footwear. Photograph of rubber slippers beside cloth slippers on a tiled floor.
-
-### Tue 16 Mar 2027, 14:30 — auto-20261212-186-rubber-slipper-rash+odia
-
-_carousel × 3_
-
-<img src="queue/auto-20261212-186-rubber-slipper-rash%2Bodia/1.jpg" width="320" alt="auto-20261212-186-rubber-slipper-rash+odia">
-
-> ଚପଲ ଫିତା ଆକାରର ଫୁଟୁକା ରବର ଆଲର୍ଜି ହୋଇପାରେ।
-> 
-> An itchy rash on the top of the feet that follows the strap pattern of your slippers or shoes may be a contact allergy to rubber chemicals or dyes. Switching to a different material, such as cloth, often helps. If the rash persists, see a dermatologist, who can confirm the cause with a patch test.
-> 
-> #contactdermatitis #footrash #rubberallergy #patchtest #skincare #skincaretips #healthyskin #dermatology #dermatologist #odia
-
-- Alt text: Skin tip carousel: Suspect your footwear. Photograph of rubber slippers beside cloth slippers on a tiled floor. (Odia version)
-
-### Tue 16 Mar 2027, 19:00 — auto-20261212-187-first-dermatology-visit
+### Tue 16 Mar 2027, 14:30 — auto-20261212-187-first-dermatology-visit
 
 _carousel × 5_
 
@@ -5619,7 +5601,7 @@ _carousel × 5_
 
 - Alt text: Five-slide explainer on a first dermatology visit: questions, examination and tests, what you leave with and who should go.
 
-### Tue 16 Mar 2027, 19:00 — auto-20261212-187-first-dermatology-visit+odia
+### Tue 16 Mar 2027, 14:30 — auto-20261212-187-first-dermatology-visit+odia
 
 _carousel × 5_
 
@@ -5632,6 +5614,32 @@ _carousel × 5_
 > #dermatologyvisit #skindoctor #skinconsultation #skinhealth #skincare #skincaretips #healthyskin #dermatology #dermatologist #odia
 
 - Alt text: Five-slide explainer on a first dermatology visit: questions, examination and tests, what you leave with and who should go. (Odia version)
+
+### Tue 16 Mar 2027, 19:00 — auto-20261212-188-moisturise-when-clear
+
+_carousel × 3_
+
+<img src="queue/auto-20261212-188-moisturise-when-clear/1.jpg" width="320" alt="auto-20261212-188-moisturise-when-clear">
+
+> In eczema, the skin barrier stays weak even after the rash has gone, so stopping moisturiser on good days often invites the next flare. A fragrance-free moisturiser every day, used more in dry, cold weather and after bathing, keeps the skin calmer. A dermatologist can help if flares keep coming back.
+> 
+> #eczema #atopicdermatitis #moisturiser #dryskin #skincare #skincaretips #healthyskin #dermatology #dermatologist
+
+- Alt text: Skin tip carousel: Moisturise even on good days. Photograph of a tub of moisturiser beside a folded towel.
+
+### Tue 16 Mar 2027, 19:00 — auto-20261212-188-moisturise-when-clear+odia
+
+_carousel × 3_
+
+<img src="queue/auto-20261212-188-moisturise-when-clear%2Bodia/1.jpg" width="320" alt="auto-20261212-188-moisturise-when-clear+odia">
+
+> ଏକଜିମା ଭଲ ଥିବା ଦିନରେ ମଧ୍ୟ ପ୍ରତିଦିନ ମଏଶ୍ଚରାଇଜର ଲଗାନ୍ତୁ।
+> 
+> In eczema, the skin barrier stays weak even after the rash has gone, so stopping moisturiser on good days often invites the next flare. A fragrance-free moisturiser every day, used more in dry, cold weather and after bathing, keeps the skin calmer. A dermatologist can help if flares keep coming back.
+> 
+> #eczema #atopicdermatitis #moisturiser #dryskin #skincare #skincaretips #healthyskin #dermatology #dermatologist #odia
+
+- Alt text: Skin tip carousel: Moisturise even on good days. Photograph of a tub of moisturiser beside a folded towel. (Odia version)
 
 ### Wed 17 Mar 2027, 10:30 — 2027-03-16-2000-reel-helmet-and-hair-fall.mp4
 
@@ -5651,33 +5659,7 @@ _reel_
 
 - Held until 16 Mar 2027 20:00
 
-### Wed 17 Mar 2027, 14:30 — auto-20261212-188-moisturise-when-clear
-
-_carousel × 3_
-
-<img src="queue/auto-20261212-188-moisturise-when-clear/1.jpg" width="320" alt="auto-20261212-188-moisturise-when-clear">
-
-> In eczema, the skin barrier stays weak even after the rash has gone, so stopping moisturiser on good days often invites the next flare. A fragrance-free moisturiser every day, used more in dry, cold weather and after bathing, keeps the skin calmer. A dermatologist can help if flares keep coming back.
-> 
-> #eczema #atopicdermatitis #moisturiser #dryskin #skincare #skincaretips #healthyskin #dermatology #dermatologist
-
-- Alt text: Skin tip carousel: Moisturise even on good days. Photograph of a tub of moisturiser beside a folded towel.
-
-### Wed 17 Mar 2027, 14:30 — auto-20261212-188-moisturise-when-clear+odia
-
-_carousel × 3_
-
-<img src="queue/auto-20261212-188-moisturise-when-clear%2Bodia/1.jpg" width="320" alt="auto-20261212-188-moisturise-when-clear+odia">
-
-> ଏକଜିମା ଭଲ ଥିବା ଦିନରେ ମଧ୍ୟ ପ୍ରତିଦିନ ମଏଶ୍ଚରାଇଜର ଲଗାନ୍ତୁ।
-> 
-> In eczema, the skin barrier stays weak even after the rash has gone, so stopping moisturiser on good days often invites the next flare. A fragrance-free moisturiser every day, used more in dry, cold weather and after bathing, keeps the skin calmer. A dermatologist can help if flares keep coming back.
-> 
-> #eczema #atopicdermatitis #moisturiser #dryskin #skincare #skincaretips #healthyskin #dermatology #dermatologist #odia
-
-- Alt text: Skin tip carousel: Moisturise even on good days. Photograph of a tub of moisturiser beside a folded towel. (Odia version)
-
-### Wed 17 Mar 2027, 19:00 — auto-20261212-189-vitc-niacinamide-clash
+### Wed 17 Mar 2027, 14:30 — auto-20261212-189-vitc-niacinamide-clash
 
 _carousel × 3_
 
@@ -5689,7 +5671,7 @@ _carousel × 3_
 
 - Alt text: Myth vs fact carousel: Vitamin C and niacinamide cancel each other out. Fact: modern formulations can generally be used in the same routine.
 
-### Wed 17 Mar 2027, 19:00 — auto-20261212-189-vitc-niacinamide-clash+odia
+### Wed 17 Mar 2027, 14:30 — auto-20261212-189-vitc-niacinamide-clash+odia
 
 _carousel × 3_
 
@@ -5702,6 +5684,32 @@ _carousel × 3_
 > #vitaminc #niacinamide #skincareroutine #mythvsfact #skincare #skincaretips #healthyskin #dermatology #dermatologist #odia
 
 - Alt text: Myth vs fact carousel: Vitamin C and niacinamide cancel each other out. Fact: modern formulations can generally be used in the same routine. (Odia version)
+
+### Wed 17 Mar 2027, 19:00 — auto-20261212-190-acne-keloidalis
+
+_carousel × 5_
+
+<img src="queue/auto-20261212-190-acne-keloidalis/1.jpg" width="320" alt="auto-20261212-190-acne-keloidalis">
+
+> Firm, itchy bumps at the back of the neck after a close haircut are common in men with curly hair, and they can slowly grow into thick, keloid-like scars. Avoiding very close shaves at the nape, tight collars and helmet friction helps. Swipe through for what it is, why to act early and what helps. Early treatment by a dermatologist works better than waiting.
+> 
+> #acnekeloidalis #razorbumps #mensgrooming #keloid #skincare #skincaretips #healthyskin #dermatology #dermatologist
+
+- Alt text: Five-slide explainer on bumps at the back of the neck after haircuts: what it is, why to act early, what helps and suitability.
+
+### Wed 17 Mar 2027, 19:00 — auto-20261212-190-acne-keloidalis+odia
+
+_carousel × 5_
+
+<img src="queue/auto-20261212-190-acne-keloidalis%2Bodia/1.jpg" width="320" alt="auto-20261212-190-acne-keloidalis+odia">
+
+> ବାଳ କାଟିବା ପରେ ବେକ ପଛରେ ଗୋଟି
+> 
+> Firm, itchy bumps at the back of the neck after a close haircut are common in men with curly hair, and they can slowly grow into thick, keloid-like scars. Avoiding very close shaves at the nape, tight collars and helmet friction helps. Swipe through for what it is, why to act early and what helps. Early treatment by a dermatologist works better than waiting.
+> 
+> #acnekeloidalis #razorbumps #mensgrooming #keloid #skincare #skincaretips #healthyskin #dermatology #dermatologist #odia
+
+- Alt text: Five-slide explainer on bumps at the back of the neck after haircuts: what it is, why to act early, what helps and suitability. (Odia version)
 
 ### Thu 18 Mar 2027, 10:30 — 2027-03-17-2000-reel-puffy-eyes-morning.mp4
 
@@ -5721,33 +5729,7 @@ _reel_
 
 - Held until 17 Mar 2027 20:00
 
-### Thu 18 Mar 2027, 14:30 — auto-20261212-190-acne-keloidalis
-
-_carousel × 5_
-
-<img src="queue/auto-20261212-190-acne-keloidalis/1.jpg" width="320" alt="auto-20261212-190-acne-keloidalis">
-
-> Firm, itchy bumps at the back of the neck after a close haircut are common in men with curly hair, and they can slowly grow into thick, keloid-like scars. Avoiding very close shaves at the nape, tight collars and helmet friction helps. Swipe through for what it is, why to act early and what helps. Early treatment by a dermatologist works better than waiting.
-> 
-> #acnekeloidalis #razorbumps #mensgrooming #keloid #skincare #skincaretips #healthyskin #dermatology #dermatologist
-
-- Alt text: Five-slide explainer on bumps at the back of the neck after haircuts: what it is, why to act early, what helps and suitability.
-
-### Thu 18 Mar 2027, 14:30 — auto-20261212-190-acne-keloidalis+odia
-
-_carousel × 5_
-
-<img src="queue/auto-20261212-190-acne-keloidalis%2Bodia/1.jpg" width="320" alt="auto-20261212-190-acne-keloidalis+odia">
-
-> ବାଳ କାଟିବା ପରେ ବେକ ପଛରେ ଗୋଟି
-> 
-> Firm, itchy bumps at the back of the neck after a close haircut are common in men with curly hair, and they can slowly grow into thick, keloid-like scars. Avoiding very close shaves at the nape, tight collars and helmet friction helps. Swipe through for what it is, why to act early and what helps. Early treatment by a dermatologist works better than waiting.
-> 
-> #acnekeloidalis #razorbumps #mensgrooming #keloid #skincare #skincaretips #healthyskin #dermatology #dermatologist #odia
-
-- Alt text: Five-slide explainer on bumps at the back of the neck after haircuts: what it is, why to act early, what helps and suitability. (Odia version)
-
-### Thu 18 Mar 2027, 19:00 — auto-20261212-191-school-shoes-dry
+### Thu 18 Mar 2027, 14:30 — auto-20261212-191-school-shoes-dry
 
 _carousel × 3_
 
@@ -5759,7 +5741,7 @@ _carousel × 3_
 
 - Alt text: Skin tip carousel: Give school shoes time to dry out. Photograph of children's school shoes and cotton socks by a sunny window.
 
-### Thu 18 Mar 2027, 19:00 — auto-20261212-191-school-shoes-dry+odia
+### Thu 18 Mar 2027, 14:30 — auto-20261212-191-school-shoes-dry+odia
 
 _carousel × 3_
 
@@ -5772,6 +5754,32 @@ _carousel × 3_
 > #kidsfootcare #schoolshoes #smellyfeet #footcare #skincare #skincaretips #healthyskin #dermatology #dermatologist #odia
 
 - Alt text: Skin tip carousel: Give school shoes time to dry out. Photograph of children's school shoes and cotton socks by a sunny window. (Odia version)
+
+### Thu 18 Mar 2027, 19:00 — auto-20261212-192-hundred-hairs-normal
+
+_carousel × 3_
+
+<img src="queue/auto-20261212-192-hundred-hairs-normal/1.jpg" width="320" alt="auto-20261212-192-hundred-hairs-normal">
+
+> Finding hair on your comb or pillow every day is normal. Old hairs fall out as new ones grow, and around 50 to 100 a day is usual, with more seeming to fall on wash days. Sudden heavy shedding, thinning patches or a widening parting are reasons to see a dermatologist.
+> 
+> #hairfall #hairloss #haircare #mythvsfact #skincare #skincaretips #healthyskin #dermatology #dermatologist
+
+- Alt text: Myth vs fact carousel: Losing hair every day means you are going bald. Fact: shedding about 50 to 100 hairs a day is normal.
+
+### Thu 18 Mar 2027, 19:00 — auto-20261212-192-hundred-hairs-normal+odia
+
+_carousel × 3_
+
+<img src="queue/auto-20261212-192-hundred-hairs-normal%2Bodia/1.jpg" width="320" alt="auto-20261212-192-hundred-hairs-normal+odia">
+
+> ଦିନକୁ ୫୦ରୁ ୧୦୦ କେଶ ଝଡ଼ିବା ସାଧାରଣ, ଟାକର ସଙ୍କେତ ନୁହେଁ।
+> 
+> Finding hair on your comb or pillow every day is normal. Old hairs fall out as new ones grow, and around 50 to 100 a day is usual, with more seeming to fall on wash days. Sudden heavy shedding, thinning patches or a widening parting are reasons to see a dermatologist.
+> 
+> #hairfall #hairloss #haircare #mythvsfact #skincare #skincaretips #healthyskin #dermatology #dermatologist #odia
+
+- Alt text: Myth vs fact carousel: Losing hair every day means you are going bald. Fact: shedding about 50 to 100 hairs a day is normal. (Odia version)
 
 ### Fri 19 Mar 2027, 10:30 — 2027-03-18-2000-reel-black-henna-warning.mp4
 
@@ -5791,33 +5799,7 @@ _reel_
 
 - Held until 18 Mar 2027 20:00
 
-### Fri 19 Mar 2027, 14:30 — auto-20261212-192-hundred-hairs-normal
-
-_carousel × 3_
-
-<img src="queue/auto-20261212-192-hundred-hairs-normal/1.jpg" width="320" alt="auto-20261212-192-hundred-hairs-normal">
-
-> Finding hair on your comb or pillow every day is normal. Old hairs fall out as new ones grow, and around 50 to 100 a day is usual, with more seeming to fall on wash days. Sudden heavy shedding, thinning patches or a widening parting are reasons to see a dermatologist.
-> 
-> #hairfall #hairloss #haircare #mythvsfact #skincare #skincaretips #healthyskin #dermatology #dermatologist
-
-- Alt text: Myth vs fact carousel: Losing hair every day means you are going bald. Fact: shedding about 50 to 100 hairs a day is normal.
-
-### Fri 19 Mar 2027, 14:30 — auto-20261212-192-hundred-hairs-normal+odia
-
-_carousel × 3_
-
-<img src="queue/auto-20261212-192-hundred-hairs-normal%2Bodia/1.jpg" width="320" alt="auto-20261212-192-hundred-hairs-normal+odia">
-
-> ଦିନକୁ ୫୦ରୁ ୧୦୦ କେଶ ଝଡ଼ିବା ସାଧାରଣ, ଟାକର ସଙ୍କେତ ନୁହେଁ।
-> 
-> Finding hair on your comb or pillow every day is normal. Old hairs fall out as new ones grow, and around 50 to 100 a day is usual, with more seeming to fall on wash days. Sudden heavy shedding, thinning patches or a widening parting are reasons to see a dermatologist.
-> 
-> #hairfall #hairloss #haircare #mythvsfact #skincare #skincaretips #healthyskin #dermatology #dermatologist #odia
-
-- Alt text: Myth vs fact carousel: Losing hair every day means you are going bald. Fact: shedding about 50 to 100 hairs a day is normal. (Odia version)
-
-### Fri 19 Mar 2027, 19:00 — auto-20261212-193-laser-hair-aftercare
+### Fri 19 Mar 2027, 14:30 — auto-20261212-193-laser-hair-aftercare
 
 _carousel × 5_
 
@@ -5829,7 +5811,7 @@ _carousel × 5_
 
 - Alt text: Five-slide explainer on care after laser hair reduction: what is normal, what helps, between sessions and suitability.
 
-### Fri 19 Mar 2027, 19:00 — auto-20261212-193-laser-hair-aftercare+odia
+### Fri 19 Mar 2027, 14:30 — auto-20261212-193-laser-hair-aftercare+odia
 
 _carousel × 5_
 
@@ -5842,6 +5824,32 @@ _carousel × 5_
 > #laserhairreduction #laseraftercare #hairremoval #aftercare #skincare #skincaretips #healthyskin #dermatology #dermatologist #odia
 
 - Alt text: Five-slide explainer on care after laser hair reduction: what is normal, what helps, between sessions and suitability. (Odia version)
+
+### Fri 19 Mar 2027, 19:00 — auto-20261212-194-nickel-free-jewellery
+
+_carousel × 3_
+
+<img src="queue/auto-20261212-194-nickel-free-jewellery/1.jpg" width="320" alt="auto-20261212-194-nickel-free-jewellery">
+
+> An itchy rash on the earlobes, under a belt buckle or around a jeans button is often caused by nickel, a metal found in much costume jewellery. Choose nickel-free or good-quality metals, and cover metal buttons with tape or fabric. A dermatologist can confirm a nickel allergy with a patch test.
+> 
+> #nickelallergy #contactdermatitis #jewellery #itchyskin #skincare #skincaretips #healthyskin #dermatology #dermatologist
+
+- Alt text: Skin tip carousel: Choose nickel-free jewellery. Photograph of a dish of earrings beside a belt buckle on linen.
+
+### Fri 19 Mar 2027, 19:00 — auto-20261212-194-nickel-free-jewellery+odia
+
+_carousel × 3_
+
+<img src="queue/auto-20261212-194-nickel-free-jewellery%2Bodia/1.jpg" width="320" alt="auto-20261212-194-nickel-free-jewellery+odia">
+
+> ନିକେଲ୍ ଆଲର୍ଜିରୁ ବଞ୍ଚିବାକୁ ନିକେଲ୍ ମୁକ୍ତ ଗହଣା ବାଛନ୍ତୁ।
+> 
+> An itchy rash on the earlobes, under a belt buckle or around a jeans button is often caused by nickel, a metal found in much costume jewellery. Choose nickel-free or good-quality metals, and cover metal buttons with tape or fabric. A dermatologist can confirm a nickel allergy with a patch test.
+> 
+> #nickelallergy #contactdermatitis #jewellery #itchyskin #skincare #skincaretips #healthyskin #dermatology #dermatologist #odia
+
+- Alt text: Skin tip carousel: Choose nickel-free jewellery. Photograph of a dish of earrings beside a belt buckle on linen. (Odia version)
 
 ### Sat 20 Mar 2027, 10:30 — 2027-03-19-2000-reel-before-holi-skin-prep.mp4
 
@@ -5861,33 +5869,7 @@ _reel_
 
 - Held until 19 Mar 2027 20:00
 
-### Sat 20 Mar 2027, 14:30 — auto-20261212-194-nickel-free-jewellery
-
-_carousel × 3_
-
-<img src="queue/auto-20261212-194-nickel-free-jewellery/1.jpg" width="320" alt="auto-20261212-194-nickel-free-jewellery">
-
-> An itchy rash on the earlobes, under a belt buckle or around a jeans button is often caused by nickel, a metal found in much costume jewellery. Choose nickel-free or good-quality metals, and cover metal buttons with tape or fabric. A dermatologist can confirm a nickel allergy with a patch test.
-> 
-> #nickelallergy #contactdermatitis #jewellery #itchyskin #skincare #skincaretips #healthyskin #dermatology #dermatologist
-
-- Alt text: Skin tip carousel: Choose nickel-free jewellery. Photograph of a dish of earrings beside a belt buckle on linen.
-
-### Sat 20 Mar 2027, 14:30 — auto-20261212-194-nickel-free-jewellery+odia
-
-_carousel × 3_
-
-<img src="queue/auto-20261212-194-nickel-free-jewellery%2Bodia/1.jpg" width="320" alt="auto-20261212-194-nickel-free-jewellery+odia">
-
-> ନିକେଲ୍ ଆଲର୍ଜିରୁ ବଞ୍ଚିବାକୁ ନିକେଲ୍ ମୁକ୍ତ ଗହଣା ବାଛନ୍ତୁ।
-> 
-> An itchy rash on the earlobes, under a belt buckle or around a jeans button is often caused by nickel, a metal found in much costume jewellery. Choose nickel-free or good-quality metals, and cover metal buttons with tape or fabric. A dermatologist can confirm a nickel allergy with a patch test.
-> 
-> #nickelallergy #contactdermatitis #jewellery #itchyskin #skincare #skincaretips #healthyskin #dermatology #dermatologist #odia
-
-- Alt text: Skin tip carousel: Choose nickel-free jewellery. Photograph of a dish of earrings beside a belt buckle on linen. (Odia version)
-
-### Sat 20 Mar 2027, 19:00 — auto-20261212-195-teen-first-shave
+### Sat 20 Mar 2027, 14:30 — auto-20261212-195-teen-first-shave
 
 _carousel × 3_
 
@@ -5899,7 +5881,7 @@ _carousel × 3_
 
 - Alt text: Skin tip carousel: Shave gently, with the grain. Photograph of a razor, shaving cream and a towel by a basin.
 
-### Sat 20 Mar 2027, 19:00 — auto-20261212-195-teen-first-shave+odia
+### Sat 20 Mar 2027, 14:30 — auto-20261212-195-teen-first-shave+odia
 
 _carousel × 3_
 
@@ -5912,6 +5894,32 @@ _carousel × 3_
 > #firstshave #shavingtips #teenskincare #mensgrooming #skincare #skincaretips #healthyskin #dermatology #dermatologist #odia
 
 - Alt text: Skin tip carousel: Shave gently, with the grain. Photograph of a razor, shaving cream and a towel by a basin. (Odia version)
+
+### Sat 20 Mar 2027, 19:00 — auto-20261212-196-lichen-simplex
+
+_carousel × 5_
+
+<img src="queue/auto-20261212-196-lichen-simplex/1.jpg" width="320" alt="auto-20261212-196-lichen-simplex">
+
+> Scratching one spot again and again makes the skin thicker and darker, and thick skin itches even more. This is called lichen simplex chronicus and often affects the neck, ankles, wrists or genital area. Swipe through for what it is, where it appears and how it is treated. A dermatologist can help break the cycle and look for an underlying cause.
+> 
+> #lichensimplex #itchyskin #eczema #chronicitch #skincare #skincaretips #healthyskin #dermatology #dermatologist
+
+- Alt text: Five-slide explainer on lichen simplex chronicus: what it is, where it appears, how it is treated and suitability.
+
+### Sat 20 Mar 2027, 19:00 — auto-20261212-196-lichen-simplex+odia
+
+_carousel × 5_
+
+<img src="queue/auto-20261212-196-lichen-simplex%2Bodia/1.jpg" width="320" alt="auto-20261212-196-lichen-simplex+odia">
+
+> ମୋଟା, କୁଣ୍ଡାଉଥିବା ଦାଗ? କୁଣ୍ଡେଇବା ଚକ୍ର ଭାଙ୍ଗନ୍ତୁ
+> 
+> Scratching one spot again and again makes the skin thicker and darker, and thick skin itches even more. This is called lichen simplex chronicus and often affects the neck, ankles, wrists or genital area. Swipe through for what it is, where it appears and how it is treated. A dermatologist can help break the cycle and look for an underlying cause.
+> 
+> #lichensimplex #itchyskin #eczema #chronicitch #skincare #skincaretips #healthyskin #dermatology #dermatologist #odia
+
+- Alt text: Five-slide explainer on lichen simplex chronicus: what it is, where it appears, how it is treated and suitability. (Odia version)
 
 ### Sun 21 Mar 2027, 10:30 — 2027-03-20-2000-reel-choosing-holi-colours.mp4
 
@@ -5931,33 +5939,7 @@ _reel_
 
 - Held until 20 Mar 2027 20:00
 
-### Sun 21 Mar 2027, 14:30 — auto-20261212-196-lichen-simplex
-
-_carousel × 5_
-
-<img src="queue/auto-20261212-196-lichen-simplex/1.jpg" width="320" alt="auto-20261212-196-lichen-simplex">
-
-> Scratching one spot again and again makes the skin thicker and darker, and thick skin itches even more. This is called lichen simplex chronicus and often affects the neck, ankles, wrists or genital area. Swipe through for what it is, where it appears and how it is treated. A dermatologist can help break the cycle and look for an underlying cause.
-> 
-> #lichensimplex #itchyskin #eczema #chronicitch #skincare #skincaretips #healthyskin #dermatology #dermatologist
-
-- Alt text: Five-slide explainer on lichen simplex chronicus: what it is, where it appears, how it is treated and suitability.
-
-### Sun 21 Mar 2027, 14:30 — auto-20261212-196-lichen-simplex+odia
-
-_carousel × 5_
-
-<img src="queue/auto-20261212-196-lichen-simplex%2Bodia/1.jpg" width="320" alt="auto-20261212-196-lichen-simplex+odia">
-
-> ମୋଟା, କୁଣ୍ଡାଉଥିବା ଦାଗ? କୁଣ୍ଡେଇବା ଚକ୍ର ଭାଙ୍ଗନ୍ତୁ
-> 
-> Scratching one spot again and again makes the skin thicker and darker, and thick skin itches even more. This is called lichen simplex chronicus and often affects the neck, ankles, wrists or genital area. Swipe through for what it is, where it appears and how it is treated. A dermatologist can help break the cycle and look for an underlying cause.
-> 
-> #lichensimplex #itchyskin #eczema #chronicitch #skincare #skincaretips #healthyskin #dermatology #dermatologist #odia
-
-- Alt text: Five-slide explainer on lichen simplex chronicus: what it is, where it appears, how it is treated and suitability. (Odia version)
-
-### Sun 21 Mar 2027, 19:00 — auto-20261212-197-antifungal-powder-cures
+### Sun 21 Mar 2027, 14:30 — auto-20261212-197-antifungal-powder-cures
 
 _carousel × 3_
 
@@ -5969,7 +5951,7 @@ _carousel × 3_
 
 - Alt text: Myth vs fact carousel: Antifungal powder alone cures ringworm. Fact: powder keeps skin dry, but an established infection usually needs creams or tablets.
 
-### Sun 21 Mar 2027, 19:00 — auto-20261212-197-antifungal-powder-cures+odia
+### Sun 21 Mar 2027, 14:30 — auto-20261212-197-antifungal-powder-cures+odia
 
 _carousel × 3_
 
@@ -5982,6 +5964,32 @@ _carousel × 3_
 > #ringworm #fungalinfection #antifungal #mythvsfact #skincare #skincaretips #healthyskin #dermatology #dermatologist #odia
 
 - Alt text: Myth vs fact carousel: Antifungal powder alone cures ringworm. Fact: powder keeps skin dry, but an established infection usually needs creams or tablets. (Odia version)
+
+### Sun 21 Mar 2027, 19:00 — auto-20261212-198-hostel-bathroom-slippers
+
+_carousel × 3_
+
+<img src="queue/auto-20261212-198-hostel-bathroom-slippers/1.jpg" width="320" alt="auto-20261212-198-hostel-bathroom-slippers">
+
+> Wet floors in shared bathrooms, hostels, gyms and pool areas are easy places to pick up foot warts and fungal infections. Wear your own slippers there, dry your feet well afterwards and never share footwear or towels. See a dermatologist for itchy, peeling skin or warts on the feet.
+> 
+> #footcare #athletesfoot #hostellife #warts #skincare #skincaretips #healthyskin #dermatology #dermatologist
+
+- Alt text: Skin tip carousel: Your own slippers on wet floors. Photograph of plastic slippers on a tiled bathroom floor beside a towel.
+
+### Sun 21 Mar 2027, 19:00 — auto-20261212-198-hostel-bathroom-slippers+odia
+
+_carousel × 3_
+
+<img src="queue/auto-20261212-198-hostel-bathroom-slippers%2Bodia/1.jpg" width="320" alt="auto-20261212-198-hostel-bathroom-slippers+odia">
+
+> ସାଝା ବାଥରୁମ୍‌ରେ ନିଜ ଚପଲ ପିନ୍ଧନ୍ତୁ ଓ ପାଦ ଭଲ ଶୁଖାନ୍ତୁ।
+> 
+> Wet floors in shared bathrooms, hostels, gyms and pool areas are easy places to pick up foot warts and fungal infections. Wear your own slippers there, dry your feet well afterwards and never share footwear or towels. See a dermatologist for itchy, peeling skin or warts on the feet.
+> 
+> #footcare #athletesfoot #hostellife #warts #skincare #skincaretips #healthyskin #dermatology #dermatologist #odia
+
+- Alt text: Skin tip carousel: Your own slippers on wet floors. Photograph of plastic slippers on a tiled bathroom floor beside a towel. (Odia version)
 
 ### Mon 22 Mar 2027, 10:30 — 2027-03-21-2000-reel-hair-care-holi.mp4
 
@@ -6001,33 +6009,7 @@ _reel_
 
 - Held until 21 Mar 2027 20:00
 
-### Mon 22 Mar 2027, 14:30 — auto-20261212-198-hostel-bathroom-slippers
-
-_carousel × 3_
-
-<img src="queue/auto-20261212-198-hostel-bathroom-slippers/1.jpg" width="320" alt="auto-20261212-198-hostel-bathroom-slippers">
-
-> Wet floors in shared bathrooms, hostels, gyms and pool areas are easy places to pick up foot warts and fungal infections. Wear your own slippers there, dry your feet well afterwards and never share footwear or towels. See a dermatologist for itchy, peeling skin or warts on the feet.
-> 
-> #footcare #athletesfoot #hostellife #warts #skincare #skincaretips #healthyskin #dermatology #dermatologist
-
-- Alt text: Skin tip carousel: Your own slippers on wet floors. Photograph of plastic slippers on a tiled bathroom floor beside a towel.
-
-### Mon 22 Mar 2027, 14:30 — auto-20261212-198-hostel-bathroom-slippers+odia
-
-_carousel × 3_
-
-<img src="queue/auto-20261212-198-hostel-bathroom-slippers%2Bodia/1.jpg" width="320" alt="auto-20261212-198-hostel-bathroom-slippers+odia">
-
-> ସାଝା ବାଥରୁମ୍‌ରେ ନିଜ ଚପଲ ପିନ୍ଧନ୍ତୁ ଓ ପାଦ ଭଲ ଶୁଖାନ୍ତୁ।
-> 
-> Wet floors in shared bathrooms, hostels, gyms and pool areas are easy places to pick up foot warts and fungal infections. Wear your own slippers there, dry your feet well afterwards and never share footwear or towels. See a dermatologist for itchy, peeling skin or warts on the feet.
-> 
-> #footcare #athletesfoot #hostellife #warts #skincare #skincaretips #healthyskin #dermatology #dermatologist #odia
-
-- Alt text: Skin tip carousel: Your own slippers on wet floors. Photograph of plastic slippers on a tiled bathroom floor beside a towel. (Odia version)
-
-### Mon 22 Mar 2027, 19:00 — auto-20261212-199-infant-skin-care-basics
+### Mon 22 Mar 2027, 14:30 — auto-20261212-199-infant-skin-care-basics
 
 _carousel × 5_
 
@@ -6039,7 +6021,7 @@ _carousel × 5_
 
 - Alt text: Five-slide explainer on newborn skin: common harmless changes, whether they need treatment, simple daily care and warning signs.
 
-### Mon 22 Mar 2027, 19:00 — auto-20261212-199-infant-skin-care-basics+odia
+### Mon 22 Mar 2027, 14:30 — auto-20261212-199-infant-skin-care-basics+odia
 
 _carousel × 5_
 
@@ -6052,6 +6034,32 @@ _carousel × 5_
 > #newbornskin #babyskincare #newbornbaby #parenting #skincare #skincaretips #healthyskin #dermatology #dermatologist #odia
 
 - Alt text: Five-slide explainer on newborn skin: common harmless changes, whether they need treatment, simple daily care and warning signs. (Odia version)
+
+### Mon 22 Mar 2027, 19:00 — auto-20261212-200-scabies-dirty-people
+
+_carousel × 3_
+
+<img src="queue/auto-20261212-200-scabies-dirty-people/1.jpg" width="320" alt="auto-20261212-200-scabies-dirty-people">
+
+> Scabies has nothing to do with how clean you are. It is caused by tiny mites that pass through close skin-to-skin contact and sometimes shared bedding, so it spreads easily in families, hostels and crowded homes. Everyone in close contact needs treatment at the same time. See a doctor for an itch that is worse at night or affects several family members.
+> 
+> #scabies #itchyskin #skininfection #mythvsfact #skincare #skincaretips #healthyskin #dermatology #dermatologist
+
+- Alt text: Myth vs fact carousel: Scabies only happens to dirty people. Fact: it is caused by mites that spread through close skin contact, however clean a person is.
+
+### Mon 22 Mar 2027, 19:00 — auto-20261212-200-scabies-dirty-people+odia
+
+_carousel × 3_
+
+<img src="queue/auto-20261212-200-scabies-dirty-people%2Bodia/1.jpg" width="320" alt="auto-20261212-200-scabies-dirty-people+odia">
+
+> ଖସ ଅପରିଷ୍କାରରୁ ନୁହେଁ, ଘନିଷ୍ଠ ସମ୍ପର୍କରୁ ବ୍ୟାପେ; ସମସ୍ତଙ୍କ ଏକାଠି ଚିକିତ୍ସା ଦରକାର।
+> 
+> Scabies has nothing to do with how clean you are. It is caused by tiny mites that pass through close skin-to-skin contact and sometimes shared bedding, so it spreads easily in families, hostels and crowded homes. Everyone in close contact needs treatment at the same time. See a doctor for an itch that is worse at night or affects several family members.
+> 
+> #scabies #itchyskin #skininfection #mythvsfact #skincare #skincaretips #healthyskin #dermatology #dermatologist #odia
+
+- Alt text: Myth vs fact carousel: Scabies only happens to dirty people. Fact: it is caused by mites that spread through close skin contact, however clean a person is. (Odia version)
 
 ### Tue 23 Mar 2027, 10:30 — 2027-03-22-2000-reel-holi-colour-in-eyes.mp4
 
@@ -6071,33 +6079,7 @@ _reel_
 
 - Held until 22 Mar 2027 20:00
 
-### Tue 23 Mar 2027, 14:30 — auto-20261212-200-scabies-dirty-people
-
-_carousel × 3_
-
-<img src="queue/auto-20261212-200-scabies-dirty-people/1.jpg" width="320" alt="auto-20261212-200-scabies-dirty-people">
-
-> Scabies has nothing to do with how clean you are. It is caused by tiny mites that pass through close skin-to-skin contact and sometimes shared bedding, so it spreads easily in families, hostels and crowded homes. Everyone in close contact needs treatment at the same time. See a doctor for an itch that is worse at night or affects several family members.
-> 
-> #scabies #itchyskin #skininfection #mythvsfact #skincare #skincaretips #healthyskin #dermatology #dermatologist
-
-- Alt text: Myth vs fact carousel: Scabies only happens to dirty people. Fact: it is caused by mites that spread through close skin contact, however clean a person is.
-
-### Tue 23 Mar 2027, 14:30 — auto-20261212-200-scabies-dirty-people+odia
-
-_carousel × 3_
-
-<img src="queue/auto-20261212-200-scabies-dirty-people%2Bodia/1.jpg" width="320" alt="auto-20261212-200-scabies-dirty-people+odia">
-
-> ଖସ ଅପରିଷ୍କାରରୁ ନୁହେଁ, ଘନିଷ୍ଠ ସମ୍ପର୍କରୁ ବ୍ୟାପେ; ସମସ୍ତଙ୍କ ଏକାଠି ଚିକିତ୍ସା ଦରକାର।
-> 
-> Scabies has nothing to do with how clean you are. It is caused by tiny mites that pass through close skin-to-skin contact and sometimes shared bedding, so it spreads easily in families, hostels and crowded homes. Everyone in close contact needs treatment at the same time. See a doctor for an itch that is worse at night or affects several family members.
-> 
-> #scabies #itchyskin #skininfection #mythvsfact #skincare #skincaretips #healthyskin #dermatology #dermatologist #odia
-
-- Alt text: Myth vs fact carousel: Scabies only happens to dirty people. Fact: it is caused by mites that spread through close skin contact, however clean a person is. (Odia version)
-
-### Tue 23 Mar 2027, 19:00 — auto-20261212-201-dry-between-toes
+### Tue 23 Mar 2027, 14:30 — auto-20261212-201-dry-between-toes
 
 _carousel × 3_
 
@@ -6109,7 +6091,7 @@ _carousel × 3_
 
 - Alt text: Skin tip carousel: Dry between your toes. Photograph of a folded towel and open sandals on a bathroom mat.
 
-### Tue 23 Mar 2027, 19:00 — auto-20261212-201-dry-between-toes+odia
+### Tue 23 Mar 2027, 14:30 — auto-20261212-201-dry-between-toes+odia
 
 _carousel × 3_
 
@@ -6122,6 +6104,32 @@ _carousel × 3_
 > #athletesfoot #footcare #fungalinfection #summerskincare #skincare #skincaretips #healthyskin #dermatology #dermatologist #odia
 
 - Alt text: Skin tip carousel: Dry between your toes. Photograph of a folded towel and open sandals on a bathroom mat. (Odia version)
+
+### Tue 23 Mar 2027, 19:00 — auto-20261212-202-hyperhidrosis-treatment
+
+_carousel × 5_
+
+<img src="queue/auto-20261212-202-hyperhidrosis-treatment/1.jpg" width="320" alt="auto-20261212-202-hyperhidrosis-treatment">
+
+> Sweaty palms, soles or underarms that get in the way of work, writing or social life are more than a nuisance. Hyperhidrosis is a recognised, treatable condition, with options ranging from strong antiperspirants to iontophoresis and, in selected cases, injections or tablets. Swipe through for the options. A dermatologist checks for other causes and chooses what suits you.
+> 
+> #hyperhidrosis #excesssweating #sweatypalms #sweating #skincare #skincaretips #healthyskin #dermatology #dermatologist
+
+- Alt text: Five-slide explainer on treating excess sweating: what hyperhidrosis is, first steps, other options and suitability.
+
+### Tue 23 Mar 2027, 19:00 — auto-20261212-202-hyperhidrosis-treatment+odia
+
+_carousel × 5_
+
+<img src="queue/auto-20261212-202-hyperhidrosis-treatment%2Bodia/1.jpg" width="320" alt="auto-20261212-202-hyperhidrosis-treatment+odia">
+
+> ଅତ୍ୟଧିକ ଝାଳ: ଚିକିତ୍ସାର ଉପାୟ
+> 
+> Sweaty palms, soles or underarms that get in the way of work, writing or social life are more than a nuisance. Hyperhidrosis is a recognised, treatable condition, with options ranging from strong antiperspirants to iontophoresis and, in selected cases, injections or tablets. Swipe through for the options. A dermatologist checks for other causes and chooses what suits you.
+> 
+> #hyperhidrosis #excesssweating #sweatypalms #sweating #skincare #skincaretips #healthyskin #dermatology #dermatologist #odia
+
+- Alt text: Five-slide explainer on treating excess sweating: what hyperhidrosis is, first steps, other options and suitability. (Odia version)
 
 ### Wed 24 Mar 2027, 10:30 — 2027-03-23-2000-reel-after-holi-colour-removal.mp4
 
@@ -6141,33 +6149,7 @@ _reel_
 
 - Held until 23 Mar 2027 20:00
 
-### Wed 24 Mar 2027, 14:30 — auto-20261212-202-hyperhidrosis-treatment
-
-_carousel × 5_
-
-<img src="queue/auto-20261212-202-hyperhidrosis-treatment/1.jpg" width="320" alt="auto-20261212-202-hyperhidrosis-treatment">
-
-> Sweaty palms, soles or underarms that get in the way of work, writing or social life are more than a nuisance. Hyperhidrosis is a recognised, treatable condition, with options ranging from strong antiperspirants to iontophoresis and, in selected cases, injections or tablets. Swipe through for the options. A dermatologist checks for other causes and chooses what suits you.
-> 
-> #hyperhidrosis #excesssweating #sweatypalms #sweating #skincare #skincaretips #healthyskin #dermatology #dermatologist
-
-- Alt text: Five-slide explainer on treating excess sweating: what hyperhidrosis is, first steps, other options and suitability.
-
-### Wed 24 Mar 2027, 14:30 — auto-20261212-202-hyperhidrosis-treatment+odia
-
-_carousel × 5_
-
-<img src="queue/auto-20261212-202-hyperhidrosis-treatment%2Bodia/1.jpg" width="320" alt="auto-20261212-202-hyperhidrosis-treatment+odia">
-
-> ଅତ୍ୟଧିକ ଝାଳ: ଚିକିତ୍ସାର ଉପାୟ
-> 
-> Sweaty palms, soles or underarms that get in the way of work, writing or social life are more than a nuisance. Hyperhidrosis is a recognised, treatable condition, with options ranging from strong antiperspirants to iontophoresis and, in selected cases, injections or tablets. Swipe through for the options. A dermatologist checks for other causes and chooses what suits you.
-> 
-> #hyperhidrosis #excesssweating #sweatypalms #sweating #skincare #skincaretips #healthyskin #dermatology #dermatologist #odia
-
-- Alt text: Five-slide explainer on treating excess sweating: what hyperhidrosis is, first steps, other options and suitability. (Odia version)
-
-### Wed 24 Mar 2027, 19:00 — auto-20261212-203-pea-sized-retinoid
+### Wed 24 Mar 2027, 14:30 — auto-20261212-203-pea-sized-retinoid
 
 _carousel × 3_
 
@@ -6179,7 +6161,7 @@ _carousel × 3_
 
 - Alt text: Skin tip carousel: A pea-sized amount for the whole face. Photograph of a pea beside a cream tube with a dot of cream.
 
-### Wed 24 Mar 2027, 19:00 — auto-20261212-203-pea-sized-retinoid+odia
+### Wed 24 Mar 2027, 14:30 — auto-20261212-203-pea-sized-retinoid+odia
 
 _carousel × 3_
 
@@ -6192,6 +6174,32 @@ _carousel × 3_
 > #retinoid #retinol #acnetreatment #skincareroutine #skincare #skincaretips #healthyskin #dermatology #dermatologist #odia
 
 - Alt text: Skin tip carousel: A pea-sized amount for the whole face. Photograph of a pea beside a cream tube with a dot of cream. (Odia version)
+
+### Wed 24 Mar 2027, 19:00 — auto-20261212-204-cutting-hair-grows-faster
+
+_carousel × 3_
+
+<img src="queue/auto-20261212-204-cutting-hair-grows-faster/1.jpg" width="320" alt="auto-20261212-204-cutting-hair-grows-faster">
+
+> Hair grows from the root beneath the scalp, so cutting the ends does not speed it up. Regular trims still help, because removing split ends means less breakage and healthier-looking hair. How fast hair grows is set mostly by genes, health and age. Hair that seems to stop growing or keeps breaking can be checked by a dermatologist.
+> 
+> #haircut #hairgrowth #haircare #mythvsfact #skincare #skincaretips #healthyskin #dermatology #dermatologist
+
+- Alt text: Myth vs fact carousel: Cutting your hair makes it grow faster. Fact: hair grows from the root, and trimming the ends does not change its speed.
+
+### Wed 24 Mar 2027, 19:00 — auto-20261212-204-cutting-hair-grows-faster+odia
+
+_carousel × 3_
+
+<img src="queue/auto-20261212-204-cutting-hair-grows-faster%2Bodia/1.jpg" width="320" alt="auto-20261212-204-cutting-hair-grows-faster+odia">
+
+> କେଶ କାଟିଲେ ଶୀଘ୍ର ବଢ଼େ ନାହିଁ, କିନ୍ତୁ ଫଟା ଅଗ ଦୂର ହୁଏ।
+> 
+> Hair grows from the root beneath the scalp, so cutting the ends does not speed it up. Regular trims still help, because removing split ends means less breakage and healthier-looking hair. How fast hair grows is set mostly by genes, health and age. Hair that seems to stop growing or keeps breaking can be checked by a dermatologist.
+> 
+> #haircut #hairgrowth #haircare #mythvsfact #skincare #skincaretips #healthyskin #dermatology #dermatologist #odia
+
+- Alt text: Myth vs fact carousel: Cutting your hair makes it grow faster. Fact: hair grows from the root, and trimming the ends does not change its speed. (Odia version)
 
 ### Thu 25 Mar 2027, 10:30 — 2027-03-24-2000-reel-jewellery-rash.mp4
 
@@ -6211,33 +6219,7 @@ _reel_
 
 - Held until 24 Mar 2027 20:00
 
-### Thu 25 Mar 2027, 14:30 — auto-20261212-204-cutting-hair-grows-faster
-
-_carousel × 3_
-
-<img src="queue/auto-20261212-204-cutting-hair-grows-faster/1.jpg" width="320" alt="auto-20261212-204-cutting-hair-grows-faster">
-
-> Hair grows from the root beneath the scalp, so cutting the ends does not speed it up. Regular trims still help, because removing split ends means less breakage and healthier-looking hair. How fast hair grows is set mostly by genes, health and age. Hair that seems to stop growing or keeps breaking can be checked by a dermatologist.
-> 
-> #haircut #hairgrowth #haircare #mythvsfact #skincare #skincaretips #healthyskin #dermatology #dermatologist
-
-- Alt text: Myth vs fact carousel: Cutting your hair makes it grow faster. Fact: hair grows from the root, and trimming the ends does not change its speed.
-
-### Thu 25 Mar 2027, 14:30 — auto-20261212-204-cutting-hair-grows-faster+odia
-
-_carousel × 3_
-
-<img src="queue/auto-20261212-204-cutting-hair-grows-faster%2Bodia/1.jpg" width="320" alt="auto-20261212-204-cutting-hair-grows-faster+odia">
-
-> କେଶ କାଟିଲେ ଶୀଘ୍ର ବଢ଼େ ନାହିଁ, କିନ୍ତୁ ଫଟା ଅଗ ଦୂର ହୁଏ।
-> 
-> Hair grows from the root beneath the scalp, so cutting the ends does not speed it up. Regular trims still help, because removing split ends means less breakage and healthier-looking hair. How fast hair grows is set mostly by genes, health and age. Hair that seems to stop growing or keeps breaking can be checked by a dermatologist.
-> 
-> #haircut #hairgrowth #haircare #mythvsfact #skincare #skincaretips #healthyskin #dermatology #dermatologist #odia
-
-- Alt text: Myth vs fact carousel: Cutting your hair makes it grow faster. Fact: hair grows from the root, and trimming the ends does not change its speed. (Odia version)
-
-### Thu 25 Mar 2027, 19:00 — auto-20261212-205-groin-fungal-rash
+### Thu 25 Mar 2027, 14:30 — auto-20261212-205-groin-fungal-rash
 
 _carousel × 5_
 
@@ -6249,7 +6231,7 @@ _carousel × 5_
 
 - Alt text: Five-slide explainer on an itchy groin rash: what it is, what makes it worse, what helps and when to see a dermatologist.
 
-### Thu 25 Mar 2027, 19:00 — auto-20261212-205-groin-fungal-rash+odia
+### Thu 25 Mar 2027, 14:30 — auto-20261212-205-groin-fungal-rash+odia
 
 _carousel × 5_
 
@@ -6262,6 +6244,32 @@ _carousel × 5_
 > #ringworm #fungalinfection #jockitch #itchyskin #skincare #skincaretips #healthyskin #dermatology #dermatologist #odia
 
 - Alt text: Five-slide explainer on an itchy groin rash: what it is, what makes it worse, what helps and when to see a dermatologist. (Odia version)
+
+### Thu 25 Mar 2027, 19:00 — auto-20261212-206-walks-and-circulation
+
+_carousel × 3_
+
+<img src="queue/auto-20261212-206-walks-and-circulation/1.jpg" width="320" alt="auto-20261212-206-walks-and-circulation">
+
+> In older adults, sitting or standing still for long hours can lead to swollen ankles and dry, itchy skin on the legs. Short regular walks, raising the legs when resting and moisturising the shins all help. New swelling in one leg needs a doctor promptly.
+> 
+> #legcare #seniorskincare #dryskin #healthyageing #skincare #skincaretips #healthyskin #dermatology #dermatologist
+
+- Alt text: Skin tip carousel: Walk and raise your legs. Photograph of walking shoes, a walking stick and a moisturiser jar on a rug.
+
+### Thu 25 Mar 2027, 19:00 — auto-20261212-206-walks-and-circulation+odia
+
+_carousel × 3_
+
+<img src="queue/auto-20261212-206-walks-and-circulation%2Bodia/1.jpg" width="320" alt="auto-20261212-206-walks-and-circulation+odia">
+
+> ନିୟମିତ ଚାଲନ୍ତୁ, ବିଶ୍ରାମ ବେଳେ ଗୋଡ଼ ଉପରକୁ ରଖନ୍ତୁ ଓ ଗୋଡ଼ରେ ମଏଶ୍ଚରାଇଜର ଲଗାନ୍ତୁ।
+> 
+> In older adults, sitting or standing still for long hours can lead to swollen ankles and dry, itchy skin on the legs. Short regular walks, raising the legs when resting and moisturising the shins all help. New swelling in one leg needs a doctor promptly.
+> 
+> #legcare #seniorskincare #dryskin #healthyageing #skincare #skincaretips #healthyskin #dermatology #dermatologist #odia
+
+- Alt text: Skin tip carousel: Walk and raise your legs. Photograph of walking shoes, a walking stick and a moisturiser jar on a rug. (Odia version)
 
 ### Fri 26 Mar 2027, 10:30 — 2027-03-25-2000-reel-summer-clothing-skin.mp4
 
@@ -6281,33 +6289,7 @@ _reel_
 
 - Held until 25 Mar 2027 20:00
 
-### Fri 26 Mar 2027, 14:30 — auto-20261212-206-walks-and-circulation
-
-_carousel × 3_
-
-<img src="queue/auto-20261212-206-walks-and-circulation/1.jpg" width="320" alt="auto-20261212-206-walks-and-circulation">
-
-> In older adults, sitting or standing still for long hours can lead to swollen ankles and dry, itchy skin on the legs. Short regular walks, raising the legs when resting and moisturising the shins all help. New swelling in one leg needs a doctor promptly.
-> 
-> #legcare #seniorskincare #dryskin #healthyageing #skincare #skincaretips #healthyskin #dermatology #dermatologist
-
-- Alt text: Skin tip carousel: Walk and raise your legs. Photograph of walking shoes, a walking stick and a moisturiser jar on a rug.
-
-### Fri 26 Mar 2027, 14:30 — auto-20261212-206-walks-and-circulation+odia
-
-_carousel × 3_
-
-<img src="queue/auto-20261212-206-walks-and-circulation%2Bodia/1.jpg" width="320" alt="auto-20261212-206-walks-and-circulation+odia">
-
-> ନିୟମିତ ଚାଲନ୍ତୁ, ବିଶ୍ରାମ ବେଳେ ଗୋଡ଼ ଉପରକୁ ରଖନ୍ତୁ ଓ ଗୋଡ଼ରେ ମଏଶ୍ଚରାଇଜର ଲଗାନ୍ତୁ।
-> 
-> In older adults, sitting or standing still for long hours can lead to swollen ankles and dry, itchy skin on the legs. Short regular walks, raising the legs when resting and moisturising the shins all help. New swelling in one leg needs a doctor promptly.
-> 
-> #legcare #seniorskincare #dryskin #healthyageing #skincare #skincaretips #healthyskin #dermatology #dermatologist #odia
-
-- Alt text: Skin tip carousel: Walk and raise your legs. Photograph of walking shoes, a walking stick and a moisturiser jar on a rug. (Odia version)
-
-### Fri 26 Mar 2027, 19:00 — auto-20261212-207-blood-impurity-skin
+### Fri 26 Mar 2027, 14:30 — auto-20261212-207-blood-impurity-skin
 
 _carousel × 3_
 
@@ -6319,7 +6301,7 @@ _carousel × 3_
 
 - Alt text: Myth vs fact carousel: Skin diseases are caused by impure blood. Fact: each skin condition has a specific cause such as infection, inflammation, genes or hormones.
 
-### Fri 26 Mar 2027, 19:00 — auto-20261212-207-blood-impurity-skin+odia
+### Fri 26 Mar 2027, 14:30 — auto-20261212-207-blood-impurity-skin+odia
 
 _carousel × 3_
 
@@ -6332,6 +6314,32 @@ _carousel × 3_
 > #skinmyths #mythvsfact #acne #eczema #skincare #skincaretips #healthyskin #dermatology #dermatologist #odia
 
 - Alt text: Myth vs fact carousel: Skin diseases are caused by impure blood. Fact: each skin condition has a specific cause such as infection, inflammation, genes or hormones. (Odia version)
+
+### Fri 26 Mar 2027, 19:00 — auto-20261212-208-skin-biopsy-explained
+
+_carousel × 5_
+
+<img src="queue/auto-20261212-208-skin-biopsy-explained/1.jpg" width="320" alt="auto-20261212-208-skin-biopsy-explained">
+
+> Hearing the word biopsy can be worrying, but it is a simple, quick test that helps confirm a diagnosis. A small piece of skin is taken under local anaesthetic and examined in a laboratory. Swipe through for why it is done, what happens and what to expect afterwards. Your dermatologist will explain the result and the next step.
+> 
+> #skinbiopsy #biopsy #skindiagnosis #skinhealth #skincare #skincaretips #healthyskin #dermatology #dermatologist
+
+- Alt text: Five-slide explainer on a skin biopsy: why it is done, what happens, aftercare and the report.
+
+### Fri 26 Mar 2027, 19:00 — auto-20261212-208-skin-biopsy-explained+odia
+
+_carousel × 5_
+
+<img src="queue/auto-20261212-208-skin-biopsy-explained%2Bodia/1.jpg" width="320" alt="auto-20261212-208-skin-biopsy-explained+odia">
+
+> ସ୍କିନ୍ ବାୟୋପ୍ସି: କ'ଣ ହୁଏ ଓ କାହିଁକି
+> 
+> Hearing the word biopsy can be worrying, but it is a simple, quick test that helps confirm a diagnosis. A small piece of skin is taken under local anaesthetic and examined in a laboratory. Swipe through for why it is done, what happens and what to expect afterwards. Your dermatologist will explain the result and the next step.
+> 
+> #skinbiopsy #biopsy #skindiagnosis #skinhealth #skincare #skincaretips #healthyskin #dermatology #dermatologist #odia
+
+- Alt text: Five-slide explainer on a skin biopsy: why it is done, what happens, aftercare and the report. (Odia version)
 
 ### Sat 27 Mar 2027, 10:30 — 2027-03-26-2000-reel-switch-to-summer-routine.mp4
 
@@ -6351,33 +6359,7 @@ _reel_
 
 - Held until 26 Mar 2027 20:00
 
-### Sat 27 Mar 2027, 14:30 — auto-20261212-208-skin-biopsy-explained
-
-_carousel × 5_
-
-<img src="queue/auto-20261212-208-skin-biopsy-explained/1.jpg" width="320" alt="auto-20261212-208-skin-biopsy-explained">
-
-> Hearing the word biopsy can be worrying, but it is a simple, quick test that helps confirm a diagnosis. A small piece of skin is taken under local anaesthetic and examined in a laboratory. Swipe through for why it is done, what happens and what to expect afterwards. Your dermatologist will explain the result and the next step.
-> 
-> #skinbiopsy #biopsy #skindiagnosis #skinhealth #skincare #skincaretips #healthyskin #dermatology #dermatologist
-
-- Alt text: Five-slide explainer on a skin biopsy: why it is done, what happens, aftercare and the report.
-
-### Sat 27 Mar 2027, 14:30 — auto-20261212-208-skin-biopsy-explained+odia
-
-_carousel × 5_
-
-<img src="queue/auto-20261212-208-skin-biopsy-explained%2Bodia/1.jpg" width="320" alt="auto-20261212-208-skin-biopsy-explained+odia">
-
-> ସ୍କିନ୍ ବାୟୋପ୍ସି: କ'ଣ ହୁଏ ଓ କାହିଁକି
-> 
-> Hearing the word biopsy can be worrying, but it is a simple, quick test that helps confirm a diagnosis. A small piece of skin is taken under local anaesthetic and examined in a laboratory. Swipe through for why it is done, what happens and what to expect afterwards. Your dermatologist will explain the result and the next step.
-> 
-> #skinbiopsy #biopsy #skindiagnosis #skinhealth #skincare #skincaretips #healthyskin #dermatology #dermatologist #odia
-
-- Alt text: Five-slide explainer on a skin biopsy: why it is done, what happens, aftercare and the report. (Odia version)
-
-### Sat 27 Mar 2027, 19:00 — auto-20261212-209-no-raw-garlic-on-skin
+### Sat 27 Mar 2027, 14:30 — auto-20261212-209-no-raw-garlic-on-skin
 
 _carousel × 3_
 
@@ -6389,7 +6371,7 @@ _carousel × 3_
 
 - Alt text: Skin tip carousel: Never tape raw garlic or onion on skin. Photograph of garlic cloves, an onion and a lime beside a bandage roll.
 
-### Sat 27 Mar 2027, 19:00 — auto-20261212-209-no-raw-garlic-on-skin+odia
+### Sat 27 Mar 2027, 14:30 — auto-20261212-209-no-raw-garlic-on-skin+odia
 
 _carousel × 3_
 
@@ -6402,6 +6384,32 @@ _carousel × 3_
 > #homeremedies #warts #skinburn #skinsafety #skincare #skincaretips #healthyskin #dermatology #dermatologist #odia
 
 - Alt text: Skin tip carousel: Never tape raw garlic or onion on skin. Photograph of garlic cloves, an onion and a lime beside a bandage roll. (Odia version)
+
+### Sat 27 Mar 2027, 19:00 — auto-20261212-210-beard-wash
+
+_carousel × 3_
+
+<img src="queue/auto-20261212-210-beard-wash/1.jpg" width="320" alt="auto-20261212-210-beard-wash">
+
+> A beard collects oil, sweat, food and dead skin through the day. Washing the beard and the skin beneath it with a gentle cleanser, rinsing well and drying fully keeps flakes and itching away. Itch or flakes that persist may be seborrheic dermatitis or an infection, which a dermatologist can check.
+> 
+> #beardcare #mensskincare #itchyskin #dandruff #skincare #skincaretips #healthyskin #dermatology #dermatologist
+
+- Alt text: Skin tip carousel: Wash your beard, not just your face. Photograph of a beard comb, a cleanser bottle and a folded towel.
+
+### Sat 27 Mar 2027, 19:00 — auto-20261212-210-beard-wash+odia
+
+_carousel × 3_
+
+<img src="queue/auto-20261212-210-beard-wash%2Bodia/1.jpg" width="320" alt="auto-20261212-210-beard-wash+odia">
+
+> ଦାଢ଼ି ଓ ତା' ତଳ ଚର୍ମକୁ ମୃଦୁ କ୍ଲିନଜରରେ ଧୋଇ ଭଲ ଭାବେ ଶୁଖାନ୍ତୁ।
+> 
+> A beard collects oil, sweat, food and dead skin through the day. Washing the beard and the skin beneath it with a gentle cleanser, rinsing well and drying fully keeps flakes and itching away. Itch or flakes that persist may be seborrheic dermatitis or an infection, which a dermatologist can check.
+> 
+> #beardcare #mensskincare #itchyskin #dandruff #skincare #skincaretips #healthyskin #dermatology #dermatologist #odia
+
+- Alt text: Skin tip carousel: Wash your beard, not just your face. Photograph of a beard comb, a cleanser bottle and a folded towel. (Odia version)
 
 ### Sun 28 Mar 2027, 10:30 — 2027-03-27-2000-reel-face-flushing-heat.mp4
 
@@ -6421,33 +6429,7 @@ _reel_
 
 - Held until 27 Mar 2027 20:00
 
-### Sun 28 Mar 2027, 14:30 — auto-20261212-210-beard-wash
-
-_carousel × 3_
-
-<img src="queue/auto-20261212-210-beard-wash/1.jpg" width="320" alt="auto-20261212-210-beard-wash">
-
-> A beard collects oil, sweat, food and dead skin through the day. Washing the beard and the skin beneath it with a gentle cleanser, rinsing well and drying fully keeps flakes and itching away. Itch or flakes that persist may be seborrheic dermatitis or an infection, which a dermatologist can check.
-> 
-> #beardcare #mensskincare #itchyskin #dandruff #skincare #skincaretips #healthyskin #dermatology #dermatologist
-
-- Alt text: Skin tip carousel: Wash your beard, not just your face. Photograph of a beard comb, a cleanser bottle and a folded towel.
-
-### Sun 28 Mar 2027, 14:30 — auto-20261212-210-beard-wash+odia
-
-_carousel × 3_
-
-<img src="queue/auto-20261212-210-beard-wash%2Bodia/1.jpg" width="320" alt="auto-20261212-210-beard-wash+odia">
-
-> ଦାଢ଼ି ଓ ତା' ତଳ ଚର୍ମକୁ ମୃଦୁ କ୍ଲିନଜରରେ ଧୋଇ ଭଲ ଭାବେ ଶୁଖାନ୍ତୁ।
-> 
-> A beard collects oil, sweat, food and dead skin through the day. Washing the beard and the skin beneath it with a gentle cleanser, rinsing well and drying fully keeps flakes and itching away. Itch or flakes that persist may be seborrheic dermatitis or an infection, which a dermatologist can check.
-> 
-> #beardcare #mensskincare #itchyskin #dandruff #skincare #skincaretips #healthyskin #dermatology #dermatologist #odia
-
-- Alt text: Skin tip carousel: Wash your beard, not just your face. Photograph of a beard comb, a cleanser bottle and a folded towel. (Odia version)
-
-### Sun 28 Mar 2027, 19:00 — auto-20261212-211-milia
+### Sun 28 Mar 2027, 14:30 — auto-20261212-211-milia
 
 _carousel × 5_
 
@@ -6459,7 +6441,7 @@ _carousel × 5_
 
 - Alt text: Five-slide explainer on milia: what they are, milia in babies, milia in adults and when to see a dermatologist.
 
-### Sun 28 Mar 2027, 19:00 — auto-20261212-211-milia+odia
+### Sun 28 Mar 2027, 14:30 — auto-20261212-211-milia+odia
 
 _carousel × 5_
 
@@ -6472,6 +6454,32 @@ _carousel × 5_
 > #milia #whitebumps #skinbumps #undereye #skincare #skincaretips #healthyskin #dermatology #dermatologist #odia
 
 - Alt text: Five-slide explainer on milia: what they are, milia in babies, milia in adults and when to see a dermatologist. (Odia version)
+
+### Sun 28 Mar 2027, 19:00 — auto-20261212-212-retinol-thins-skin
+
+_carousel × 3_
+
+<img src="queue/auto-20261212-212-retinol-thins-skin/1.jpg" width="320" alt="auto-20261212-212-retinol-thins-skin">
+
+> The peeling and dryness some people get when starting retinol can feel like the skin is thinning. In fact, with regular use, retinoids thicken the living outer layer of skin and improve texture. Start slowly, use sunscreen every morning and avoid retinoids in pregnancy. A dermatologist can advise whether they suit your skin.
+> 
+> #retinol #retinoids #skinmyths #mythvsfact #skincare #skincaretips #healthyskin #dermatology #dermatologist
+
+- Alt text: Myth vs fact carousel: Retinol thins your skin. Fact: over time retinoids thicken the living outer layer of skin and improve texture.
+
+### Sun 28 Mar 2027, 19:00 — auto-20261212-212-retinol-thins-skin+odia
+
+_carousel × 3_
+
+<img src="queue/auto-20261212-212-retinol-thins-skin%2Bodia/1.jpg" width="320" alt="auto-20261212-212-retinol-thins-skin+odia">
+
+> ରେଟିନଲ୍ ଚର୍ମକୁ ପତଳା କରେ ନାହିଁ।
+> 
+> The peeling and dryness some people get when starting retinol can feel like the skin is thinning. In fact, with regular use, retinoids thicken the living outer layer of skin and improve texture. Start slowly, use sunscreen every morning and avoid retinoids in pregnancy. A dermatologist can advise whether they suit your skin.
+> 
+> #retinol #retinoids #skinmyths #mythvsfact #skincare #skincaretips #healthyskin #dermatology #dermatologist #odia
+
+- Alt text: Myth vs fact carousel: Retinol thins your skin. Fact: over time retinoids thicken the living outer layer of skin and improve texture. (Odia version)
 
 ### Mon 29 Mar 2027, 10:30 — 2027-03-28-2000-reel-eczema-in-summer.mp4
 
@@ -6491,33 +6499,7 @@ _reel_
 
 - Held until 28 Mar 2027 20:00
 
-### Mon 29 Mar 2027, 14:30 — auto-20261212-212-retinol-thins-skin
-
-_carousel × 3_
-
-<img src="queue/auto-20261212-212-retinol-thins-skin/1.jpg" width="320" alt="auto-20261212-212-retinol-thins-skin">
-
-> The peeling and dryness some people get when starting retinol can feel like the skin is thinning. In fact, with regular use, retinoids thicken the living outer layer of skin and improve texture. Start slowly, use sunscreen every morning and avoid retinoids in pregnancy. A dermatologist can advise whether they suit your skin.
-> 
-> #retinol #retinoids #skinmyths #mythvsfact #skincare #skincaretips #healthyskin #dermatology #dermatologist
-
-- Alt text: Myth vs fact carousel: Retinol thins your skin. Fact: over time retinoids thicken the living outer layer of skin and improve texture.
-
-### Mon 29 Mar 2027, 14:30 — auto-20261212-212-retinol-thins-skin+odia
-
-_carousel × 3_
-
-<img src="queue/auto-20261212-212-retinol-thins-skin%2Bodia/1.jpg" width="320" alt="auto-20261212-212-retinol-thins-skin+odia">
-
-> ରେଟିନଲ୍ ଚର୍ମକୁ ପତଳା କରେ ନାହିଁ।
-> 
-> The peeling and dryness some people get when starting retinol can feel like the skin is thinning. In fact, with regular use, retinoids thicken the living outer layer of skin and improve texture. Start slowly, use sunscreen every morning and avoid retinoids in pregnancy. A dermatologist can advise whether they suit your skin.
-> 
-> #retinol #retinoids #skinmyths #mythvsfact #skincare #skincaretips #healthyskin #dermatology #dermatologist #odia
-
-- Alt text: Myth vs fact carousel: Retinol thins your skin. Fact: over time retinoids thicken the living outer layer of skin and improve texture. (Odia version)
-
-### Mon 29 Mar 2027, 19:00 — auto-20261212-213-watch-strap-sweat
+### Mon 29 Mar 2027, 14:30 — auto-20261212-213-watch-strap-sweat
 
 _carousel × 3_
 
@@ -6529,7 +6511,7 @@ _carousel × 3_
 
 - Alt text: Skin tip carousel: Clean your watch strap and jewellery. Photograph of a wristwatch, rings and bangles on a towel.
 
-### Mon 29 Mar 2027, 19:00 — auto-20261212-213-watch-strap-sweat+odia
+### Mon 29 Mar 2027, 14:30 — auto-20261212-213-watch-strap-sweat+odia
 
 _carousel × 3_
 
@@ -6542,6 +6524,32 @@ _carousel × 3_
 > #contactdermatitis #nickelallergy #skinrash #skincarehabits #skincare #skincaretips #healthyskin #dermatology #dermatologist #odia
 
 - Alt text: Skin tip carousel: Clean your watch strap and jewellery. Photograph of a wristwatch, rings and bangles on a towel. (Odia version)
+
+### Mon 29 Mar 2027, 19:00 — auto-20261212-214-steroid-damaged-face
+
+_carousel × 5_
+
+<img src="queue/auto-20261212-214-steroid-damaged-face/1.jpg" width="320" alt="auto-20261212-214-steroid-damaged-face">
+
+> Many fairness and pimple creams sold over the counter contain steroids, and using them on the face for long can leave it red, burning, bumpy and thin. Stopping suddenly often causes a flare, so withdrawal is best guided by a dermatologist. Swipe through for how it happens, why not to stop suddenly and what recovery looks like. With patience and gentle care, the skin can recover over weeks to months.
+> 
+> #steroidcream #topicalsteroids #sensitiveskin #fairnesscream #skincare #skincaretips #healthyskin #dermatology #dermatologist
+
+- Alt text: Five-slide explainer on a face damaged by steroid creams: how it happens, why not to stop suddenly, recovery and when to see a dermatologist.
+
+### Mon 29 Mar 2027, 19:00 — auto-20261212-214-steroid-damaged-face+odia
+
+_carousel × 5_
+
+<img src="queue/auto-20261212-214-steroid-damaged-face%2Bodia/1.jpg" width="320" alt="auto-20261212-214-steroid-damaged-face+odia">
+
+> ଷ୍ଟେରଏଡ୍ କ୍ରିମ୍‌ରେ କ୍ଷତିଗ୍ରସ୍ତ ମୁହଁ: ସୁସ୍ଥ ହେବାର ବାଟ
+> 
+> Many fairness and pimple creams sold over the counter contain steroids, and using them on the face for long can leave it red, burning, bumpy and thin. Stopping suddenly often causes a flare, so withdrawal is best guided by a dermatologist. Swipe through for how it happens, why not to stop suddenly and what recovery looks like. With patience and gentle care, the skin can recover over weeks to months.
+> 
+> #steroidcream #topicalsteroids #sensitiveskin #fairnesscream #skincare #skincaretips #healthyskin #dermatology #dermatologist #odia
+
+- Alt text: Five-slide explainer on a face damaged by steroid creams: how it happens, why not to stop suddenly, recovery and when to see a dermatologist. (Odia version)
 
 ### Tue 30 Mar 2027, 10:30 — 2027-03-29-2000-reel-water-resistant-sunscreen.mp4
 
@@ -6561,33 +6569,7 @@ _reel_
 
 - Held until 29 Mar 2027 20:00
 
-### Tue 30 Mar 2027, 14:30 — auto-20261212-214-steroid-damaged-face
-
-_carousel × 5_
-
-<img src="queue/auto-20261212-214-steroid-damaged-face/1.jpg" width="320" alt="auto-20261212-214-steroid-damaged-face">
-
-> Many fairness and pimple creams sold over the counter contain steroids, and using them on the face for long can leave it red, burning, bumpy and thin. Stopping suddenly often causes a flare, so withdrawal is best guided by a dermatologist. Swipe through for how it happens, why not to stop suddenly and what recovery looks like. With patience and gentle care, the skin can recover over weeks to months.
-> 
-> #steroidcream #topicalsteroids #sensitiveskin #fairnesscream #skincare #skincaretips #healthyskin #dermatology #dermatologist
-
-- Alt text: Five-slide explainer on a face damaged by steroid creams: how it happens, why not to stop suddenly, recovery and when to see a dermatologist.
-
-### Tue 30 Mar 2027, 14:30 — auto-20261212-214-steroid-damaged-face+odia
-
-_carousel × 5_
-
-<img src="queue/auto-20261212-214-steroid-damaged-face%2Bodia/1.jpg" width="320" alt="auto-20261212-214-steroid-damaged-face+odia">
-
-> ଷ୍ଟେରଏଡ୍ କ୍ରିମ୍‌ରେ କ୍ଷତିଗ୍ରସ୍ତ ମୁହଁ: ସୁସ୍ଥ ହେବାର ବାଟ
-> 
-> Many fairness and pimple creams sold over the counter contain steroids, and using them on the face for long can leave it red, burning, bumpy and thin. Stopping suddenly often causes a flare, so withdrawal is best guided by a dermatologist. Swipe through for how it happens, why not to stop suddenly and what recovery looks like. With patience and gentle care, the skin can recover over weeks to months.
-> 
-> #steroidcream #topicalsteroids #sensitiveskin #fairnesscream #skincare #skincaretips #healthyskin #dermatology #dermatologist #odia
-
-- Alt text: Five-slide explainer on a face damaged by steroid creams: how it happens, why not to stop suddenly, recovery and when to see a dermatologist. (Odia version)
-
-### Tue 30 Mar 2027, 19:00 — auto-20261212-215-cucumber-dark-circles
+### Tue 30 Mar 2027, 14:30 — auto-20261212-215-cucumber-dark-circles
 
 _carousel × 3_
 
@@ -6599,7 +6581,7 @@ _carousel × 3_
 
 - Alt text: Myth vs fact carousel: Cucumber slices cure dark circles. Fact: they briefly ease puffiness but do not remove pigment, veins or hollows.
 
-### Tue 30 Mar 2027, 19:00 — auto-20261212-215-cucumber-dark-circles+odia
+### Tue 30 Mar 2027, 14:30 — auto-20261212-215-cucumber-dark-circles+odia
 
 _carousel × 3_
 
@@ -6612,6 +6594,32 @@ _carousel × 3_
 > #darkcircles #undereye #skinmyths #mythvsfact #skincare #skincaretips #healthyskin #dermatology #dermatologist #odia
 
 - Alt text: Myth vs fact carousel: Cucumber slices cure dark circles. Fact: they briefly ease puffiness but do not remove pigment, veins or hollows. (Odia version)
+
+### Tue 30 Mar 2027, 19:00 — auto-20261212-216-ingredient-list-order
+
+_carousel × 3_
+
+<img src="queue/auto-20261212-216-ingredient-list-order/1.jpg" width="320" alt="auto-20261212-216-ingredient-list-order">
+
+> On most cosmetic labels, ingredients are listed from the highest amount to the lowest, with those under one per cent often listed in any order at the end. So an ingredient advertised on the front may be near the bottom of the list. Reading the full list also helps you spot fragrance or ingredients you have reacted to before. A dermatologist can help if you are unsure what your skin reacts to.
+> 
+> #ingredients #skincarelabels #sensitiveskin #skincareeducation #skincare #skincaretips #healthyskin #dermatology #dermatologist
+
+- Alt text: Skin tip carousel: Ingredient order matters. Photograph of a cream tube beside a magnifying glass.
+
+### Tue 30 Mar 2027, 19:00 — auto-20261212-216-ingredient-list-order+odia
+
+_carousel × 3_
+
+<img src="queue/auto-20261212-216-ingredient-list-order%2Bodia/1.jpg" width="320" alt="auto-20261212-216-ingredient-list-order+odia">
+
+> ପ୍ରଡକ୍ଟର ଉପାଦାନ ତାଲିକା ଉପରୁ ପଢ଼ନ୍ତୁ, କ୍ରମ ଜରୁରୀ।
+> 
+> On most cosmetic labels, ingredients are listed from the highest amount to the lowest, with those under one per cent often listed in any order at the end. So an ingredient advertised on the front may be near the bottom of the list. Reading the full list also helps you spot fragrance or ingredients you have reacted to before. A dermatologist can help if you are unsure what your skin reacts to.
+> 
+> #ingredients #skincarelabels #sensitiveskin #skincareeducation #skincare #skincaretips #healthyskin #dermatology #dermatologist #odia
+
+- Alt text: Skin tip carousel: Ingredient order matters. Photograph of a cream tube beside a magnifying glass. (Odia version)
 
 ### Wed 31 Mar 2027, 10:30 — 2027-03-30-2000-reel-sun-allergy-rash.mp4
 
@@ -6631,33 +6639,7 @@ _reel_
 
 - Held until 30 Mar 2027 20:00
 
-### Wed 31 Mar 2027, 14:30 — auto-20261212-216-ingredient-list-order
-
-_carousel × 3_
-
-<img src="queue/auto-20261212-216-ingredient-list-order/1.jpg" width="320" alt="auto-20261212-216-ingredient-list-order">
-
-> On most cosmetic labels, ingredients are listed from the highest amount to the lowest, with those under one per cent often listed in any order at the end. So an ingredient advertised on the front may be near the bottom of the list. Reading the full list also helps you spot fragrance or ingredients you have reacted to before. A dermatologist can help if you are unsure what your skin reacts to.
-> 
-> #ingredients #skincarelabels #sensitiveskin #skincareeducation #skincare #skincaretips #healthyskin #dermatology #dermatologist
-
-- Alt text: Skin tip carousel: Ingredient order matters. Photograph of a cream tube beside a magnifying glass.
-
-### Wed 31 Mar 2027, 14:30 — auto-20261212-216-ingredient-list-order+odia
-
-_carousel × 3_
-
-<img src="queue/auto-20261212-216-ingredient-list-order%2Bodia/1.jpg" width="320" alt="auto-20261212-216-ingredient-list-order+odia">
-
-> ପ୍ରଡକ୍ଟର ଉପାଦାନ ତାଲିକା ଉପରୁ ପଢ଼ନ୍ତୁ, କ୍ରମ ଜରୁରୀ।
-> 
-> On most cosmetic labels, ingredients are listed from the highest amount to the lowest, with those under one per cent often listed in any order at the end. So an ingredient advertised on the front may be near the bottom of the list. Reading the full list also helps you spot fragrance or ingredients you have reacted to before. A dermatologist can help if you are unsure what your skin reacts to.
-> 
-> #ingredients #skincarelabels #sensitiveskin #skincareeducation #skincare #skincaretips #healthyskin #dermatology #dermatologist #odia
-
-- Alt text: Skin tip carousel: Ingredient order matters. Photograph of a cream tube beside a magnifying glass. (Odia version)
-
-### Wed 31 Mar 2027, 19:00 — auto-20261212-217-serious-drug-rash
+### Wed 31 Mar 2027, 14:30 — auto-20261212-217-serious-drug-rash
 
 _carousel × 5_
 
@@ -6669,7 +6651,7 @@ _carousel × 5_
 
 - Alt text: Five-slide explainer on a rash after a new medicine: how common it is, warning signs, keeping a record and when to seek care.
 
-### Wed 31 Mar 2027, 19:00 — auto-20261212-217-serious-drug-rash+odia
+### Wed 31 Mar 2027, 14:30 — auto-20261212-217-serious-drug-rash+odia
 
 _carousel × 5_
 
@@ -6682,6 +6664,32 @@ _carousel × 5_
 > #drugrash #drugallergy #skinrash #medicinesafety #skincare #skincaretips #healthyskin #dermatology #dermatologist #odia
 
 - Alt text: Five-slide explainer on a rash after a new medicine: how common it is, warning signs, keeping a record and when to seek care. (Odia version)
+
+### Wed 31 Mar 2027, 19:00 — auto-20261212-218-hives-diary
+
+_carousel × 3_
+
+<img src="queue/auto-20261212-218-hives-diary/1.jpg" width="320" alt="auto-20261212-218-hives-diary">
+
+> Hives often come and go within hours, so they may have vanished by the time you see the doctor. A simple diary of when they appear, how long they last and what came before, including painkillers, heat, pressure or exercise, helps the dermatologist look for triggers. Photos of the rash are very useful too.
+> 
+> #hives #urticaria #skinallergy #itchyskin #skincare #skincaretips #healthyskin #dermatology #dermatologist
+
+- Alt text: Skin tip carousel: Keep a simple hives diary. Photograph of an open notebook, a pen and a phone on a table.
+
+### Wed 31 Mar 2027, 19:00 — auto-20261212-218-hives-diary+odia
+
+_carousel × 3_
+
+<img src="queue/auto-20261212-218-hives-diary%2Bodia/1.jpg" width="320" alt="auto-20261212-218-hives-diary+odia">
+
+> ବାରମ୍ବାର ଆମବାତ ହେଉଥିଲେ ଡାଏରି ଓ ଫଟୋ ରଖି ଡାକ୍ତରଙ୍କୁ ଦେଖାନ୍ତୁ।
+> 
+> Hives often come and go within hours, so they may have vanished by the time you see the doctor. A simple diary of when they appear, how long they last and what came before, including painkillers, heat, pressure or exercise, helps the dermatologist look for triggers. Photos of the rash are very useful too.
+> 
+> #hives #urticaria #skinallergy #itchyskin #skincare #skincaretips #healthyskin #dermatology #dermatologist #odia
+
+- Alt text: Skin tip carousel: Keep a simple hives diary. Photograph of an open notebook, a pen and a phone on a table. (Odia version)
 
 ### Thu 01 Apr 2027, 10:30 — 2027-03-31-2000-reel-freckles-and-sun-spots.mp4
 
@@ -6701,33 +6709,7 @@ _reel_
 
 - Held until 31 Mar 2027 20:00
 
-### Thu 01 Apr 2027, 14:30 — auto-20261212-218-hives-diary
-
-_carousel × 3_
-
-<img src="queue/auto-20261212-218-hives-diary/1.jpg" width="320" alt="auto-20261212-218-hives-diary">
-
-> Hives often come and go within hours, so they may have vanished by the time you see the doctor. A simple diary of when they appear, how long they last and what came before, including painkillers, heat, pressure or exercise, helps the dermatologist look for triggers. Photos of the rash are very useful too.
-> 
-> #hives #urticaria #skinallergy #itchyskin #skincare #skincaretips #healthyskin #dermatology #dermatologist
-
-- Alt text: Skin tip carousel: Keep a simple hives diary. Photograph of an open notebook, a pen and a phone on a table.
-
-### Thu 01 Apr 2027, 14:30 — auto-20261212-218-hives-diary+odia
-
-_carousel × 3_
-
-<img src="queue/auto-20261212-218-hives-diary%2Bodia/1.jpg" width="320" alt="auto-20261212-218-hives-diary+odia">
-
-> ବାରମ୍ବାର ଆମବାତ ହେଉଥିଲେ ଡାଏରି ଓ ଫଟୋ ରଖି ଡାକ୍ତରଙ୍କୁ ଦେଖାନ୍ତୁ।
-> 
-> Hives often come and go within hours, so they may have vanished by the time you see the doctor. A simple diary of when they appear, how long they last and what came before, including painkillers, heat, pressure or exercise, helps the dermatologist look for triggers. Photos of the rash are very useful too.
-> 
-> #hives #urticaria #skinallergy #itchyskin #skincare #skincaretips #healthyskin #dermatology #dermatologist #odia
-
-- Alt text: Skin tip carousel: Keep a simple hives diary. Photograph of an open notebook, a pen and a phone on a table. (Odia version)
-
-### Thu 01 Apr 2027, 19:00 — auto-20261212-219-sheet-masks-treatment
+### Thu 01 Apr 2027, 14:30 — auto-20261212-219-sheet-masks-treatment
 
 _carousel × 3_
 
@@ -6739,7 +6721,7 @@ _carousel × 3_
 
 - Alt text: Myth vs fact carousel: Sheet masks treat skin problems. Fact: they give a short-lived boost of hydration but do not treat acne, pigmentation or wrinkles.
 
-### Thu 01 Apr 2027, 19:00 — auto-20261212-219-sheet-masks-treatment+odia
+### Thu 01 Apr 2027, 14:30 — auto-20261212-219-sheet-masks-treatment+odia
 
 _carousel × 3_
 
@@ -6752,6 +6734,32 @@ _carousel × 3_
 > #sheetmask #skinmyths #mythvsfact #skincareroutine #skincare #skincaretips #healthyskin #dermatology #dermatologist #odia
 
 - Alt text: Myth vs fact carousel: Sheet masks treat skin problems. Fact: they give a short-lived boost of hydration but do not treat acne, pigmentation or wrinkles. (Odia version)
+
+### Thu 01 Apr 2027, 19:00 — auto-20261212-220-nail-fungus-treatment-time
+
+_carousel × 5_
+
+<img src="queue/auto-20261212-220-nail-fungus-treatment-time/1.jpg" width="320" alt="auto-20261212-220-nail-fungus-treatment-time">
+
+> Thick, yellow, crumbly nails are often caused by fungus, but other conditions such as psoriasis can look the same, so testing a nail sample may come first. Treatment takes months because nails grow slowly, and toenails can take a year or more to grow out. Swipe through for why it takes so long and why it comes back. A dermatologist should confirm the cause before treatment starts.
+> 
+> #nailfungus #fungalnail #toenailfungus #nailcare #skincare #skincaretips #healthyskin #dermatology #dermatologist
+
+- Alt text: Five-slide explainer on nail fungus: confirming the cause, why treatment takes months, why it comes back and suitability.
+
+### Thu 01 Apr 2027, 19:00 — auto-20261212-220-nail-fungus-treatment-time+odia
+
+_carousel × 5_
+
+<img src="queue/auto-20261212-220-nail-fungus-treatment-time%2Bodia/1.jpg" width="320" alt="auto-20261212-220-nail-fungus-treatment-time+odia">
+
+> ନଖର ଫଙ୍ଗସ୍: ଚିକିତ୍ସାରେ କାହିଁକି ମାସ ମାସ ଲାଗେ
+> 
+> Thick, yellow, crumbly nails are often caused by fungus, but other conditions such as psoriasis can look the same, so testing a nail sample may come first. Treatment takes months because nails grow slowly, and toenails can take a year or more to grow out. Swipe through for why it takes so long and why it comes back. A dermatologist should confirm the cause before treatment starts.
+> 
+> #nailfungus #fungalnail #toenailfungus #nailcare #skincare #skincaretips #healthyskin #dermatology #dermatologist #odia
+
+- Alt text: Five-slide explainer on nail fungus: confirming the cause, why treatment takes months, why it comes back and suitability. (Odia version)
 
 ### Fri 02 Apr 2027, 10:30 — 2027-04-01-2000-reel-sun-damaged-hair.mp4
 
@@ -6771,33 +6779,7 @@ _reel_
 
 - Held until 01 Apr 2027 20:00
 
-### Fri 02 Apr 2027, 14:30 — auto-20261212-220-nail-fungus-treatment-time
-
-_carousel × 5_
-
-<img src="queue/auto-20261212-220-nail-fungus-treatment-time/1.jpg" width="320" alt="auto-20261212-220-nail-fungus-treatment-time">
-
-> Thick, yellow, crumbly nails are often caused by fungus, but other conditions such as psoriasis can look the same, so testing a nail sample may come first. Treatment takes months because nails grow slowly, and toenails can take a year or more to grow out. Swipe through for why it takes so long and why it comes back. A dermatologist should confirm the cause before treatment starts.
-> 
-> #nailfungus #fungalnail #toenailfungus #nailcare #skincare #skincaretips #healthyskin #dermatology #dermatologist
-
-- Alt text: Five-slide explainer on nail fungus: confirming the cause, why treatment takes months, why it comes back and suitability.
-
-### Fri 02 Apr 2027, 14:30 — auto-20261212-220-nail-fungus-treatment-time+odia
-
-_carousel × 5_
-
-<img src="queue/auto-20261212-220-nail-fungus-treatment-time%2Bodia/1.jpg" width="320" alt="auto-20261212-220-nail-fungus-treatment-time+odia">
-
-> ନଖର ଫଙ୍ଗସ୍: ଚିକିତ୍ସାରେ କାହିଁକି ମାସ ମାସ ଲାଗେ
-> 
-> Thick, yellow, crumbly nails are often caused by fungus, but other conditions such as psoriasis can look the same, so testing a nail sample may come first. Treatment takes months because nails grow slowly, and toenails can take a year or more to grow out. Swipe through for why it takes so long and why it comes back. A dermatologist should confirm the cause before treatment starts.
-> 
-> #nailfungus #fungalnail #toenailfungus #nailcare #skincare #skincaretips #healthyskin #dermatology #dermatologist #odia
-
-- Alt text: Five-slide explainer on nail fungus: confirming the cause, why treatment takes months, why it comes back and suitability. (Odia version)
-
-### Fri 02 Apr 2027, 19:00 — auto-20261212-221-perfume-on-clothes
+### Fri 02 Apr 2027, 14:30 — auto-20261212-221-perfume-on-clothes
 
 _carousel × 3_
 
@@ -6809,7 +6791,7 @@ _carousel × 3_
 
 - Alt text: Skin tip carousel: Spray perfume on clothes, not skin. Photograph of a perfume bottle beside a folded shirt.
 
-### Fri 02 Apr 2027, 19:00 — auto-20261212-221-perfume-on-clothes+odia
+### Fri 02 Apr 2027, 14:30 — auto-20261212-221-perfume-on-clothes+odia
 
 _carousel × 3_
 
@@ -6822,6 +6804,32 @@ _carousel × 3_
 > #perfume #pigmentation #darkpatches #skincarehabits #skincare #skincaretips #healthyskin #dermatology #dermatologist #odia
 
 - Alt text: Skin tip carousel: Spray perfume on clothes, not skin. Photograph of a perfume bottle beside a folded shirt. (Odia version)
+
+### Fri 02 Apr 2027, 19:00 — auto-20261212-222-ice-on-sunburn
+
+_carousel × 3_
+
+<img src="queue/auto-20261212-222-ice-on-sunburn/1.jpg" width="320" alt="auto-20261212-222-ice-on-sunburn">
+
+> Ice feels like quick relief on burning skin, but it can damage skin that is already injured. Cool the area with cool water or damp cloths, apply a gentle moisturiser and drink plenty of fluids. Sunburn with blisters, fever or a large area affected needs medical attention.
+> 
+> #sunburn #sunprotection #skinmyths #mythvsfact #skincare #skincaretips #healthyskin #dermatology #dermatologist
+
+- Alt text: Myth vs fact carousel: Rubbing ice on sunburn helps it heal. Fact: ice can further damage injured skin; cool water is gentler.
+
+### Fri 02 Apr 2027, 19:00 — auto-20261212-222-ice-on-sunburn+odia
+
+_carousel × 3_
+
+<img src="queue/auto-20261212-222-ice-on-sunburn%2Bodia/1.jpg" width="320" alt="auto-20261212-222-ice-on-sunburn+odia">
+
+> ସନବର୍ନରେ ବରଫ ଘଷନ୍ତୁ ନାହିଁ, ଥଣ୍ଡା ପାଣି ବ୍ୟବହାର କରନ୍ତୁ।
+> 
+> Ice feels like quick relief on burning skin, but it can damage skin that is already injured. Cool the area with cool water or damp cloths, apply a gentle moisturiser and drink plenty of fluids. Sunburn with blisters, fever or a large area affected needs medical attention.
+> 
+> #sunburn #sunprotection #skinmyths #mythvsfact #skincare #skincaretips #healthyskin #dermatology #dermatologist #odia
+
+- Alt text: Myth vs fact carousel: Rubbing ice on sunburn helps it heal. Fact: ice can further damage injured skin; cool water is gentler. (Odia version)
 
 ### Sat 03 Apr 2027, 10:30 — 2027-04-02-2000-reel-lemon-and-sun-burns.mp4
 
@@ -6841,33 +6849,7 @@ _reel_
 
 - Held until 02 Apr 2027 20:00
 
-### Sat 03 Apr 2027, 14:30 — auto-20261212-222-ice-on-sunburn
-
-_carousel × 3_
-
-<img src="queue/auto-20261212-222-ice-on-sunburn/1.jpg" width="320" alt="auto-20261212-222-ice-on-sunburn">
-
-> Ice feels like quick relief on burning skin, but it can damage skin that is already injured. Cool the area with cool water or damp cloths, apply a gentle moisturiser and drink plenty of fluids. Sunburn with blisters, fever or a large area affected needs medical attention.
-> 
-> #sunburn #sunprotection #skinmyths #mythvsfact #skincare #skincaretips #healthyskin #dermatology #dermatologist
-
-- Alt text: Myth vs fact carousel: Rubbing ice on sunburn helps it heal. Fact: ice can further damage injured skin; cool water is gentler.
-
-### Sat 03 Apr 2027, 14:30 — auto-20261212-222-ice-on-sunburn+odia
-
-_carousel × 3_
-
-<img src="queue/auto-20261212-222-ice-on-sunburn%2Bodia/1.jpg" width="320" alt="auto-20261212-222-ice-on-sunburn+odia">
-
-> ସନବର୍ନରେ ବରଫ ଘଷନ୍ତୁ ନାହିଁ, ଥଣ୍ଡା ପାଣି ବ୍ୟବହାର କରନ୍ତୁ।
-> 
-> Ice feels like quick relief on burning skin, but it can damage skin that is already injured. Cool the area with cool water or damp cloths, apply a gentle moisturiser and drink plenty of fluids. Sunburn with blisters, fever or a large area affected needs medical attention.
-> 
-> #sunburn #sunprotection #skinmyths #mythvsfact #skincare #skincaretips #healthyskin #dermatology #dermatologist #odia
-
-- Alt text: Myth vs fact carousel: Rubbing ice on sunburn helps it heal. Fact: ice can further damage injured skin; cool water is gentler. (Odia version)
-
-### Sat 03 Apr 2027, 19:00 — auto-20261212-223-blistering-diseases
+### Sat 03 Apr 2027, 14:30 — auto-20261212-223-blistering-diseases
 
 _carousel × 5_
 
@@ -6879,7 +6861,7 @@ _carousel × 5_
 
 - Alt text: Five-slide explainer on recurring blisters: when to worry, what it can be, how it is diagnosed and when to see a dermatologist.
 
-### Sat 03 Apr 2027, 19:00 — auto-20261212-223-blistering-diseases+odia
+### Sat 03 Apr 2027, 14:30 — auto-20261212-223-blistering-diseases+odia
 
 _carousel × 5_
 
@@ -6892,6 +6874,32 @@ _carousel × 5_
 > #blisters #pemphigus #pemphigoid #autoimmune #skincare #skincaretips #healthyskin #dermatology #dermatologist #odia
 
 - Alt text: Five-slide explainer on recurring blisters: when to worry, what it can be, how it is diagnosed and when to see a dermatologist. (Odia version)
+
+### Sat 03 Apr 2027, 19:00 — auto-20261212-224-oil-blotting
+
+_carousel × 3_
+
+<img src="queue/auto-20261212-224-oil-blotting/1.jpg" width="320" alt="auto-20261212-224-oil-blotting">
+
+> When the face turns shiny by midday, it is tempting to wash it again and again. Frequent washing can irritate the skin and may even trigger more oil. Blotting paper or a clean tissue lifts excess oil without stripping the skin, and washing twice a day with a gentle cleanser is enough. Oily skin with acne can be assessed by a dermatologist.
+> 
+> #oilyskin #blottingpaper #oilcontrol #facewash #skincare #skincaretips #healthyskin #dermatology #dermatologist
+
+- Alt text: Skin tip carousel: Blot excess oil during the day. Photograph of blotting papers, a tissue and a compact mirror.
+
+### Sat 03 Apr 2027, 19:00 — auto-20261212-224-oil-blotting+odia
+
+_carousel × 3_
+
+<img src="queue/auto-20261212-224-oil-blotting%2Bodia/1.jpg" width="320" alt="auto-20261212-224-oil-blotting+odia">
+
+> ତେଲିଆ ମୁହଁ ବାରମ୍ବାର ନ ଧୋଇ ବ୍ଲଟିଂ ପେପରରେ ପୋଛନ୍ତୁ।
+> 
+> When the face turns shiny by midday, it is tempting to wash it again and again. Frequent washing can irritate the skin and may even trigger more oil. Blotting paper or a clean tissue lifts excess oil without stripping the skin, and washing twice a day with a gentle cleanser is enough. Oily skin with acne can be assessed by a dermatologist.
+> 
+> #oilyskin #blottingpaper #oilcontrol #facewash #skincare #skincaretips #healthyskin #dermatology #dermatologist #odia
+
+- Alt text: Skin tip carousel: Blot excess oil during the day. Photograph of blotting papers, a tissue and a compact mirror. (Odia version)
 
 ### Sun 04 Apr 2027, 10:30 — 2027-04-03-2000-reel-impetigo-in-children.mp4
 
@@ -6911,33 +6919,7 @@ _reel_
 
 - Held until 03 Apr 2027 20:00
 
-### Sun 04 Apr 2027, 14:30 — auto-20261212-224-oil-blotting
-
-_carousel × 3_
-
-<img src="queue/auto-20261212-224-oil-blotting/1.jpg" width="320" alt="auto-20261212-224-oil-blotting">
-
-> When the face turns shiny by midday, it is tempting to wash it again and again. Frequent washing can irritate the skin and may even trigger more oil. Blotting paper or a clean tissue lifts excess oil without stripping the skin, and washing twice a day with a gentle cleanser is enough. Oily skin with acne can be assessed by a dermatologist.
-> 
-> #oilyskin #blottingpaper #oilcontrol #facewash #skincare #skincaretips #healthyskin #dermatology #dermatologist
-
-- Alt text: Skin tip carousel: Blot excess oil during the day. Photograph of blotting papers, a tissue and a compact mirror.
-
-### Sun 04 Apr 2027, 14:30 — auto-20261212-224-oil-blotting+odia
-
-_carousel × 3_
-
-<img src="queue/auto-20261212-224-oil-blotting%2Bodia/1.jpg" width="320" alt="auto-20261212-224-oil-blotting+odia">
-
-> ତେଲିଆ ମୁହଁ ବାରମ୍ବାର ନ ଧୋଇ ବ୍ଲଟିଂ ପେପରରେ ପୋଛନ୍ତୁ।
-> 
-> When the face turns shiny by midday, it is tempting to wash it again and again. Frequent washing can irritate the skin and may even trigger more oil. Blotting paper or a clean tissue lifts excess oil without stripping the skin, and washing twice a day with a gentle cleanser is enough. Oily skin with acne can be assessed by a dermatologist.
-> 
-> #oilyskin #blottingpaper #oilcontrol #facewash #skincare #skincaretips #healthyskin #dermatology #dermatologist #odia
-
-- Alt text: Skin tip carousel: Blot excess oil during the day. Photograph of blotting papers, a tissue and a compact mirror. (Odia version)
-
-### Sun 04 Apr 2027, 19:00 — auto-20261212-225-dandruff-oil-pause
+### Sun 04 Apr 2027, 14:30 — auto-20261212-225-dandruff-oil-pause
 
 _carousel × 3_
 
@@ -6949,7 +6931,7 @@ _carousel × 3_
 
 - Alt text: Skin tip carousel: Ease off heavy overnight oiling. Photograph of a bowl of hair oil, a comb and a shampoo bottle.
 
-### Sun 04 Apr 2027, 19:00 — auto-20261212-225-dandruff-oil-pause+odia
+### Sun 04 Apr 2027, 14:30 — auto-20261212-225-dandruff-oil-pause+odia
 
 _carousel × 3_
 
@@ -6962,6 +6944,32 @@ _carousel × 3_
 > #dandruff #scalpcare #hairoil #seborrheicdermatitis #skincare #skincaretips #healthyskin #dermatology #dermatologist #odia
 
 - Alt text: Skin tip carousel: Ease off heavy overnight oiling. Photograph of a bowl of hair oil, a comb and a shampoo bottle. (Odia version)
+
+### Sun 04 Apr 2027, 19:00 — auto-20261212-226-scalp-folliculitis
+
+_carousel × 5_
+
+<img src="queue/auto-20261212-226-scalp-folliculitis/1.jpg" width="320" alt="auto-20261212-226-scalp-folliculitis">
+
+> Itchy or painful bumps with pus around the hair roots are often folliculitis, an inflammation of the hair follicles. Bacteria, yeast or irritation from heavy oils and tight caps can all play a part. Swipe through for what it is, what helps and how it is treated. Bumps that keep returning or leave bald spots should be checked by a dermatologist.
+> 
+> #folliculitis #scalpcare #scalpbumps #hairhealth #skincare #skincaretips #healthyskin #dermatology #dermatologist
+
+- Alt text: Five-slide explainer on scalp folliculitis: what it is, what helps, treatment and when to see a dermatologist.
+
+### Sun 04 Apr 2027, 19:00 — auto-20261212-226-scalp-folliculitis+odia
+
+_carousel × 5_
+
+<img src="queue/auto-20261212-226-scalp-folliculitis%2Bodia/1.jpg" width="320" alt="auto-20261212-226-scalp-folliculitis+odia">
+
+> ମୁଣ୍ଡ ଚର୍ମରେ ଯନ୍ତ୍ରଣାଦାୟକ ଦାନା: ଫଲିକୁଲାଇଟିସ୍
+> 
+> Itchy or painful bumps with pus around the hair roots are often folliculitis, an inflammation of the hair follicles. Bacteria, yeast or irritation from heavy oils and tight caps can all play a part. Swipe through for what it is, what helps and how it is treated. Bumps that keep returning or leave bald spots should be checked by a dermatologist.
+> 
+> #folliculitis #scalpcare #scalpbumps #hairhealth #skincare #skincaretips #healthyskin #dermatology #dermatologist #odia
+
+- Alt text: Five-slide explainer on scalp folliculitis: what it is, what helps, treatment and when to see a dermatologist. (Odia version)
 
 ### Mon 05 Apr 2027, 10:30 — 2027-04-04-2000-reel-chickenpox-skin-care.mp4
 
@@ -6981,33 +6989,7 @@ _reel_
 
 - Held until 04 Apr 2027 20:00
 
-### Mon 05 Apr 2027, 14:30 — auto-20261212-226-scalp-folliculitis
-
-_carousel × 5_
-
-<img src="queue/auto-20261212-226-scalp-folliculitis/1.jpg" width="320" alt="auto-20261212-226-scalp-folliculitis">
-
-> Itchy or painful bumps with pus around the hair roots are often folliculitis, an inflammation of the hair follicles. Bacteria, yeast or irritation from heavy oils and tight caps can all play a part. Swipe through for what it is, what helps and how it is treated. Bumps that keep returning or leave bald spots should be checked by a dermatologist.
-> 
-> #folliculitis #scalpcare #scalpbumps #hairhealth #skincare #skincaretips #healthyskin #dermatology #dermatologist
-
-- Alt text: Five-slide explainer on scalp folliculitis: what it is, what helps, treatment and when to see a dermatologist.
-
-### Mon 05 Apr 2027, 14:30 — auto-20261212-226-scalp-folliculitis+odia
-
-_carousel × 5_
-
-<img src="queue/auto-20261212-226-scalp-folliculitis%2Bodia/1.jpg" width="320" alt="auto-20261212-226-scalp-folliculitis+odia">
-
-> ମୁଣ୍ଡ ଚର୍ମରେ ଯନ୍ତ୍ରଣାଦାୟକ ଦାନା: ଫଲିକୁଲାଇଟିସ୍
-> 
-> Itchy or painful bumps with pus around the hair roots are often folliculitis, an inflammation of the hair follicles. Bacteria, yeast or irritation from heavy oils and tight caps can all play a part. Swipe through for what it is, what helps and how it is treated. Bumps that keep returning or leave bald spots should be checked by a dermatologist.
-> 
-> #folliculitis #scalpcare #scalpbumps #hairhealth #skincare #skincaretips #healthyskin #dermatology #dermatologist #odia
-
-- Alt text: Five-slide explainer on scalp folliculitis: what it is, what helps, treatment and when to see a dermatologist. (Odia version)
-
-### Mon 05 Apr 2027, 19:00 — auto-20261212-227-skin-needs-to-breathe
+### Mon 05 Apr 2027, 14:30 — auto-20261212-227-skin-needs-to-breathe
 
 _carousel × 3_
 
@@ -7019,7 +7001,7 @@ _carousel × 3_
 
 - Alt text: Myth vs fact carousel: Leave your skin bare so it can breathe. Fact: skin gets oxygen through the blood, and moisturiser and sunscreen protect it.
 
-### Mon 05 Apr 2027, 19:00 — auto-20261212-227-skin-needs-to-breathe+odia
+### Mon 05 Apr 2027, 14:30 — auto-20261212-227-skin-needs-to-breathe+odia
 
 _carousel × 3_
 
@@ -7032,6 +7014,32 @@ _carousel × 3_
 > #skinmyths #mythvsfact #moisturiser #sunscreen #skincare #skincaretips #healthyskin #dermatology #dermatologist #odia
 
 - Alt text: Myth vs fact carousel: Leave your skin bare so it can breathe. Fact: skin gets oxygen through the blood, and moisturiser and sunscreen protect it. (Odia version)
+
+### Mon 05 Apr 2027, 19:00 — auto-20261212-228-sunscreen-under-makeup
+
+_carousel × 3_
+
+<img src="queue/auto-20261212-228-sunscreen-under-makeup/1.jpg" width="320" alt="auto-20261212-228-sunscreen-under-makeup">
+
+> Sunscreen belongs at the end of your skincare routine and before make-up. Let it settle for a few minutes so the make-up does not disturb it. The small amount of SPF in foundation is not enough on its own. Sunscreen powders or sprays can help with touch-ups during the day, but they should not replace the morning layer.
+> 
+> #sunscreen #makeup #spf #sunprotection #skincare #skincaretips #healthyskin #dermatology #dermatologist
+
+- Alt text: Skin tip carousel: Sunscreen goes on before make-up. Photograph of a sunscreen tube, a make-up sponge and a compact.
+
+### Mon 05 Apr 2027, 19:00 — auto-20261212-228-sunscreen-under-makeup+odia
+
+_carousel × 3_
+
+<img src="queue/auto-20261212-228-sunscreen-under-makeup%2Bodia/1.jpg" width="320" alt="auto-20261212-228-sunscreen-under-makeup+odia">
+
+> ମେକଅପ୍ ପୂର୍ବରୁ ସନସ୍କ୍ରିନ୍ ଲଗାନ୍ତୁ, ଫାଉଣ୍ଡେସନ୍‌ର SPF ଏକା ଯଥେଷ୍ଟ ନୁହେଁ।
+> 
+> Sunscreen belongs at the end of your skincare routine and before make-up. Let it settle for a few minutes so the make-up does not disturb it. The small amount of SPF in foundation is not enough on its own. Sunscreen powders or sprays can help with touch-ups during the day, but they should not replace the morning layer.
+> 
+> #sunscreen #makeup #spf #sunprotection #skincare #skincaretips #healthyskin #dermatology #dermatologist #odia
+
+- Alt text: Skin tip carousel: Sunscreen goes on before make-up. Photograph of a sunscreen tube, a make-up sponge and a compact. (Odia version)
 
 ### Tue 06 Apr 2027, 10:30 — 2027-04-05-2000-reel-swimming-pool-skin.mp4
 
@@ -7051,33 +7059,7 @@ _reel_
 
 - Held until 05 Apr 2027 20:00
 
-### Tue 06 Apr 2027, 14:30 — auto-20261212-228-sunscreen-under-makeup
-
-_carousel × 3_
-
-<img src="queue/auto-20261212-228-sunscreen-under-makeup/1.jpg" width="320" alt="auto-20261212-228-sunscreen-under-makeup">
-
-> Sunscreen belongs at the end of your skincare routine and before make-up. Let it settle for a few minutes so the make-up does not disturb it. The small amount of SPF in foundation is not enough on its own. Sunscreen powders or sprays can help with touch-ups during the day, but they should not replace the morning layer.
-> 
-> #sunscreen #makeup #spf #sunprotection #skincare #skincaretips #healthyskin #dermatology #dermatologist
-
-- Alt text: Skin tip carousel: Sunscreen goes on before make-up. Photograph of a sunscreen tube, a make-up sponge and a compact.
-
-### Tue 06 Apr 2027, 14:30 — auto-20261212-228-sunscreen-under-makeup+odia
-
-_carousel × 3_
-
-<img src="queue/auto-20261212-228-sunscreen-under-makeup%2Bodia/1.jpg" width="320" alt="auto-20261212-228-sunscreen-under-makeup+odia">
-
-> ମେକଅପ୍ ପୂର୍ବରୁ ସନସ୍କ୍ରିନ୍ ଲଗାନ୍ତୁ, ଫାଉଣ୍ଡେସନ୍‌ର SPF ଏକା ଯଥେଷ୍ଟ ନୁହେଁ।
-> 
-> Sunscreen belongs at the end of your skincare routine and before make-up. Let it settle for a few minutes so the make-up does not disturb it. The small amount of SPF in foundation is not enough on its own. Sunscreen powders or sprays can help with touch-ups during the day, but they should not replace the morning layer.
-> 
-> #sunscreen #makeup #spf #sunprotection #skincare #skincaretips #healthyskin #dermatology #dermatologist #odia
-
-- Alt text: Skin tip carousel: Sunscreen goes on before make-up. Photograph of a sunscreen tube, a make-up sponge and a compact. (Odia version)
-
-### Tue 06 Apr 2027, 19:00 — auto-20261212-229-electrocautery-explained
+### Tue 06 Apr 2027, 14:30 — auto-20261212-229-electrocautery-explained
 
 _carousel × 5_
 
@@ -7089,7 +7071,7 @@ _carousel × 5_
 
 - Alt text: Five-slide explainer on electrocautery: what it is, what happens, aftercare and suitability.
 
-### Tue 06 Apr 2027, 19:00 — auto-20261212-229-electrocautery-explained+odia
+### Tue 06 Apr 2027, 14:30 — auto-20261212-229-electrocautery-explained+odia
 
 _carousel × 5_
 
@@ -7102,6 +7084,32 @@ _carousel × 5_
 > #skintags #electrocautery #radiofrequency #skingrowths #skincare #skincaretips #healthyskin #dermatology #dermatologist #odia
 
 - Alt text: Five-slide explainer on electrocautery: what it is, what happens, aftercare and suitability. (Odia version)
+
+### Tue 06 Apr 2027, 19:00 — auto-20261212-230-nails-need-to-breathe
+
+_carousel × 3_
+
+<img src="queue/auto-20261212-230-nails-need-to-breathe/1.jpg" width="320" alt="auto-20261212-230-nails-need-to-breathe">
+
+> Nails get their oxygen and nutrients from the blood supply beneath them, not from the air. Still, taking breaks from polish is useful, because constant polish and removers can dry and stain nails. Gentle care and a balanced diet keep nails healthy. Nail changes that worry you can be checked by a dermatologist.
+> 
+> #nailcare #nailhealth #skinmyths #mythvsfact #skincare #skincaretips #healthyskin #dermatology #dermatologist
+
+- Alt text: Myth vs fact carousel: Nails need air to breathe. Fact: nails get oxygen and nutrients from the blood supply under the nail.
+
+### Tue 06 Apr 2027, 19:00 — auto-20261212-230-nails-need-to-breathe+odia
+
+_carousel × 3_
+
+<img src="queue/auto-20261212-230-nails-need-to-breathe%2Bodia/1.jpg" width="320" alt="auto-20261212-230-nails-need-to-breathe+odia">
+
+> ନଖ ପବନରୁ ନୁହେଁ, ରକ୍ତରୁ ଅମ୍ଳଜାନ ପାଏ।
+> 
+> Nails get their oxygen and nutrients from the blood supply beneath them, not from the air. Still, taking breaks from polish is useful, because constant polish and removers can dry and stain nails. Gentle care and a balanced diet keep nails healthy. Nail changes that worry you can be checked by a dermatologist.
+> 
+> #nailcare #nailhealth #skinmyths #mythvsfact #skincare #skincaretips #healthyskin #dermatology #dermatologist #odia
+
+- Alt text: Myth vs fact carousel: Nails need air to breathe. Fact: nails get oxygen and nutrients from the blood supply under the nail. (Odia version)
 
 ### Wed 07 Apr 2027, 10:30 — 2027-04-06-2000-reel-swimmers-hair.mp4
 
@@ -7121,33 +7129,7 @@ _reel_
 
 - Held until 06 Apr 2027 20:00
 
-### Wed 07 Apr 2027, 14:30 — auto-20261212-230-nails-need-to-breathe
-
-_carousel × 3_
-
-<img src="queue/auto-20261212-230-nails-need-to-breathe/1.jpg" width="320" alt="auto-20261212-230-nails-need-to-breathe">
-
-> Nails get their oxygen and nutrients from the blood supply beneath them, not from the air. Still, taking breaks from polish is useful, because constant polish and removers can dry and stain nails. Gentle care and a balanced diet keep nails healthy. Nail changes that worry you can be checked by a dermatologist.
-> 
-> #nailcare #nailhealth #skinmyths #mythvsfact #skincare #skincaretips #healthyskin #dermatology #dermatologist
-
-- Alt text: Myth vs fact carousel: Nails need air to breathe. Fact: nails get oxygen and nutrients from the blood supply under the nail.
-
-### Wed 07 Apr 2027, 14:30 — auto-20261212-230-nails-need-to-breathe+odia
-
-_carousel × 3_
-
-<img src="queue/auto-20261212-230-nails-need-to-breathe%2Bodia/1.jpg" width="320" alt="auto-20261212-230-nails-need-to-breathe+odia">
-
-> ନଖ ପବନରୁ ନୁହେଁ, ରକ୍ତରୁ ଅମ୍ଳଜାନ ପାଏ।
-> 
-> Nails get their oxygen and nutrients from the blood supply beneath them, not from the air. Still, taking breaks from polish is useful, because constant polish and removers can dry and stain nails. Gentle care and a balanced diet keep nails healthy. Nail changes that worry you can be checked by a dermatologist.
-> 
-> #nailcare #nailhealth #skinmyths #mythvsfact #skincare #skincaretips #healthyskin #dermatology #dermatologist #odia
-
-- Alt text: Myth vs fact carousel: Nails need air to breathe. Fact: nails get oxygen and nutrients from the blood supply under the nail. (Odia version)
-
-### Wed 07 Apr 2027, 19:00 — auto-20261212-231-pimple-patch-use
+### Wed 07 Apr 2027, 14:30 — auto-20261212-231-pimple-patch-use
 
 _carousel × 3_
 
@@ -7159,7 +7141,7 @@ _carousel × 3_
 
 - Alt text: Skin tip carousel: Use patches for a single spot. Photograph of small round clear patches beside a cotton pad.
 
-### Wed 07 Apr 2027, 19:00 — auto-20261212-231-pimple-patch-use+odia
+### Wed 07 Apr 2027, 14:30 — auto-20261212-231-pimple-patch-use+odia
 
 _carousel × 3_
 
@@ -7172,6 +7154,32 @@ _carousel × 3_
 > #pimplepatch #acne #pimples #acnetips #skincare #skincaretips #healthyskin #dermatology #dermatologist #odia
 
 - Alt text: Skin tip carousel: Use patches for a single spot. Photograph of small round clear patches beside a cotton pad. (Odia version)
+
+### Wed 07 Apr 2027, 19:00 — auto-20261212-232-sti-skin-clinic
+
+_carousel × 5_
+
+<img src="queue/auto-20261212-232-sti-skin-clinic/1.jpg" width="320" alt="auto-20261212-232-sti-skin-clinic">
+
+> Many people feel shy about sores, warts, discharge or itching in the genital area and turn to shop medicines instead. In India, dermatologists are also trained in venereology and treat these problems. Swipe through for who treats them, what to get checked and why partners matter. The consultation is confidential, and early care prevents complications.
+> 
+> #sexualhealth #stiawareness #venereology #intimatehealth #skincare #skincaretips #healthyskin #dermatology #dermatologist
+
+- Alt text: Five-slide explainer on sores or rash in the genital area: who treats it, what to get checked, partner treatment and confidential care.
+
+### Wed 07 Apr 2027, 19:00 — auto-20261212-232-sti-skin-clinic+odia
+
+_carousel × 5_
+
+<img src="queue/auto-20261212-232-sti-skin-clinic%2Bodia/1.jpg" width="320" alt="auto-20261212-232-sti-skin-clinic+odia">
+
+> ଗୁପ୍ତାଙ୍ଗରେ ଘା' ବା ଫୁଟୁକା: ଚର୍ମରୋଗ ବିଶେଷଜ୍ଞଙ୍କୁ ଦେଖାନ୍ତୁ
+> 
+> Many people feel shy about sores, warts, discharge or itching in the genital area and turn to shop medicines instead. In India, dermatologists are also trained in venereology and treat these problems. Swipe through for who treats them, what to get checked and why partners matter. The consultation is confidential, and early care prevents complications.
+> 
+> #sexualhealth #stiawareness #venereology #intimatehealth #skincare #skincaretips #healthyskin #dermatology #dermatologist #odia
+
+- Alt text: Five-slide explainer on sores or rash in the genital area: who treats it, what to get checked, partner treatment and confidential care. (Odia version)
 
 ### Thu 08 Apr 2027, 10:30 — 2027-04-07-2000-reel-molluscum-in-children.mp4
 
@@ -7191,33 +7199,7 @@ _reel_
 
 - Held until 07 Apr 2027 20:00
 
-### Thu 08 Apr 2027, 14:30 — auto-20261212-232-sti-skin-clinic
-
-_carousel × 5_
-
-<img src="queue/auto-20261212-232-sti-skin-clinic/1.jpg" width="320" alt="auto-20261212-232-sti-skin-clinic">
-
-> Many people feel shy about sores, warts, discharge or itching in the genital area and turn to shop medicines instead. In India, dermatologists are also trained in venereology and treat these problems. Swipe through for who treats them, what to get checked and why partners matter. The consultation is confidential, and early care prevents complications.
-> 
-> #sexualhealth #stiawareness #venereology #intimatehealth #skincare #skincaretips #healthyskin #dermatology #dermatologist
-
-- Alt text: Five-slide explainer on sores or rash in the genital area: who treats it, what to get checked, partner treatment and confidential care.
-
-### Thu 08 Apr 2027, 14:30 — auto-20261212-232-sti-skin-clinic+odia
-
-_carousel × 5_
-
-<img src="queue/auto-20261212-232-sti-skin-clinic%2Bodia/1.jpg" width="320" alt="auto-20261212-232-sti-skin-clinic+odia">
-
-> ଗୁପ୍ତାଙ୍ଗରେ ଘା' ବା ଫୁଟୁକା: ଚର୍ମରୋଗ ବିଶେଷଜ୍ଞଙ୍କୁ ଦେଖାନ୍ତୁ
-> 
-> Many people feel shy about sores, warts, discharge or itching in the genital area and turn to shop medicines instead. In India, dermatologists are also trained in venereology and treat these problems. Swipe through for who treats them, what to get checked and why partners matter. The consultation is confidential, and early care prevents complications.
-> 
-> #sexualhealth #stiawareness #venereology #intimatehealth #skincare #skincaretips #healthyskin #dermatology #dermatologist #odia
-
-- Alt text: Five-slide explainer on sores or rash in the genital area: who treats it, what to get checked, partner treatment and confidential care. (Odia version)
-
-### Thu 08 Apr 2027, 19:00 — auto-20261212-233-sunscreen-expiry
+### Thu 08 Apr 2027, 14:30 — auto-20261212-233-sunscreen-expiry
 
 _carousel × 3_
 
@@ -7229,7 +7211,7 @@ _carousel × 3_
 
 - Alt text: Skin tip carousel: Check your sunscreen's expiry date. Photograph of a sunscreen tube and sunglasses on a car dashboard.
 
-### Thu 08 Apr 2027, 19:00 — auto-20261212-233-sunscreen-expiry+odia
+### Thu 08 Apr 2027, 14:30 — auto-20261212-233-sunscreen-expiry+odia
 
 _carousel × 3_
 
@@ -7242,6 +7224,32 @@ _carousel × 3_
 > #sunscreen #spf #sunprotection #skincarehabits #skincare #skincaretips #healthyskin #dermatology #dermatologist #odia
 
 - Alt text: Skin tip carousel: Check your sunscreen's expiry date. Photograph of a sunscreen tube and sunglasses on a car dashboard. (Odia version)
+
+### Thu 08 Apr 2027, 19:00 — auto-20261212-234-navel-oil-cure
+
+_carousel × 3_
+
+<img src="queue/auto-20261212-234-navel-oil-cure/1.jpg" width="320" alt="auto-20261212-234-navel-oil-cure">
+
+> Putting a few drops of oil in the navel is often shared as a remedy for acne, dry skin, pigmentation or hair fall. There is no scientific evidence for this, and oil placed in the navel is not carried to other parts of the body. Skin conditions need a proper diagnosis and treatment, which a dermatologist can provide.
+> 
+> #skinmyths #mythvsfact #homeremedies #naveloil #skincare #skincaretips #healthyskin #dermatology #dermatologist
+
+- Alt text: Myth vs fact carousel: Putting oil in the navel cures skin problems. Fact: there is no scientific evidence, and the oil is not carried to other parts of the body.
+
+### Thu 08 Apr 2027, 19:00 — auto-20261212-234-navel-oil-cure+odia
+
+_carousel × 3_
+
+<img src="queue/auto-20261212-234-navel-oil-cure%2Bodia/1.jpg" width="320" alt="auto-20261212-234-navel-oil-cure+odia">
+
+> ନାଭିରେ ତେଲ ଦେଲେ ଚର୍ମ ସମସ୍ୟା ଭଲ ହୁଏ ନାହିଁ।
+> 
+> Putting a few drops of oil in the navel is often shared as a remedy for acne, dry skin, pigmentation or hair fall. There is no scientific evidence for this, and oil placed in the navel is not carried to other parts of the body. Skin conditions need a proper diagnosis and treatment, which a dermatologist can provide.
+> 
+> #skinmyths #mythvsfact #homeremedies #naveloil #skincare #skincaretips #healthyskin #dermatology #dermatologist #odia
+
+- Alt text: Myth vs fact carousel: Putting oil in the navel cures skin problems. Fact: there is no scientific evidence, and the oil is not carried to other parts of the body. (Odia version)
 
 ### Fri 09 Apr 2027, 10:30 — 2027-04-08-2000-reel-cold-sores.mp4
 
@@ -7261,33 +7269,7 @@ _reel_
 
 - Held until 08 Apr 2027 20:00
 
-### Fri 09 Apr 2027, 14:30 — auto-20261212-234-navel-oil-cure
-
-_carousel × 3_
-
-<img src="queue/auto-20261212-234-navel-oil-cure/1.jpg" width="320" alt="auto-20261212-234-navel-oil-cure">
-
-> Putting a few drops of oil in the navel is often shared as a remedy for acne, dry skin, pigmentation or hair fall. There is no scientific evidence for this, and oil placed in the navel is not carried to other parts of the body. Skin conditions need a proper diagnosis and treatment, which a dermatologist can provide.
-> 
-> #skinmyths #mythvsfact #homeremedies #naveloil #skincare #skincaretips #healthyskin #dermatology #dermatologist
-
-- Alt text: Myth vs fact carousel: Putting oil in the navel cures skin problems. Fact: there is no scientific evidence, and the oil is not carried to other parts of the body.
-
-### Fri 09 Apr 2027, 14:30 — auto-20261212-234-navel-oil-cure+odia
-
-_carousel × 3_
-
-<img src="queue/auto-20261212-234-navel-oil-cure%2Bodia/1.jpg" width="320" alt="auto-20261212-234-navel-oil-cure+odia">
-
-> ନାଭିରେ ତେଲ ଦେଲେ ଚର୍ମ ସମସ୍ୟା ଭଲ ହୁଏ ନାହିଁ।
-> 
-> Putting a few drops of oil in the navel is often shared as a remedy for acne, dry skin, pigmentation or hair fall. There is no scientific evidence for this, and oil placed in the navel is not carried to other parts of the body. Skin conditions need a proper diagnosis and treatment, which a dermatologist can provide.
-> 
-> #skinmyths #mythvsfact #homeremedies #naveloil #skincare #skincaretips #healthyskin #dermatology #dermatologist #odia
-
-- Alt text: Myth vs fact carousel: Putting oil in the navel cures skin problems. Fact: there is no scientific evidence, and the oil is not carried to other parts of the body. (Odia version)
-
-### Fri 09 Apr 2027, 19:00 — auto-20261212-235-cellulitis-warning
+### Fri 09 Apr 2027, 14:30 — auto-20261212-235-cellulitis-warning
 
 _carousel × 5_
 
@@ -7299,7 +7281,7 @@ _carousel × 5_
 
 - Alt text: Five-slide explainer on cellulitis: what it is, how it starts, what to do and prevention.
 
-### Fri 09 Apr 2027, 19:00 — auto-20261212-235-cellulitis-warning+odia
+### Fri 09 Apr 2027, 14:30 — auto-20261212-235-cellulitis-warning+odia
 
 _carousel × 5_
 
@@ -7312,6 +7294,32 @@ _carousel × 5_
 > #cellulitis #skininfection #legswelling #footcare #skincare #skincaretips #healthyskin #dermatology #dermatologist #odia
 
 - Alt text: Five-slide explainer on cellulitis: what it is, how it starts, what to do and prevention. (Odia version)
+
+### Fri 09 Apr 2027, 19:00 — auto-20261212-236-nail-polish-break
+
+_carousel × 3_
+
+<img src="queue/auto-20261212-236-nail-polish-break/1.jpg" width="320" alt="auto-20261212-236-nail-polish-break">
+
+> Wearing nail polish all the time and using harsh removers often can leave nails dry, brittle and stained yellow. Taking breaks between manicures and choosing acetone-free removers for fragile nails helps them recover. Yellow stains usually fade as the nail grows out. Nail changes that do not improve can be checked by a dermatologist.
+> 
+> #nailcare #nailpolish #brittlenails #nailhealth #skincare #skincaretips #healthyskin #dermatology #dermatologist
+
+- Alt text: Skin tip carousel: Give your nails a polish break. Photograph of a nail polish bottle, cotton pads and a nail file on a towel.
+
+### Fri 09 Apr 2027, 19:00 — auto-20261212-236-nail-polish-break+odia
+
+_carousel × 3_
+
+<img src="queue/auto-20261212-236-nail-polish-break%2Bodia/1.jpg" width="320" alt="auto-20261212-236-nail-polish-break+odia">
+
+> ନେଲ୍ ପଲିସ୍ ମଝିରେ ନଖକୁ ବିରତି ଦିଅନ୍ତୁ।
+> 
+> Wearing nail polish all the time and using harsh removers often can leave nails dry, brittle and stained yellow. Taking breaks between manicures and choosing acetone-free removers for fragile nails helps them recover. Yellow stains usually fade as the nail grows out. Nail changes that do not improve can be checked by a dermatologist.
+> 
+> #nailcare #nailpolish #brittlenails #nailhealth #skincare #skincaretips #healthyskin #dermatology #dermatologist #odia
+
+- Alt text: Skin tip carousel: Give your nails a polish break. Photograph of a nail polish bottle, cotton pads and a nail file on a towel. (Odia version)
 
 ### Sat 10 Apr 2027, 10:30 — 2027-04-09-2000-reel-corns-and-calluses.mp4
 
@@ -7331,33 +7339,7 @@ _reel_
 
 - Held until 09 Apr 2027 20:00
 
-### Sat 10 Apr 2027, 14:30 — auto-20261212-236-nail-polish-break
-
-_carousel × 3_
-
-<img src="queue/auto-20261212-236-nail-polish-break/1.jpg" width="320" alt="auto-20261212-236-nail-polish-break">
-
-> Wearing nail polish all the time and using harsh removers often can leave nails dry, brittle and stained yellow. Taking breaks between manicures and choosing acetone-free removers for fragile nails helps them recover. Yellow stains usually fade as the nail grows out. Nail changes that do not improve can be checked by a dermatologist.
-> 
-> #nailcare #nailpolish #brittlenails #nailhealth #skincare #skincaretips #healthyskin #dermatology #dermatologist
-
-- Alt text: Skin tip carousel: Give your nails a polish break. Photograph of a nail polish bottle, cotton pads and a nail file on a towel.
-
-### Sat 10 Apr 2027, 14:30 — auto-20261212-236-nail-polish-break+odia
-
-_carousel × 3_
-
-<img src="queue/auto-20261212-236-nail-polish-break%2Bodia/1.jpg" width="320" alt="auto-20261212-236-nail-polish-break+odia">
-
-> ନେଲ୍ ପଲିସ୍ ମଝିରେ ନଖକୁ ବିରତି ଦିଅନ୍ତୁ।
-> 
-> Wearing nail polish all the time and using harsh removers often can leave nails dry, brittle and stained yellow. Taking breaks between manicures and choosing acetone-free removers for fragile nails helps them recover. Yellow stains usually fade as the nail grows out. Nail changes that do not improve can be checked by a dermatologist.
-> 
-> #nailcare #nailpolish #brittlenails #nailhealth #skincare #skincaretips #healthyskin #dermatology #dermatologist #odia
-
-- Alt text: Skin tip carousel: Give your nails a polish break. Photograph of a nail polish bottle, cotton pads and a nail file on a towel. (Odia version)
-
-### Sat 10 Apr 2027, 19:00 — auto-20261212-237-hives-food-always
+### Sat 10 Apr 2027, 14:30 — auto-20261212-237-hives-food-always
 
 _carousel × 3_
 
@@ -7369,7 +7351,7 @@ _carousel × 3_
 
 - Alt text: Myth vs fact carousel: Hives are always caused by food. Fact: most episodes are triggered by infections, medicines or unknown causes, and long-term hives are rarely due to food.
 
-### Sat 10 Apr 2027, 19:00 — auto-20261212-237-hives-food-always+odia
+### Sat 10 Apr 2027, 14:30 — auto-20261212-237-hives-food-always+odia
 
 _carousel × 3_
 
@@ -7382,6 +7364,32 @@ _carousel × 3_
 > #hives #urticaria #skinmyths #mythvsfact #skincare #skincaretips #healthyskin #dermatology #dermatologist #odia
 
 - Alt text: Myth vs fact carousel: Hives are always caused by food. Fact: most episodes are triggered by infections, medicines or unknown causes, and long-term hives are rarely due to food. (Odia version)
+
+### Sat 10 Apr 2027, 19:00 — auto-20261212-238-fractional-co2-laser
+
+_carousel × 5_
+
+<img src="queue/auto-20261212-238-fractional-co2-laser/1.jpg" width="320" alt="auto-20261212-238-fractional-co2-laser">
+
+> A fractional CO2 laser treats tiny columns of skin while leaving the skin around them intact, and is used for certain scars and texture concerns. Redness, swelling and fine crusting for several days are expected, and strict sun protection afterwards is essential for Indian skin. Swipe through for how it works and what the downtime looks like. The dermatologist decides settings and suitability after examining your skin.
+> 
+> #co2laser #fractionallaser #acnescars #lasertreatment #skincare #skincaretips #healthyskin #dermatology #dermatologist
+
+- Alt text: Five-slide explainer on fractional CO2 laser: how it works, the first days, sun protection and suitability.
+
+### Sat 10 Apr 2027, 19:00 — auto-20261212-238-fractional-co2-laser+odia
+
+_carousel × 5_
+
+<img src="queue/auto-20261212-238-fractional-co2-laser%2Bodia/1.jpg" width="320" alt="auto-20261212-238-fractional-co2-laser+odia">
+
+> ଫ୍ରାକ୍ସନାଲ୍ CO2 ଲେଜର: ପରେ କ'ଣ ଆଶା କରିବେ
+> 
+> A fractional CO2 laser treats tiny columns of skin while leaving the skin around them intact, and is used for certain scars and texture concerns. Redness, swelling and fine crusting for several days are expected, and strict sun protection afterwards is essential for Indian skin. Swipe through for how it works and what the downtime looks like. The dermatologist decides settings and suitability after examining your skin.
+> 
+> #co2laser #fractionallaser #acnescars #lasertreatment #skincare #skincaretips #healthyskin #dermatology #dermatologist #odia
+
+- Alt text: Five-slide explainer on fractional CO2 laser: how it works, the first days, sun protection and suitability. (Odia version)
 
 ### Sun 11 Apr 2027, 10:30 — 2027-04-10-2000-reel-pre-wedding-skin-plan.mp4
 
@@ -7401,33 +7409,7 @@ _reel_
 
 - Held until 10 Apr 2027 20:00
 
-### Sun 11 Apr 2027, 14:30 — auto-20261212-238-fractional-co2-laser
-
-_carousel × 5_
-
-<img src="queue/auto-20261212-238-fractional-co2-laser/1.jpg" width="320" alt="auto-20261212-238-fractional-co2-laser">
-
-> A fractional CO2 laser treats tiny columns of skin while leaving the skin around them intact, and is used for certain scars and texture concerns. Redness, swelling and fine crusting for several days are expected, and strict sun protection afterwards is essential for Indian skin. Swipe through for how it works and what the downtime looks like. The dermatologist decides settings and suitability after examining your skin.
-> 
-> #co2laser #fractionallaser #acnescars #lasertreatment #skincare #skincaretips #healthyskin #dermatology #dermatologist
-
-- Alt text: Five-slide explainer on fractional CO2 laser: how it works, the first days, sun protection and suitability.
-
-### Sun 11 Apr 2027, 14:30 — auto-20261212-238-fractional-co2-laser+odia
-
-_carousel × 5_
-
-<img src="queue/auto-20261212-238-fractional-co2-laser%2Bodia/1.jpg" width="320" alt="auto-20261212-238-fractional-co2-laser+odia">
-
-> ଫ୍ରାକ୍ସନାଲ୍ CO2 ଲେଜର: ପରେ କ'ଣ ଆଶା କରିବେ
-> 
-> A fractional CO2 laser treats tiny columns of skin while leaving the skin around them intact, and is used for certain scars and texture concerns. Redness, swelling and fine crusting for several days are expected, and strict sun protection afterwards is essential for Indian skin. Swipe through for how it works and what the downtime looks like. The dermatologist decides settings and suitability after examining your skin.
-> 
-> #co2laser #fractionallaser #acnescars #lasertreatment #skincare #skincaretips #healthyskin #dermatology #dermatologist #odia
-
-- Alt text: Five-slide explainer on fractional CO2 laser: how it works, the first days, sun protection and suitability. (Odia version)
-
-### Sun 11 Apr 2027, 19:00 — auto-20261212-239-kids-sunscreen-play
+### Sun 11 Apr 2027, 14:30 — auto-20261212-239-kids-sunscreen-play
 
 _carousel × 3_
 
@@ -7439,7 +7421,7 @@ _carousel × 3_
 
 - Alt text: Skin tip carousel: Sunscreen before outdoor play. Photograph of a child's sun cap, a ball and a sunscreen tube on grass.
 
-### Sun 11 Apr 2027, 19:00 — auto-20261212-239-kids-sunscreen-play+odia
+### Sun 11 Apr 2027, 14:30 — auto-20261212-239-kids-sunscreen-play+odia
 
 _carousel × 3_
 
@@ -7452,6 +7434,32 @@ _carousel × 3_
 > #kidsskincare #sunscreenforkids #sunprotection #summerskincare #skincare #skincaretips #healthyskin #dermatology #dermatologist #odia
 
 - Alt text: Skin tip carousel: Sunscreen before outdoor play. Photograph of a child's sun cap, a ball and a sunscreen tube on grass. (Odia version)
+
+### Sun 11 Apr 2027, 19:00 — auto-20261212-240-riding-gloves-sun
+
+_carousel × 3_
+
+<img src="queue/auto-20261212-240-riding-gloves-sun/1.jpg" width="320" alt="auto-20261212-240-riding-gloves-sun">
+
+> If you ride a two-wheeler every day, the backs of your hands and your forearms may get more sun than your face. Over months this often shows as dark, uneven skin. Light gloves, full sleeves or breathable cotton arm covers, and sunscreen on any exposed skin, all help. Dark patches that do not fade can be checked by a dermatologist.
+> 
+> #suntan #sunprotection #bikeriders #handcare #skincare #skincaretips #healthyskin #dermatology #dermatologist
+
+- Alt text: Skin tip carousel: Cover your hands and arms. Photograph of cotton riding gloves and arm sleeves beside a scooter key.
+
+### Sun 11 Apr 2027, 19:00 — auto-20261212-240-riding-gloves-sun+odia
+
+_carousel × 3_
+
+<img src="queue/auto-20261212-240-riding-gloves-sun%2Bodia/1.jpg" width="320" alt="auto-20261212-240-riding-gloves-sun+odia">
+
+> ଗାଡ଼ି ଚଲାଇବା ବେଳେ ଗ୍ଲୋଭସ୍, ପୂରା ହାତ ଲୁଗା ଓ ସନସ୍କ୍ରିନ୍‌ରେ ହାତକୁ ଖରାରୁ ବଞ୍ଚାନ୍ତୁ।
+> 
+> If you ride a two-wheeler every day, the backs of your hands and your forearms may get more sun than your face. Over months this often shows as dark, uneven skin. Light gloves, full sleeves or breathable cotton arm covers, and sunscreen on any exposed skin, all help. Dark patches that do not fade can be checked by a dermatologist.
+> 
+> #suntan #sunprotection #bikeriders #handcare #skincare #skincaretips #healthyskin #dermatology #dermatologist #odia
+
+- Alt text: Skin tip carousel: Cover your hands and arms. Photograph of cotton riding gloves and arm sleeves beside a scooter key. (Odia version)
 
 ### Mon 12 Apr 2027, 10:30 — 2027-04-11-2000-reel-bleach-and-facials-caution.mp4
 
@@ -7471,33 +7479,7 @@ _reel_
 
 - Held until 11 Apr 2027 20:00
 
-### Mon 12 Apr 2027, 14:30 — auto-20261212-240-riding-gloves-sun
-
-_carousel × 3_
-
-<img src="queue/auto-20261212-240-riding-gloves-sun/1.jpg" width="320" alt="auto-20261212-240-riding-gloves-sun">
-
-> If you ride a two-wheeler every day, the backs of your hands and your forearms may get more sun than your face. Over months this often shows as dark, uneven skin. Light gloves, full sleeves or breathable cotton arm covers, and sunscreen on any exposed skin, all help. Dark patches that do not fade can be checked by a dermatologist.
-> 
-> #suntan #sunprotection #bikeriders #handcare #skincare #skincaretips #healthyskin #dermatology #dermatologist
-
-- Alt text: Skin tip carousel: Cover your hands and arms. Photograph of cotton riding gloves and arm sleeves beside a scooter key.
-
-### Mon 12 Apr 2027, 14:30 — auto-20261212-240-riding-gloves-sun+odia
-
-_carousel × 3_
-
-<img src="queue/auto-20261212-240-riding-gloves-sun%2Bodia/1.jpg" width="320" alt="auto-20261212-240-riding-gloves-sun+odia">
-
-> ଗାଡ଼ି ଚଲାଇବା ବେଳେ ଗ୍ଲୋଭସ୍, ପୂରା ହାତ ଲୁଗା ଓ ସନସ୍କ୍ରିନ୍‌ରେ ହାତକୁ ଖରାରୁ ବଞ୍ଚାନ୍ତୁ।
-> 
-> If you ride a two-wheeler every day, the backs of your hands and your forearms may get more sun than your face. Over months this often shows as dark, uneven skin. Light gloves, full sleeves or breathable cotton arm covers, and sunscreen on any exposed skin, all help. Dark patches that do not fade can be checked by a dermatologist.
-> 
-> #suntan #sunprotection #bikeriders #handcare #skincare #skincaretips #healthyskin #dermatology #dermatologist #odia
-
-- Alt text: Skin tip carousel: Cover your hands and arms. Photograph of cotton riding gloves and arm sleeves beside a scooter key. (Odia version)
-
-### Mon 12 Apr 2027, 19:00 — auto-20261212-241-fingertip-unit
+### Mon 12 Apr 2027, 14:30 — auto-20261212-241-fingertip-unit
 
 _carousel × 5_
 
@@ -7509,7 +7491,7 @@ _carousel × 5_
 
 - Alt text: Five-slide explainer on the fingertip unit: what it is, how far it goes, why the amount matters and when to ask a dermatologist.
 
-### Mon 12 Apr 2027, 19:00 — auto-20261212-241-fingertip-unit+odia
+### Mon 12 Apr 2027, 14:30 — auto-20261212-241-fingertip-unit+odia
 
 _carousel × 5_
 
@@ -7522,6 +7504,32 @@ _carousel × 5_
 > #fingertipunit #skinmedication #creamapplication #eczema #skincare #skincaretips #healthyskin #dermatology #dermatologist #odia
 
 - Alt text: Five-slide explainer on the fingertip unit: what it is, how far it goes, why the amount matters and when to ask a dermatologist. (Odia version)
+
+### Mon 12 Apr 2027, 19:00 — auto-20261212-242-glutathione-injections
+
+_carousel × 3_
+
+<img src="queue/auto-20261212-242-glutathione-injections/1.jpg" width="320" alt="auto-20261212-242-glutathione-injections">
+
+> Glutathione drips and injections are widely advertised for fairer skin, but they are not approved for skin lightening and their safety has not been established. Reported problems include allergic reactions and infections from unsterile injections. Skin colour is largely genetic, and healthy skin comes in every shade. If dark patches or uneven tone bother you, a dermatologist can assess the cause.
+> 
+> #glutathione #skinlightening #skinmyths #mythvsfact #skincare #skincaretips #healthyskin #dermatology #dermatologist
+
+- Alt text: Myth vs fact carousel: Glutathione injections are a safe way to get fairer. Fact: they are not approved for skin lightening and their safety is not established.
+
+### Mon 12 Apr 2027, 19:00 — auto-20261212-242-glutathione-injections+odia
+
+_carousel × 3_
+
+<img src="queue/auto-20261212-242-glutathione-injections%2Bodia/1.jpg" width="320" alt="auto-20261212-242-glutathione-injections+odia">
+
+> ଗ୍ଲୁଟାଥାୟୋନ୍ ଇଞ୍ଜେକ୍ସନ୍ ଗୋରା ହେବାର ସୁରକ୍ଷିତ ଉପାୟ ନୁହେଁ।
+> 
+> Glutathione drips and injections are widely advertised for fairer skin, but they are not approved for skin lightening and their safety has not been established. Reported problems include allergic reactions and infections from unsterile injections. Skin colour is largely genetic, and healthy skin comes in every shade. If dark patches or uneven tone bother you, a dermatologist can assess the cause.
+> 
+> #glutathione #skinlightening #skinmyths #mythvsfact #skincare #skincaretips #healthyskin #dermatology #dermatologist #odia
+
+- Alt text: Myth vs fact carousel: Glutathione injections are a safe way to get fairer. Fact: they are not approved for skin lightening and their safety is not established. (Odia version)
 
 ### Tue 13 Apr 2027, 10:30 — 2027-04-12-2000-reel-waxing-threading-care.mp4
 
@@ -7541,33 +7549,7 @@ _reel_
 
 - Held until 12 Apr 2027 20:00
 
-### Tue 13 Apr 2027, 14:30 — auto-20261212-242-glutathione-injections
-
-_carousel × 3_
-
-<img src="queue/auto-20261212-242-glutathione-injections/1.jpg" width="320" alt="auto-20261212-242-glutathione-injections">
-
-> Glutathione drips and injections are widely advertised for fairer skin, but they are not approved for skin lightening and their safety has not been established. Reported problems include allergic reactions and infections from unsterile injections. Skin colour is largely genetic, and healthy skin comes in every shade. If dark patches or uneven tone bother you, a dermatologist can assess the cause.
-> 
-> #glutathione #skinlightening #skinmyths #mythvsfact #skincare #skincaretips #healthyskin #dermatology #dermatologist
-
-- Alt text: Myth vs fact carousel: Glutathione injections are a safe way to get fairer. Fact: they are not approved for skin lightening and their safety is not established.
-
-### Tue 13 Apr 2027, 14:30 — auto-20261212-242-glutathione-injections+odia
-
-_carousel × 3_
-
-<img src="queue/auto-20261212-242-glutathione-injections%2Bodia/1.jpg" width="320" alt="auto-20261212-242-glutathione-injections+odia">
-
-> ଗ୍ଲୁଟାଥାୟୋନ୍ ଇଞ୍ଜେକ୍ସନ୍ ଗୋରା ହେବାର ସୁରକ୍ଷିତ ଉପାୟ ନୁହେଁ।
-> 
-> Glutathione drips and injections are widely advertised for fairer skin, but they are not approved for skin lightening and their safety has not been established. Reported problems include allergic reactions and infections from unsterile injections. Skin colour is largely genetic, and healthy skin comes in every shade. If dark patches or uneven tone bother you, a dermatologist can assess the cause.
-> 
-> #glutathione #skinlightening #skinmyths #mythvsfact #skincare #skincaretips #healthyskin #dermatology #dermatologist #odia
-
-- Alt text: Myth vs fact carousel: Glutathione injections are a safe way to get fairer. Fact: they are not approved for skin lightening and their safety is not established. (Odia version)
-
-### Tue 13 Apr 2027, 19:00 — auto-20261212-243-midday-sun
+### Tue 13 Apr 2027, 14:30 — auto-20261212-243-midday-sun
 
 _carousel × 3_
 
@@ -7579,7 +7561,7 @@ _carousel × 3_
 
 - Alt text: Skin tip carousel: Avoid the 10 am to 4 pm sun. Photograph of a straw hat, an umbrella and a water bottle on a bench in midday sun.
 
-### Tue 13 Apr 2027, 19:00 — auto-20261212-243-midday-sun+odia
+### Tue 13 Apr 2027, 14:30 — auto-20261212-243-midday-sun+odia
 
 _carousel × 3_
 
@@ -7592,6 +7574,32 @@ _carousel × 3_
 > #sunprotection #summerskincare #uvrays #sunsafety #skincare #skincaretips #healthyskin #dermatology #dermatologist #odia
 
 - Alt text: Skin tip carousel: Avoid the 10 am to 4 pm sun. Photograph of a straw hat, an umbrella and a water bottle on a bench in midday sun. (Odia version)
+
+### Tue 13 Apr 2027, 19:00 — auto-20261212-244-plantar-warts
+
+_carousel × 5_
+
+<img src="queue/auto-20261212-244-plantar-warts/1.jpg" width="320" alt="auto-20261212-244-plantar-warts">
+
+> Warts on the soles are pressed inwards every time you walk, so they can hurt and are easily mistaken for corns. A dermatologist can usually tell them apart and choose treatment, which often takes several sessions. Swipe through for why they hurt, how they are recognised and how they are treated. Please do not cut them at home; see a dermatologist instead.
+> 
+> #plantarwarts #warts #footcare #corns #skincare #skincaretips #healthyskin #dermatology #dermatologist
+
+- Alt text: Five-slide explainer on plantar warts: why they hurt, how a dermatologist tells them from corns, treatment and when to see a dermatologist.
+
+### Tue 13 Apr 2027, 19:00 — auto-20261212-244-plantar-warts+odia
+
+_carousel × 5_
+
+<img src="queue/auto-20261212-244-plantar-warts%2Bodia/1.jpg" width="320" alt="auto-20261212-244-plantar-warts+odia">
+
+> ପାଦ ତଳେ ଯନ୍ତ୍ରଣାଦାୟକ ଆଞ୍ଚିଲ
+> 
+> Warts on the soles are pressed inwards every time you walk, so they can hurt and are easily mistaken for corns. A dermatologist can usually tell them apart and choose treatment, which often takes several sessions. Swipe through for why they hurt, how they are recognised and how they are treated. Please do not cut them at home; see a dermatologist instead.
+> 
+> #plantarwarts #warts #footcare #corns #skincare #skincaretips #healthyskin #dermatology #dermatologist #odia
+
+- Alt text: Five-slide explainer on plantar warts: why they hurt, how a dermatologist tells them from corns, treatment and when to see a dermatologist. (Odia version)
 
 ### Wed 14 Apr 2027, 10:30 — 2027-04-13-2000-reel-makeup-in-the-heat.mp4
 
@@ -7611,33 +7619,7 @@ _reel_
 
 - Held until 13 Apr 2027 20:00
 
-### Wed 14 Apr 2027, 14:30 — auto-20261212-244-plantar-warts
-
-_carousel × 5_
-
-<img src="queue/auto-20261212-244-plantar-warts/1.jpg" width="320" alt="auto-20261212-244-plantar-warts">
-
-> Warts on the soles are pressed inwards every time you walk, so they can hurt and are easily mistaken for corns. A dermatologist can usually tell them apart and choose treatment, which often takes several sessions. Swipe through for why they hurt, how they are recognised and how they are treated. Please do not cut them at home; see a dermatologist instead.
-> 
-> #plantarwarts #warts #footcare #corns #skincare #skincaretips #healthyskin #dermatology #dermatologist
-
-- Alt text: Five-slide explainer on plantar warts: why they hurt, how a dermatologist tells them from corns, treatment and when to see a dermatologist.
-
-### Wed 14 Apr 2027, 14:30 — auto-20261212-244-plantar-warts+odia
-
-_carousel × 5_
-
-<img src="queue/auto-20261212-244-plantar-warts%2Bodia/1.jpg" width="320" alt="auto-20261212-244-plantar-warts+odia">
-
-> ପାଦ ତଳେ ଯନ୍ତ୍ରଣାଦାୟକ ଆଞ୍ଚିଲ
-> 
-> Warts on the soles are pressed inwards every time you walk, so they can hurt and are easily mistaken for corns. A dermatologist can usually tell them apart and choose treatment, which often takes several sessions. Swipe through for why they hurt, how they are recognised and how they are treated. Please do not cut them at home; see a dermatologist instead.
-> 
-> #plantarwarts #warts #footcare #corns #skincare #skincaretips #healthyskin #dermatology #dermatologist #odia
-
-- Alt text: Five-slide explainer on plantar warts: why they hurt, how a dermatologist tells them from corns, treatment and when to see a dermatologist. (Odia version)
-
-### Wed 14 Apr 2027, 19:00 — auto-20261212-245-scabies-from-pets
+### Wed 14 Apr 2027, 14:30 — auto-20261212-245-scabies-from-pets
 
 _carousel × 3_
 
@@ -7649,7 +7631,7 @@ _carousel × 3_
 
 - Alt text: Myth vs fact carousel: People catch scabies from their pets. Fact: human scabies spreads from person to person.
 
-### Wed 14 Apr 2027, 19:00 — auto-20261212-245-scabies-from-pets+odia
+### Wed 14 Apr 2027, 14:30 — auto-20261212-245-scabies-from-pets+odia
 
 _carousel × 3_
 
@@ -7662,6 +7644,32 @@ _carousel × 3_
 > #scabies #itchyskin #skinmyths #mythvsfact #skincare #skincaretips #healthyskin #dermatology #dermatologist #odia
 
 - Alt text: Myth vs fact carousel: People catch scabies from their pets. Fact: human scabies spreads from person to person. (Odia version)
+
+### Wed 14 Apr 2027, 19:00 — auto-20261212-246-hypoallergenic-label
+
+_carousel × 3_
+
+<img src="queue/auto-20261212-246-hypoallergenic-label/1.jpg" width="320" alt="auto-20261212-246-hypoallergenic-label">
+
+> Labels such as "hypoallergenic" or "dermatologically tested" mean a product was designed or tested to reduce reactions, but they cannot promise it will suit everyone. If you have reacted to products before, read the ingredient list and try anything new on a small area first. Stop any product that burns, itches or causes a rash, and see a dermatologist if the reaction persists.
+> 
+> #sensitiveskin #skinallergy #patchtest #skincarelabels #skincare #skincaretips #healthyskin #dermatology #dermatologist
+
+- Alt text: Skin tip carousel: Hypoallergenic isn't allergy-proof. Photograph of two plain cream bottles on a bathroom shelf.
+
+### Wed 14 Apr 2027, 19:00 — auto-20261212-246-hypoallergenic-label+odia
+
+_carousel × 3_
+
+<img src="queue/auto-20261212-246-hypoallergenic-label%2Bodia/1.jpg" width="320" alt="auto-20261212-246-hypoallergenic-label+odia">
+
+> "ହାଇପୋଆଲର୍ଜେନିକ୍" ଲେଖା ଥିଲେ ମଧ୍ୟ ପ୍ରଡକ୍ଟରୁ ଆଲର୍ଜି ହୋଇପାରେ।
+> 
+> Labels such as "hypoallergenic" or "dermatologically tested" mean a product was designed or tested to reduce reactions, but they cannot promise it will suit everyone. If you have reacted to products before, read the ingredient list and try anything new on a small area first. Stop any product that burns, itches or causes a rash, and see a dermatologist if the reaction persists.
+> 
+> #sensitiveskin #skinallergy #patchtest #skincarelabels #skincare #skincaretips #healthyskin #dermatology #dermatologist #odia
+
+- Alt text: Skin tip carousel: Hypoallergenic isn't allergy-proof. Photograph of two plain cream bottles on a bathroom shelf. (Odia version)
 
 ### Thu 15 Apr 2027, 10:30 — 2027-04-14-2000-reel-bela-pana-and-skin.mp4
 
@@ -7681,33 +7689,7 @@ _reel_
 
 - Held until 14 Apr 2027 20:00
 
-### Thu 15 Apr 2027, 14:30 — auto-20261212-246-hypoallergenic-label
-
-_carousel × 3_
-
-<img src="queue/auto-20261212-246-hypoallergenic-label/1.jpg" width="320" alt="auto-20261212-246-hypoallergenic-label">
-
-> Labels such as "hypoallergenic" or "dermatologically tested" mean a product was designed or tested to reduce reactions, but they cannot promise it will suit everyone. If you have reacted to products before, read the ingredient list and try anything new on a small area first. Stop any product that burns, itches or causes a rash, and see a dermatologist if the reaction persists.
-> 
-> #sensitiveskin #skinallergy #patchtest #skincarelabels #skincare #skincaretips #healthyskin #dermatology #dermatologist
-
-- Alt text: Skin tip carousel: Hypoallergenic isn't allergy-proof. Photograph of two plain cream bottles on a bathroom shelf.
-
-### Thu 15 Apr 2027, 14:30 — auto-20261212-246-hypoallergenic-label+odia
-
-_carousel × 3_
-
-<img src="queue/auto-20261212-246-hypoallergenic-label%2Bodia/1.jpg" width="320" alt="auto-20261212-246-hypoallergenic-label+odia">
-
-> "ହାଇପୋଆଲର୍ଜେନିକ୍" ଲେଖା ଥିଲେ ମଧ୍ୟ ପ୍ରଡକ୍ଟରୁ ଆଲର୍ଜି ହୋଇପାରେ।
-> 
-> Labels such as "hypoallergenic" or "dermatologically tested" mean a product was designed or tested to reduce reactions, but they cannot promise it will suit everyone. If you have reacted to products before, read the ingredient list and try anything new on a small area first. Stop any product that burns, itches or causes a rash, and see a dermatologist if the reaction persists.
-> 
-> #sensitiveskin #skinallergy #patchtest #skincarelabels #skincare #skincaretips #healthyskin #dermatology #dermatologist #odia
-
-- Alt text: Skin tip carousel: Hypoallergenic isn't allergy-proof. Photograph of two plain cream bottles on a bathroom shelf. (Odia version)
-
-### Thu 15 Apr 2027, 19:00 — auto-20261212-247-stasis-dermatitis
+### Thu 15 Apr 2027, 14:30 — auto-20261212-247-stasis-dermatitis
 
 _carousel × 5_
 
@@ -7719,7 +7701,7 @@ _carousel × 5_
 
 - Alt text: Five-slide explainer on stasis dermatitis: what it is, why it happens, what helps and when to see a dermatologist.
 
-### Thu 15 Apr 2027, 19:00 — auto-20261212-247-stasis-dermatitis+odia
+### Thu 15 Apr 2027, 14:30 — auto-20261212-247-stasis-dermatitis+odia
 
 _carousel × 5_
 
@@ -7732,6 +7714,32 @@ _carousel × 5_
 > #stasisdermatitis #varicoseveins #legcare #eczema #skincare #skincaretips #healthyskin #dermatology #dermatologist #odia
 
 - Alt text: Five-slide explainer on stasis dermatitis: what it is, why it happens, what helps and when to see a dermatologist. (Odia version)
+
+### Thu 15 Apr 2027, 19:00 — auto-20261212-248-dont-rub-pigment
+
+_carousel × 3_
+
+<img src="queue/auto-20261212-248-dont-rub-pigment/1.jpg" width="320" alt="auto-20261212-248-dont-rub-pigment">
+
+> Constant rubbing from tight clothes, bag straps, loofahs or hard scrubbing can darken the skin over time, especially in brown skin. Soft fabrics, gentle washing with your hands and avoiding harsh scrubbers help prevent it. Dark patches that do not fade should be assessed by a dermatologist.
+> 
+> #pigmentation #darkpatches #gentleskincare #browskin #skincare #skincaretips #healthyskin #dermatology #dermatologist
+
+- Alt text: Skin tip carousel: Go easy on friction. Photograph of a soft towel and mild soap with a loofah set aside.
+
+### Thu 15 Apr 2027, 19:00 — auto-20261212-248-dont-rub-pigment+odia
+
+_carousel × 3_
+
+<img src="queue/auto-20261212-248-dont-rub-pigment%2Bodia/1.jpg" width="320" alt="auto-20261212-248-dont-rub-pigment+odia">
+
+> ଘଷାଘଷି କମାଇ ଚର୍ମ କଳା ପଡ଼ିବାରୁ ରକ୍ଷା କରନ୍ତୁ।
+> 
+> Constant rubbing from tight clothes, bag straps, loofahs or hard scrubbing can darken the skin over time, especially in brown skin. Soft fabrics, gentle washing with your hands and avoiding harsh scrubbers help prevent it. Dark patches that do not fade should be assessed by a dermatologist.
+> 
+> #pigmentation #darkpatches #gentleskincare #browskin #skincare #skincaretips #healthyskin #dermatology #dermatologist #odia
+
+- Alt text: Skin tip carousel: Go easy on friction. Photograph of a soft towel and mild soap with a loofah set aside. (Odia version)
 
 ### Fri 16 Apr 2027, 10:30 — 2027-04-15-2000-reel-heat-styling-hair.mp4
 
@@ -7751,33 +7759,7 @@ _reel_
 
 - Held until 15 Apr 2027 20:00
 
-### Fri 16 Apr 2027, 14:30 — auto-20261212-248-dont-rub-pigment
-
-_carousel × 3_
-
-<img src="queue/auto-20261212-248-dont-rub-pigment/1.jpg" width="320" alt="auto-20261212-248-dont-rub-pigment">
-
-> Constant rubbing from tight clothes, bag straps, loofahs or hard scrubbing can darken the skin over time, especially in brown skin. Soft fabrics, gentle washing with your hands and avoiding harsh scrubbers help prevent it. Dark patches that do not fade should be assessed by a dermatologist.
-> 
-> #pigmentation #darkpatches #gentleskincare #browskin #skincare #skincaretips #healthyskin #dermatology #dermatologist
-
-- Alt text: Skin tip carousel: Go easy on friction. Photograph of a soft towel and mild soap with a loofah set aside.
-
-### Fri 16 Apr 2027, 14:30 — auto-20261212-248-dont-rub-pigment+odia
-
-_carousel × 3_
-
-<img src="queue/auto-20261212-248-dont-rub-pigment%2Bodia/1.jpg" width="320" alt="auto-20261212-248-dont-rub-pigment+odia">
-
-> ଘଷାଘଷି କମାଇ ଚର୍ମ କଳା ପଡ଼ିବାରୁ ରକ୍ଷା କରନ୍ତୁ।
-> 
-> Constant rubbing from tight clothes, bag straps, loofahs or hard scrubbing can darken the skin over time, especially in brown skin. Soft fabrics, gentle washing with your hands and avoiding harsh scrubbers help prevent it. Dark patches that do not fade should be assessed by a dermatologist.
-> 
-> #pigmentation #darkpatches #gentleskincare #browskin #skincare #skincaretips #healthyskin #dermatology #dermatologist #odia
-
-- Alt text: Skin tip carousel: Go easy on friction. Photograph of a soft towel and mild soap with a loofah set aside. (Odia version)
-
-### Fri 16 Apr 2027, 19:00 — auto-20261212-249-antihistamines-harmful
+### Fri 16 Apr 2027, 14:30 — auto-20261212-249-antihistamines-harmful
 
 _carousel × 3_
 
@@ -7789,7 +7771,7 @@ _carousel × 3_
 
 - Alt text: Myth vs fact carousel: Antihistamines are harmful if taken for long. Fact: modern non-drowsy antihistamines are generally considered safe long term under a doctor's guidance.
 
-### Fri 16 Apr 2027, 19:00 — auto-20261212-249-antihistamines-harmful+odia
+### Fri 16 Apr 2027, 14:30 — auto-20261212-249-antihistamines-harmful+odia
 
 _carousel × 3_
 
@@ -7802,6 +7784,32 @@ _carousel × 3_
 > #antihistamines #hives #urticaria #mythvsfact #skincare #skincaretips #healthyskin #dermatology #dermatologist #odia
 
 - Alt text: Myth vs fact carousel: Antihistamines are harmful if taken for long. Fact: modern non-drowsy antihistamines are generally considered safe long term under a doctor's guidance. (Odia version)
+
+### Fri 16 Apr 2027, 19:00 — auto-20261212-250-tinea-capitis-children
+
+_carousel × 5_
+
+<img src="queue/auto-20261212-250-tinea-capitis-children/1.jpg" width="320" alt="auto-20261212-250-tinea-capitis-children">
+
+> A scaly, itchy bald patch on a child's scalp is often a fungal infection called tinea capitis. Because the fungus sits in the hair root, creams alone are not enough and a doctor usually prescribes tablets. Swipe through for what it is, why tablets are needed and how to stop it spreading at home. Please have your child assessed by a dermatologist.
+> 
+> #tineacapitis #kidsscalp #fungalinfection #childhealth #skincare #skincaretips #healthyskin #dermatology #dermatologist
+
+- Alt text: Five-slide explainer on tinea capitis in children: what it is, why tablets are needed, stopping the spread and when to see a dermatologist.
+
+### Fri 16 Apr 2027, 19:00 — auto-20261212-250-tinea-capitis-children+odia
+
+_carousel × 5_
+
+<img src="queue/auto-20261212-250-tinea-capitis-children%2Bodia/1.jpg" width="320" alt="auto-20261212-250-tinea-capitis-children+odia">
+
+> ପିଲାର ମୁଣ୍ଡରେ ଚମଡ଼ା ଉଠୁଥିବା ବାଳହୀନ ଦାଗ
+> 
+> A scaly, itchy bald patch on a child's scalp is often a fungal infection called tinea capitis. Because the fungus sits in the hair root, creams alone are not enough and a doctor usually prescribes tablets. Swipe through for what it is, why tablets are needed and how to stop it spreading at home. Please have your child assessed by a dermatologist.
+> 
+> #tineacapitis #kidsscalp #fungalinfection #childhealth #skincare #skincaretips #healthyskin #dermatology #dermatologist #odia
+
+- Alt text: Five-slide explainer on tinea capitis in children: what it is, why tablets are needed, stopping the spread and when to see a dermatologist. (Odia version)
 
 ### Sat 17 Apr 2027, 10:30 — 2027-04-16-2000-reel-tight-hairstyles.mp4
 
@@ -7821,33 +7829,7 @@ _reel_
 
 - Held until 16 Apr 2027 20:00
 
-### Sat 17 Apr 2027, 14:30 — auto-20261212-250-tinea-capitis-children
-
-_carousel × 5_
-
-<img src="queue/auto-20261212-250-tinea-capitis-children/1.jpg" width="320" alt="auto-20261212-250-tinea-capitis-children">
-
-> A scaly, itchy bald patch on a child's scalp is often a fungal infection called tinea capitis. Because the fungus sits in the hair root, creams alone are not enough and a doctor usually prescribes tablets. Swipe through for what it is, why tablets are needed and how to stop it spreading at home. Please have your child assessed by a dermatologist.
-> 
-> #tineacapitis #kidsscalp #fungalinfection #childhealth #skincare #skincaretips #healthyskin #dermatology #dermatologist
-
-- Alt text: Five-slide explainer on tinea capitis in children: what it is, why tablets are needed, stopping the spread and when to see a dermatologist.
-
-### Sat 17 Apr 2027, 14:30 — auto-20261212-250-tinea-capitis-children+odia
-
-_carousel × 5_
-
-<img src="queue/auto-20261212-250-tinea-capitis-children%2Bodia/1.jpg" width="320" alt="auto-20261212-250-tinea-capitis-children+odia">
-
-> ପିଲାର ମୁଣ୍ଡରେ ଚମଡ଼ା ଉଠୁଥିବା ବାଳହୀନ ଦାଗ
-> 
-> A scaly, itchy bald patch on a child's scalp is often a fungal infection called tinea capitis. Because the fungus sits in the hair root, creams alone are not enough and a doctor usually prescribes tablets. Swipe through for what it is, why tablets are needed and how to stop it spreading at home. Please have your child assessed by a dermatologist.
-> 
-> #tineacapitis #kidsscalp #fungalinfection #childhealth #skincare #skincaretips #healthyskin #dermatology #dermatologist #odia
-
-- Alt text: Five-slide explainer on tinea capitis in children: what it is, why tablets are needed, stopping the spread and when to see a dermatologist. (Odia version)
-
-### Sat 17 Apr 2027, 19:00 — auto-20261212-251-fragrance-on-label
+### Sat 17 Apr 2027, 14:30 — auto-20261212-251-fragrance-on-label
 
 _carousel × 3_
 
@@ -7859,7 +7841,7 @@ _carousel × 3_
 
 - Alt text: Skin tip carousel: Spot fragrance on the label. Photograph of two plain lotion bottles and a sprig of lavender.
 
-### Sat 17 Apr 2027, 19:00 — auto-20261212-251-fragrance-on-label+odia
+### Sat 17 Apr 2027, 14:30 — auto-20261212-251-fragrance-on-label+odia
 
 _carousel × 3_
 
@@ -7872,6 +7854,32 @@ _carousel × 3_
 > #fragrancefree #sensitiveskin #skinallergy #eczema #skincare #skincaretips #healthyskin #dermatology #dermatologist #odia
 
 - Alt text: Skin tip carousel: Spot fragrance on the label. Photograph of two plain lotion bottles and a sprig of lavender. (Odia version)
+
+### Sat 17 Apr 2027, 19:00 — auto-20261212-252-ringworm-is-a-worm
+
+_carousel × 3_
+
+<img src="queue/auto-20261212-252-ringworm-is-a-worm/1.jpg" width="320" alt="auto-20261212-252-ringworm-is-a-worm">
+
+> Despite its name, ringworm has nothing to do with worms. It is a fungal infection of the skin that spreads through contact with infected people, animals, towels and clothes, and it thrives in heat and sweat. It needs proper antifungal treatment, not deworming tablets. See a dermatologist for the right diagnosis and treatment.
+> 
+> #ringworm #fungalinfection #skinmyths #mythvsfact #skincare #skincaretips #healthyskin #dermatology #dermatologist
+
+- Alt text: Myth vs fact carousel: Ringworm is caused by a worm. Fact: ringworm is a fungal infection of the skin.
+
+### Sat 17 Apr 2027, 19:00 — auto-20261212-252-ringworm-is-a-worm+odia
+
+_carousel × 3_
+
+<img src="queue/auto-20261212-252-ringworm-is-a-worm%2Bodia/1.jpg" width="320" alt="auto-20261212-252-ringworm-is-a-worm+odia">
+
+> ଦାଦ ପୋକ ନୁହେଁ, ଏହା ଏକ ଫଙ୍ଗାଲ୍ ସଂକ୍ରମଣ।
+> 
+> Despite its name, ringworm has nothing to do with worms. It is a fungal infection of the skin that spreads through contact with infected people, animals, towels and clothes, and it thrives in heat and sweat. It needs proper antifungal treatment, not deworming tablets. See a dermatologist for the right diagnosis and treatment.
+> 
+> #ringworm #fungalinfection #skinmyths #mythvsfact #skincare #skincaretips #healthyskin #dermatology #dermatologist #odia
+
+- Alt text: Myth vs fact carousel: Ringworm is caused by a worm. Fact: ringworm is a fungal infection of the skin. (Odia version)
 
 ### Sun 18 Apr 2027, 10:30 — 2027-04-17-2000-reel-travel-skincare-kit.mp4
 
@@ -7891,33 +7899,7 @@ _reel_
 
 - Held until 17 Apr 2027 20:00
 
-### Sun 18 Apr 2027, 14:30 — auto-20261212-252-ringworm-is-a-worm
-
-_carousel × 3_
-
-<img src="queue/auto-20261212-252-ringworm-is-a-worm/1.jpg" width="320" alt="auto-20261212-252-ringworm-is-a-worm">
-
-> Despite its name, ringworm has nothing to do with worms. It is a fungal infection of the skin that spreads through contact with infected people, animals, towels and clothes, and it thrives in heat and sweat. It needs proper antifungal treatment, not deworming tablets. See a dermatologist for the right diagnosis and treatment.
-> 
-> #ringworm #fungalinfection #skinmyths #mythvsfact #skincare #skincaretips #healthyskin #dermatology #dermatologist
-
-- Alt text: Myth vs fact carousel: Ringworm is caused by a worm. Fact: ringworm is a fungal infection of the skin.
-
-### Sun 18 Apr 2027, 14:30 — auto-20261212-252-ringworm-is-a-worm+odia
-
-_carousel × 3_
-
-<img src="queue/auto-20261212-252-ringworm-is-a-worm%2Bodia/1.jpg" width="320" alt="auto-20261212-252-ringworm-is-a-worm+odia">
-
-> ଦାଦ ପୋକ ନୁହେଁ, ଏହା ଏକ ଫଙ୍ଗାଲ୍ ସଂକ୍ରମଣ।
-> 
-> Despite its name, ringworm has nothing to do with worms. It is a fungal infection of the skin that spreads through contact with infected people, animals, towels and clothes, and it thrives in heat and sweat. It needs proper antifungal treatment, not deworming tablets. See a dermatologist for the right diagnosis and treatment.
-> 
-> #ringworm #fungalinfection #skinmyths #mythvsfact #skincare #skincaretips #healthyskin #dermatology #dermatologist #odia
-
-- Alt text: Myth vs fact carousel: Ringworm is caused by a worm. Fact: ringworm is a fungal infection of the skin. (Odia version)
-
-### Sun 18 Apr 2027, 19:00 — auto-20261212-253-psoriasis-treatment-options
+### Sun 18 Apr 2027, 14:30 — auto-20261212-253-psoriasis-treatment-options
 
 _carousel × 5_
 
@@ -7929,7 +7911,7 @@ _carousel × 5_
 
 - Alt text: Five-slide explainer on psoriasis treatment: control rather than cure, mild and widespread disease, and follow-up with a dermatologist.
 
-### Sun 18 Apr 2027, 19:00 — auto-20261212-253-psoriasis-treatment-options+odia
+### Sun 18 Apr 2027, 14:30 — auto-20261212-253-psoriasis-treatment-options+odia
 
 _carousel × 5_
 
@@ -7942,6 +7924,32 @@ _carousel × 5_
 > #psoriasis #psoriasistreatment #autoimmune #skinhealth #skincare #skincaretips #healthyskin #dermatology #dermatologist #odia
 
 - Alt text: Five-slide explainer on psoriasis treatment: control rather than cure, mild and widespread disease, and follow-up with a dermatologist. (Odia version)
+
+### Sun 18 Apr 2027, 19:00 — auto-20261212-254-razor-blade-change
+
+_carousel × 3_
+
+<img src="queue/auto-20261212-254-razor-blade-change/1.jpg" width="320" alt="auto-20261212-254-razor-blade-change">
+
+> A blunt or rusty blade drags across the skin and makes cuts, razor bumps and infections more likely. Change blades regularly, rinse them during shaving and let them dry between uses. Never share razors, as they can spread infections. Razor bumps that keep coming back can be assessed by a dermatologist.
+> 
+> #shaving #razorbumps #mensgrooming #skincarehabits #skincare #skincaretips #healthyskin #dermatology #dermatologist
+
+- Alt text: Skin tip carousel: Change your razor blade often. Photograph of a razor and fresh blades beside a white sink.
+
+### Sun 18 Apr 2027, 19:00 — auto-20261212-254-razor-blade-change+odia
+
+_carousel × 3_
+
+<img src="queue/auto-20261212-254-razor-blade-change%2Bodia/1.jpg" width="320" alt="auto-20261212-254-razor-blade-change+odia">
+
+> ରେଜର୍ ବ୍ଲେଡ୍ ନିୟମିତ ବଦଳାନ୍ତୁ ଓ ରେଜର୍ କେବେ ବାଣ୍ଟନ୍ତୁ ନାହିଁ।
+> 
+> A blunt or rusty blade drags across the skin and makes cuts, razor bumps and infections more likely. Change blades regularly, rinse them during shaving and let them dry between uses. Never share razors, as they can spread infections. Razor bumps that keep coming back can be assessed by a dermatologist.
+> 
+> #shaving #razorbumps #mensgrooming #skincarehabits #skincare #skincaretips #healthyskin #dermatology #dermatologist #odia
+
+- Alt text: Skin tip carousel: Change your razor blade often. Photograph of a razor and fresh blades beside a white sink. (Odia version)
 
 ### Mon 19 Apr 2027, 10:30 — 2027-04-18-2000-reel-beach-trip-skin.mp4
 
@@ -7961,33 +7969,7 @@ _reel_
 
 - Held until 18 Apr 2027 20:00
 
-### Mon 19 Apr 2027, 14:30 — auto-20261212-254-razor-blade-change
-
-_carousel × 3_
-
-<img src="queue/auto-20261212-254-razor-blade-change/1.jpg" width="320" alt="auto-20261212-254-razor-blade-change">
-
-> A blunt or rusty blade drags across the skin and makes cuts, razor bumps and infections more likely. Change blades regularly, rinse them during shaving and let them dry between uses. Never share razors, as they can spread infections. Razor bumps that keep coming back can be assessed by a dermatologist.
-> 
-> #shaving #razorbumps #mensgrooming #skincarehabits #skincare #skincaretips #healthyskin #dermatology #dermatologist
-
-- Alt text: Skin tip carousel: Change your razor blade often. Photograph of a razor and fresh blades beside a white sink.
-
-### Mon 19 Apr 2027, 14:30 — auto-20261212-254-razor-blade-change+odia
-
-_carousel × 3_
-
-<img src="queue/auto-20261212-254-razor-blade-change%2Bodia/1.jpg" width="320" alt="auto-20261212-254-razor-blade-change+odia">
-
-> ରେଜର୍ ବ୍ଲେଡ୍ ନିୟମିତ ବଦଳାନ୍ତୁ ଓ ରେଜର୍ କେବେ ବାଣ୍ଟନ୍ତୁ ନାହିଁ।
-> 
-> A blunt or rusty blade drags across the skin and makes cuts, razor bumps and infections more likely. Change blades regularly, rinse them during shaving and let them dry between uses. Never share razors, as they can spread infections. Razor bumps that keep coming back can be assessed by a dermatologist.
-> 
-> #shaving #razorbumps #mensgrooming #skincarehabits #skincare #skincaretips #healthyskin #dermatology #dermatologist #odia
-
-- Alt text: Skin tip carousel: Change your razor blade often. Photograph of a razor and fresh blades beside a white sink. (Odia version)
-
-### Mon 19 Apr 2027, 19:00 — auto-20261212-255-summer-no-moisturiser
+### Mon 19 Apr 2027, 14:30 — auto-20261212-255-summer-no-moisturiser
 
 _carousel × 3_
 
@@ -7999,7 +7981,7 @@ _carousel × 3_
 
 - Alt text: Myth vs fact carousel: You don't need moisturiser in summer. Fact: many people still need a light moisturiser.
 
-### Mon 19 Apr 2027, 19:00 — auto-20261212-255-summer-no-moisturiser+odia
+### Mon 19 Apr 2027, 14:30 — auto-20261212-255-summer-no-moisturiser+odia
 
 _carousel × 3_
 
@@ -8012,6 +7994,32 @@ _carousel × 3_
 > #summerskincare #moisturiser #dryskin #mythvsfact #skincare #skincaretips #healthyskin #dermatology #dermatologist #odia
 
 - Alt text: Myth vs fact carousel: You don't need moisturiser in summer. Fact: many people still need a light moisturiser. (Odia version)
+
+### Mon 19 Apr 2027, 19:00 — auto-20261212-256-hidradenitis
+
+_carousel × 5_
+
+<img src="queue/auto-20261212-256-hidradenitis/1.jpg" width="320" alt="auto-20261212-256-hidradenitis">
+
+> Painful lumps or boils that keep returning in the armpits, groin, under the breasts or on the buttocks may be hidradenitis suppurativa. It is not caused by poor hygiene and it does not spread to others. Swipe through for what it is, what it is not and what helps. Early assessment by a dermatologist can reduce flares and scarring.
+> 
+> #hidradenitissuppurativa #hidradenitis #boils #skinhealth #skincare #skincaretips #healthyskin #dermatology #dermatologist
+
+- Alt text: Five-slide explainer on hidradenitis suppurativa: what it is, what it is not, what helps and when to see a dermatologist.
+
+### Mon 19 Apr 2027, 19:00 — auto-20261212-256-hidradenitis+odia
+
+_carousel × 5_
+
+<img src="queue/auto-20261212-256-hidradenitis%2Bodia/1.jpg" width="320" alt="auto-20261212-256-hidradenitis+odia">
+
+> ବାରମ୍ବାର ହେଉଥିବା ଯନ୍ତ୍ରଣାଦାୟକ ଗଣ୍ଠି
+> 
+> Painful lumps or boils that keep returning in the armpits, groin, under the breasts or on the buttocks may be hidradenitis suppurativa. It is not caused by poor hygiene and it does not spread to others. Swipe through for what it is, what it is not and what helps. Early assessment by a dermatologist can reduce flares and scarring.
+> 
+> #hidradenitissuppurativa #hidradenitis #boils #skinhealth #skincare #skincaretips #healthyskin #dermatology #dermatologist #odia
+
+- Alt text: Five-slide explainer on hidradenitis suppurativa: what it is, what it is not, what helps and when to see a dermatologist. (Odia version)
 
 ### Tue 20 Apr 2027, 10:30 — 2027-04-19-2000-reel-long-journey-skin.mp4
 
@@ -8031,33 +8039,7 @@ _reel_
 
 - Held until 19 Apr 2027 20:00
 
-### Tue 20 Apr 2027, 14:30 — auto-20261212-256-hidradenitis
-
-_carousel × 5_
-
-<img src="queue/auto-20261212-256-hidradenitis/1.jpg" width="320" alt="auto-20261212-256-hidradenitis">
-
-> Painful lumps or boils that keep returning in the armpits, groin, under the breasts or on the buttocks may be hidradenitis suppurativa. It is not caused by poor hygiene and it does not spread to others. Swipe through for what it is, what it is not and what helps. Early assessment by a dermatologist can reduce flares and scarring.
-> 
-> #hidradenitissuppurativa #hidradenitis #boils #skinhealth #skincare #skincaretips #healthyskin #dermatology #dermatologist
-
-- Alt text: Five-slide explainer on hidradenitis suppurativa: what it is, what it is not, what helps and when to see a dermatologist.
-
-### Tue 20 Apr 2027, 14:30 — auto-20261212-256-hidradenitis+odia
-
-_carousel × 5_
-
-<img src="queue/auto-20261212-256-hidradenitis%2Bodia/1.jpg" width="320" alt="auto-20261212-256-hidradenitis+odia">
-
-> ବାରମ୍ବାର ହେଉଥିବା ଯନ୍ତ୍ରଣାଦାୟକ ଗଣ୍ଠି
-> 
-> Painful lumps or boils that keep returning in the armpits, groin, under the breasts or on the buttocks may be hidradenitis suppurativa. It is not caused by poor hygiene and it does not spread to others. Swipe through for what it is, what it is not and what helps. Early assessment by a dermatologist can reduce flares and scarring.
-> 
-> #hidradenitissuppurativa #hidradenitis #boils #skinhealth #skincare #skincaretips #healthyskin #dermatology #dermatologist #odia
-
-- Alt text: Five-slide explainer on hidradenitis suppurativa: what it is, what it is not, what helps and when to see a dermatologist. (Odia version)
-
-### Tue 20 Apr 2027, 19:00 — auto-20261212-257-separate-towel-fungal
+### Tue 20 Apr 2027, 14:30 — auto-20261212-257-separate-towel-fungal
 
 _carousel × 3_
 
@@ -8069,7 +8051,7 @@ _carousel × 3_
 
 - Alt text: Skin tip carousel: Use a separate towel. Photograph of two towels drying on a sunny clothesline.
 
-### Tue 20 Apr 2027, 19:00 — auto-20261212-257-separate-towel-fungal+odia
+### Tue 20 Apr 2027, 14:30 — auto-20261212-257-separate-towel-fungal+odia
 
 _carousel × 3_
 
@@ -8082,6 +8064,32 @@ _carousel × 3_
 > #fungalinfection #ringworm #hygiene #skininfection #skincare #skincaretips #healthyskin #dermatology #dermatologist #odia
 
 - Alt text: Skin tip carousel: Use a separate towel. Photograph of two towels drying on a sunny clothesline. (Odia version)
+
+### Tue 20 Apr 2027, 19:00 — auto-20261212-258-antiperspirant-at-night
+
+_carousel × 3_
+
+<img src="queue/auto-20261212-258-antiperspirant-at-night/1.jpg" width="320" alt="auto-20261212-258-antiperspirant-at-night">
+
+> Antiperspirants work best on dry skin at night, when sweat glands are quieter and the ingredient has time to plug the sweat ducts. Deodorants are different: they mask odour but do not reduce sweating. Stop any product that irritates your skin. If heavy sweating affects your daily life, a dermatologist can discuss treatment options.
+> 
+> #antiperspirant #sweating #hyperhidrosis #underarmcare #skincare #skincaretips #healthyskin #dermatology #dermatologist
+
+- Alt text: Skin tip carousel: Apply antiperspirant at night. Photograph of a roll-on bottle on a bedside table by a dim lamp.
+
+### Tue 20 Apr 2027, 19:00 — auto-20261212-258-antiperspirant-at-night+odia
+
+_carousel × 3_
+
+<img src="queue/auto-20261212-258-antiperspirant-at-night%2Bodia/1.jpg" width="320" alt="auto-20261212-258-antiperspirant-at-night+odia">
+
+> ଭଲ ଫଳ ପାଇଁ ରାତିରେ ଶୁଖିଲା ଚର୍ମରେ ଆଣ୍ଟିପର୍ସପିରାଣ୍ଟ ଲଗାନ୍ତୁ।
+> 
+> Antiperspirants work best on dry skin at night, when sweat glands are quieter and the ingredient has time to plug the sweat ducts. Deodorants are different: they mask odour but do not reduce sweating. Stop any product that irritates your skin. If heavy sweating affects your daily life, a dermatologist can discuss treatment options.
+> 
+> #antiperspirant #sweating #hyperhidrosis #underarmcare #skincare #skincaretips #healthyskin #dermatology #dermatologist #odia
+
+- Alt text: Skin tip carousel: Apply antiperspirant at night. Photograph of a roll-on bottle on a bedside table by a dim lamp. (Odia version)
 
 ### Wed 21 Apr 2027, 10:30 — 2027-04-20-2000-reel-head-lice-summer.mp4
 
@@ -8101,33 +8109,7 @@ _reel_
 
 - Held until 20 Apr 2027 20:00
 
-### Wed 21 Apr 2027, 14:30 — auto-20261212-258-antiperspirant-at-night
-
-_carousel × 3_
-
-<img src="queue/auto-20261212-258-antiperspirant-at-night/1.jpg" width="320" alt="auto-20261212-258-antiperspirant-at-night">
-
-> Antiperspirants work best on dry skin at night, when sweat glands are quieter and the ingredient has time to plug the sweat ducts. Deodorants are different: they mask odour but do not reduce sweating. Stop any product that irritates your skin. If heavy sweating affects your daily life, a dermatologist can discuss treatment options.
-> 
-> #antiperspirant #sweating #hyperhidrosis #underarmcare #skincare #skincaretips #healthyskin #dermatology #dermatologist
-
-- Alt text: Skin tip carousel: Apply antiperspirant at night. Photograph of a roll-on bottle on a bedside table by a dim lamp.
-
-### Wed 21 Apr 2027, 14:30 — auto-20261212-258-antiperspirant-at-night+odia
-
-_carousel × 3_
-
-<img src="queue/auto-20261212-258-antiperspirant-at-night%2Bodia/1.jpg" width="320" alt="auto-20261212-258-antiperspirant-at-night+odia">
-
-> ଭଲ ଫଳ ପାଇଁ ରାତିରେ ଶୁଖିଲା ଚର୍ମରେ ଆଣ୍ଟିପର୍ସପିରାଣ୍ଟ ଲଗାନ୍ତୁ।
-> 
-> Antiperspirants work best on dry skin at night, when sweat glands are quieter and the ingredient has time to plug the sweat ducts. Deodorants are different: they mask odour but do not reduce sweating. Stop any product that irritates your skin. If heavy sweating affects your daily life, a dermatologist can discuss treatment options.
-> 
-> #antiperspirant #sweating #hyperhidrosis #underarmcare #skincare #skincaretips #healthyskin #dermatology #dermatologist #odia
-
-- Alt text: Skin tip carousel: Apply antiperspirant at night. Photograph of a roll-on bottle on a bedside table by a dim lamp. (Odia version)
-
-### Wed 21 Apr 2027, 19:00 — auto-20261212-259-dyshidrotic-eczema
+### Wed 21 Apr 2027, 14:30 — auto-20261212-259-dyshidrotic-eczema
 
 _carousel × 5_
 
@@ -8139,7 +8121,7 @@ _carousel × 5_
 
 - Alt text: Five-slide explainer on dyshidrotic eczema: what it looks like, why a check matters, what helps and when to see a dermatologist.
 
-### Wed 21 Apr 2027, 19:00 — auto-20261212-259-dyshidrotic-eczema+odia
+### Wed 21 Apr 2027, 14:30 — auto-20261212-259-dyshidrotic-eczema+odia
 
 _carousel × 5_
 
@@ -8152,6 +8134,32 @@ _carousel × 5_
 > #dyshidroticeczema #handeczema #eczema #itchyskin #skincare #skincaretips #healthyskin #dermatology #dermatologist #odia
 
 - Alt text: Five-slide explainer on dyshidrotic eczema: what it looks like, why a check matters, what helps and when to see a dermatologist. (Odia version)
+
+### Wed 21 Apr 2027, 19:00 — auto-20261212-260-sweating-detoxes
+
+_carousel × 3_
+
+<img src="queue/auto-20261212-260-sweating-detoxes/1.jpg" width="320" alt="auto-20261212-260-sweating-detoxes">
+
+> Sweat's main job is to cool the body; the liver and kidneys are what clear toxins. Heavy sweating without washing can actually clog pores and lead to heat rash or fungal infection. Rinse off after sweating and change out of damp clothes. A rash that keeps coming back can be checked by a dermatologist.
+> 
+> #sweat #detoxmyths #skinmyths #mythvsfact #skincare #skincaretips #healthyskin #dermatology #dermatologist
+
+- Alt text: Myth vs fact carousel: Sweating detoxes your skin. Fact: sweat mainly cools the body; the liver and kidneys remove toxins.
+
+### Wed 21 Apr 2027, 19:00 — auto-20261212-260-sweating-detoxes+odia
+
+_carousel × 3_
+
+<img src="queue/auto-20261212-260-sweating-detoxes%2Bodia/1.jpg" width="320" alt="auto-20261212-260-sweating-detoxes+odia">
+
+> ଝାଳ ଚର୍ମକୁ ଡିଟକ୍ସ କରେ ନାହିଁ; ଝାଳ ପରେ ଧୋଇ ଲୁଗା ବଦଳାନ୍ତୁ।
+> 
+> Sweat's main job is to cool the body; the liver and kidneys are what clear toxins. Heavy sweating without washing can actually clog pores and lead to heat rash or fungal infection. Rinse off after sweating and change out of damp clothes. A rash that keeps coming back can be checked by a dermatologist.
+> 
+> #sweat #detoxmyths #skinmyths #mythvsfact #skincare #skincaretips #healthyskin #dermatology #dermatologist #odia
+
+- Alt text: Myth vs fact carousel: Sweating detoxes your skin. Fact: sweat mainly cools the body; the liver and kidneys remove toxins. (Odia version)
 
 ### Thu 22 Apr 2027, 10:30 — 2027-04-21-2000-reel-mosquito-repellent-safety.mp4
 
@@ -8171,33 +8179,7 @@ _reel_
 
 - Held until 21 Apr 2027 20:00
 
-### Thu 22 Apr 2027, 14:30 — auto-20261212-260-sweating-detoxes
-
-_carousel × 3_
-
-<img src="queue/auto-20261212-260-sweating-detoxes/1.jpg" width="320" alt="auto-20261212-260-sweating-detoxes">
-
-> Sweat's main job is to cool the body; the liver and kidneys are what clear toxins. Heavy sweating without washing can actually clog pores and lead to heat rash or fungal infection. Rinse off after sweating and change out of damp clothes. A rash that keeps coming back can be checked by a dermatologist.
-> 
-> #sweat #detoxmyths #skinmyths #mythvsfact #skincare #skincaretips #healthyskin #dermatology #dermatologist
-
-- Alt text: Myth vs fact carousel: Sweating detoxes your skin. Fact: sweat mainly cools the body; the liver and kidneys remove toxins.
-
-### Thu 22 Apr 2027, 14:30 — auto-20261212-260-sweating-detoxes+odia
-
-_carousel × 3_
-
-<img src="queue/auto-20261212-260-sweating-detoxes%2Bodia/1.jpg" width="320" alt="auto-20261212-260-sweating-detoxes+odia">
-
-> ଝାଳ ଚର୍ମକୁ ଡିଟକ୍ସ କରେ ନାହିଁ; ଝାଳ ପରେ ଧୋଇ ଲୁଗା ବଦଳାନ୍ତୁ।
-> 
-> Sweat's main job is to cool the body; the liver and kidneys are what clear toxins. Heavy sweating without washing can actually clog pores and lead to heat rash or fungal infection. Rinse off after sweating and change out of damp clothes. A rash that keeps coming back can be checked by a dermatologist.
-> 
-> #sweat #detoxmyths #skinmyths #mythvsfact #skincare #skincaretips #healthyskin #dermatology #dermatologist #odia
-
-- Alt text: Myth vs fact carousel: Sweating detoxes your skin. Fact: sweat mainly cools the body; the liver and kidneys remove toxins. (Odia version)
-
-### Thu 22 Apr 2027, 19:00 — auto-20261212-261-holi-on-treatment
+### Thu 22 Apr 2027, 14:30 — auto-20261212-261-holi-on-treatment
 
 _carousel × 3_
 
@@ -8209,7 +8191,7 @@ _carousel × 3_
 
 - Alt text: Skin tip carousel: Treated skin needs extra care at Holi. Photograph of bowls of Holi colour beside a cream tube.
 
-### Thu 22 Apr 2027, 19:00 — auto-20261212-261-holi-on-treatment+odia
+### Thu 22 Apr 2027, 14:30 — auto-20261212-261-holi-on-treatment+odia
 
 _carousel × 3_
 
@@ -8222,6 +8204,32 @@ _carousel × 3_
 > #holi #holiskincare #sensitiveskin #retinoids #skincare #skincaretips #healthyskin #dermatology #dermatologist #odia
 
 - Alt text: Skin tip carousel: Treated skin needs extra care at Holi. Photograph of bowls of Holi colour beside a cream tube. (Odia version)
+
+### Thu 22 Apr 2027, 19:00 — auto-20261212-262-ingrown-toenail
+
+_carousel × 5_
+
+<img src="queue/auto-20261212-262-ingrown-toenail/1.jpg" width="320" alt="auto-20261212-262-ingrown-toenail">
+
+> An ingrown toenail happens when the side of the nail digs into the skin, causing pain, swelling and sometimes pus. Cutting nails straight across, roomy footwear and warm soaks help mild cases, while repeated or infected nails may need a minor procedure. Swipe through for care and treatment. People with diabetes should see a doctor early.
+> 
+> #ingrowntoenail #nailcare #footcare #diabeticfootcare #skincare #skincaretips #healthyskin #dermatology #dermatologist
+
+- Alt text: Five-slide explainer on ingrown toenails: what happens, care for mild cases, treatment when it returns and when to see a dermatologist.
+
+### Thu 22 Apr 2027, 19:00 — auto-20261212-262-ingrown-toenail+odia
+
+_carousel × 5_
+
+<img src="queue/auto-20261212-262-ingrown-toenail%2Bodia/1.jpg" width="320" alt="auto-20261212-262-ingrown-toenail+odia">
+
+> ପାଦ ନଖ ମାଂସରେ ପଶିବା: ଯତ୍ନ ଓ ଚିକିତ୍ସା
+> 
+> An ingrown toenail happens when the side of the nail digs into the skin, causing pain, swelling and sometimes pus. Cutting nails straight across, roomy footwear and warm soaks help mild cases, while repeated or infected nails may need a minor procedure. Swipe through for care and treatment. People with diabetes should see a doctor early.
+> 
+> #ingrowntoenail #nailcare #footcare #diabeticfootcare #skincare #skincaretips #healthyskin #dermatology #dermatologist #odia
+
+- Alt text: Five-slide explainer on ingrown toenails: what happens, care for mild cases, treatment when it returns and when to see a dermatologist. (Odia version)
 
 ### Fri 23 Apr 2027, 10:30 — 2027-04-22-2000-reel-sunscreen-storage-heat.mp4
 
@@ -8241,33 +8249,7 @@ _reel_
 
 - Held until 22 Apr 2027 20:00
 
-### Fri 23 Apr 2027, 14:30 — auto-20261212-262-ingrown-toenail
-
-_carousel × 5_
-
-<img src="queue/auto-20261212-262-ingrown-toenail/1.jpg" width="320" alt="auto-20261212-262-ingrown-toenail">
-
-> An ingrown toenail happens when the side of the nail digs into the skin, causing pain, swelling and sometimes pus. Cutting nails straight across, roomy footwear and warm soaks help mild cases, while repeated or infected nails may need a minor procedure. Swipe through for care and treatment. People with diabetes should see a doctor early.
-> 
-> #ingrowntoenail #nailcare #footcare #diabeticfootcare #skincare #skincaretips #healthyskin #dermatology #dermatologist
-
-- Alt text: Five-slide explainer on ingrown toenails: what happens, care for mild cases, treatment when it returns and when to see a dermatologist.
-
-### Fri 23 Apr 2027, 14:30 — auto-20261212-262-ingrown-toenail+odia
-
-_carousel × 5_
-
-<img src="queue/auto-20261212-262-ingrown-toenail%2Bodia/1.jpg" width="320" alt="auto-20261212-262-ingrown-toenail+odia">
-
-> ପାଦ ନଖ ମାଂସରେ ପଶିବା: ଯତ୍ନ ଓ ଚିକିତ୍ସା
-> 
-> An ingrown toenail happens when the side of the nail digs into the skin, causing pain, swelling and sometimes pus. Cutting nails straight across, roomy footwear and warm soaks help mild cases, while repeated or infected nails may need a minor procedure. Swipe through for care and treatment. People with diabetes should see a doctor early.
-> 
-> #ingrowntoenail #nailcare #footcare #diabeticfootcare #skincare #skincaretips #healthyskin #dermatology #dermatologist #odia
-
-- Alt text: Five-slide explainer on ingrown toenails: what happens, care for mild cases, treatment when it returns and when to see a dermatologist. (Odia version)
-
-### Fri 23 Apr 2027, 19:00 — auto-20261212-263-holi-kerosene-removal
+### Fri 23 Apr 2027, 14:30 — auto-20261212-263-holi-kerosene-removal
 
 _carousel × 3_
 
@@ -8279,7 +8261,7 @@ _carousel × 3_
 
 - Alt text: Myth vs fact carousel: Kerosene or petrol is the best way to remove Holi colour. Fact: they strip the skin barrier and can cause burns and rashes.
 
-### Fri 23 Apr 2027, 19:00 — auto-20261212-263-holi-kerosene-removal+odia
+### Fri 23 Apr 2027, 14:30 — auto-20261212-263-holi-kerosene-removal+odia
 
 _carousel × 3_
 
@@ -8292,6 +8274,32 @@ _carousel × 3_
 > #holi #holiskincare #skinmyths #mythvsfact #skincare #skincaretips #healthyskin #dermatology #dermatologist #odia
 
 - Alt text: Myth vs fact carousel: Kerosene or petrol is the best way to remove Holi colour. Fact: they strip the skin barrier and can cause burns and rashes. (Odia version)
+
+### Fri 23 Apr 2027, 19:00 — auto-20261212-264-under-breast-dry
+
+_carousel × 3_
+
+<img src="queue/auto-20261212-264-under-breast-dry/1.jpg" width="320" alt="auto-20261212-264-under-breast-dry">
+
+> In summer, sweat collecting under the breasts, in belly folds and between the thighs can cause redness and fungal or yeast infection. Wash and dry these folds well, wear cotton innerwear and change it when it gets damp. Ask a doctor before using any powder or cream, and see a dermatologist if a rash does not settle.
+> 
+> #summerskincare #fungalinfection #intertrigo #skinfolds #skincare #skincaretips #healthyskin #dermatology #dermatologist
+
+- Alt text: Skin tip carousel: Keep skin folds dry. Photograph of folded cotton innerwear and a towel on a shelf.
+
+### Fri 23 Apr 2027, 19:00 — auto-20261212-264-under-breast-dry+odia
+
+_carousel × 3_
+
+<img src="queue/auto-20261212-264-under-breast-dry%2Bodia/1.jpg" width="320" alt="auto-20261212-264-under-breast-dry+odia">
+
+> ଗ୍ରୀଷ୍ମରେ ଚର୍ମ ଭାଙ୍ଗକୁ ଧୋଇ ଭଲ କରି ଶୁଖାନ୍ତୁ ଓ ସୁତା ଅନ୍ତର୍ବାସ ପିନ୍ଧନ୍ତୁ।
+> 
+> In summer, sweat collecting under the breasts, in belly folds and between the thighs can cause redness and fungal or yeast infection. Wash and dry these folds well, wear cotton innerwear and change it when it gets damp. Ask a doctor before using any powder or cream, and see a dermatologist if a rash does not settle.
+> 
+> #summerskincare #fungalinfection #intertrigo #skinfolds #skincare #skincaretips #healthyskin #dermatology #dermatologist #odia
+
+- Alt text: Skin tip carousel: Keep skin folds dry. Photograph of folded cotton innerwear and a towel on a shelf. (Odia version)
 
 ### Sat 24 Apr 2027, 10:30 — 2027-04-23-2000-reel-salon-pedicure-hygiene.mp4
 
@@ -8311,33 +8319,7 @@ _reel_
 
 - Held until 23 Apr 2027 20:00
 
-### Sat 24 Apr 2027, 14:30 — auto-20261212-264-under-breast-dry
-
-_carousel × 3_
-
-<img src="queue/auto-20261212-264-under-breast-dry/1.jpg" width="320" alt="auto-20261212-264-under-breast-dry">
-
-> In summer, sweat collecting under the breasts, in belly folds and between the thighs can cause redness and fungal or yeast infection. Wash and dry these folds well, wear cotton innerwear and change it when it gets damp. Ask a doctor before using any powder or cream, and see a dermatologist if a rash does not settle.
-> 
-> #summerskincare #fungalinfection #intertrigo #skinfolds #skincare #skincaretips #healthyskin #dermatology #dermatologist
-
-- Alt text: Skin tip carousel: Keep skin folds dry. Photograph of folded cotton innerwear and a towel on a shelf.
-
-### Sat 24 Apr 2027, 14:30 — auto-20261212-264-under-breast-dry+odia
-
-_carousel × 3_
-
-<img src="queue/auto-20261212-264-under-breast-dry%2Bodia/1.jpg" width="320" alt="auto-20261212-264-under-breast-dry+odia">
-
-> ଗ୍ରୀଷ୍ମରେ ଚର୍ମ ଭାଙ୍ଗକୁ ଧୋଇ ଭଲ କରି ଶୁଖାନ୍ତୁ ଓ ସୁତା ଅନ୍ତର୍ବାସ ପିନ୍ଧନ୍ତୁ।
-> 
-> In summer, sweat collecting under the breasts, in belly folds and between the thighs can cause redness and fungal or yeast infection. Wash and dry these folds well, wear cotton innerwear and change it when it gets damp. Ask a doctor before using any powder or cream, and see a dermatologist if a rash does not settle.
-> 
-> #summerskincare #fungalinfection #intertrigo #skinfolds #skincare #skincaretips #healthyskin #dermatology #dermatologist #odia
-
-- Alt text: Skin tip carousel: Keep skin folds dry. Photograph of folded cotton innerwear and a towel on a shelf. (Odia version)
-
-### Sat 24 Apr 2027, 19:00 — auto-20261212-265-clinic-photos
+### Sat 24 Apr 2027, 14:30 — auto-20261212-265-clinic-photos
 
 _carousel × 5_
 
@@ -8349,7 +8331,7 @@ _carousel × 5_
 
 - Alt text: Five-slide explainer on clinic skin photos: why they help, consent, your choices and follow-up with the dermatologist.
 
-### Sat 24 Apr 2027, 19:00 — auto-20261212-265-clinic-photos+odia
+### Sat 24 Apr 2027, 14:30 — auto-20261212-265-clinic-photos+odia
 
 _carousel × 5_
 
@@ -8362,6 +8344,32 @@ _carousel × 5_
 > #patientprivacy #skintreatment #dermatologyclinic #consent #skincare #skincaretips #healthyskin #dermatology #dermatologist #odia
 
 - Alt text: Five-slide explainer on clinic skin photos: why they help, consent, your choices and follow-up with the dermatologist. (Odia version)
+
+### Sat 24 Apr 2027, 19:00 — auto-20261212-266-sunscreen-on-healed-scar
+
+_carousel × 3_
+
+<img src="queue/auto-20261212-266-sunscreen-on-healed-scar/1.jpg" width="320" alt="auto-20261212-266-sunscreen-on-healed-scar">
+
+> New scars and freshly healed wounds can darken easily in sunlight, especially in brown skin. Once the wound has fully healed, use sunscreen on it or keep it covered for several months. This helps the scar fade to a closer match with the surrounding skin. A dermatologist can advise on scars that stay dark or raised.
+> 
+> #scarcare #sunscreen #hyperpigmentation #woundcare #skincare #skincaretips #healthyskin #dermatology #dermatologist
+
+- Alt text: Skin tip carousel: Protect new scars from the sun. Photograph of a sunscreen tube, soft tape and a cotton scarf on a sunny table.
+
+### Sat 24 Apr 2027, 19:00 — auto-20261212-266-sunscreen-on-healed-scar+odia
+
+_carousel × 3_
+
+<img src="queue/auto-20261212-266-sunscreen-on-healed-scar%2Bodia/1.jpg" width="320" alt="auto-20261212-266-sunscreen-on-healed-scar+odia">
+
+> ନୂଆ କ୍ଷତଚିହ୍ନକୁ କିଛି ମାସ ଖରାରୁ ବଞ୍ଚାନ୍ତୁ।
+> 
+> New scars and freshly healed wounds can darken easily in sunlight, especially in brown skin. Once the wound has fully healed, use sunscreen on it or keep it covered for several months. This helps the scar fade to a closer match with the surrounding skin. A dermatologist can advise on scars that stay dark or raised.
+> 
+> #scarcare #sunscreen #hyperpigmentation #woundcare #skincare #skincaretips #healthyskin #dermatology #dermatologist #odia
+
+- Alt text: Skin tip carousel: Protect new scars from the sun. Photograph of a sunscreen tube, soft tape and a cotton scarf on a sunny table. (Odia version)
 
 ### Sun 25 Apr 2027, 10:30 — 2027-04-24-2000-reel-rash-needs-doctor-today.mp4
 
@@ -8381,33 +8389,7 @@ _reel_
 
 - Held until 24 Apr 2027 20:00
 
-### Sun 25 Apr 2027, 14:30 — auto-20261212-266-sunscreen-on-healed-scar
-
-_carousel × 3_
-
-<img src="queue/auto-20261212-266-sunscreen-on-healed-scar/1.jpg" width="320" alt="auto-20261212-266-sunscreen-on-healed-scar">
-
-> New scars and freshly healed wounds can darken easily in sunlight, especially in brown skin. Once the wound has fully healed, use sunscreen on it or keep it covered for several months. This helps the scar fade to a closer match with the surrounding skin. A dermatologist can advise on scars that stay dark or raised.
-> 
-> #scarcare #sunscreen #hyperpigmentation #woundcare #skincare #skincaretips #healthyskin #dermatology #dermatologist
-
-- Alt text: Skin tip carousel: Protect new scars from the sun. Photograph of a sunscreen tube, soft tape and a cotton scarf on a sunny table.
-
-### Sun 25 Apr 2027, 14:30 — auto-20261212-266-sunscreen-on-healed-scar+odia
-
-_carousel × 3_
-
-<img src="queue/auto-20261212-266-sunscreen-on-healed-scar%2Bodia/1.jpg" width="320" alt="auto-20261212-266-sunscreen-on-healed-scar+odia">
-
-> ନୂଆ କ୍ଷତଚିହ୍ନକୁ କିଛି ମାସ ଖରାରୁ ବଞ୍ଚାନ୍ତୁ।
-> 
-> New scars and freshly healed wounds can darken easily in sunlight, especially in brown skin. Once the wound has fully healed, use sunscreen on it or keep it covered for several months. This helps the scar fade to a closer match with the surrounding skin. A dermatologist can advise on scars that stay dark or raised.
-> 
-> #scarcare #sunscreen #hyperpigmentation #woundcare #skincare #skincaretips #healthyskin #dermatology #dermatologist #odia
-
-- Alt text: Skin tip carousel: Protect new scars from the sun. Photograph of a sunscreen tube, soft tape and a cotton scarf on a sunny table. (Odia version)
-
-### Sun 25 Apr 2027, 19:00 — auto-20261212-267-acne-after-marriage
+### Sun 25 Apr 2027, 14:30 — auto-20261212-267-acne-after-marriage
 
 _carousel × 3_
 
@@ -8419,7 +8401,7 @@ _carousel × 3_
 
 - Alt text: Myth vs fact carousel: Acne goes away on its own after marriage. Fact: marriage has no effect on acne, and treatment works at any age.
 
-### Sun 25 Apr 2027, 19:00 — auto-20261212-267-acne-after-marriage+odia
+### Sun 25 Apr 2027, 14:30 — auto-20261212-267-acne-after-marriage+odia
 
 _carousel × 3_
 
@@ -8432,6 +8414,32 @@ _carousel × 3_
 > #acne #acnemyths #skinmyths #mythvsfact #skincare #skincaretips #healthyskin #dermatology #dermatologist #odia
 
 - Alt text: Myth vs fact carousel: Acne goes away on its own after marriage. Fact: marriage has no effect on acne, and treatment works at any age. (Odia version)
+
+### Sun 25 Apr 2027, 19:00 — auto-20261212-268-lichen-planus
+
+_carousel × 5_
+
+<img src="queue/auto-20261212-268-lichen-planus/1.jpg" width="320" alt="auto-20261212-268-lichen-planus">
+
+> Lichen planus causes itchy, flat-topped, purplish bumps, often on the wrists, ankles and lower back, and sometimes white lacy patches in the mouth. It is not contagious and often settles over months to a couple of years, though it can leave dark marks. Swipe through for what it looks like and how it is treated. A dermatologist should confirm the diagnosis.
+> 
+> #lichenplanus #itchyskin #skinrash #pigmentation #skincare #skincaretips #healthyskin #dermatology #dermatologist
+
+- Alt text: Five-slide explainer on lichen planus: what it looks like, whether it is contagious, treatment and when to see a dermatologist.
+
+### Sun 25 Apr 2027, 19:00 — auto-20261212-268-lichen-planus+odia
+
+_carousel × 5_
+
+<img src="queue/auto-20261212-268-lichen-planus%2Bodia/1.jpg" width="320" alt="auto-20261212-268-lichen-planus+odia">
+
+> କୁଣ୍ଡିଆ ବାଇଗଣି ଦାନା: ଲାଇକେନ୍ ପ୍ଲାନସ୍
+> 
+> Lichen planus causes itchy, flat-topped, purplish bumps, often on the wrists, ankles and lower back, and sometimes white lacy patches in the mouth. It is not contagious and often settles over months to a couple of years, though it can leave dark marks. Swipe through for what it looks like and how it is treated. A dermatologist should confirm the diagnosis.
+> 
+> #lichenplanus #itchyskin #skinrash #pigmentation #skincare #skincaretips #healthyskin #dermatology #dermatologist #odia
+
+- Alt text: Five-slide explainer on lichen planus: what it looks like, whether it is contagious, treatment and when to see a dermatologist. (Odia version)
 
 ### Mon 26 Apr 2027, 10:30 — 2027-04-25-2000-reel-summer-skin-checklist.mp4
 
@@ -8451,33 +8459,7 @@ _reel_
 
 - Held until 25 Apr 2027 20:00
 
-### Mon 26 Apr 2027, 14:30 — auto-20261212-268-lichen-planus
-
-_carousel × 5_
-
-<img src="queue/auto-20261212-268-lichen-planus/1.jpg" width="320" alt="auto-20261212-268-lichen-planus">
-
-> Lichen planus causes itchy, flat-topped, purplish bumps, often on the wrists, ankles and lower back, and sometimes white lacy patches in the mouth. It is not contagious and often settles over months to a couple of years, though it can leave dark marks. Swipe through for what it looks like and how it is treated. A dermatologist should confirm the diagnosis.
-> 
-> #lichenplanus #itchyskin #skinrash #pigmentation #skincare #skincaretips #healthyskin #dermatology #dermatologist
-
-- Alt text: Five-slide explainer on lichen planus: what it looks like, whether it is contagious, treatment and when to see a dermatologist.
-
-### Mon 26 Apr 2027, 14:30 — auto-20261212-268-lichen-planus+odia
-
-_carousel × 5_
-
-<img src="queue/auto-20261212-268-lichen-planus%2Bodia/1.jpg" width="320" alt="auto-20261212-268-lichen-planus+odia">
-
-> କୁଣ୍ଡିଆ ବାଇଗଣି ଦାନା: ଲାଇକେନ୍ ପ୍ଲାନସ୍
-> 
-> Lichen planus causes itchy, flat-topped, purplish bumps, often on the wrists, ankles and lower back, and sometimes white lacy patches in the mouth. It is not contagious and often settles over months to a couple of years, though it can leave dark marks. Swipe through for what it looks like and how it is treated. A dermatologist should confirm the diagnosis.
-> 
-> #lichenplanus #itchyskin #skinrash #pigmentation #skincare #skincaretips #healthyskin #dermatology #dermatologist #odia
-
-- Alt text: Five-slide explainer on lichen planus: what it looks like, whether it is contagious, treatment and when to see a dermatologist. (Odia version)
-
-### Mon 26 Apr 2027, 19:00 — auto-20261212-269-medicine-list-card
+### Mon 26 Apr 2027, 14:30 — auto-20261212-269-medicine-list-card
 
 _carousel × 3_
 
@@ -8489,7 +8471,7 @@ _carousel × 3_
 
 - Alt text: Skin tip carousel: Keep a medicine reaction list. Photograph of a blank card in a wallet beside a phone and tablets.
 
-### Mon 26 Apr 2027, 19:00 — auto-20261212-269-medicine-list-card+odia
+### Mon 26 Apr 2027, 14:30 — auto-20261212-269-medicine-list-card+odia
 
 _carousel × 3_
 
@@ -8502,6 +8484,32 @@ _carousel × 3_
 > #drugallergy #medicinesafety #skinrash #patientsafety #skincare #skincaretips #healthyskin #dermatology #dermatologist #odia
 
 - Alt text: Skin tip carousel: Keep a medicine reaction list. Photograph of a blank card in a wallet beside a phone and tablets. (Odia version)
+
+### Mon 26 Apr 2027, 19:00 — auto-20261212-270-skin-biopsy-spreads
+
+_carousel × 3_
+
+<img src="queue/auto-20261212-270-skin-biopsy-spreads/1.jpg" width="320" alt="auto-20261212-270-skin-biopsy-spreads">
+
+> Some people delay a skin biopsy because they fear it will make cancer spread. It does not. A biopsy is the most reliable way to diagnose many skin conditions, including cancer, so the right treatment can start early. The small wound usually heals in a couple of weeks. If your dermatologist advises a biopsy, ask any questions you have.
+> 
+> #skinbiopsy #skincancer #skinmyths #mythvsfact #skincare #skincaretips #healthyskin #dermatology #dermatologist
+
+- Alt text: Myth vs fact carousel: A skin biopsy makes cancer spread. Fact: a biopsy does not spread cancer and is the most reliable way to diagnose it.
+
+### Mon 26 Apr 2027, 19:00 — auto-20261212-270-skin-biopsy-spreads+odia
+
+_carousel × 3_
+
+<img src="queue/auto-20261212-270-skin-biopsy-spreads%2Bodia/1.jpg" width="320" alt="auto-20261212-270-skin-biopsy-spreads+odia">
+
+> ଚର୍ମ ବାୟୋପ୍ସି କ୍ୟାନସର ବ୍ୟାପାଏ ନାହିଁ।
+> 
+> Some people delay a skin biopsy because they fear it will make cancer spread. It does not. A biopsy is the most reliable way to diagnose many skin conditions, including cancer, so the right treatment can start early. The small wound usually heals in a couple of weeks. If your dermatologist advises a biopsy, ask any questions you have.
+> 
+> #skinbiopsy #skincancer #skinmyths #mythvsfact #skincare #skincaretips #healthyskin #dermatology #dermatologist #odia
+
+- Alt text: Myth vs fact carousel: A skin biopsy makes cancer spread. Fact: a biopsy does not spread cancer and is the most reliable way to diagnose it. (Odia version)
 
 ### Tue 27 Apr 2027, 10:30 — 2027-04-26-2000-reel-mango-mouth-rash.mp4
 
@@ -8521,33 +8529,7 @@ _reel_
 
 - Held until 26 Apr 2027 20:00
 
-### Tue 27 Apr 2027, 14:30 — auto-20261212-270-skin-biopsy-spreads
-
-_carousel × 3_
-
-<img src="queue/auto-20261212-270-skin-biopsy-spreads/1.jpg" width="320" alt="auto-20261212-270-skin-biopsy-spreads">
-
-> Some people delay a skin biopsy because they fear it will make cancer spread. It does not. A biopsy is the most reliable way to diagnose many skin conditions, including cancer, so the right treatment can start early. The small wound usually heals in a couple of weeks. If your dermatologist advises a biopsy, ask any questions you have.
-> 
-> #skinbiopsy #skincancer #skinmyths #mythvsfact #skincare #skincaretips #healthyskin #dermatology #dermatologist
-
-- Alt text: Myth vs fact carousel: A skin biopsy makes cancer spread. Fact: a biopsy does not spread cancer and is the most reliable way to diagnose it.
-
-### Tue 27 Apr 2027, 14:30 — auto-20261212-270-skin-biopsy-spreads+odia
-
-_carousel × 3_
-
-<img src="queue/auto-20261212-270-skin-biopsy-spreads%2Bodia/1.jpg" width="320" alt="auto-20261212-270-skin-biopsy-spreads+odia">
-
-> ଚର୍ମ ବାୟୋପ୍ସି କ୍ୟାନସର ବ୍ୟାପାଏ ନାହିଁ।
-> 
-> Some people delay a skin biopsy because they fear it will make cancer spread. It does not. A biopsy is the most reliable way to diagnose many skin conditions, including cancer, so the right treatment can start early. The small wound usually heals in a couple of weeks. If your dermatologist advises a biopsy, ask any questions you have.
-> 
-> #skinbiopsy #skincancer #skinmyths #mythvsfact #skincare #skincaretips #healthyskin #dermatology #dermatologist #odia
-
-- Alt text: Myth vs fact carousel: A skin biopsy makes cancer spread. Fact: a biopsy does not spread cancer and is the most reliable way to diagnose it. (Odia version)
-
-### Tue 27 Apr 2027, 19:00 — auto-20261212-271-pityriasis-versicolor
+### Tue 27 Apr 2027, 14:30 — auto-20261212-271-pityriasis-versicolor
 
 _carousel × 5_
 
@@ -8559,7 +8541,7 @@ _carousel × 5_
 
 - Alt text: Five-slide explainer on pityriasis versicolor: what it looks like, what causes it, why colour takes time and when to see a dermatologist.
 
-### Tue 27 Apr 2027, 19:00 — auto-20261212-271-pityriasis-versicolor+odia
+### Tue 27 Apr 2027, 14:30 — auto-20261212-271-pityriasis-versicolor+odia
 
 _carousel × 5_
 
@@ -8572,6 +8554,32 @@ _carousel × 5_
 > #pityriasisversicolor #tineaversicolor #fungalinfection #summerskin #skincare #skincaretips #healthyskin #dermatology #dermatologist #odia
 
 - Alt text: Five-slide explainer on pityriasis versicolor: what it looks like, what causes it, why colour takes time and when to see a dermatologist. (Odia version)
+
+### Tue 27 Apr 2027, 19:00 — auto-20261212-272-jock-itch-prevention
+
+_carousel × 3_
+
+<img src="queue/auto-20261212-272-jock-itch-prevention/1.jpg" width="320" alt="auto-20261212-272-jock-itch-prevention">
+
+> Sweat and tight clothing in the groin create the warm, damp conditions that fungal infections love. Shower after sweating, dry the groin completely, and wear loose cotton underwear changed daily. Avoid steroid-mixed creams sold over the counter, which can make the infection worse. If an itch develops, see a dermatologist for proper treatment.
+> 
+> #jockitch #fungalinfection #summerskincare #groinitch #skincare #skincaretips #healthyskin #dermatology #dermatologist
+
+- Alt text: Skin tip carousel: Keep the groin dry. Photograph of folded cotton shorts and a towel on a bathroom stool.
+
+### Tue 27 Apr 2027, 19:00 — auto-20261212-272-jock-itch-prevention+odia
+
+_carousel × 3_
+
+<img src="queue/auto-20261212-272-jock-itch-prevention%2Bodia/1.jpg" width="320" alt="auto-20261212-272-jock-itch-prevention+odia">
+
+> ଗ୍ରୀଷ୍ମରେ କୁଚକି ଶୁଖିଲା ରଖି ଫଙ୍ଗାଲ୍ ସଂକ୍ରମଣ ରୋକନ୍ତୁ।
+> 
+> Sweat and tight clothing in the groin create the warm, damp conditions that fungal infections love. Shower after sweating, dry the groin completely, and wear loose cotton underwear changed daily. Avoid steroid-mixed creams sold over the counter, which can make the infection worse. If an itch develops, see a dermatologist for proper treatment.
+> 
+> #jockitch #fungalinfection #summerskincare #groinitch #skincare #skincaretips #healthyskin #dermatology #dermatologist #odia
+
+- Alt text: Skin tip carousel: Keep the groin dry. Photograph of folded cotton shorts and a towel on a bathroom stool. (Odia version)
 
 ### Wed 28 Apr 2027, 10:30 — 2027-04-27-2000-reel-ac-dry-skin.mp4
 
@@ -8591,33 +8599,7 @@ _reel_
 
 - Held until 27 Apr 2027 20:00
 
-### Wed 28 Apr 2027, 14:30 — auto-20261212-272-jock-itch-prevention
-
-_carousel × 3_
-
-<img src="queue/auto-20261212-272-jock-itch-prevention/1.jpg" width="320" alt="auto-20261212-272-jock-itch-prevention">
-
-> Sweat and tight clothing in the groin create the warm, damp conditions that fungal infections love. Shower after sweating, dry the groin completely, and wear loose cotton underwear changed daily. Avoid steroid-mixed creams sold over the counter, which can make the infection worse. If an itch develops, see a dermatologist for proper treatment.
-> 
-> #jockitch #fungalinfection #summerskincare #groinitch #skincare #skincaretips #healthyskin #dermatology #dermatologist
-
-- Alt text: Skin tip carousel: Keep the groin dry. Photograph of folded cotton shorts and a towel on a bathroom stool.
-
-### Wed 28 Apr 2027, 14:30 — auto-20261212-272-jock-itch-prevention+odia
-
-_carousel × 3_
-
-<img src="queue/auto-20261212-272-jock-itch-prevention%2Bodia/1.jpg" width="320" alt="auto-20261212-272-jock-itch-prevention+odia">
-
-> ଗ୍ରୀଷ୍ମରେ କୁଚକି ଶୁଖିଲା ରଖି ଫଙ୍ଗାଲ୍ ସଂକ୍ରମଣ ରୋକନ୍ତୁ।
-> 
-> Sweat and tight clothing in the groin create the warm, damp conditions that fungal infections love. Shower after sweating, dry the groin completely, and wear loose cotton underwear changed daily. Avoid steroid-mixed creams sold over the counter, which can make the infection worse. If an itch develops, see a dermatologist for proper treatment.
-> 
-> #jockitch #fungalinfection #summerskincare #groinitch #skincare #skincaretips #healthyskin #dermatology #dermatologist #odia
-
-- Alt text: Skin tip carousel: Keep the groin dry. Photograph of folded cotton shorts and a towel on a bathroom stool. (Odia version)
-
-### Wed 28 Apr 2027, 19:00 — auto-20261212-273-anti-chafing-thighs
+### Wed 28 Apr 2027, 14:30 — auto-20261212-273-anti-chafing-thighs
 
 _carousel × 3_
 
@@ -8629,7 +8611,7 @@ _carousel × 3_
 
 - Alt text: Skin tip carousel: Stop chafing before it starts. Photograph of cotton shorts, a tub of petroleum jelly and a water bottle.
 
-### Wed 28 Apr 2027, 19:00 — auto-20261212-273-anti-chafing-thighs+odia
+### Wed 28 Apr 2027, 14:30 — auto-20261212-273-anti-chafing-thighs+odia
 
 _carousel × 3_
 
@@ -8642,6 +8624,32 @@ _carousel × 3_
 > #chafing #summerskincare #thighchafing #sweat #skincare #skincaretips #healthyskin #dermatology #dermatologist #odia
 
 - Alt text: Skin tip carousel: Stop chafing before it starts. Photograph of cotton shorts, a tub of petroleum jelly and a water bottle. (Odia version)
+
+### Wed 28 Apr 2027, 19:00 — auto-20261212-274-diabetes-skin-signs
+
+_carousel × 5_
+
+<img src="queue/auto-20261212-274-diabetes-skin-signs/1.jpg" width="320" alt="auto-20261212-274-diabetes-skin-signs">
+
+> Diabetes often shows on the skin, sometimes before it is even diagnosed. Frequent infections, itching, slow-healing cuts, dark velvety neck skin and skin tags are all worth noticing. Swipe through for the signs and why foot care matters. Tell your dermatologist that you have diabetes, and get any foot wound checked early.
+> 
+> #diabetes #diabetesskin #footcare #skininfection #skincare #skincaretips #healthyskin #dermatology #dermatologist
+
+- Alt text: Five-slide explainer on diabetes and the skin: infections and itching, skin changes, slow-healing cuts and when to see a dermatologist.
+
+### Wed 28 Apr 2027, 19:00 — auto-20261212-274-diabetes-skin-signs+odia
+
+_carousel × 5_
+
+<img src="queue/auto-20261212-274-diabetes-skin-signs%2Bodia/1.jpg" width="320" alt="auto-20261212-274-diabetes-skin-signs+odia">
+
+> ମଧୁମେହ ଓ ଚର୍ମ: ଧ୍ୟାନ ଦେବା ଦରକାରୀ ସଙ୍କେତ
+> 
+> Diabetes often shows on the skin, sometimes before it is even diagnosed. Frequent infections, itching, slow-healing cuts, dark velvety neck skin and skin tags are all worth noticing. Swipe through for the signs and why foot care matters. Tell your dermatologist that you have diabetes, and get any foot wound checked early.
+> 
+> #diabetes #diabetesskin #footcare #skininfection #skincare #skincaretips #healthyskin #dermatology #dermatologist #odia
+
+- Alt text: Five-slide explainer on diabetes and the skin: infections and itching, skin changes, slow-healing cuts and when to see a dermatologist. (Odia version)
 
 ### Thu 29 Apr 2027, 10:30 — 2027-04-28-2000-reel-ice-facial-myth.mp4
 
@@ -8661,33 +8669,7 @@ _reel_
 
 - Held until 28 Apr 2027 20:00
 
-### Thu 29 Apr 2027, 14:30 — auto-20261212-274-diabetes-skin-signs
-
-_carousel × 5_
-
-<img src="queue/auto-20261212-274-diabetes-skin-signs/1.jpg" width="320" alt="auto-20261212-274-diabetes-skin-signs">
-
-> Diabetes often shows on the skin, sometimes before it is even diagnosed. Frequent infections, itching, slow-healing cuts, dark velvety neck skin and skin tags are all worth noticing. Swipe through for the signs and why foot care matters. Tell your dermatologist that you have diabetes, and get any foot wound checked early.
-> 
-> #diabetes #diabetesskin #footcare #skininfection #skincare #skincaretips #healthyskin #dermatology #dermatologist
-
-- Alt text: Five-slide explainer on diabetes and the skin: infections and itching, skin changes, slow-healing cuts and when to see a dermatologist.
-
-### Thu 29 Apr 2027, 14:30 — auto-20261212-274-diabetes-skin-signs+odia
-
-_carousel × 5_
-
-<img src="queue/auto-20261212-274-diabetes-skin-signs%2Bodia/1.jpg" width="320" alt="auto-20261212-274-diabetes-skin-signs+odia">
-
-> ମଧୁମେହ ଓ ଚର୍ମ: ଧ୍ୟାନ ଦେବା ଦରକାରୀ ସଙ୍କେତ
-> 
-> Diabetes often shows on the skin, sometimes before it is even diagnosed. Frequent infections, itching, slow-healing cuts, dark velvety neck skin and skin tags are all worth noticing. Swipe through for the signs and why foot care matters. Tell your dermatologist that you have diabetes, and get any foot wound checked early.
-> 
-> #diabetes #diabetesskin #footcare #skininfection #skincare #skincaretips #healthyskin #dermatology #dermatologist #odia
-
-- Alt text: Five-slide explainer on diabetes and the skin: infections and itching, skin changes, slow-healing cuts and when to see a dermatologist. (Odia version)
-
-### Thu 29 Apr 2027, 19:00 — auto-20261212-275-spf-makeup-enough
+### Thu 29 Apr 2027, 14:30 — auto-20261212-275-spf-makeup-enough
 
 _carousel × 3_
 
@@ -8699,7 +8681,7 @@ _carousel × 3_
 
 - Alt text: Myth vs fact carousel: Make-up with SPF is all the sun protection you need. Fact: you would need far more make-up than anyone wears to reach the label SPF.
 
-### Thu 29 Apr 2027, 19:00 — auto-20261212-275-spf-makeup-enough+odia
+### Thu 29 Apr 2027, 14:30 — auto-20261212-275-spf-makeup-enough+odia
 
 _carousel × 3_
 
@@ -8712,6 +8694,32 @@ _carousel × 3_
 > #sunscreen #spf #makeup #mythvsfact #skincare #skincaretips #healthyskin #dermatology #dermatologist #odia
 
 - Alt text: Myth vs fact carousel: Make-up with SPF is all the sun protection you need. Fact: you would need far more make-up than anyone wears to reach the label SPF. (Odia version)
+
+### Thu 29 Apr 2027, 19:00 — auto-20261212-276-eczema-night-itch
+
+_carousel × 3_
+
+<img src="queue/auto-20261212-276-eczema-night-itch/1.jpg" width="320" alt="auto-20261212-276-eczema-night-itch">
+
+> Eczema itch often gets worse at night and can ruin sleep for the whole family. A lukewarm bath, moisturiser and prescribed creams before bed, soft cotton nightclothes and a cool room can make a real difference. If the itch still keeps you or your child awake, tell your dermatologist, as treatment may need adjusting.
+> 
+> #eczema #atopicdermatitis #itchyskin #sleep #skincare #skincaretips #healthyskin #dermatology #dermatologist
+
+- Alt text: Skin tip carousel: A bedtime routine for eczema itch. Photograph of cotton pyjamas and a moisturiser jar on a neat bed.
+
+### Thu 29 Apr 2027, 19:00 — auto-20261212-276-eczema-night-itch+odia
+
+_carousel × 3_
+
+<img src="queue/auto-20261212-276-eczema-night-itch%2Bodia/1.jpg" width="320" alt="auto-20261212-276-eczema-night-itch+odia">
+
+> ରାତିରେ ଏକଜିମା କୁଣ୍ଡେଇବା କମାଇବାକୁ ଏକ ଶାନ୍ତ ଶୋଇବା ରୁଟିନ୍ ମାନନ୍ତୁ।
+> 
+> Eczema itch often gets worse at night and can ruin sleep for the whole family. A lukewarm bath, moisturiser and prescribed creams before bed, soft cotton nightclothes and a cool room can make a real difference. If the itch still keeps you or your child awake, tell your dermatologist, as treatment may need adjusting.
+> 
+> #eczema #atopicdermatitis #itchyskin #sleep #skincare #skincaretips #healthyskin #dermatology #dermatologist #odia
+
+- Alt text: Skin tip carousel: A bedtime routine for eczema itch. Photograph of cotton pyjamas and a moisturiser jar on a neat bed. (Odia version)
 
 ### Fri 30 Apr 2027, 10:30 — 2027-04-29-2000-reel-outdoor-work-heat.mp4
 
@@ -8731,33 +8739,7 @@ _reel_
 
 - Held until 29 Apr 2027 20:00
 
-### Fri 30 Apr 2027, 14:30 — auto-20261212-276-eczema-night-itch
-
-_carousel × 3_
-
-<img src="queue/auto-20261212-276-eczema-night-itch/1.jpg" width="320" alt="auto-20261212-276-eczema-night-itch">
-
-> Eczema itch often gets worse at night and can ruin sleep for the whole family. A lukewarm bath, moisturiser and prescribed creams before bed, soft cotton nightclothes and a cool room can make a real difference. If the itch still keeps you or your child awake, tell your dermatologist, as treatment may need adjusting.
-> 
-> #eczema #atopicdermatitis #itchyskin #sleep #skincare #skincaretips #healthyskin #dermatology #dermatologist
-
-- Alt text: Skin tip carousel: A bedtime routine for eczema itch. Photograph of cotton pyjamas and a moisturiser jar on a neat bed.
-
-### Fri 30 Apr 2027, 14:30 — auto-20261212-276-eczema-night-itch+odia
-
-_carousel × 3_
-
-<img src="queue/auto-20261212-276-eczema-night-itch%2Bodia/1.jpg" width="320" alt="auto-20261212-276-eczema-night-itch+odia">
-
-> ରାତିରେ ଏକଜିମା କୁଣ୍ଡେଇବା କମାଇବାକୁ ଏକ ଶାନ୍ତ ଶୋଇବା ରୁଟିନ୍ ମାନନ୍ତୁ।
-> 
-> Eczema itch often gets worse at night and can ruin sleep for the whole family. A lukewarm bath, moisturiser and prescribed creams before bed, soft cotton nightclothes and a cool room can make a real difference. If the itch still keeps you or your child awake, tell your dermatologist, as treatment may need adjusting.
-> 
-> #eczema #atopicdermatitis #itchyskin #sleep #skincare #skincaretips #healthyskin #dermatology #dermatologist #odia
-
-- Alt text: Skin tip carousel: A bedtime routine for eczema itch. Photograph of cotton pyjamas and a moisturiser jar on a neat bed. (Odia version)
-
-### Fri 30 Apr 2027, 19:00 — auto-20261212-277-epidermal-cyst
+### Fri 30 Apr 2027, 14:30 — auto-20261212-277-epidermal-cyst
 
 _carousel × 5_
 
@@ -8769,7 +8751,7 @@ _carousel × 5_
 
 - Alt text: Five-slide explainer on epidermal cysts: what they are, why not to squeeze them, how they are removed and when to see a dermatologist.
 
-### Fri 30 Apr 2027, 19:00 — auto-20261212-277-epidermal-cyst+odia
+### Fri 30 Apr 2027, 14:30 — auto-20261212-277-epidermal-cyst+odia
 
 _carousel × 5_
 
@@ -8782,6 +8764,32 @@ _carousel × 5_
 > #cyst #epidermalcyst #skinlump #minorprocedure #skincare #skincaretips #healthyskin #dermatology #dermatologist #odia
 
 - Alt text: Five-slide explainer on epidermal cysts: what they are, why not to squeeze them, how they are removed and when to see a dermatologist. (Odia version)
+
+### Fri 30 Apr 2027, 19:00 — auto-20261212-278-hives-contagious
+
+_carousel × 3_
+
+<img src="queue/auto-20261212-278-hives-contagious/1.jpg" width="320" alt="auto-20261212-278-hives-contagious">
+
+> Hives are itchy, raised welts that come and go, and they cannot be caught from someone else. They are a reaction of the skin's own immune cells, triggered by infections, medicines, heat, pressure or sometimes no clear cause. Swelling of the lips, tongue or throat needs emergency care, and hives that keep returning should be assessed by a dermatologist.
+> 
+> #hives #urticaria #skinallergy #mythvsfact #skincare #skincaretips #healthyskin #dermatology #dermatologist
+
+- Alt text: Myth vs fact carousel: Hives spread from person to person. Fact: hives come from the skin's own immune cells and cannot be passed on.
+
+### Fri 30 Apr 2027, 19:00 — auto-20261212-278-hives-contagious+odia
+
+_carousel × 3_
+
+<img src="queue/auto-20261212-278-hives-contagious%2Bodia/1.jpg" width="320" alt="auto-20261212-278-hives-contagious+odia">
+
+> ଆମବାତ ଛୁଇଁଲେ ବ୍ୟାପେ ନାହିଁ।
+> 
+> Hives are itchy, raised welts that come and go, and they cannot be caught from someone else. They are a reaction of the skin's own immune cells, triggered by infections, medicines, heat, pressure or sometimes no clear cause. Swelling of the lips, tongue or throat needs emergency care, and hives that keep returning should be assessed by a dermatologist.
+> 
+> #hives #urticaria #skinallergy #mythvsfact #skincare #skincaretips #healthyskin #dermatology #dermatologist #odia
+
+- Alt text: Myth vs fact carousel: Hives spread from person to person. Fact: hives come from the skin's own immune cells and cannot be passed on. (Odia version)
 
 ### Sat 01 May 2027, 10:30 — 2027-04-30-2000-reel-perfume-sun-marks.mp4
 
@@ -8801,33 +8809,7 @@ _reel_
 
 - Held until 30 Apr 2027 20:00
 
-### Sat 01 May 2027, 14:30 — auto-20261212-278-hives-contagious
-
-_carousel × 3_
-
-<img src="queue/auto-20261212-278-hives-contagious/1.jpg" width="320" alt="auto-20261212-278-hives-contagious">
-
-> Hives are itchy, raised welts that come and go, and they cannot be caught from someone else. They are a reaction of the skin's own immune cells, triggered by infections, medicines, heat, pressure or sometimes no clear cause. Swelling of the lips, tongue or throat needs emergency care, and hives that keep returning should be assessed by a dermatologist.
-> 
-> #hives #urticaria #skinallergy #mythvsfact #skincare #skincaretips #healthyskin #dermatology #dermatologist
-
-- Alt text: Myth vs fact carousel: Hives spread from person to person. Fact: hives come from the skin's own immune cells and cannot be passed on.
-
-### Sat 01 May 2027, 14:30 — auto-20261212-278-hives-contagious+odia
-
-_carousel × 3_
-
-<img src="queue/auto-20261212-278-hives-contagious%2Bodia/1.jpg" width="320" alt="auto-20261212-278-hives-contagious+odia">
-
-> ଆମବାତ ଛୁଇଁଲେ ବ୍ୟାପେ ନାହିଁ।
-> 
-> Hives are itchy, raised welts that come and go, and they cannot be caught from someone else. They are a reaction of the skin's own immune cells, triggered by infections, medicines, heat, pressure or sometimes no clear cause. Swelling of the lips, tongue or throat needs emergency care, and hives that keep returning should be assessed by a dermatologist.
-> 
-> #hives #urticaria #skinallergy #mythvsfact #skincare #skincaretips #healthyskin #dermatology #dermatologist #odia
-
-- Alt text: Myth vs fact carousel: Hives spread from person to person. Fact: hives come from the skin's own immune cells and cannot be passed on. (Odia version)
-
-### Sat 01 May 2027, 19:00 — auto-20261212-279-cut-toenails-straight
+### Sat 01 May 2027, 14:30 — auto-20261212-279-cut-toenails-straight
 
 _carousel × 3_
 
@@ -8839,7 +8821,7 @@ _carousel × 3_
 
 - Alt text: Skin tip carousel: Cut toenails straight across. Photograph of a toenail clipper, a towel and a bowl of water.
 
-### Sat 01 May 2027, 19:00 — auto-20261212-279-cut-toenails-straight+odia
+### Sat 01 May 2027, 14:30 — auto-20261212-279-cut-toenails-straight+odia
 
 _carousel × 3_
 
@@ -8852,6 +8834,32 @@ _carousel × 3_
 > #ingrowntoenail #nailcare #footcare #toenails #skincare #skincaretips #healthyskin #dermatology #dermatologist #odia
 
 - Alt text: Skin tip carousel: Cut toenails straight across. Photograph of a toenail clipper, a towel and a bowl of water. (Odia version)
+
+### Sat 01 May 2027, 19:00 — auto-20261212-280-leprosy-early-signs
+
+_carousel × 5_
+
+<img src="queue/auto-20261212-280-leprosy-early-signs/1.jpg" width="320" alt="auto-20261212-280-leprosy-early-signs">
+
+> Leprosy still occurs in India, and its first sign is often a skin patch that has lost some feeling. It is fully curable with multidrug therapy, which is free at government health centres, and early treatment prevents disability. Swipe through for the signs, treatment and the facts about living with family. See a dermatologist early if you notice a patch with reduced sensation.
+> 
+> #leprosy #leprosyawareness #skinpatches #publichealth #skincare #skincaretips #healthyskin #dermatology #dermatologist
+
+- Alt text: Five-slide explainer on leprosy: early signs, free curative treatment, living normally and when to get checked.
+
+### Sat 01 May 2027, 19:00 — auto-20261212-280-leprosy-early-signs+odia
+
+_carousel × 5_
+
+<img src="queue/auto-20261212-280-leprosy-early-signs%2Bodia/1.jpg" width="320" alt="auto-20261212-280-leprosy-early-signs+odia">
+
+> କୁଷ୍ଠରୋଗ: ପ୍ରାରମ୍ଭିକ ଲକ୍ଷଣ ଓ ମାଗଣା ଚିକିତ୍ସା
+> 
+> Leprosy still occurs in India, and its first sign is often a skin patch that has lost some feeling. It is fully curable with multidrug therapy, which is free at government health centres, and early treatment prevents disability. Swipe through for the signs, treatment and the facts about living with family. See a dermatologist early if you notice a patch with reduced sensation.
+> 
+> #leprosy #leprosyawareness #skinpatches #publichealth #skincare #skincaretips #healthyskin #dermatology #dermatologist #odia
+
+- Alt text: Five-slide explainer on leprosy: early signs, free curative treatment, living normally and when to get checked. (Odia version)
 
 ### Sun 02 May 2027, 10:30 — 2027-05-01-2000-reel-helmet-strap-acne.mp4
 
@@ -8871,33 +8879,7 @@ _reel_
 
 - Held until 01 May 2027 20:00
 
-### Sun 02 May 2027, 14:30 — auto-20261212-280-leprosy-early-signs
-
-_carousel × 5_
-
-<img src="queue/auto-20261212-280-leprosy-early-signs/1.jpg" width="320" alt="auto-20261212-280-leprosy-early-signs">
-
-> Leprosy still occurs in India, and its first sign is often a skin patch that has lost some feeling. It is fully curable with multidrug therapy, which is free at government health centres, and early treatment prevents disability. Swipe through for the signs, treatment and the facts about living with family. See a dermatologist early if you notice a patch with reduced sensation.
-> 
-> #leprosy #leprosyawareness #skinpatches #publichealth #skincare #skincaretips #healthyskin #dermatology #dermatologist
-
-- Alt text: Five-slide explainer on leprosy: early signs, free curative treatment, living normally and when to get checked.
-
-### Sun 02 May 2027, 14:30 — auto-20261212-280-leprosy-early-signs+odia
-
-_carousel × 5_
-
-<img src="queue/auto-20261212-280-leprosy-early-signs%2Bodia/1.jpg" width="320" alt="auto-20261212-280-leprosy-early-signs+odia">
-
-> କୁଷ୍ଠରୋଗ: ପ୍ରାରମ୍ଭିକ ଲକ୍ଷଣ ଓ ମାଗଣା ଚିକିତ୍ସା
-> 
-> Leprosy still occurs in India, and its first sign is often a skin patch that has lost some feeling. It is fully curable with multidrug therapy, which is free at government health centres, and early treatment prevents disability. Swipe through for the signs, treatment and the facts about living with family. See a dermatologist early if you notice a patch with reduced sensation.
-> 
-> #leprosy #leprosyawareness #skinpatches #publichealth #skincare #skincaretips #healthyskin #dermatology #dermatologist #odia
-
-- Alt text: Five-slide explainer on leprosy: early signs, free curative treatment, living normally and when to get checked. (Odia version)
-
-### Sun 02 May 2027, 19:00 — auto-20261212-281-bring-products-to-visit
+### Sun 02 May 2027, 14:30 — auto-20261212-281-bring-products-to-visit
 
 _carousel × 3_
 
@@ -8909,7 +8891,7 @@ _carousel × 3_
 
 - Alt text: Skin tip carousel: Bring what you use to the appointment. Photograph of a cloth bag with cream tubes and tablets beside a phone.
 
-### Sun 02 May 2027, 19:00 — auto-20261212-281-bring-products-to-visit+odia
+### Sun 02 May 2027, 14:30 — auto-20261212-281-bring-products-to-visit+odia
 
 _carousel × 3_
 
@@ -8922,6 +8904,32 @@ _carousel × 3_
 > #dermatologistvisit #steroidcreams #skincareproducts #patienttips #skincare #skincaretips #healthyskin #dermatology #dermatologist #odia
 
 - Alt text: Skin tip carousel: Bring what you use to the appointment. Photograph of a cloth bag with cream tubes and tablets beside a phone. (Odia version)
+
+### Sun 02 May 2027, 19:00 — auto-20261212-282-fair-baby-foods
+
+_carousel × 3_
+
+<img src="queue/auto-20261212-282-fair-baby-foods/1.jpg" width="320" alt="auto-20261212-282-fair-baby-foods">
+
+> Many expectant mothers are told to have saffron or extra milk so the baby will be fair. A baby's skin colour is set by the genes of both parents, and no food in pregnancy changes it. A balanced diet supports the health of mother and baby, and every skin colour is a healthy one. Ask your doctor about diet in pregnancy.
+> 
+> #pregnancymyths #babyskin #skincolour #mythvsfact #skincare #skincaretips #healthyskin #dermatology #dermatologist
+
+- Alt text: Myth vs fact carousel: Saffron or milk in pregnancy makes the baby fair. Fact: a baby's skin colour is decided by genes, not food.
+
+### Sun 02 May 2027, 19:00 — auto-20261212-282-fair-baby-foods+odia
+
+_carousel × 3_
+
+<img src="queue/auto-20261212-282-fair-baby-foods%2Bodia/1.jpg" width="320" alt="auto-20261212-282-fair-baby-foods+odia">
+
+> ଗର୍ଭାବସ୍ଥାରେ କେଶର ବା କ୍ଷୀର ଖାଇଲେ ଶିଶୁ ଗୋରା ହୁଏ ନାହିଁ।
+> 
+> Many expectant mothers are told to have saffron or extra milk so the baby will be fair. A baby's skin colour is set by the genes of both parents, and no food in pregnancy changes it. A balanced diet supports the health of mother and baby, and every skin colour is a healthy one. Ask your doctor about diet in pregnancy.
+> 
+> #pregnancymyths #babyskin #skincolour #mythvsfact #skincare #skincaretips #healthyskin #dermatology #dermatologist #odia
+
+- Alt text: Myth vs fact carousel: Saffron or milk in pregnancy makes the baby fair. Fact: a baby's skin colour is decided by genes, not food. (Odia version)
 
 ### Mon 03 May 2027, 10:30 — 2027-05-02-2000-reel-sunscreen-missed-spots.mp4
 
@@ -8941,33 +8949,7 @@ _reel_
 
 - Held until 02 May 2027 20:00
 
-### Mon 03 May 2027, 14:30 — auto-20261212-282-fair-baby-foods
-
-_carousel × 3_
-
-<img src="queue/auto-20261212-282-fair-baby-foods/1.jpg" width="320" alt="auto-20261212-282-fair-baby-foods">
-
-> Many expectant mothers are told to have saffron or extra milk so the baby will be fair. A baby's skin colour is set by the genes of both parents, and no food in pregnancy changes it. A balanced diet supports the health of mother and baby, and every skin colour is a healthy one. Ask your doctor about diet in pregnancy.
-> 
-> #pregnancymyths #babyskin #skincolour #mythvsfact #skincare #skincaretips #healthyskin #dermatology #dermatologist
-
-- Alt text: Myth vs fact carousel: Saffron or milk in pregnancy makes the baby fair. Fact: a baby's skin colour is decided by genes, not food.
-
-### Mon 03 May 2027, 14:30 — auto-20261212-282-fair-baby-foods+odia
-
-_carousel × 3_
-
-<img src="queue/auto-20261212-282-fair-baby-foods%2Bodia/1.jpg" width="320" alt="auto-20261212-282-fair-baby-foods+odia">
-
-> ଗର୍ଭାବସ୍ଥାରେ କେଶର ବା କ୍ଷୀର ଖାଇଲେ ଶିଶୁ ଗୋରା ହୁଏ ନାହିଁ।
-> 
-> Many expectant mothers are told to have saffron or extra milk so the baby will be fair. A baby's skin colour is set by the genes of both parents, and no food in pregnancy changes it. A balanced diet supports the health of mother and baby, and every skin colour is a healthy one. Ask your doctor about diet in pregnancy.
-> 
-> #pregnancymyths #babyskin #skincolour #mythvsfact #skincare #skincaretips #healthyskin #dermatology #dermatologist #odia
-
-- Alt text: Myth vs fact carousel: Saffron or milk in pregnancy makes the baby fair. Fact: a baby's skin colour is decided by genes, not food. (Odia version)
-
-### Mon 03 May 2027, 19:00 — auto-20261212-283-itch-without-rash
+### Mon 03 May 2027, 14:30 — auto-20261212-283-itch-without-rash
 
 _carousel × 5_
 
@@ -8979,7 +8961,7 @@ _carousel × 5_
 
 - Alt text: Five-slide explainer on itching without a rash: the common cause, other causes, finding the cause and when to see a dermatologist.
 
-### Mon 03 May 2027, 19:00 — auto-20261212-283-itch-without-rash+odia
+### Mon 03 May 2027, 14:30 — auto-20261212-283-itch-without-rash+odia
 
 _carousel × 5_
 
@@ -8992,6 +8974,32 @@ _carousel × 5_
 > #itchyskin #itching #dryskin #pruritus #skincare #skincaretips #healthyskin #dermatology #dermatologist #odia
 
 - Alt text: Five-slide explainer on itching without a rash: the common cause, other causes, finding the cause and when to see a dermatologist. (Odia version)
+
+### Mon 03 May 2027, 19:00 — auto-20261212-284-cool-sleep-summer
+
+_carousel × 3_
+
+<img src="queue/auto-20261212-284-cool-sleep-summer/1.jpg" width="320" alt="auto-20261212-284-cool-sleep-summer">
+
+> Hot, stuffy nights under heavy covers leave many people waking up with prickly heat and itchy skin. Cotton sheets and nightclothes, moving air from a fan or open window and a lukewarm bath before bed keep the skin cooler. Do not overwrap children and babies, and see a dermatologist if a rash does not settle.
+> 
+> #prickleheat #summerskincare #sleep #heatrash #skincare #skincaretips #healthyskin #dermatology #dermatologist
+
+- Alt text: Skin tip carousel: Keep cool at night. Photograph of a bed with white cotton sheets under an open window with a fan.
+
+### Mon 03 May 2027, 19:00 — auto-20261212-284-cool-sleep-summer+odia
+
+_carousel × 3_
+
+<img src="queue/auto-20261212-284-cool-sleep-summer%2Bodia/1.jpg" width="320" alt="auto-20261212-284-cool-sleep-summer+odia">
+
+> ଗରମ ରାତିରେ ସୁତା ଲୁଗା ଓ ପବନରେ ଚର୍ମକୁ ଥଣ୍ଡା ରଖନ୍ତୁ।
+> 
+> Hot, stuffy nights under heavy covers leave many people waking up with prickly heat and itchy skin. Cotton sheets and nightclothes, moving air from a fan or open window and a lukewarm bath before bed keep the skin cooler. Do not overwrap children and babies, and see a dermatologist if a rash does not settle.
+> 
+> #prickleheat #summerskincare #sleep #heatrash #skincare #skincaretips #healthyskin #dermatology #dermatologist #odia
+
+- Alt text: Skin tip carousel: Keep cool at night. Photograph of a bed with white cotton sheets under an open window with a fan. (Odia version)
 
 ### Tue 04 May 2027, 10:30 — 2027-05-03-2000-reel-baby-heat-rash.mp4
 
@@ -9011,33 +9019,7 @@ _reel_
 
 - Held until 03 May 2027 20:00
 
-### Tue 04 May 2027, 14:30 — auto-20261212-284-cool-sleep-summer
-
-_carousel × 3_
-
-<img src="queue/auto-20261212-284-cool-sleep-summer/1.jpg" width="320" alt="auto-20261212-284-cool-sleep-summer">
-
-> Hot, stuffy nights under heavy covers leave many people waking up with prickly heat and itchy skin. Cotton sheets and nightclothes, moving air from a fan or open window and a lukewarm bath before bed keep the skin cooler. Do not overwrap children and babies, and see a dermatologist if a rash does not settle.
-> 
-> #prickleheat #summerskincare #sleep #heatrash #skincare #skincaretips #healthyskin #dermatology #dermatologist
-
-- Alt text: Skin tip carousel: Keep cool at night. Photograph of a bed with white cotton sheets under an open window with a fan.
-
-### Tue 04 May 2027, 14:30 — auto-20261212-284-cool-sleep-summer+odia
-
-_carousel × 3_
-
-<img src="queue/auto-20261212-284-cool-sleep-summer%2Bodia/1.jpg" width="320" alt="auto-20261212-284-cool-sleep-summer+odia">
-
-> ଗରମ ରାତିରେ ସୁତା ଲୁଗା ଓ ପବନରେ ଚର୍ମକୁ ଥଣ୍ଡା ରଖନ୍ତୁ।
-> 
-> Hot, stuffy nights under heavy covers leave many people waking up with prickly heat and itchy skin. Cotton sheets and nightclothes, moving air from a fan or open window and a lukewarm bath before bed keep the skin cooler. Do not overwrap children and babies, and see a dermatologist if a rash does not settle.
-> 
-> #prickleheat #summerskincare #sleep #heatrash #skincare #skincaretips #healthyskin #dermatology #dermatologist #odia
-
-- Alt text: Skin tip carousel: Keep cool at night. Photograph of a bed with white cotton sheets under an open window with a fan. (Odia version)
-
-### Tue 04 May 2027, 19:00 — auto-20261212-285-sunlight-cures-psoriasis-vitiligo
+### Tue 04 May 2027, 14:30 — auto-20261212-285-sunlight-cures-psoriasis-vitiligo
 
 _carousel × 3_
 
@@ -9049,7 +9031,7 @@ _carousel × 3_
 
 - Alt text: Myth vs fact carousel: Sunbathing cures psoriasis or vitiligo. Fact: clinic light therapy uses measured doses, while sunburn can trigger new patches.
 
-### Tue 04 May 2027, 19:00 — auto-20261212-285-sunlight-cures-psoriasis-vitiligo+odia
+### Tue 04 May 2027, 14:30 — auto-20261212-285-sunlight-cures-psoriasis-vitiligo+odia
 
 _carousel × 3_
 
@@ -9062,6 +9044,32 @@ _carousel × 3_
 > #psoriasis #vitiligo #phototherapy #mythvsfact #skincare #skincaretips #healthyskin #dermatology #dermatologist #odia
 
 - Alt text: Myth vs fact carousel: Sunbathing cures psoriasis or vitiligo. Fact: clinic light therapy uses measured doses, while sunburn can trigger new patches. (Odia version)
+
+### Tue 04 May 2027, 19:00 — auto-20261212-286-acne-antibiotic-tablets
+
+_carousel × 5_
+
+<img src="queue/auto-20261212-286-acne-antibiotic-tablets/1.jpg" width="320" alt="auto-20261212-286-acne-antibiotic-tablets">
+
+> Antibiotic tablets can help moderate, inflamed acne, but only when they are part of a clear plan. They are given for a limited time, usually with creams that lower the chance of resistance. Swipe through for when they are used, why creams go with them and how to use them safely. A dermatologist should decide whether tablets suit you and review you at follow-up.
+> 
+> #acne #acnetreatment #antibiotics #acnemedication #skincare #skincaretips #healthyskin #dermatology #dermatologist
+
+- Alt text: Five-slide explainer on antibiotic tablets for acne: when they are used, why creams go with them, safe use and suitability.
+
+### Tue 04 May 2027, 19:00 — auto-20261212-286-acne-antibiotic-tablets+odia
+
+_carousel × 5_
+
+<img src="queue/auto-20261212-286-acne-antibiotic-tablets%2Bodia/1.jpg" width="320" alt="auto-20261212-286-acne-antibiotic-tablets+odia">
+
+> ବ୍ରଣ ପାଇଁ ଆଣ୍ଟିବାୟୋଟିକ୍ ଟାବଲେଟ୍: ଯୋଜନା କାହିଁକି ଜରୁରୀ
+> 
+> Antibiotic tablets can help moderate, inflamed acne, but only when they are part of a clear plan. They are given for a limited time, usually with creams that lower the chance of resistance. Swipe through for when they are used, why creams go with them and how to use them safely. A dermatologist should decide whether tablets suit you and review you at follow-up.
+> 
+> #acne #acnetreatment #antibiotics #acnemedication #skincare #skincaretips #healthyskin #dermatology #dermatologist #odia
+
+- Alt text: Five-slide explainer on antibiotic tablets for acne: when they are used, why creams go with them, safe use and suitability. (Odia version)
 
 ### Wed 05 May 2027, 10:30 — 2027-05-04-2000-reel-workout-folliculitis.mp4
 
@@ -9081,33 +9089,7 @@ _reel_
 
 - Held until 04 May 2027 20:00
 
-### Wed 05 May 2027, 14:30 — auto-20261212-286-acne-antibiotic-tablets
-
-_carousel × 5_
-
-<img src="queue/auto-20261212-286-acne-antibiotic-tablets/1.jpg" width="320" alt="auto-20261212-286-acne-antibiotic-tablets">
-
-> Antibiotic tablets can help moderate, inflamed acne, but only when they are part of a clear plan. They are given for a limited time, usually with creams that lower the chance of resistance. Swipe through for when they are used, why creams go with them and how to use them safely. A dermatologist should decide whether tablets suit you and review you at follow-up.
-> 
-> #acne #acnetreatment #antibiotics #acnemedication #skincare #skincaretips #healthyskin #dermatology #dermatologist
-
-- Alt text: Five-slide explainer on antibiotic tablets for acne: when they are used, why creams go with them, safe use and suitability.
-
-### Wed 05 May 2027, 14:30 — auto-20261212-286-acne-antibiotic-tablets+odia
-
-_carousel × 5_
-
-<img src="queue/auto-20261212-286-acne-antibiotic-tablets%2Bodia/1.jpg" width="320" alt="auto-20261212-286-acne-antibiotic-tablets+odia">
-
-> ବ୍ରଣ ପାଇଁ ଆଣ୍ଟିବାୟୋଟିକ୍ ଟାବଲେଟ୍: ଯୋଜନା କାହିଁକି ଜରୁରୀ
-> 
-> Antibiotic tablets can help moderate, inflamed acne, but only when they are part of a clear plan. They are given for a limited time, usually with creams that lower the chance of resistance. Swipe through for when they are used, why creams go with them and how to use them safely. A dermatologist should decide whether tablets suit you and review you at follow-up.
-> 
-> #acne #acnetreatment #antibiotics #acnemedication #skincare #skincaretips #healthyskin #dermatology #dermatologist #odia
-
-- Alt text: Five-slide explainer on antibiotic tablets for acne: when they are used, why creams go with them, safe use and suitability. (Odia version)
-
-### Wed 05 May 2027, 19:00 — auto-20261212-287-loose-cotton-underwear
+### Wed 05 May 2027, 14:30 — auto-20261212-287-loose-cotton-underwear
 
 _carousel × 3_
 
@@ -9119,7 +9101,7 @@ _carousel × 3_
 
 - Alt text: Skin tip carousel: Choose loose cotton underwear. Photograph of folded cotton underwear on a wooden shelf.
 
-### Wed 05 May 2027, 19:00 — auto-20261212-287-loose-cotton-underwear+odia
+### Wed 05 May 2027, 14:30 — auto-20261212-287-loose-cotton-underwear+odia
 
 _carousel × 3_
 
@@ -9132,6 +9114,32 @@ _carousel × 3_
 > #jockitch #fungalinfection #summerskincare #hygiene #skincare #skincaretips #healthyskin #dermatology #dermatologist #odia
 
 - Alt text: Skin tip carousel: Choose loose cotton underwear. Photograph of folded cotton underwear on a wooden shelf. (Odia version)
+
+### Wed 05 May 2027, 19:00 — auto-20261212-288-helmet-liner
+
+_carousel × 3_
+
+<img src="queue/auto-20261212-288-helmet-liner/1.jpg" width="320" alt="auto-20261212-288-helmet-liner">
+
+> A helmet worn every day in the heat traps sweat against the scalp and forehead. A thin cotton liner soaks up sweat, reduces rubbing and can be washed often, while airing the helmet keeps it fresher. Avoid sharing helmets without a liner, and see a dermatologist for a scalp rash or bumps that do not settle.
+> 
+> #helmet #scalpcare #bikers #sweat #skincare #skincaretips #healthyskin #dermatology #dermatologist
+
+- Alt text: Skin tip carousel: Use a clean helmet liner. Photograph of a motorcycle helmet beside a folded cotton cloth.
+
+### Wed 05 May 2027, 19:00 — auto-20261212-288-helmet-liner+odia
+
+_carousel × 3_
+
+<img src="queue/auto-20261212-288-helmet-liner%2Bodia/1.jpg" width="320" alt="auto-20261212-288-helmet-liner+odia">
+
+> ପ୍ରତିଦିନ ହେଲମେଟ୍ ତଳେ ସଫା ସୁତା ଲାଇନର୍ ବ୍ୟବହାର କରନ୍ତୁ।
+> 
+> A helmet worn every day in the heat traps sweat against the scalp and forehead. A thin cotton liner soaks up sweat, reduces rubbing and can be washed often, while airing the helmet keeps it fresher. Avoid sharing helmets without a liner, and see a dermatologist for a scalp rash or bumps that do not settle.
+> 
+> #helmet #scalpcare #bikers #sweat #skincare #skincaretips #healthyskin #dermatology #dermatologist #odia
+
+- Alt text: Skin tip carousel: Use a clean helmet liner. Photograph of a motorcycle helmet beside a folded cotton cloth. (Odia version)
 
 ### Thu 06 May 2027, 10:30 — 2027-05-05-2000-reel-bathing-soap-summer.mp4
 
@@ -9151,33 +9159,7 @@ _reel_
 
 - Held until 05 May 2027 20:00
 
-### Thu 06 May 2027, 14:30 — auto-20261212-288-helmet-liner
-
-_carousel × 3_
-
-<img src="queue/auto-20261212-288-helmet-liner/1.jpg" width="320" alt="auto-20261212-288-helmet-liner">
-
-> A helmet worn every day in the heat traps sweat against the scalp and forehead. A thin cotton liner soaks up sweat, reduces rubbing and can be washed often, while airing the helmet keeps it fresher. Avoid sharing helmets without a liner, and see a dermatologist for a scalp rash or bumps that do not settle.
-> 
-> #helmet #scalpcare #bikers #sweat #skincare #skincaretips #healthyskin #dermatology #dermatologist
-
-- Alt text: Skin tip carousel: Use a clean helmet liner. Photograph of a motorcycle helmet beside a folded cotton cloth.
-
-### Thu 06 May 2027, 14:30 — auto-20261212-288-helmet-liner+odia
-
-_carousel × 3_
-
-<img src="queue/auto-20261212-288-helmet-liner%2Bodia/1.jpg" width="320" alt="auto-20261212-288-helmet-liner+odia">
-
-> ପ୍ରତିଦିନ ହେଲମେଟ୍ ତଳେ ସଫା ସୁତା ଲାଇନର୍ ବ୍ୟବହାର କରନ୍ତୁ।
-> 
-> A helmet worn every day in the heat traps sweat against the scalp and forehead. A thin cotton liner soaks up sweat, reduces rubbing and can be washed often, while airing the helmet keeps it fresher. Avoid sharing helmets without a liner, and see a dermatologist for a scalp rash or bumps that do not settle.
-> 
-> #helmet #scalpcare #bikers #sweat #skincare #skincaretips #healthyskin #dermatology #dermatologist #odia
-
-- Alt text: Skin tip carousel: Use a clean helmet liner. Photograph of a motorcycle helmet beside a folded cotton cloth. (Odia version)
-
-### Thu 06 May 2027, 19:00 — auto-20261212-289-numbing-cream
+### Thu 06 May 2027, 14:30 — auto-20261212-289-numbing-cream
 
 _carousel × 5_
 
@@ -9189,7 +9171,7 @@ _carousel × 5_
 
 - Alt text: Five-slide explainer on numbing cream before procedures: what it does, how it is used, why not to overuse it and suitability.
 
-### Thu 06 May 2027, 19:00 — auto-20261212-289-numbing-cream+odia
+### Thu 06 May 2027, 14:30 — auto-20261212-289-numbing-cream+odia
 
 _carousel × 5_
 
@@ -9202,6 +9184,32 @@ _carousel × 5_
 > #numbingcream #skinprocedures #anaesthetic #patientsafety #skincare #skincaretips #healthyskin #dermatology #dermatologist #odia
 
 - Alt text: Five-slide explainer on numbing cream before procedures: what it does, how it is used, why not to overuse it and suitability. (Odia version)
+
+### Thu 06 May 2027, 19:00 — auto-20261212-290-eczema-contagious
+
+_carousel × 3_
+
+<img src="queue/auto-20261212-290-eczema-contagious/1.jpg" width="320" alt="auto-20261212-290-eczema-contagious">
+
+> Children with eczema are sometimes kept apart from others out of fear that it will spread. It will not: eczema comes from a sensitive skin barrier and the immune system, not from germs. Children with eczema can play, swim and go to school normally. Scratched patches can get infected, so see a dermatologist if they ooze or crust.
+> 
+> #eczema #atopicdermatitis #kidsskincare #mythvsfact #skincare #skincaretips #healthyskin #dermatology #dermatologist
+
+- Alt text: Myth vs fact carousel: You can catch eczema from someone who has it. Fact: eczema comes from a sensitive skin barrier and cannot be caught.
+
+### Thu 06 May 2027, 19:00 — auto-20261212-290-eczema-contagious+odia
+
+_carousel × 3_
+
+<img src="queue/auto-20261212-290-eczema-contagious%2Bodia/1.jpg" width="320" alt="auto-20261212-290-eczema-contagious+odia">
+
+> ଏକଜିମା ଛୁଇଁଲେ ବ୍ୟାପେ ନାହିଁ।
+> 
+> Children with eczema are sometimes kept apart from others out of fear that it will spread. It will not: eczema comes from a sensitive skin barrier and the immune system, not from germs. Children with eczema can play, swim and go to school normally. Scratched patches can get infected, so see a dermatologist if they ooze or crust.
+> 
+> #eczema #atopicdermatitis #kidsskincare #mythvsfact #skincare #skincaretips #healthyskin #dermatology #dermatologist #odia
+
+- Alt text: Myth vs fact carousel: You can catch eczema from someone who has it. Fact: eczema comes from a sensitive skin barrier and cannot be caught. (Odia version)
 
 ### Fri 07 May 2027, 10:30 — 2027-05-06-2000-reel-powder-for-sweat.mp4
 
@@ -9221,33 +9229,7 @@ _reel_
 
 - Held until 06 May 2027 20:00
 
-### Fri 07 May 2027, 14:30 — auto-20261212-290-eczema-contagious
-
-_carousel × 3_
-
-<img src="queue/auto-20261212-290-eczema-contagious/1.jpg" width="320" alt="auto-20261212-290-eczema-contagious">
-
-> Children with eczema are sometimes kept apart from others out of fear that it will spread. It will not: eczema comes from a sensitive skin barrier and the immune system, not from germs. Children with eczema can play, swim and go to school normally. Scratched patches can get infected, so see a dermatologist if they ooze or crust.
-> 
-> #eczema #atopicdermatitis #kidsskincare #mythvsfact #skincare #skincaretips #healthyskin #dermatology #dermatologist
-
-- Alt text: Myth vs fact carousel: You can catch eczema from someone who has it. Fact: eczema comes from a sensitive skin barrier and cannot be caught.
-
-### Fri 07 May 2027, 14:30 — auto-20261212-290-eczema-contagious+odia
-
-_carousel × 3_
-
-<img src="queue/auto-20261212-290-eczema-contagious%2Bodia/1.jpg" width="320" alt="auto-20261212-290-eczema-contagious+odia">
-
-> ଏକଜିମା ଛୁଇଁଲେ ବ୍ୟାପେ ନାହିଁ।
-> 
-> Children with eczema are sometimes kept apart from others out of fear that it will spread. It will not: eczema comes from a sensitive skin barrier and the immune system, not from germs. Children with eczema can play, swim and go to school normally. Scratched patches can get infected, so see a dermatologist if they ooze or crust.
-> 
-> #eczema #atopicdermatitis #kidsskincare #mythvsfact #skincare #skincaretips #healthyskin #dermatology #dermatologist #odia
-
-- Alt text: Myth vs fact carousel: You can catch eczema from someone who has it. Fact: eczema comes from a sensitive skin barrier and cannot be caught. (Odia version)
-
-### Fri 07 May 2027, 19:00 — auto-20261212-291-dont-reuse-prescription
+### Fri 07 May 2027, 14:30 — auto-20261212-291-dont-reuse-prescription
 
 _carousel × 3_
 
@@ -9259,7 +9241,7 @@ _carousel × 3_
 
 - Alt text: Skin tip carousel: Get a new rash examined. Photograph of a half-used cream tube in an open drawer.
 
-### Fri 07 May 2027, 19:00 — auto-20261212-291-dont-reuse-prescription+odia
+### Fri 07 May 2027, 14:30 — auto-20261212-291-dont-reuse-prescription+odia
 
 _carousel × 3_
 
@@ -9272,6 +9254,32 @@ _carousel × 3_
 > #steroidcreams #selfmedication #skinrash #patientsafety #skincare #skincaretips #healthyskin #dermatology #dermatologist #odia
 
 - Alt text: Skin tip carousel: Get a new rash examined. Photograph of a half-used cream tube in an open drawer. (Odia version)
+
+### Fri 07 May 2027, 19:00 — auto-20261212-292-molluscum-treatment
+
+_carousel × 5_
+
+<img src="queue/auto-20261212-292-molluscum-treatment/1.jpg" width="320" alt="auto-20261212-292-molluscum-treatment">
+
+> Molluscum contagiosum is a common, harmless viral skin infection in children that causes small, pearly bumps. It usually goes away on its own, though this can take months or longer, and treatment may be offered to limit spread or for comfort. Swipe through for what it is, treatment choices and care at home. A dermatologist can confirm the diagnosis and discuss what suits your child.
+> 
+> #molluscum #molluscumcontagiosum #childrensskin #kidsskincare #skincare #skincaretips #healthyskin #dermatology #dermatologist
+
+- Alt text: Five-slide explainer on molluscum in children: what it is, whether it needs treatment, care at home and when to see a dermatologist.
+
+### Fri 07 May 2027, 19:00 — auto-20261212-292-molluscum-treatment+odia
+
+_carousel × 5_
+
+<img src="queue/auto-20261212-292-molluscum-treatment%2Bodia/1.jpg" width="320" alt="auto-20261212-292-molluscum-treatment+odia">
+
+> ପିଲାଙ୍କ ମଲସ୍କମ୍: ଚିକିତ୍ସାର ବିକଳ୍ପ
+> 
+> Molluscum contagiosum is a common, harmless viral skin infection in children that causes small, pearly bumps. It usually goes away on its own, though this can take months or longer, and treatment may be offered to limit spread or for comfort. Swipe through for what it is, treatment choices and care at home. A dermatologist can confirm the diagnosis and discuss what suits your child.
+> 
+> #molluscum #molluscumcontagiosum #childrensskin #kidsskincare #skincare #skincaretips #healthyskin #dermatology #dermatologist #odia
+
+- Alt text: Five-slide explainer on molluscum in children: what it is, whether it needs treatment, care at home and when to see a dermatologist. (Odia version)
 
 ### Sat 08 May 2027, 10:30 — 2027-05-07-2000-reel-tomato-tan-myth.mp4
 
@@ -9291,33 +9299,7 @@ _reel_
 
 - Held until 07 May 2027 20:00
 
-### Sat 08 May 2027, 14:30 — auto-20261212-292-molluscum-treatment
-
-_carousel × 5_
-
-<img src="queue/auto-20261212-292-molluscum-treatment/1.jpg" width="320" alt="auto-20261212-292-molluscum-treatment">
-
-> Molluscum contagiosum is a common, harmless viral skin infection in children that causes small, pearly bumps. It usually goes away on its own, though this can take months or longer, and treatment may be offered to limit spread or for comfort. Swipe through for what it is, treatment choices and care at home. A dermatologist can confirm the diagnosis and discuss what suits your child.
-> 
-> #molluscum #molluscumcontagiosum #childrensskin #kidsskincare #skincare #skincaretips #healthyskin #dermatology #dermatologist
-
-- Alt text: Five-slide explainer on molluscum in children: what it is, whether it needs treatment, care at home and when to see a dermatologist.
-
-### Sat 08 May 2027, 14:30 — auto-20261212-292-molluscum-treatment+odia
-
-_carousel × 5_
-
-<img src="queue/auto-20261212-292-molluscum-treatment%2Bodia/1.jpg" width="320" alt="auto-20261212-292-molluscum-treatment+odia">
-
-> ପିଲାଙ୍କ ମଲସ୍କମ୍: ଚିକିତ୍ସାର ବିକଳ୍ପ
-> 
-> Molluscum contagiosum is a common, harmless viral skin infection in children that causes small, pearly bumps. It usually goes away on its own, though this can take months or longer, and treatment may be offered to limit spread or for comfort. Swipe through for what it is, treatment choices and care at home. A dermatologist can confirm the diagnosis and discuss what suits your child.
-> 
-> #molluscum #molluscumcontagiosum #childrensskin #kidsskincare #skincare #skincaretips #healthyskin #dermatology #dermatologist #odia
-
-- Alt text: Five-slide explainer on molluscum in children: what it is, whether it needs treatment, care at home and when to see a dermatologist. (Odia version)
-
-### Sat 08 May 2027, 19:00 — auto-20261212-293-itching-means-allergy
+### Sat 08 May 2027, 14:30 — auto-20261212-293-itching-means-allergy
 
 _carousel × 3_
 
@@ -9329,7 +9311,7 @@ _carousel × 3_
 
 - Alt text: Myth vs fact carousel: Every itch is an allergy. Fact: itching can come from dry skin, scabies, fungus, eczema, hives and other causes.
 
-### Sat 08 May 2027, 19:00 — auto-20261212-293-itching-means-allergy+odia
+### Sat 08 May 2027, 14:30 — auto-20261212-293-itching-means-allergy+odia
 
 _carousel × 3_
 
@@ -9342,6 +9324,32 @@ _carousel × 3_
 > #itchyskin #itching #skinallergy #mythvsfact #skincare #skincaretips #healthyskin #dermatology #dermatologist #odia
 
 - Alt text: Myth vs fact carousel: Every itch is an allergy. Fact: itching can come from dry skin, scabies, fungus, eczema, hives and other causes. (Odia version)
+
+### Sat 08 May 2027, 19:00 — auto-20261212-294-heel-care-summer
+
+_carousel × 3_
+
+<img src="queue/auto-20261212-294-heel-care-summer/1.jpg" width="320" alt="auto-20261212-294-heel-care-summer">
+
+> Cracked heels are not only a winter problem. Open footwear and dust in summer dry the skin of the heels too. Wash your feet in the evening, moisturise the heels and choose footwear with a back strap or closed heel for long walks. Deep or bleeding cracks need medical advice, especially if you have diabetes.
+> 
+> #crackedheels #footcare #summerskincare #heelcare #skincare #skincaretips #healthyskin #dermatology #dermatologist
+
+- Alt text: Skin tip carousel: Care for summer heels. Photograph of strapped sandals beside a foot cream jar.
+
+### Sat 08 May 2027, 19:00 — auto-20261212-294-heel-care-summer+odia
+
+_carousel × 3_
+
+<img src="queue/auto-20261212-294-heel-care-summer%2Bodia/1.jpg" width="320" alt="auto-20261212-294-heel-care-summer+odia">
+
+> ଗରମ ଦିନରେ ମଧ୍ୟ ଗୋଇଠିକୁ ଧୋଇ ମଏଶ୍ଚରାଇଜ୍ କରନ୍ତୁ।
+> 
+> Cracked heels are not only a winter problem. Open footwear and dust in summer dry the skin of the heels too. Wash your feet in the evening, moisturise the heels and choose footwear with a back strap or closed heel for long walks. Deep or bleeding cracks need medical advice, especially if you have diabetes.
+> 
+> #crackedheels #footcare #summerskincare #heelcare #skincare #skincaretips #healthyskin #dermatology #dermatologist #odia
+
+- Alt text: Skin tip carousel: Care for summer heels. Photograph of strapped sandals beside a foot cream jar. (Odia version)
 
 ### Sun 09 May 2027, 10:30 — 2027-05-08-2000-reel-sunglasses-eye-skin.mp4
 
@@ -9361,33 +9369,7 @@ _reel_
 
 - Held until 08 May 2027 20:00
 
-### Sun 09 May 2027, 14:30 — auto-20261212-294-heel-care-summer
-
-_carousel × 3_
-
-<img src="queue/auto-20261212-294-heel-care-summer/1.jpg" width="320" alt="auto-20261212-294-heel-care-summer">
-
-> Cracked heels are not only a winter problem. Open footwear and dust in summer dry the skin of the heels too. Wash your feet in the evening, moisturise the heels and choose footwear with a back strap or closed heel for long walks. Deep or bleeding cracks need medical advice, especially if you have diabetes.
-> 
-> #crackedheels #footcare #summerskincare #heelcare #skincare #skincaretips #healthyskin #dermatology #dermatologist
-
-- Alt text: Skin tip carousel: Care for summer heels. Photograph of strapped sandals beside a foot cream jar.
-
-### Sun 09 May 2027, 14:30 — auto-20261212-294-heel-care-summer+odia
-
-_carousel × 3_
-
-<img src="queue/auto-20261212-294-heel-care-summer%2Bodia/1.jpg" width="320" alt="auto-20261212-294-heel-care-summer+odia">
-
-> ଗରମ ଦିନରେ ମଧ୍ୟ ଗୋଇଠିକୁ ଧୋଇ ମଏଶ୍ଚରାଇଜ୍ କରନ୍ତୁ।
-> 
-> Cracked heels are not only a winter problem. Open footwear and dust in summer dry the skin of the heels too. Wash your feet in the evening, moisturise the heels and choose footwear with a back strap or closed heel for long walks. Deep or bleeding cracks need medical advice, especially if you have diabetes.
-> 
-> #crackedheels #footcare #summerskincare #heelcare #skincare #skincaretips #healthyskin #dermatology #dermatologist #odia
-
-- Alt text: Skin tip carousel: Care for summer heels. Photograph of strapped sandals beside a foot cream jar. (Odia version)
-
-### Sun 09 May 2027, 19:00 — auto-20261212-295-koh-test
+### Sun 09 May 2027, 14:30 — auto-20261212-295-koh-test
 
 _carousel × 5_
 
@@ -9399,7 +9381,7 @@ _carousel × 5_
 
 - Alt text: Five-slide explainer on the skin scraping test for fungus: what is done, whether it hurts, how to prepare and when to see a dermatologist.
 
-### Sun 09 May 2027, 19:00 — auto-20261212-295-koh-test+odia
+### Sun 09 May 2027, 14:30 — auto-20261212-295-koh-test+odia
 
 _carousel × 5_
 
@@ -9412,6 +9394,32 @@ _carousel × 5_
 > #fungalinfection #ringworm #skintest #nailfungus #skincare #skincaretips #healthyskin #dermatology #dermatologist #odia
 
 - Alt text: Five-slide explainer on the skin scraping test for fungus: what is done, whether it hurts, how to prepare and when to see a dermatologist. (Odia version)
+
+### Sun 09 May 2027, 19:00 — auto-20261212-296-bath-water-elbow-test
+
+_carousel × 3_
+
+<img src="queue/auto-20261212-296-bath-water-elbow-test/1.jpg" width="320" alt="auto-20261212-296-bath-water-elbow-test">
+
+> A baby's skin is thinner than an adult's and burns more easily. Before every bath, mix the water well and test it with your elbow or the inside of your wrist; it should feel just warm, not hot. Never leave a baby alone in the bath, even for a moment, and see a doctor for any scald.
+> 
+> #babybath #babyskin #babysafety #newborncare #skincare #skincaretips #healthyskin #dermatology #dermatologist
+
+- Alt text: Skin tip carousel: Test baby's bath water with your elbow or wrist. Photograph of a baby bathtub with a towel and a rubber duck.
+
+### Sun 09 May 2027, 19:00 — auto-20261212-296-bath-water-elbow-test+odia
+
+_carousel × 3_
+
+<img src="queue/auto-20261212-296-bath-water-elbow-test%2Bodia/1.jpg" width="320" alt="auto-20261212-296-bath-water-elbow-test+odia">
+
+> ଶିଶୁକୁ ଗାଧୋଇବା ପୂର୍ବରୁ କହୁଣି ଦେଇ ପାଣି ପରଖନ୍ତୁ।
+> 
+> A baby's skin is thinner than an adult's and burns more easily. Before every bath, mix the water well and test it with your elbow or the inside of your wrist; it should feel just warm, not hot. Never leave a baby alone in the bath, even for a moment, and see a doctor for any scald.
+> 
+> #babybath #babyskin #babysafety #newborncare #skincare #skincaretips #healthyskin #dermatology #dermatologist #odia
+
+- Alt text: Skin tip carousel: Test baby's bath water with your elbow or wrist. Photograph of a baby bathtub with a towel and a rubber duck. (Odia version)
 
 ### Mon 10 May 2027, 10:30 — 2027-05-09-2000-reel-busy-mums-skin.mp4
 
@@ -9431,33 +9439,7 @@ _reel_
 
 - Held until 09 May 2027 20:00
 
-### Mon 10 May 2027, 14:30 — auto-20261212-296-bath-water-elbow-test
-
-_carousel × 3_
-
-<img src="queue/auto-20261212-296-bath-water-elbow-test/1.jpg" width="320" alt="auto-20261212-296-bath-water-elbow-test">
-
-> A baby's skin is thinner than an adult's and burns more easily. Before every bath, mix the water well and test it with your elbow or the inside of your wrist; it should feel just warm, not hot. Never leave a baby alone in the bath, even for a moment, and see a doctor for any scald.
-> 
-> #babybath #babyskin #babysafety #newborncare #skincare #skincaretips #healthyskin #dermatology #dermatologist
-
-- Alt text: Skin tip carousel: Test baby's bath water with your elbow or wrist. Photograph of a baby bathtub with a towel and a rubber duck.
-
-### Mon 10 May 2027, 14:30 — auto-20261212-296-bath-water-elbow-test+odia
-
-_carousel × 3_
-
-<img src="queue/auto-20261212-296-bath-water-elbow-test%2Bodia/1.jpg" width="320" alt="auto-20261212-296-bath-water-elbow-test+odia">
-
-> ଶିଶୁକୁ ଗାଧୋଇବା ପୂର୍ବରୁ କହୁଣି ଦେଇ ପାଣି ପରଖନ୍ତୁ।
-> 
-> A baby's skin is thinner than an adult's and burns more easily. Before every bath, mix the water well and test it with your elbow or the inside of your wrist; it should feel just warm, not hot. Never leave a baby alone in the bath, even for a moment, and see a doctor for any scald.
-> 
-> #babybath #babyskin #babysafety #newborncare #skincare #skincaretips #healthyskin #dermatology #dermatologist #odia
-
-- Alt text: Skin tip carousel: Test baby's bath water with your elbow or wrist. Photograph of a baby bathtub with a towel and a rubber duck. (Odia version)
-
-### Mon 10 May 2027, 19:00 — auto-20261212-297-more-cream-faster
+### Mon 10 May 2027, 14:30 — auto-20261212-297-more-cream-faster
 
 _carousel × 3_
 
@@ -9469,7 +9451,7 @@ _carousel × 3_
 
 - Alt text: Myth vs fact carousel: A thicker layer or more frequent use makes a cream work faster. Fact: it raises side effects without speeding healing.
 
-### Mon 10 May 2027, 19:00 — auto-20261212-297-more-cream-faster+odia
+### Mon 10 May 2027, 14:30 — auto-20261212-297-more-cream-faster+odia
 
 _carousel × 3_
 
@@ -9482,6 +9464,32 @@ _carousel × 3_
 > #steroidcreams #retinoids #skincaretips #mythvsfact #skincare #skincaretips #healthyskin #dermatology #dermatologist #odia
 
 - Alt text: Myth vs fact carousel: A thicker layer or more frequent use makes a cream work faster. Fact: it raises side effects without speeding healing. (Odia version)
+
+### Mon 10 May 2027, 19:00 — auto-20261212-298-pressure-sores
+
+_carousel × 5_
+
+<img src="queue/auto-20261212-298-pressure-sores/1.jpg" width="320" alt="auto-20261212-298-pressure-sores">
+
+> Caring for a family member who is bedridden includes protecting their skin. Pressure sores can form over the back, hips, heels and tailbone, but regular turning, clean dry skin, soft padding and good nutrition help prevent them. Swipe through for who is at risk, prevention and daily checks. Get any redness that does not fade or any open wound seen by a doctor early.
+> 
+> #bedsores #pressuresores #caregiving #eldercare #skincare #skincaretips #healthyskin #dermatology #dermatologist
+
+- Alt text: Five-slide explainer on preventing bedsores: who is at risk, prevention, daily checks and when to get medical care.
+
+### Mon 10 May 2027, 19:00 — auto-20261212-298-pressure-sores+odia
+
+_carousel × 5_
+
+<img src="queue/auto-20261212-298-pressure-sores%2Bodia/1.jpg" width="320" alt="auto-20261212-298-pressure-sores+odia">
+
+> ବେଡ୍‌ସୋର୍: ଶଯ୍ୟାଶାୟୀ ପରିଜନଙ୍କ ପାଇଁ ପ୍ରତିରୋଧ
+> 
+> Caring for a family member who is bedridden includes protecting their skin. Pressure sores can form over the back, hips, heels and tailbone, but regular turning, clean dry skin, soft padding and good nutrition help prevent them. Swipe through for who is at risk, prevention and daily checks. Get any redness that does not fade or any open wound seen by a doctor early.
+> 
+> #bedsores #pressuresores #caregiving #eldercare #skincare #skincaretips #healthyskin #dermatology #dermatologist #odia
+
+- Alt text: Five-slide explainer on preventing bedsores: who is at risk, prevention, daily checks and when to get medical care. (Odia version)
 
 ### Tue 11 May 2027, 10:30 — 2027-05-10-2000-reel-dark-knees-elbows.mp4
 
@@ -9501,33 +9509,7 @@ _reel_
 
 - Held until 10 May 2027 20:00
 
-### Tue 11 May 2027, 14:30 — auto-20261212-298-pressure-sores
-
-_carousel × 5_
-
-<img src="queue/auto-20261212-298-pressure-sores/1.jpg" width="320" alt="auto-20261212-298-pressure-sores">
-
-> Caring for a family member who is bedridden includes protecting their skin. Pressure sores can form over the back, hips, heels and tailbone, but regular turning, clean dry skin, soft padding and good nutrition help prevent them. Swipe through for who is at risk, prevention and daily checks. Get any redness that does not fade or any open wound seen by a doctor early.
-> 
-> #bedsores #pressuresores #caregiving #eldercare #skincare #skincaretips #healthyskin #dermatology #dermatologist
-
-- Alt text: Five-slide explainer on preventing bedsores: who is at risk, prevention, daily checks and when to get medical care.
-
-### Tue 11 May 2027, 14:30 — auto-20261212-298-pressure-sores+odia
-
-_carousel × 5_
-
-<img src="queue/auto-20261212-298-pressure-sores%2Bodia/1.jpg" width="320" alt="auto-20261212-298-pressure-sores+odia">
-
-> ବେଡ୍‌ସୋର୍: ଶଯ୍ୟାଶାୟୀ ପରିଜନଙ୍କ ପାଇଁ ପ୍ରତିରୋଧ
-> 
-> Caring for a family member who is bedridden includes protecting their skin. Pressure sores can form over the back, hips, heels and tailbone, but regular turning, clean dry skin, soft padding and good nutrition help prevent them. Swipe through for who is at risk, prevention and daily checks. Get any redness that does not fade or any open wound seen by a doctor early.
-> 
-> #bedsores #pressuresores #caregiving #eldercare #skincare #skincaretips #healthyskin #dermatology #dermatologist #odia
-
-- Alt text: Five-slide explainer on preventing bedsores: who is at risk, prevention, daily checks and when to get medical care. (Odia version)
-
-### Tue 11 May 2027, 19:00 — auto-20261212-299-travel-skin-kit
+### Tue 11 May 2027, 14:30 — auto-20261212-299-travel-skin-kit
 
 _carousel × 3_
 
@@ -9539,7 +9521,7 @@ _carousel × 3_
 
 - Alt text: Skin tip carousel: Carry enough for the trip. Photograph of a travel pouch with cream tubes and sunscreen in a suitcase.
 
-### Tue 11 May 2027, 19:00 — auto-20261212-299-travel-skin-kit+odia
+### Tue 11 May 2027, 14:30 — auto-20261212-299-travel-skin-kit+odia
 
 _carousel × 3_
 
@@ -9552,6 +9534,32 @@ _carousel × 3_
 > #travelskincare #travelessentials #skincareroutine #prescription #skincare #skincaretips #healthyskin #dermatology #dermatologist #odia
 
 - Alt text: Skin tip carousel: Carry enough for the trip. Photograph of a travel pouch with cream tubes and sunscreen in a suitcase. (Odia version)
+
+### Tue 11 May 2027, 19:00 — auto-20261212-300-chickenpox-no-bath
+
+_carousel × 3_
+
+<img src="queue/auto-20261212-300-chickenpox-no-bath/1.jpg" width="320" alt="auto-20261212-300-chickenpox-no-bath">
+
+> Many families stop bathing during chickenpox, but gentle bathing actually helps. Lukewarm water keeps the skin clean, eases the itch and lowers the chance of spots getting infected; pat dry and do not scrub the blisters. Keep nails short, and see a doctor for high fever, breathing difficulty or spots that look infected.
+> 
+> #chickenpox #kidshealth #itchyskin #mythvsfact #skincare #skincaretips #healthyskin #dermatology #dermatologist
+
+- Alt text: Myth vs fact carousel: You should not bathe during chickenpox. Fact: gentle lukewarm baths keep the skin clean and ease itching.
+
+### Tue 11 May 2027, 19:00 — auto-20261212-300-chickenpox-no-bath+odia
+
+_carousel × 3_
+
+<img src="queue/auto-20261212-300-chickenpox-no-bath%2Bodia/1.jpg" width="320" alt="auto-20261212-300-chickenpox-no-bath+odia">
+
+> ପାଣିବସନ୍ତରେ ଉଷୁମ ପାଣିରେ ଧୀରେ ଗାଧୋଇବା ସୁରକ୍ଷିତ ଓ ଉପକାରୀ।
+> 
+> Many families stop bathing during chickenpox, but gentle bathing actually helps. Lukewarm water keeps the skin clean, eases the itch and lowers the chance of spots getting infected; pat dry and do not scrub the blisters. Keep nails short, and see a doctor for high fever, breathing difficulty or spots that look infected.
+> 
+> #chickenpox #kidshealth #itchyskin #mythvsfact #skincare #skincaretips #healthyskin #dermatology #dermatologist #odia
+
+- Alt text: Myth vs fact carousel: You should not bathe during chickenpox. Fact: gentle lukewarm baths keep the skin clean and ease itching. (Odia version)
 
 ### Wed 12 May 2027, 10:30 — 2027-05-11-2000-reel-stretch-marks.mp4
 
@@ -9571,33 +9579,7 @@ _reel_
 
 - Held until 11 May 2027 20:00
 
-### Wed 12 May 2027, 14:30 — auto-20261212-300-chickenpox-no-bath
-
-_carousel × 3_
-
-<img src="queue/auto-20261212-300-chickenpox-no-bath/1.jpg" width="320" alt="auto-20261212-300-chickenpox-no-bath">
-
-> Many families stop bathing during chickenpox, but gentle bathing actually helps. Lukewarm water keeps the skin clean, eases the itch and lowers the chance of spots getting infected; pat dry and do not scrub the blisters. Keep nails short, and see a doctor for high fever, breathing difficulty or spots that look infected.
-> 
-> #chickenpox #kidshealth #itchyskin #mythvsfact #skincare #skincaretips #healthyskin #dermatology #dermatologist
-
-- Alt text: Myth vs fact carousel: You should not bathe during chickenpox. Fact: gentle lukewarm baths keep the skin clean and ease itching.
-
-### Wed 12 May 2027, 14:30 — auto-20261212-300-chickenpox-no-bath+odia
-
-_carousel × 3_
-
-<img src="queue/auto-20261212-300-chickenpox-no-bath%2Bodia/1.jpg" width="320" alt="auto-20261212-300-chickenpox-no-bath+odia">
-
-> ପାଣିବସନ୍ତରେ ଉଷୁମ ପାଣିରେ ଧୀରେ ଗାଧୋଇବା ସୁରକ୍ଷିତ ଓ ଉପକାରୀ।
-> 
-> Many families stop bathing during chickenpox, but gentle bathing actually helps. Lukewarm water keeps the skin clean, eases the itch and lowers the chance of spots getting infected; pat dry and do not scrub the blisters. Keep nails short, and see a doctor for high fever, breathing difficulty or spots that look infected.
-> 
-> #chickenpox #kidshealth #itchyskin #mythvsfact #skincare #skincaretips #healthyskin #dermatology #dermatologist #odia
-
-- Alt text: Myth vs fact carousel: You should not bathe during chickenpox. Fact: gentle lukewarm baths keep the skin clean and ease itching. (Odia version)
-
-### Wed 12 May 2027, 19:00 — auto-20261212-301-holi-rash
+### Wed 12 May 2027, 14:30 — auto-20261212-301-holi-rash
 
 _carousel × 5_
 
@@ -9609,7 +9591,7 @@ _carousel × 5_
 
 - Alt text: Five-slide explainer on rashes after Holi: why they happen, what helps, what to avoid and when to see a dermatologist.
 
-### Wed 12 May 2027, 19:00 — auto-20261212-301-holi-rash+odia
+### Wed 12 May 2027, 14:30 — auto-20261212-301-holi-rash+odia
 
 _carousel × 5_
 
@@ -9622,6 +9604,32 @@ _carousel × 5_
 > #holi #holiskincare #skinrash #contactdermatitis #skincare #skincaretips #healthyskin #dermatology #dermatologist #odia
 
 - Alt text: Five-slide explainer on rashes after Holi: why they happen, what helps, what to avoid and when to see a dermatologist. (Odia version)
+
+### Wed 12 May 2027, 19:00 — auto-20261212-302-bath-safety-elderly
+
+_carousel × 3_
+
+<img src="queue/auto-20261212-302-bath-safety-elderly/1.jpg" width="320" alt="auto-20261212-302-bath-safety-elderly">
+
+> As we age the skin becomes thinner and drier, so it tears and gets irritated more easily. Lukewarm water, a mild cleanser and a soft towel, followed by patting dry and moisturising straight away, protect older skin. Use bath time to look for wounds, rashes or pressure marks, and show anything new to a dermatologist.
+> 
+> #eldercare #olderskin #dryskin #caregiving #skincare #skincaretips #healthyskin #dermatology #dermatologist
+
+- Alt text: Skin tip carousel: Gentle bathing for older skin. Photograph of a shower stool, a soft towel and a mild cleanser bottle.
+
+### Wed 12 May 2027, 19:00 — auto-20261212-302-bath-safety-elderly+odia
+
+_carousel × 3_
+
+<img src="queue/auto-20261212-302-bath-safety-elderly%2Bodia/1.jpg" width="320" alt="auto-20261212-302-bath-safety-elderly+odia">
+
+> ବୟସ୍କଙ୍କ ଚର୍ମକୁ ଉଷୁମ ପାଣି ଓ ମୃଦୁ କ୍ଲିନଜରରେ ଧୀରେ ଗାଧୋଇ ଦିଅନ୍ତୁ।
+> 
+> As we age the skin becomes thinner and drier, so it tears and gets irritated more easily. Lukewarm water, a mild cleanser and a soft towel, followed by patting dry and moisturising straight away, protect older skin. Use bath time to look for wounds, rashes or pressure marks, and show anything new to a dermatologist.
+> 
+> #eldercare #olderskin #dryskin #caregiving #skincare #skincaretips #healthyskin #dermatology #dermatologist #odia
+
+- Alt text: Skin tip carousel: Gentle bathing for older skin. Photograph of a shower stool, a soft towel and a mild cleanser bottle. (Odia version)
 
 ### Thu 13 May 2027, 10:30 — 2027-05-12-2000-reel-ingrown-toenail.mp4
 
@@ -9641,33 +9649,7 @@ _reel_
 
 - Held until 12 May 2027 20:00
 
-### Thu 13 May 2027, 14:30 — auto-20261212-302-bath-safety-elderly
-
-_carousel × 3_
-
-<img src="queue/auto-20261212-302-bath-safety-elderly/1.jpg" width="320" alt="auto-20261212-302-bath-safety-elderly">
-
-> As we age the skin becomes thinner and drier, so it tears and gets irritated more easily. Lukewarm water, a mild cleanser and a soft towel, followed by patting dry and moisturising straight away, protect older skin. Use bath time to look for wounds, rashes or pressure marks, and show anything new to a dermatologist.
-> 
-> #eldercare #olderskin #dryskin #caregiving #skincare #skincaretips #healthyskin #dermatology #dermatologist
-
-- Alt text: Skin tip carousel: Gentle bathing for older skin. Photograph of a shower stool, a soft towel and a mild cleanser bottle.
-
-### Thu 13 May 2027, 14:30 — auto-20261212-302-bath-safety-elderly+odia
-
-_carousel × 3_
-
-<img src="queue/auto-20261212-302-bath-safety-elderly%2Bodia/1.jpg" width="320" alt="auto-20261212-302-bath-safety-elderly+odia">
-
-> ବୟସ୍କଙ୍କ ଚର୍ମକୁ ଉଷୁମ ପାଣି ଓ ମୃଦୁ କ୍ଲିନଜରରେ ଧୀରେ ଗାଧୋଇ ଦିଅନ୍ତୁ।
-> 
-> As we age the skin becomes thinner and drier, so it tears and gets irritated more easily. Lukewarm water, a mild cleanser and a soft towel, followed by patting dry and moisturising straight away, protect older skin. Use bath time to look for wounds, rashes or pressure marks, and show anything new to a dermatologist.
-> 
-> #eldercare #olderskin #dryskin #caregiving #skincare #skincaretips #healthyskin #dermatology #dermatologist #odia
-
-- Alt text: Skin tip carousel: Gentle bathing for older skin. Photograph of a shower stool, a soft towel and a mild cleanser bottle. (Odia version)
-
-### Thu 13 May 2027, 19:00 — auto-20261212-303-baby-bath-basics
+### Thu 13 May 2027, 14:30 — auto-20261212-303-baby-bath-basics
 
 _carousel × 3_
 
@@ -9679,7 +9661,7 @@ _carousel × 3_
 
 - Alt text: Skin tip carousel: Short, lukewarm and simple baby baths. Photograph of baby towels, a pump bottle and a washcloth on a changing table.
 
-### Thu 13 May 2027, 19:00 — auto-20261212-303-baby-bath-basics+odia
+### Thu 13 May 2027, 14:30 — auto-20261212-303-baby-bath-basics+odia
 
 _carousel × 3_
 
@@ -9692,6 +9674,32 @@ _carousel × 3_
 > #babyskincare #babybath #newborncare #sensitiveskin #skincare #skincaretips #healthyskin #dermatology #dermatologist #odia
 
 - Alt text: Skin tip carousel: Short, lukewarm and simple baby baths. Photograph of baby towels, a pump bottle and a washcloth on a changing table. (Odia version)
+
+### Thu 13 May 2027, 19:00 — auto-20261212-304-erythrasma
+
+_carousel × 5_
+
+<img src="queue/auto-20261212-304-erythrasma/1.jpg" width="320" alt="auto-20261212-304-erythrasma">
+
+> Not every patch in the skin folds is a fungal infection. Erythrasma is a bacterial infection that causes reddish-brown, slightly scaly patches, and it is more common in hot weather, with diabetes and with heavy sweating. Swipe through for what it is, who gets it and how a special lamp helps find it. A dermatologist can confirm the diagnosis and prescribe the right treatment.
+> 
+> #erythrasma #skinfolds #groinrash #skininfection #skincare #skincaretips #healthyskin #dermatology #dermatologist
+
+- Alt text: Five-slide explainer on erythrasma: what it is, who gets it, how it is diagnosed and when to see a dermatologist.
+
+### Thu 13 May 2027, 19:00 — auto-20261212-304-erythrasma+odia
+
+_carousel × 5_
+
+<img src="queue/auto-20261212-304-erythrasma%2Bodia/1.jpg" width="320" alt="auto-20261212-304-erythrasma+odia">
+
+> ଚର୍ମ ଭାଙ୍ଗରେ ମାଟିଆ ଦାଗ: ଏରିଥ୍ରାସ୍ମା
+> 
+> Not every patch in the skin folds is a fungal infection. Erythrasma is a bacterial infection that causes reddish-brown, slightly scaly patches, and it is more common in hot weather, with diabetes and with heavy sweating. Swipe through for what it is, who gets it and how a special lamp helps find it. A dermatologist can confirm the diagnosis and prescribe the right treatment.
+> 
+> #erythrasma #skinfolds #groinrash #skininfection #skincare #skincaretips #healthyskin #dermatology #dermatologist #odia
+
+- Alt text: Five-slide explainer on erythrasma: what it is, who gets it, how it is diagnosed and when to see a dermatologist. (Odia version)
 
 ### Fri 14 May 2027, 10:30 — 2027-05-13-2000-reel-caterpillar-rash.mp4
 
@@ -9711,33 +9719,7 @@ _reel_
 
 - Held until 13 May 2027 20:00
 
-### Fri 14 May 2027, 14:30 — auto-20261212-304-erythrasma
-
-_carousel × 5_
-
-<img src="queue/auto-20261212-304-erythrasma/1.jpg" width="320" alt="auto-20261212-304-erythrasma">
-
-> Not every patch in the skin folds is a fungal infection. Erythrasma is a bacterial infection that causes reddish-brown, slightly scaly patches, and it is more common in hot weather, with diabetes and with heavy sweating. Swipe through for what it is, who gets it and how a special lamp helps find it. A dermatologist can confirm the diagnosis and prescribe the right treatment.
-> 
-> #erythrasma #skinfolds #groinrash #skininfection #skincare #skincaretips #healthyskin #dermatology #dermatologist
-
-- Alt text: Five-slide explainer on erythrasma: what it is, who gets it, how it is diagnosed and when to see a dermatologist.
-
-### Fri 14 May 2027, 14:30 — auto-20261212-304-erythrasma+odia
-
-_carousel × 5_
-
-<img src="queue/auto-20261212-304-erythrasma%2Bodia/1.jpg" width="320" alt="auto-20261212-304-erythrasma+odia">
-
-> ଚର୍ମ ଭାଙ୍ଗରେ ମାଟିଆ ଦାଗ: ଏରିଥ୍ରାସ୍ମା
-> 
-> Not every patch in the skin folds is a fungal infection. Erythrasma is a bacterial infection that causes reddish-brown, slightly scaly patches, and it is more common in hot weather, with diabetes and with heavy sweating. Swipe through for what it is, who gets it and how a special lamp helps find it. A dermatologist can confirm the diagnosis and prescribe the right treatment.
-> 
-> #erythrasma #skinfolds #groinrash #skininfection #skincare #skincaretips #healthyskin #dermatology #dermatologist #odia
-
-- Alt text: Five-slide explainer on erythrasma: what it is, who gets it, how it is diagnosed and when to see a dermatologist. (Odia version)
-
-### Fri 14 May 2027, 19:00 — auto-20261212-305-vitiligo-from-white-food
+### Fri 14 May 2027, 14:30 — auto-20261212-305-vitiligo-from-white-food
 
 _carousel × 3_
 
@@ -9749,7 +9731,7 @@ _carousel × 3_
 
 - Alt text: Myth vs fact carousel: Sour, citrus or white foods cause or worsen vitiligo. Fact: there is no good evidence for this.
 
-### Fri 14 May 2027, 19:00 — auto-20261212-305-vitiligo-from-white-food+odia
+### Fri 14 May 2027, 14:30 — auto-20261212-305-vitiligo-from-white-food+odia
 
 _carousel × 3_
 
@@ -9762,6 +9744,32 @@ _carousel × 3_
 > #vitiligo #whitepatches #dietmyths #mythvsfact #skincare #skincaretips #healthyskin #dermatology #dermatologist #odia
 
 - Alt text: Myth vs fact carousel: Sour, citrus or white foods cause or worsen vitiligo. Fact: there is no good evidence for this. (Odia version)
+
+### Fri 14 May 2027, 19:00 — auto-20261212-306-new-clothes-dye
+
+_carousel × 3_
+
+<img src="queue/auto-20261212-306-new-clothes-dye/1.jpg" width="320" alt="auto-20261212-306-new-clothes-dye">
+
+> New clothes, especially dark synthetic ones, can carry dyes and finishing chemicals that irritate the skin. An itchy rash where the fabric touches, such as the waist, neck or underarms, may be a reaction. Wash new clothes before wearing them, and if rashes keep coming back, a dermatologist may suggest patch testing.
+> 
+> #contactdermatitis #clothingallergy #skinrash #textiledye #skincare #skincaretips #healthyskin #dermatology #dermatologist
+
+- Alt text: Skin tip carousel: Wash new clothes before wearing. Photograph of new folded dark shirts beside a laundry basin.
+
+### Fri 14 May 2027, 19:00 — auto-20261212-306-new-clothes-dye+odia
+
+_carousel × 3_
+
+<img src="queue/auto-20261212-306-new-clothes-dye%2Bodia/1.jpg" width="320" alt="auto-20261212-306-new-clothes-dye+odia">
+
+> ନୂଆ ଲୁଗା ପିନ୍ଧିବା ପୂର୍ବରୁ ଥରେ ଧୋଇଦିଅନ୍ତୁ।
+> 
+> New clothes, especially dark synthetic ones, can carry dyes and finishing chemicals that irritate the skin. An itchy rash where the fabric touches, such as the waist, neck or underarms, may be a reaction. Wash new clothes before wearing them, and if rashes keep coming back, a dermatologist may suggest patch testing.
+> 
+> #contactdermatitis #clothingallergy #skinrash #textiledye #skincare #skincaretips #healthyskin #dermatology #dermatologist #odia
+
+- Alt text: Skin tip carousel: Wash new clothes before wearing. Photograph of new folded dark shirts beside a laundry basin. (Odia version)
 
 ### Sat 15 May 2027, 10:30 — 2027-05-14-2000-reel-bride-last-week.mp4
 
@@ -9781,33 +9789,7 @@ _reel_
 
 - Held until 14 May 2027 20:00
 
-### Sat 15 May 2027, 14:30 — auto-20261212-306-new-clothes-dye
-
-_carousel × 3_
-
-<img src="queue/auto-20261212-306-new-clothes-dye/1.jpg" width="320" alt="auto-20261212-306-new-clothes-dye">
-
-> New clothes, especially dark synthetic ones, can carry dyes and finishing chemicals that irritate the skin. An itchy rash where the fabric touches, such as the waist, neck or underarms, may be a reaction. Wash new clothes before wearing them, and if rashes keep coming back, a dermatologist may suggest patch testing.
-> 
-> #contactdermatitis #clothingallergy #skinrash #textiledye #skincare #skincaretips #healthyskin #dermatology #dermatologist
-
-- Alt text: Skin tip carousel: Wash new clothes before wearing. Photograph of new folded dark shirts beside a laundry basin.
-
-### Sat 15 May 2027, 14:30 — auto-20261212-306-new-clothes-dye+odia
-
-_carousel × 3_
-
-<img src="queue/auto-20261212-306-new-clothes-dye%2Bodia/1.jpg" width="320" alt="auto-20261212-306-new-clothes-dye+odia">
-
-> ନୂଆ ଲୁଗା ପିନ୍ଧିବା ପୂର୍ବରୁ ଥରେ ଧୋଇଦିଅନ୍ତୁ।
-> 
-> New clothes, especially dark synthetic ones, can carry dyes and finishing chemicals that irritate the skin. An itchy rash where the fabric touches, such as the waist, neck or underarms, may be a reaction. Wash new clothes before wearing them, and if rashes keep coming back, a dermatologist may suggest patch testing.
-> 
-> #contactdermatitis #clothingallergy #skinrash #textiledye #skincare #skincaretips #healthyskin #dermatology #dermatologist #odia
-
-- Alt text: Skin tip carousel: Wash new clothes before wearing. Photograph of new folded dark shirts beside a laundry basin. (Odia version)
-
-### Sat 15 May 2027, 19:00 — auto-20261212-307-thyroid-and-skin
+### Sat 15 May 2027, 14:30 — auto-20261212-307-thyroid-and-skin
 
 _carousel × 5_
 
@@ -9819,7 +9801,7 @@ _carousel × 5_
 
 - Alt text: Five-slide explainer on thyroid problems and the skin: underactive thyroid, overactive thyroid, recovery and when to see a dermatologist.
 
-### Sat 15 May 2027, 19:00 — auto-20261212-307-thyroid-and-skin+odia
+### Sat 15 May 2027, 14:30 — auto-20261212-307-thyroid-and-skin+odia
 
 _carousel × 5_
 
@@ -9832,6 +9814,32 @@ _carousel × 5_
 > #thyroid #hairfall #dryskin #brittlenails #skincare #skincaretips #healthyskin #dermatology #dermatologist #odia
 
 - Alt text: Five-slide explainer on thyroid problems and the skin: underactive thyroid, overactive thyroid, recovery and when to see a dermatologist. (Odia version)
+
+### Sat 15 May 2027, 19:00 — auto-20261212-308-stop-when-better
+
+_carousel × 3_
+
+<img src="queue/auto-20261212-308-stop-when-better/1.jpg" width="320" alt="auto-20261212-308-stop-when-better">
+
+> Many skin conditions look better well before they are fully under control. Fungal infections in particular often return quickly when creams are stopped too soon, and acne and eczema can flare again. Ask your dermatologist how and when to stop or reduce your treatment.
+> 
+> #skintreatment #fungalinfection #skinmyths #mythvsfact #skincare #skincaretips #healthyskin #dermatology #dermatologist
+
+- Alt text: Myth vs fact carousel: You can stop treatment as soon as the skin looks better. Fact: many conditions look better before they are controlled, and stopping early can bring them back.
+
+### Sat 15 May 2027, 19:00 — auto-20261212-308-stop-when-better+odia
+
+_carousel × 3_
+
+<img src="queue/auto-20261212-308-stop-when-better%2Bodia/1.jpg" width="320" alt="auto-20261212-308-stop-when-better+odia">
+
+> ଚର୍ମ ଭଲ ଦେଖାଗଲେ ମଧ୍ୟ ଡାକ୍ତରଙ୍କୁ ନ ପଚାରି ଚିକିତ୍ସା ବନ୍ଦ କରନ୍ତୁ ନାହିଁ।
+> 
+> Many skin conditions look better well before they are fully under control. Fungal infections in particular often return quickly when creams are stopped too soon, and acne and eczema can flare again. Ask your dermatologist how and when to stop or reduce your treatment.
+> 
+> #skintreatment #fungalinfection #skinmyths #mythvsfact #skincare #skincaretips #healthyskin #dermatology #dermatologist #odia
+
+- Alt text: Myth vs fact carousel: You can stop treatment as soon as the skin looks better. Fact: many conditions look better before they are controlled, and stopping early can bring them back. (Odia version)
 
 ### Sun 16 May 2027, 10:30 — 2027-05-15-2000-reel-summer-night-routine.mp4
 
@@ -9851,33 +9859,7 @@ _reel_
 
 - Held until 15 May 2027 20:00
 
-### Sun 16 May 2027, 14:30 — auto-20261212-308-stop-when-better
-
-_carousel × 3_
-
-<img src="queue/auto-20261212-308-stop-when-better/1.jpg" width="320" alt="auto-20261212-308-stop-when-better">
-
-> Many skin conditions look better well before they are fully under control. Fungal infections in particular often return quickly when creams are stopped too soon, and acne and eczema can flare again. Ask your dermatologist how and when to stop or reduce your treatment.
-> 
-> #skintreatment #fungalinfection #skinmyths #mythvsfact #skincare #skincaretips #healthyskin #dermatology #dermatologist
-
-- Alt text: Myth vs fact carousel: You can stop treatment as soon as the skin looks better. Fact: many conditions look better before they are controlled, and stopping early can bring them back.
-
-### Sun 16 May 2027, 14:30 — auto-20261212-308-stop-when-better+odia
-
-_carousel × 3_
-
-<img src="queue/auto-20261212-308-stop-when-better%2Bodia/1.jpg" width="320" alt="auto-20261212-308-stop-when-better+odia">
-
-> ଚର୍ମ ଭଲ ଦେଖାଗଲେ ମଧ୍ୟ ଡାକ୍ତରଙ୍କୁ ନ ପଚାରି ଚିକିତ୍ସା ବନ୍ଦ କରନ୍ତୁ ନାହିଁ।
-> 
-> Many skin conditions look better well before they are fully under control. Fungal infections in particular often return quickly when creams are stopped too soon, and acne and eczema can flare again. Ask your dermatologist how and when to stop or reduce your treatment.
-> 
-> #skintreatment #fungalinfection #skinmyths #mythvsfact #skincare #skincaretips #healthyskin #dermatology #dermatologist #odia
-
-- Alt text: Myth vs fact carousel: You can stop treatment as soon as the skin looks better. Fact: many conditions look better before they are controlled, and stopping early can bring them back. (Odia version)
-
-### Sun 16 May 2027, 19:00 — auto-20261212-309-dry-hair-before-tying
+### Sun 16 May 2027, 14:30 — auto-20261212-309-dry-hair-before-tying
 
 _carousel × 3_
 
@@ -9889,7 +9871,7 @@ _carousel × 3_
 
 - Alt text: Skin tip carousel: Let hair dry before tying. Photograph of a wooden comb, a hair tie and a towel on a sunny windowsill.
 
-### Sun 16 May 2027, 19:00 — auto-20261212-309-dry-hair-before-tying+odia
+### Sun 16 May 2027, 14:30 — auto-20261212-309-dry-hair-before-tying+odia
 
 _carousel × 3_
 
@@ -9902,6 +9884,32 @@ _carousel × 3_
 > #scalpcare #dandruff #haircare #summerhaircare #skincare #skincaretips #healthyskin #dermatology #dermatologist #odia
 
 - Alt text: Skin tip carousel: Let hair dry before tying. Photograph of a wooden comb, a hair tie and a towel on a sunny windowsill. (Odia version)
+
+### Sun 16 May 2027, 19:00 — auto-20261212-310-lupus-skin
+
+_carousel × 5_
+
+<img src="queue/auto-20261212-310-lupus-skin/1.jpg" width="320" alt="auto-20261212-310-lupus-skin">
+
+> A red rash across the cheeks and nose that flares in sunlight is not always a simple sun rash. Together with joint pains, mouth ulcers, tiredness or hair loss, it can be a sign of lupus, an autoimmune condition. Swipe through for the signs and how it is checked. A dermatologist can assess the rash and advise the right tests.
+> 
+> #lupus #autoimmune #facialrash #sunsensitivity #skincare #skincaretips #healthyskin #dermatology #dermatologist
+
+- Alt text: Five-slide explainer on a sun-sensitive cheek rash and lupus: appearance, warning signs, how it is checked and when to see a dermatologist.
+
+### Sun 16 May 2027, 19:00 — auto-20261212-310-lupus-skin+odia
+
+_carousel × 5_
+
+<img src="queue/auto-20261212-310-lupus-skin%2Bodia/1.jpg" width="320" alt="auto-20261212-310-lupus-skin+odia">
+
+> ଖରାରେ ବଢ଼ୁଥିବା ଗାଲର ଫୁଟୁକା: ଲୁପସ୍ ହୋଇପାରେ କି?
+> 
+> A red rash across the cheeks and nose that flares in sunlight is not always a simple sun rash. Together with joint pains, mouth ulcers, tiredness or hair loss, it can be a sign of lupus, an autoimmune condition. Swipe through for the signs and how it is checked. A dermatologist can assess the rash and advise the right tests.
+> 
+> #lupus #autoimmune #facialrash #sunsensitivity #skincare #skincaretips #healthyskin #dermatology #dermatologist #odia
+
+- Alt text: Five-slide explainer on a sun-sensitive cheek rash and lupus: appearance, warning signs, how it is checked and when to see a dermatologist. (Odia version)
 
 ### Mon 17 May 2027, 10:30 — 2027-05-16-2000-reel-new-tattoo-summer.mp4
 
@@ -9921,33 +9929,7 @@ _reel_
 
 - Held until 16 May 2027 20:00
 
-### Mon 17 May 2027, 14:30 — auto-20261212-310-lupus-skin
-
-_carousel × 5_
-
-<img src="queue/auto-20261212-310-lupus-skin/1.jpg" width="320" alt="auto-20261212-310-lupus-skin">
-
-> A red rash across the cheeks and nose that flares in sunlight is not always a simple sun rash. Together with joint pains, mouth ulcers, tiredness or hair loss, it can be a sign of lupus, an autoimmune condition. Swipe through for the signs and how it is checked. A dermatologist can assess the rash and advise the right tests.
-> 
-> #lupus #autoimmune #facialrash #sunsensitivity #skincare #skincaretips #healthyskin #dermatology #dermatologist
-
-- Alt text: Five-slide explainer on a sun-sensitive cheek rash and lupus: appearance, warning signs, how it is checked and when to see a dermatologist.
-
-### Mon 17 May 2027, 14:30 — auto-20261212-310-lupus-skin+odia
-
-_carousel × 5_
-
-<img src="queue/auto-20261212-310-lupus-skin%2Bodia/1.jpg" width="320" alt="auto-20261212-310-lupus-skin+odia">
-
-> ଖରାରେ ବଢ଼ୁଥିବା ଗାଲର ଫୁଟୁକା: ଲୁପସ୍ ହୋଇପାରେ କି?
-> 
-> A red rash across the cheeks and nose that flares in sunlight is not always a simple sun rash. Together with joint pains, mouth ulcers, tiredness or hair loss, it can be a sign of lupus, an autoimmune condition. Swipe through for the signs and how it is checked. A dermatologist can assess the rash and advise the right tests.
-> 
-> #lupus #autoimmune #facialrash #sunsensitivity #skincare #skincaretips #healthyskin #dermatology #dermatologist #odia
-
-- Alt text: Five-slide explainer on a sun-sensitive cheek rash and lupus: appearance, warning signs, how it is checked and when to see a dermatologist. (Odia version)
-
-### Mon 17 May 2027, 19:00 — auto-20261212-311-period-acne-tracking
+### Mon 17 May 2027, 14:30 — auto-20261212-311-period-acne-tracking
 
 _carousel × 3_
 
@@ -9959,7 +9941,7 @@ _carousel × 3_
 
 - Alt text: Skin tip carousel: Track breakouts with your cycle. Photograph of a closed notebook, a pen and a flower on a pink cloth.
 
-### Mon 17 May 2027, 19:00 — auto-20261212-311-period-acne-tracking+odia
+### Mon 17 May 2027, 14:30 — auto-20261212-311-period-acne-tracking+odia
 
 _carousel × 3_
 
@@ -9973,7 +9955,7 @@ _carousel × 3_
 
 - Alt text: Skin tip carousel: Track breakouts with your cycle. Photograph of a closed notebook, a pen and a flower on a pink cloth. (Odia version)
 
-### Tue 18 May 2027, 10:30 — auto-20261212-312-sweets-cause-fungal
+### Mon 17 May 2027, 19:00 — auto-20261212-312-sweets-cause-fungal
 
 _carousel × 3_
 
@@ -9985,7 +9967,7 @@ _carousel × 3_
 
 - Alt text: Myth vs fact carousel: Eating sweets causes fungal skin infections. Fact: heat, sweat and damp clothes cause them for most people, though diabetes raises the risk.
 
-### Tue 18 May 2027, 10:30 — auto-20261212-312-sweets-cause-fungal+odia
+### Mon 17 May 2027, 19:00 — auto-20261212-312-sweets-cause-fungal+odia
 
 _carousel × 3_
 
@@ -9999,7 +9981,7 @@ _carousel × 3_
 
 - Alt text: Myth vs fact carousel: Eating sweets causes fungal skin infections. Fact: heat, sweat and damp clothes cause them for most people, though diabetes raises the risk. (Odia version)
 
-### Tue 18 May 2027, 14:30 — auto-20261212-313-parthenium-dermatitis
+### Tue 18 May 2027, 10:30 — auto-20261212-313-parthenium-dermatitis
 
 _carousel × 5_
 
@@ -10011,7 +9993,7 @@ _carousel × 5_
 
 - Alt text: Five-slide explainer on parthenium (Congress grass) dermatitis: appearance, cause, management and when to see a dermatologist.
 
-### Tue 18 May 2027, 14:30 — auto-20261212-313-parthenium-dermatitis+odia
+### Tue 18 May 2027, 10:30 — auto-20261212-313-parthenium-dermatitis+odia
 
 _carousel × 5_
 
@@ -10025,7 +10007,7 @@ _carousel × 5_
 
 - Alt text: Five-slide explainer on parthenium (Congress grass) dermatitis: appearance, cause, management and when to see a dermatologist. (Odia version)
 
-### Tue 18 May 2027, 19:00 — auto-20261212-314-antihistamine-drowsy
+### Tue 18 May 2027, 14:30 — auto-20261212-314-antihistamine-drowsy
 
 _carousel × 3_
 
@@ -10037,7 +10019,7 @@ _carousel × 3_
 
 - Alt text: Skin tip carousel: Some antihistamines cause drowsiness. Photograph of a blister pack of tablets and car keys on a table.
 
-### Tue 18 May 2027, 19:00 — auto-20261212-314-antihistamine-drowsy+odia
+### Tue 18 May 2027, 14:30 — auto-20261212-314-antihistamine-drowsy+odia
 
 _carousel × 3_
 
@@ -10051,7 +10033,7 @@ _carousel × 3_
 
 - Alt text: Skin tip carousel: Some antihistamines cause drowsiness. Photograph of a blister pack of tablets and car keys on a table. (Odia version)
 
-### Wed 19 May 2027, 10:30 — auto-20261212-315-body-heat-pimples
+### Tue 18 May 2027, 19:00 — auto-20261212-315-body-heat-pimples
 
 _carousel × 3_
 
@@ -10063,7 +10045,7 @@ _carousel × 3_
 
 - Alt text: Myth vs fact carousel: Pimples come from body heat. Fact: acne comes from oil, clogged pores, bacteria, inflammation and hormones.
 
-### Wed 19 May 2027, 10:30 — auto-20261212-315-body-heat-pimples+odia
+### Tue 18 May 2027, 19:00 — auto-20261212-315-body-heat-pimples+odia
 
 _carousel × 3_
 
@@ -10077,7 +10059,7 @@ _carousel × 3_
 
 - Alt text: Myth vs fact carousel: Pimples come from body heat. Fact: acne comes from oil, clogged pores, bacteria, inflammation and hormones. (Odia version)
 
-### Wed 19 May 2027, 14:30 — auto-20261212-316-hand-foot-mouth
+### Wed 19 May 2027, 10:30 — auto-20261212-316-hand-foot-mouth
 
 _carousel × 5_
 
@@ -10089,7 +10071,7 @@ _carousel × 5_
 
 - Alt text: Five-slide explainer on hand, foot and mouth disease: signs, duration, preventing spread and when to seek care.
 
-### Wed 19 May 2027, 14:30 — auto-20261212-316-hand-foot-mouth+odia
+### Wed 19 May 2027, 10:30 — auto-20261212-316-hand-foot-mouth+odia
 
 _carousel × 5_
 
@@ -10103,7 +10085,7 @@ _carousel × 5_
 
 - Alt text: Five-slide explainer on hand, foot and mouth disease: signs, duration, preventing spread and when to seek care. (Odia version)
 
-### Wed 19 May 2027, 19:00 — auto-20261212-317-smoking-and-skin
+### Wed 19 May 2027, 14:30 — auto-20261212-317-smoking-and-skin
 
 _carousel × 3_
 
@@ -10115,7 +10097,7 @@ _carousel × 3_
 
 - Alt text: Skin tip carousel: Quitting smoking helps your skin. Photograph of a snapped cigarette, a glass of water and a green leaf.
 
-### Wed 19 May 2027, 19:00 — auto-20261212-317-smoking-and-skin+odia
+### Wed 19 May 2027, 14:30 — auto-20261212-317-smoking-and-skin+odia
 
 _carousel × 3_
 
@@ -10129,7 +10111,7 @@ _carousel × 3_
 
 - Alt text: Skin tip carousel: Quitting smoking helps your skin. Photograph of a snapped cigarette, a glass of water and a green leaf. (Odia version)
 
-### Thu 20 May 2027, 10:30 — auto-20261212-318-calamine-for-itch
+### Wed 19 May 2027, 19:00 — auto-20261212-318-calamine-for-itch
 
 _carousel × 3_
 
@@ -10141,7 +10123,7 @@ _carousel × 3_
 
 - Alt text: Skin tip carousel: Use calamine for mild itch. Photograph of a bottle of pink lotion and a cotton ball on a towel.
 
-### Thu 20 May 2027, 10:30 — auto-20261212-318-calamine-for-itch+odia
+### Wed 19 May 2027, 19:00 — auto-20261212-318-calamine-for-itch+odia
 
 _carousel × 3_
 
@@ -10155,7 +10137,7 @@ _carousel × 3_
 
 - Alt text: Skin tip carousel: Use calamine for mild itch. Photograph of a bottle of pink lotion and a cotton ball on a towel. (Odia version)
 
-### Thu 20 May 2027, 14:30 — auto-20261212-319-sunscreen-filters
+### Thu 20 May 2027, 10:30 — auto-20261212-319-sunscreen-filters
 
 _carousel × 5_
 
@@ -10167,7 +10149,7 @@ _carousel × 5_
 
 - Alt text: Five-slide explainer comparing mineral and chemical sunscreens: mineral filters, chemical filters, what matters most and when to see a dermatologist.
 
-### Thu 20 May 2027, 14:30 — auto-20261212-319-sunscreen-filters+odia
+### Thu 20 May 2027, 10:30 — auto-20261212-319-sunscreen-filters+odia
 
 _carousel × 5_
 
@@ -10181,7 +10163,7 @@ _carousel × 5_
 
 - Alt text: Five-slide explainer comparing mineral and chemical sunscreens: mineral filters, chemical filters, what matters most and when to see a dermatologist. (Odia version)
 
-### Thu 20 May 2027, 19:00 — auto-20261212-320-moles-with-hair
+### Thu 20 May 2027, 14:30 — auto-20261212-320-moles-with-hair
 
 _carousel × 3_
 
@@ -10193,7 +10175,7 @@ _carousel × 3_
 
 - Alt text: Myth vs fact carousel: A mole with hair growing from it is dangerous. Fact: hair has nothing to do with danger; what matters is change.
 
-### Thu 20 May 2027, 19:00 — auto-20261212-320-moles-with-hair+odia
+### Thu 20 May 2027, 14:30 — auto-20261212-320-moles-with-hair+odia
 
 _carousel × 3_
 
@@ -10207,7 +10189,7 @@ _carousel × 3_
 
 - Alt text: Myth vs fact carousel: A mole with hair growing from it is dangerous. Fact: hair has nothing to do with danger; what matters is change. (Odia version)
 
-### Fri 21 May 2027, 10:30 — auto-20261212-321-shampoo-scalp-conditioner-ends
+### Thu 20 May 2027, 19:00 — auto-20261212-321-shampoo-scalp-conditioner-ends
 
 _carousel × 3_
 
@@ -10219,7 +10201,7 @@ _carousel × 3_
 
 - Alt text: Skin tip carousel: Shampoo the scalp, condition the ends. Photograph of two plain bottles and a wooden comb on a bathroom shelf.
 
-### Fri 21 May 2027, 10:30 — auto-20261212-321-shampoo-scalp-conditioner-ends+odia
+### Thu 20 May 2027, 19:00 — auto-20261212-321-shampoo-scalp-conditioner-ends+odia
 
 _carousel × 3_
 
@@ -10233,7 +10215,7 @@ _carousel × 3_
 
 - Alt text: Skin tip carousel: Shampoo the scalp, condition the ends. Photograph of two plain bottles and a wooden comb on a bathroom shelf. (Odia version)
 
-### Fri 21 May 2027, 14:30 — auto-20261212-322-skin-cancer-signs
+### Fri 21 May 2027, 10:30 — auto-20261212-322-skin-cancer-signs
 
 _carousel × 5_
 
@@ -10245,7 +10227,7 @@ _carousel × 5_
 
 - Alt text: Five-slide explainer on skin cancer in Indian skin: how common it is, signs to look for, hidden places and when to see a dermatologist.
 
-### Fri 21 May 2027, 14:30 — auto-20261212-322-skin-cancer-signs+odia
+### Fri 21 May 2027, 10:30 — auto-20261212-322-skin-cancer-signs+odia
 
 _carousel × 5_
 
@@ -10259,7 +10241,7 @@ _carousel × 5_
 
 - Alt text: Five-slide explainer on skin cancer in Indian skin: how common it is, signs to look for, hidden places and when to see a dermatologist. (Odia version)
 
-### Fri 21 May 2027, 19:00 — auto-20261212-323-expired-sunscreen-fine
+### Fri 21 May 2027, 14:30 — auto-20261212-323-expired-sunscreen-fine
 
 _carousel × 3_
 
@@ -10271,7 +10253,7 @@ _carousel × 3_
 
 - Alt text: Myth vs fact carousel: Expired sunscreen still protects just as well. Fact: sunscreen filters can break down after expiry or with heat.
 
-### Fri 21 May 2027, 19:00 — auto-20261212-323-expired-sunscreen-fine+odia
+### Fri 21 May 2027, 14:30 — auto-20261212-323-expired-sunscreen-fine+odia
 
 _carousel × 3_
 
@@ -10285,7 +10267,7 @@ _carousel × 3_
 
 - Alt text: Myth vs fact carousel: Expired sunscreen still protects just as well. Fact: sunscreen filters can break down after expiry or with heat. (Odia version)
 
-### Sat 22 May 2027, 10:30 — auto-20261212-324-intimate-hygiene
+### Fri 21 May 2027, 19:00 — auto-20261212-324-intimate-hygiene
 
 _carousel × 3_
 
@@ -10297,7 +10279,7 @@ _carousel × 3_
 
 - Alt text: Skin tip carousel: Wash gently, outside only. Photograph of a cotton towel, a plain bar of soap and a jug of water.
 
-### Sat 22 May 2027, 10:30 — auto-20261212-324-intimate-hygiene+odia
+### Fri 21 May 2027, 19:00 — auto-20261212-324-intimate-hygiene+odia
 
 _carousel × 3_
 
@@ -10311,7 +10293,7 @@ _carousel × 3_
 
 - Alt text: Skin tip carousel: Wash gently, outside only. Photograph of a cotton towel, a plain bar of soap and a jug of water. (Odia version)
 
-### Sat 22 May 2027, 14:30 — auto-20261212-325-seborrheic-keratosis
+### Sat 22 May 2027, 10:30 — auto-20261212-325-seborrheic-keratosis
 
 _carousel × 5_
 
@@ -10323,7 +10305,7 @@ _carousel × 5_
 
 - Alt text: Five-slide explainer on seborrheic keratosis: what the growths are, whether they are harmful, removal options and when to see a dermatologist.
 
-### Sat 22 May 2027, 14:30 — auto-20261212-325-seborrheic-keratosis+odia
+### Sat 22 May 2027, 10:30 — auto-20261212-325-seborrheic-keratosis+odia
 
 _carousel × 5_
 
@@ -10337,7 +10319,7 @@ _carousel × 5_
 
 - Alt text: Five-slide explainer on seborrheic keratosis: what the growths are, whether they are harmful, removal options and when to see a dermatologist. (Odia version)
 
-### Sat 22 May 2027, 19:00 — auto-20261212-326-aha-sun-sensitivity
+### Sat 22 May 2027, 14:30 — auto-20261212-326-aha-sun-sensitivity
 
 _carousel × 3_
 
@@ -10349,7 +10331,7 @@ _carousel × 3_
 
 - Alt text: Skin tip carousel: Use AHAs at night. Photograph of a glass dropper bottle and sunglasses on a bedside table.
 
-### Sat 22 May 2027, 19:00 — auto-20261212-326-aha-sun-sensitivity+odia
+### Sat 22 May 2027, 14:30 — auto-20261212-326-aha-sun-sensitivity+odia
 
 _carousel × 3_
 
@@ -10363,7 +10345,7 @@ _carousel × 3_
 
 - Alt text: Skin tip carousel: Use AHAs at night. Photograph of a glass dropper bottle and sunglasses on a bedside table. (Odia version)
 
-### Sun 23 May 2027, 10:30 — auto-20261212-327-daily-wash-hair-fall
+### Sat 22 May 2027, 19:00 — auto-20261212-327-daily-wash-hair-fall
 
 _carousel × 3_
 
@@ -10375,7 +10357,7 @@ _carousel × 3_
 
 - Alt text: Myth vs fact carousel: Washing hair daily causes hair fall. Fact: hairs that fall while washing were already loose.
 
-### Sun 23 May 2027, 10:30 — auto-20261212-327-daily-wash-hair-fall+odia
+### Sat 22 May 2027, 19:00 — auto-20261212-327-daily-wash-hair-fall+odia
 
 _carousel × 3_
 
@@ -10389,7 +10371,7 @@ _carousel × 3_
 
 - Alt text: Myth vs fact carousel: Washing hair daily causes hair fall. Fact: hairs that fall while washing were already loose. (Odia version)
 
-### Sun 23 May 2027, 14:30 — auto-20261212-328-intralesional-injections
+### Sun 23 May 2027, 10:30 — auto-20261212-328-intralesional-injections
 
 _carousel × 5_
 
@@ -10401,7 +10383,7 @@ _carousel × 5_
 
 - Alt text: Five-slide explainer on injections into the skin: what they treat, why they are used, what to expect and suitability.
 
-### Sun 23 May 2027, 14:30 — auto-20261212-328-intralesional-injections+odia
+### Sun 23 May 2027, 10:30 — auto-20261212-328-intralesional-injections+odia
 
 _carousel × 5_
 
@@ -10415,7 +10397,7 @@ _carousel × 5_
 
 - Alt text: Five-slide explainer on injections into the skin: what they treat, why they are used, what to expect and suitability. (Odia version)
 
-### Sun 23 May 2027, 19:00 — auto-20261212-329-aloe-plant-test
+### Sun 23 May 2027, 14:30 — auto-20261212-329-aloe-plant-test
 
 _carousel × 3_
 
@@ -10427,7 +10409,7 @@ _carousel × 3_
 
 - Alt text: Skin tip carousel: Use only the clear inner gel of aloe. Photograph of a cut aloe vera leaf on a white plate.
 
-### Sun 23 May 2027, 19:00 — auto-20261212-329-aloe-plant-test+odia
+### Sun 23 May 2027, 14:30 — auto-20261212-329-aloe-plant-test+odia
 
 _carousel × 3_
 
@@ -10441,7 +10423,7 @@ _carousel × 3_
 
 - Alt text: Skin tip carousel: Use only the clear inner gel of aloe. Photograph of a cut aloe vera leaf on a white plate. (Odia version)
 
-### Mon 24 May 2027, 10:30 — auto-20261212-330-pigment-from-liver
+### Sun 23 May 2027, 19:00 — auto-20261212-330-pigment-from-liver
 
 _carousel × 3_
 
@@ -10453,7 +10435,7 @@ _carousel × 3_
 
 - Alt text: Myth vs fact carousel: Facial pigmentation is always due to a liver problem. Fact: most comes from melasma, sun, acne marks or friction.
 
-### Mon 24 May 2027, 10:30 — auto-20261212-330-pigment-from-liver+odia
+### Sun 23 May 2027, 19:00 — auto-20261212-330-pigment-from-liver+odia
 
 _carousel × 3_
 
@@ -10467,7 +10449,7 @@ _carousel × 3_
 
 - Alt text: Myth vs fact carousel: Facial pigmentation is always due to a liver problem. Fact: most comes from melasma, sun, acne marks or friction. (Odia version)
 
-### Mon 24 May 2027, 14:30 — auto-20261212-331-follow-up-visits
+### Mon 24 May 2027, 10:30 — auto-20261212-331-follow-up-visits
 
 _carousel × 5_
 
@@ -10479,7 +10461,7 @@ _carousel × 5_
 
 - Alt text: Five-slide explainer on follow-up visits: checking progress, watching for side effects, not changing treatment yourself and what to bring.
 
-### Mon 24 May 2027, 14:30 — auto-20261212-331-follow-up-visits+odia
+### Mon 24 May 2027, 10:30 — auto-20261212-331-follow-up-visits+odia
 
 _carousel × 5_
 
@@ -10493,7 +10475,7 @@ _carousel × 5_
 
 - Alt text: Five-slide explainer on follow-up visits: checking progress, watching for side effects, not changing treatment yourself and what to bring. (Odia version)
 
-### Mon 24 May 2027, 19:00 — auto-20261212-332-hyaluronic-acid-basics
+### Mon 24 May 2027, 14:30 — auto-20261212-332-hyaluronic-acid-basics
 
 _carousel × 3_
 
@@ -10505,7 +10487,7 @@ _carousel × 3_
 
 - Alt text: Skin tip carousel: Hyaluronic acid hydrates. Photograph of a glass dropper bottle with a drop of serum on a wet stone.
 
-### Mon 24 May 2027, 19:00 — auto-20261212-332-hyaluronic-acid-basics+odia
+### Mon 24 May 2027, 14:30 — auto-20261212-332-hyaluronic-acid-basics+odia
 
 _carousel × 3_
 
@@ -10519,7 +10501,7 @@ _carousel × 3_
 
 - Alt text: Skin tip carousel: Hyaluronic acid hydrates. Photograph of a glass dropper bottle with a drop of serum on a wet stone. (Odia version)
 
-### Tue 25 May 2027, 10:30 — auto-20261212-333-sunglasses-uv
+### Mon 24 May 2027, 19:00 — auto-20261212-333-sunglasses-uv
 
 _carousel × 3_
 
@@ -10531,7 +10513,7 @@ _carousel × 3_
 
 - Alt text: Skin tip carousel: Wear UV-blocking sunglasses. Photograph of wraparound sunglasses on a sunny wooden table.
 
-### Tue 25 May 2027, 10:30 — auto-20261212-333-sunglasses-uv+odia
+### Mon 24 May 2027, 19:00 — auto-20261212-333-sunglasses-uv+odia
 
 _carousel × 3_
 
@@ -10545,7 +10527,7 @@ _carousel × 3_
 
 - Alt text: Skin tip carousel: Wear UV-blocking sunglasses. Photograph of wraparound sunglasses on a sunny wooden table. (Odia version)
 
-### Tue 25 May 2027, 14:30 — auto-20261212-334-premature-greying
+### Tue 25 May 2027, 10:30 — auto-20261212-334-premature-greying
 
 _carousel × 5_
 
@@ -10557,7 +10539,7 @@ _carousel × 5_
 
 - Alt text: Five-slide explainer on premature greying: causes, tests, whether it can be reversed and when to see a dermatologist.
 
-### Tue 25 May 2027, 14:30 — auto-20261212-334-premature-greying+odia
+### Tue 25 May 2027, 10:30 — auto-20261212-334-premature-greying+odia
 
 _carousel × 5_
 
@@ -10571,7 +10553,7 @@ _carousel × 5_
 
 - Alt text: Five-slide explainer on premature greying: causes, tests, whether it can be reversed and when to see a dermatologist. (Odia version)
 
-### Tue 25 May 2027, 19:00 — auto-20261212-335-sea-water-heals
+### Tue 25 May 2027, 14:30 — auto-20261212-335-sea-water-heals
 
 _carousel × 3_
 
@@ -10583,7 +10565,7 @@ _carousel × 3_
 
 - Alt text: Myth vs fact carousel: A dip in sea water cures skin problems. Fact: sea water does not cure eczema, psoriasis or infections.
 
-### Tue 25 May 2027, 19:00 — auto-20261212-335-sea-water-heals+odia
+### Tue 25 May 2027, 14:30 — auto-20261212-335-sea-water-heals+odia
 
 _carousel × 3_
 
@@ -10597,7 +10579,7 @@ _carousel × 3_
 
 - Alt text: Myth vs fact carousel: A dip in sea water cures skin problems. Fact: sea water does not cure eczema, psoriasis or infections. (Odia version)
 
-### Wed 26 May 2027, 10:30 — auto-20261212-336-babies-under-six-months
+### Tue 25 May 2027, 19:00 — auto-20261212-336-babies-under-six-months
 
 _carousel × 3_
 
@@ -10609,7 +10591,7 @@ _carousel × 3_
 
 - Alt text: Skin tip carousel: Shade, not sunscreen, for young babies. Photograph of a baby hat and a muslin cloth on a pram in the shade.
 
-### Wed 26 May 2027, 10:30 — auto-20261212-336-babies-under-six-months+odia
+### Tue 25 May 2027, 19:00 — auto-20261212-336-babies-under-six-months+odia
 
 _carousel × 3_
 
@@ -10623,7 +10605,7 @@ _carousel × 3_
 
 - Alt text: Skin tip carousel: Shade, not sunscreen, for young babies. Photograph of a baby hat and a muslin cloth on a pram in the shade. (Odia version)
 
-### Wed 26 May 2027, 14:30 — auto-20261212-337-fungal-acne
+### Wed 26 May 2027, 10:30 — auto-20261212-337-fungal-acne
 
 _carousel × 5_
 
@@ -10635,7 +10617,7 @@ _carousel × 5_
 
 - Alt text: Five-slide explainer on fungal folliculitis: how it looks, how it differs from acne, treatment and prevention, and when to see a dermatologist.
 
-### Wed 26 May 2027, 14:30 — auto-20261212-337-fungal-acne+odia
+### Wed 26 May 2027, 10:30 — auto-20261212-337-fungal-acne+odia
 
 _carousel × 5_
 
@@ -10649,7 +10631,7 @@ _carousel × 5_
 
 - Alt text: Five-slide explainer on fungal folliculitis: how it looks, how it differs from acne, treatment and prevention, and when to see a dermatologist. (Odia version)
 
-### Wed 26 May 2027, 19:00 — auto-20261212-338-more-foam-cleaner
+### Wed 26 May 2027, 14:30 — auto-20261212-338-more-foam-cleaner
 
 _carousel × 3_
 
@@ -10661,7 +10643,7 @@ _carousel × 3_
 
 - Alt text: Myth vs fact carousel: More foam means better cleaning. Fact: foam does not show how well a product cleans, and very foamy products can be harsher.
 
-### Wed 26 May 2027, 19:00 — auto-20261212-338-more-foam-cleaner+odia
+### Wed 26 May 2027, 14:30 — auto-20261212-338-more-foam-cleaner+odia
 
 _carousel × 3_
 
@@ -10675,7 +10657,7 @@ _carousel × 3_
 
 - Alt text: Myth vs fact carousel: More foam means better cleaning. Fact: foam does not show how well a product cleans, and very foamy products can be harsher. (Odia version)
 
-### Thu 27 May 2027, 10:30 — auto-20261212-339-ears-scalp-sun
+### Wed 26 May 2027, 19:00 — auto-20261212-339-ears-scalp-sun
 
 _carousel × 3_
 
@@ -10687,7 +10669,7 @@ _carousel × 3_
 
 - Alt text: Skin tip carousel: Cover the forgotten spots. Photograph of a straw cap, sandals and a sunscreen tube on a sunny terrace.
 
-### Thu 27 May 2027, 10:30 — auto-20261212-339-ears-scalp-sun+odia
+### Wed 26 May 2027, 19:00 — auto-20261212-339-ears-scalp-sun+odia
 
 _carousel × 3_
 
@@ -10701,7 +10683,7 @@ _carousel × 3_
 
 - Alt text: Skin tip carousel: Cover the forgotten spots. Photograph of a straw cap, sandals and a sunscreen tube on a sunny terrace. (Odia version)
 
-### Thu 27 May 2027, 14:30 — auto-20261212-340-paederus-dermatitis
+### Thu 27 May 2027, 10:30 — auto-20261212-340-paederus-dermatitis
 
 _carousel × 5_
 
@@ -10713,7 +10695,7 @@ _carousel × 5_
 
 - Alt text: Five-slide explainer on blister beetle dermatitis: cause, what to do if one lands on you, prevention and when to see a dermatologist.
 
-### Thu 27 May 2027, 14:30 — auto-20261212-340-paederus-dermatitis+odia
+### Thu 27 May 2027, 10:30 — auto-20261212-340-paederus-dermatitis+odia
 
 _carousel × 5_
 
@@ -10727,7 +10709,7 @@ _carousel × 5_
 
 - Alt text: Five-slide explainer on blister beetle dermatitis: cause, what to do if one lands on you, prevention and when to see a dermatologist. (Odia version)
 
-### Thu 27 May 2027, 19:00 — auto-20261212-341-no-powder-near-face
+### Thu 27 May 2027, 14:30 — auto-20261212-341-no-powder-near-face
 
 _carousel × 3_
 
@@ -10739,7 +10721,7 @@ _carousel × 3_
 
 - Alt text: Skin tip carousel: Keep powder away from the baby's face. Photograph of a soft baby towel and a small powder container.
 
-### Thu 27 May 2027, 19:00 — auto-20261212-341-no-powder-near-face+odia
+### Thu 27 May 2027, 14:30 — auto-20261212-341-no-powder-near-face+odia
 
 _carousel × 3_
 
@@ -10753,7 +10735,7 @@ _carousel × 3_
 
 - Alt text: Skin tip carousel: Keep powder away from the baby's face. Photograph of a soft baby towel and a small powder container. (Odia version)
 
-### Fri 28 May 2027, 10:30 — auto-20261212-342-sweat-rash-allergy
+### Thu 27 May 2027, 19:00 — auto-20261212-342-sweat-rash-allergy
 
 _carousel × 3_
 
@@ -10765,7 +10747,7 @@ _carousel × 3_
 
 - Alt text: Myth vs fact carousel: An itchy summer sweat rash is an allergy. Fact: it is usually prickly heat from blocked sweat ducts.
 
-### Fri 28 May 2027, 10:30 — auto-20261212-342-sweat-rash-allergy+odia
+### Thu 27 May 2027, 19:00 — auto-20261212-342-sweat-rash-allergy+odia
 
 _carousel × 3_
 
@@ -10779,7 +10761,7 @@ _carousel × 3_
 
 - Alt text: Myth vs fact carousel: An itchy summer sweat rash is an allergy. Fact: it is usually prickly heat from blocked sweat ducts. (Odia version)
 
-### Fri 28 May 2027, 14:30 — auto-20261212-343-post-acne-marks
+### Fri 28 May 2027, 10:30 — auto-20261212-343-post-acne-marks
 
 _carousel × 5_
 
@@ -10791,7 +10773,7 @@ _carousel × 5_
 
 - Alt text: Five-slide explainer on dark marks after pimples: marks versus scars, what slows fading, what helps and suitability.
 
-### Fri 28 May 2027, 14:30 — auto-20261212-343-post-acne-marks+odia
+### Fri 28 May 2027, 10:30 — auto-20261212-343-post-acne-marks+odia
 
 _carousel × 5_
 
@@ -10805,7 +10787,7 @@ _carousel × 5_
 
 - Alt text: Five-slide explainer on dark marks after pimples: marks versus scars, what slows fading, what helps and suitability. (Odia version)
 
-### Fri 28 May 2027, 19:00 — auto-20261212-344-swim-rinse-moisturise
+### Fri 28 May 2027, 14:30 — auto-20261212-344-swim-rinse-moisturise
 
 _carousel × 3_
 
@@ -10817,7 +10799,7 @@ _carousel × 3_
 
 - Alt text: Skin tip carousel: Rinse and moisturise after swimming. Photograph of a towel, goggles and a moisturiser bottle by a pool.
 
-### Fri 28 May 2027, 19:00 — auto-20261212-344-swim-rinse-moisturise+odia
+### Fri 28 May 2027, 14:30 — auto-20261212-344-swim-rinse-moisturise+odia
 
 _carousel × 3_
 
@@ -10831,7 +10813,7 @@ _carousel × 3_
 
 - Alt text: Skin tip carousel: Rinse and moisturise after swimming. Photograph of a towel, goggles and a moisturiser bottle by a pool. (Odia version)
 
-### Sat 29 May 2027, 10:30 — auto-20261212-345-skin-tags-cancer
+### Fri 28 May 2027, 19:00 — auto-20261212-345-skin-tags-cancer
 
 _carousel × 3_
 
@@ -10843,7 +10825,7 @@ _carousel × 3_
 
 - Alt text: Myth vs fact carousel: Skin tags can turn into cancer. Fact: skin tags are harmless and do not turn into cancer.
 
-### Sat 29 May 2027, 10:30 — auto-20261212-345-skin-tags-cancer+odia
+### Fri 28 May 2027, 19:00 — auto-20261212-345-skin-tags-cancer+odia
 
 _carousel × 3_
 
@@ -10857,7 +10839,7 @@ _carousel × 3_
 
 - Alt text: Myth vs fact carousel: Skin tags can turn into cancer. Fact: skin tags are harmless and do not turn into cancer. (Odia version)
 
-### Sat 29 May 2027, 14:30 — auto-20261212-346-questions-before-procedure
+### Sat 29 May 2027, 10:30 — auto-20261212-346-questions-before-procedure
 
 _carousel × 5_
 
@@ -10869,7 +10851,7 @@ _carousel × 5_
 
 - Alt text: Five-slide explainer on questions to ask before a skin procedure: what and who, sessions and downtime, cost and choices, and suitability.
 
-### Sat 29 May 2027, 14:30 — auto-20261212-346-questions-before-procedure+odia
+### Sat 29 May 2027, 10:30 — auto-20261212-346-questions-before-procedure+odia
 
 _carousel × 5_
 
@@ -10883,7 +10865,7 @@ _carousel × 5_
 
 - Alt text: Five-slide explainer on questions to ask before a skin procedure: what and who, sessions and downtime, cost and choices, and suitability. (Odia version)
 
-### Sat 29 May 2027, 19:00 — auto-20261212-347-lip-spf
+### Sat 29 May 2027, 14:30 — auto-20261212-347-lip-spf
 
 _carousel × 3_
 
@@ -10895,7 +10877,7 @@ _carousel × 3_
 
 - Alt text: Skin tip carousel: Use a lip balm with SPF. Photograph of a lip balm and sunglasses in sunlight.
 
-### Sat 29 May 2027, 19:00 — auto-20261212-347-lip-spf+odia
+### Sat 29 May 2027, 14:30 — auto-20261212-347-lip-spf+odia
 
 _carousel × 3_
 
@@ -10909,7 +10891,7 @@ _carousel × 3_
 
 - Alt text: Skin tip carousel: Use a lip balm with SPF. Photograph of a lip balm and sunglasses in sunlight. (Odia version)
 
-### Sun 30 May 2027, 10:30 — auto-20261212-348-festival-outdoor-sun
+### Sat 29 May 2027, 19:00 — auto-20261212-348-festival-outdoor-sun
 
 _carousel × 3_
 
@@ -10921,7 +10903,7 @@ _carousel × 3_
 
 - Alt text: Skin tip carousel: Protect your skin at outdoor festivals. Photograph of an umbrella, cap, water bottle and sunscreen.
 
-### Sun 30 May 2027, 10:30 — auto-20261212-348-festival-outdoor-sun+odia
+### Sat 29 May 2027, 19:00 — auto-20261212-348-festival-outdoor-sun+odia
 
 _carousel × 3_
 
@@ -10935,7 +10917,7 @@ _carousel × 3_
 
 - Alt text: Skin tip carousel: Protect your skin at outdoor festivals. Photograph of an umbrella, cap, water bottle and sunscreen. (Odia version)
 
-### Sun 30 May 2027, 14:30 — auto-20261212-349-miliaria-babies
+### Sun 30 May 2027, 10:30 — auto-20261212-349-miliaria-babies
 
 _carousel × 5_
 
@@ -10947,7 +10929,7 @@ _carousel × 5_
 
 - Alt text: Five-slide explainer on prickly heat in babies: what it is, keeping the baby cool, what to avoid and when to see a doctor.
 
-### Sun 30 May 2027, 14:30 — auto-20261212-349-miliaria-babies+odia
+### Sun 30 May 2027, 10:30 — auto-20261212-349-miliaria-babies+odia
 
 _carousel × 5_
 
@@ -10961,7 +10943,7 @@ _carousel × 5_
 
 - Alt text: Five-slide explainer on prickly heat in babies: what it is, keeping the baby cool, what to avoid and when to see a doctor. (Odia version)
 
-### Sun 30 May 2027, 19:00 — auto-20261212-350-tea-tree-cures
+### Sun 30 May 2027, 14:30 — auto-20261212-350-tea-tree-cures
 
 _carousel × 3_
 
@@ -10973,7 +10955,7 @@ _carousel × 3_
 
 - Alt text: Myth vs fact carousel: Tea tree oil cures all skin problems. Fact: it may help mild acne in formulated products but is not a cure-all.
 
-### Sun 30 May 2027, 19:00 — auto-20261212-350-tea-tree-cures+odia
+### Sun 30 May 2027, 14:30 — auto-20261212-350-tea-tree-cures+odia
 
 _carousel × 3_
 
@@ -10987,7 +10969,7 @@ _carousel × 3_
 
 - Alt text: Myth vs fact carousel: Tea tree oil cures all skin problems. Fact: it may help mild acne in formulated products but is not a cure-all. (Odia version)
 
-### Mon 31 May 2027, 10:30 — auto-20261212-351-prescribed-cream-face-only
+### Sun 30 May 2027, 19:00 — auto-20261212-351-prescribed-cream-face-only
 
 _carousel × 3_
 
@@ -10999,7 +10981,7 @@ _carousel × 3_
 
 - Alt text: Skin tip carousel: Use steroid cream only as advised. Photograph of a plain ointment tube on a table.
 
-### Mon 31 May 2027, 10:30 — auto-20261212-351-prescribed-cream-face-only+odia
+### Sun 30 May 2027, 19:00 — auto-20261212-351-prescribed-cream-face-only+odia
 
 _carousel × 3_
 
@@ -11013,7 +10995,7 @@ _carousel × 3_
 
 - Alt text: Skin tip carousel: Use steroid cream only as advised. Photograph of a plain ointment tube on a table. (Odia version)
 
-### Mon 31 May 2027, 14:30 — auto-20261212-352-diabetic-foot-care
+### Mon 31 May 2027, 10:30 — auto-20261212-352-diabetic-foot-care
 
 _carousel × 5_
 
@@ -11025,7 +11007,7 @@ _carousel × 5_
 
 - Alt text: Five-slide explainer on diabetic foot care: daily checks, washing and moisturising, protecting the feet and when to see a doctor.
 
-### Mon 31 May 2027, 14:30 — auto-20261212-352-diabetic-foot-care+odia
+### Mon 31 May 2027, 10:30 — auto-20261212-352-diabetic-foot-care+odia
 
 _carousel × 5_
 
@@ -11039,7 +11021,7 @@ _carousel × 5_
 
 - Alt text: Five-slide explainer on diabetic foot care: daily checks, washing and moisturising, protecting the feet and when to see a doctor. (Odia version)
 
-### Mon 31 May 2027, 19:00 — auto-20261212-353-baby-acne-creams
+### Mon 31 May 2027, 14:30 — auto-20261212-353-baby-acne-creams
 
 _carousel × 3_
 
@@ -11051,7 +11033,7 @@ _carousel × 3_
 
 - Alt text: Myth vs fact carousel: Baby acne needs creams to clear. Fact: it usually clears on its own with gentle washing.
 
-### Mon 31 May 2027, 19:00 — auto-20261212-353-baby-acne-creams+odia
+### Mon 31 May 2027, 14:30 — auto-20261212-353-baby-acne-creams+odia
 
 _carousel × 3_
 
@@ -11065,7 +11047,7 @@ _carousel × 3_
 
 - Alt text: Myth vs fact carousel: Baby acne needs creams to clear. Fact: it usually clears on its own with gentle washing. (Odia version)
 
-### Tue 01 Jun 2027, 10:30 — auto-20261212-354-hands-off-chin
+### Mon 31 May 2027, 19:00 — auto-20261212-354-hands-off-chin
 
 _carousel × 3_
 
@@ -11077,7 +11059,7 @@ _carousel × 3_
 
 - Alt text: Skin tip carousel: Keep your hands off your face. Photograph of a study desk with a notebook and phone.
 
-### Tue 01 Jun 2027, 10:30 — auto-20261212-354-hands-off-chin+odia
+### Mon 31 May 2027, 19:00 — auto-20261212-354-hands-off-chin+odia
 
 _carousel × 3_
 
@@ -11091,7 +11073,7 @@ _carousel × 3_
 
 - Alt text: Skin tip carousel: Keep your hands off your face. Photograph of a study desk with a notebook and phone. (Odia version)
 
-### Tue 01 Jun 2027, 14:30 — auto-20261212-355-allergy-patch-testing
+### Tue 01 Jun 2027, 10:30 — auto-20261212-355-allergy-patch-testing
 
 _carousel × 5_
 
@@ -11103,7 +11085,7 @@ _carousel × 5_
 
 - Alt text: Five-slide explainer on allergy patch testing: who may need it, how it is done, care during the test and suitability.
 
-### Tue 01 Jun 2027, 14:30 — auto-20261212-355-allergy-patch-testing+odia
+### Tue 01 Jun 2027, 10:30 — auto-20261212-355-allergy-patch-testing+odia
 
 _carousel × 5_
 
@@ -11117,7 +11099,7 @@ _carousel × 5_
 
 - Alt text: Five-slide explainer on allergy patch testing: who may need it, how it is done, care during the test and suitability. (Odia version)
 
-### Tue 01 Jun 2027, 19:00 — auto-20261212-356-vitamin-e-scars
+### Tue 01 Jun 2027, 14:30 — auto-20261212-356-vitamin-e-scars
 
 _carousel × 3_
 
@@ -11129,7 +11111,7 @@ _carousel × 3_
 
 - Alt text: Myth vs fact carousel: Vitamin E oil makes scars fade. Fact: studies have not shown a clear benefit, and it can cause allergy.
 
-### Tue 01 Jun 2027, 19:00 — auto-20261212-356-vitamin-e-scars+odia
+### Tue 01 Jun 2027, 14:30 — auto-20261212-356-vitamin-e-scars+odia
 
 _carousel × 3_
 
@@ -11143,7 +11125,7 @@ _carousel × 3_
 
 - Alt text: Myth vs fact carousel: Vitamin E oil makes scars fade. Fact: studies have not shown a clear benefit, and it can cause allergy. (Odia version)
 
-### Wed 02 Jun 2027, 10:30 — auto-20261212-357-breastfeeding-nipple-care
+### Tue 01 Jun 2027, 19:00 — auto-20261212-357-breastfeeding-nipple-care
 
 _carousel × 3_
 
@@ -11155,7 +11137,7 @@ _carousel × 3_
 
 - Alt text: Skin tip carousel: Get the breastfeeding latch checked. Photograph of a nursing pillow and muslin cloth on an armchair.
 
-### Wed 02 Jun 2027, 10:30 — auto-20261212-357-breastfeeding-nipple-care+odia
+### Tue 01 Jun 2027, 19:00 — auto-20261212-357-breastfeeding-nipple-care+odia
 
 _carousel × 3_
 
@@ -11169,7 +11151,7 @@ _carousel × 3_
 
 - Alt text: Skin tip carousel: Get the breastfeeding latch checked. Photograph of a nursing pillow and muslin cloth on an armchair. (Odia version)
 
-### Wed 02 Jun 2027, 14:30 — auto-20261212-358-psoriatic-arthritis
+### Wed 02 Jun 2027, 10:30 — auto-20261212-358-psoriatic-arthritis
 
 _carousel × 5_
 
@@ -11181,7 +11163,7 @@ _carousel × 5_
 
 - Alt text: Five-slide explainer on psoriasis and joint pain: the link, signs to notice, nail clues and when to tell your dermatologist.
 
-### Wed 02 Jun 2027, 14:30 — auto-20261212-358-psoriatic-arthritis+odia
+### Wed 02 Jun 2027, 10:30 — auto-20261212-358-psoriatic-arthritis+odia
 
 _carousel × 5_
 
@@ -11195,7 +11177,7 @@ _carousel × 5_
 
 - Alt text: Five-slide explainer on psoriasis and joint pain: the link, signs to notice, nail clues and when to tell your dermatologist. (Odia version)
 
-### Wed 02 Jun 2027, 19:00 — auto-20261212-359-threading-hygiene
+### Wed 02 Jun 2027, 14:30 — auto-20261212-359-threading-hygiene
 
 _carousel × 3_
 
@@ -11207,7 +11189,7 @@ _carousel × 3_
 
 - Alt text: Skin tip carousel: Insist on fresh thread and clean tools. Photograph of a thread spool, tweezers and towel on a tray.
 
-### Wed 02 Jun 2027, 19:00 — auto-20261212-359-threading-hygiene+odia
+### Wed 02 Jun 2027, 14:30 — auto-20261212-359-threading-hygiene+odia
 
 _carousel × 3_
 
@@ -11221,7 +11203,7 @@ _carousel × 3_
 
 - Alt text: Skin tip carousel: Insist on fresh thread and clean tools. Photograph of a thread spool, tweezers and towel on a tray. (Odia version)
 
-### Thu 03 Jun 2027, 10:30 — auto-20261212-360-antibiotics-for-every-rash
+### Wed 02 Jun 2027, 19:00 — auto-20261212-360-antibiotics-for-every-rash
 
 _carousel × 3_
 
@@ -11233,7 +11215,7 @@ _carousel × 3_
 
 - Alt text: Myth vs fact carousel: Every skin rash needs an antibiotic. Fact: most rashes are not bacterial infections and do not need antibiotics.
 
-### Thu 03 Jun 2027, 10:30 — auto-20261212-360-antibiotics-for-every-rash+odia
+### Wed 02 Jun 2027, 19:00 — auto-20261212-360-antibiotics-for-every-rash+odia
 
 _carousel × 3_
 
@@ -11247,7 +11229,7 @@ _carousel × 3_
 
 - Alt text: Myth vs fact carousel: Every skin rash needs an antibiotic. Fact: most rashes are not bacterial infections and do not need antibiotics. (Odia version)
 
-### Thu 03 Jun 2027, 14:30 — auto-20261212-361-microneedling-explained
+### Thu 03 Jun 2027, 10:30 — auto-20261212-361-microneedling-explained
 
 _carousel × 5_
 
@@ -11259,7 +11241,7 @@ _carousel × 5_
 
 - Alt text: Five-slide explainer on microneedling: what it is, what it may help, what to expect and suitability.
 
-### Thu 03 Jun 2027, 14:30 — auto-20261212-361-microneedling-explained+odia
+### Thu 03 Jun 2027, 10:30 — auto-20261212-361-microneedling-explained+odia
 
 _carousel × 5_
 
@@ -11273,7 +11255,7 @@ _carousel × 5_
 
 - Alt text: Five-slide explainer on microneedling: what it is, what it may help, what to expect and suitability. (Odia version)
 
-### Thu 03 Jun 2027, 19:00 — auto-20261212-362-dont-share-cosmetics
+### Thu 03 Jun 2027, 14:30 — auto-20261212-362-dont-share-cosmetics
 
 _carousel × 3_
 
@@ -11285,7 +11267,7 @@ _carousel × 3_
 
 - Alt text: Skin tip carousel: Don't share make-up and lip products. Photograph of lipsticks, an eye pencil and a brush in a pouch.
 
-### Thu 03 Jun 2027, 19:00 — auto-20261212-362-dont-share-cosmetics+odia
+### Thu 03 Jun 2027, 14:30 — auto-20261212-362-dont-share-cosmetics+odia
 
 _carousel × 3_
 
@@ -11299,7 +11281,7 @@ _carousel × 3_
 
 - Alt text: Skin tip carousel: Don't share make-up and lip products. Photograph of lipsticks, an eye pencil and a brush in a pouch. (Odia version)
 
-### Fri 04 Jun 2027, 10:30 — auto-20261212-363-corn-has-root
+### Thu 03 Jun 2027, 19:00 — auto-20261212-363-corn-has-root
 
 _carousel × 3_
 
@@ -11311,7 +11293,7 @@ _carousel × 3_
 
 - Alt text: Myth vs fact carousel: A corn has a root that must be dug out. Fact: a corn has a hard core from pressure, not a root.
 
-### Fri 04 Jun 2027, 10:30 — auto-20261212-363-corn-has-root+odia
+### Thu 03 Jun 2027, 19:00 — auto-20261212-363-corn-has-root+odia
 
 _carousel × 3_
 
@@ -11325,7 +11307,7 @@ _carousel × 3_
 
 - Alt text: Myth vs fact carousel: A corn has a root that must be dug out. Fact: a corn has a hard core from pressure, not a root. (Odia version)
 
-### Fri 04 Jun 2027, 14:30 — auto-20261212-364-dermoscopy
+### Fri 04 Jun 2027, 10:30 — auto-20261212-364-dermoscopy
 
 _carousel × 5_
 
@@ -11337,7 +11319,7 @@ _carousel × 5_
 
 - Alt text: Five-slide explainer on dermoscopy: what it is, what it checks, whether it hurts and when to see a dermatologist.
 
-### Fri 04 Jun 2027, 14:30 — auto-20261212-364-dermoscopy+odia
+### Fri 04 Jun 2027, 10:30 — auto-20261212-364-dermoscopy+odia
 
 _carousel × 5_
 
@@ -11351,7 +11333,7 @@ _carousel × 5_
 
 - Alt text: Five-slide explainer on dermoscopy: what it is, what it checks, whether it hurts and when to see a dermatologist. (Odia version)
 
-### Fri 04 Jun 2027, 19:00 — auto-20261212-365-wedding-no-new-treatment
+### Fri 04 Jun 2027, 14:30 — auto-20261212-365-wedding-no-new-treatment
 
 _carousel × 3_
 
@@ -11363,7 +11345,7 @@ _carousel × 3_
 
 - Alt text: Skin tip carousel: No new treatments right before an event. Photograph of a folded saree, flowers and bangles.
 
-### Fri 04 Jun 2027, 19:00 — auto-20261212-365-wedding-no-new-treatment+odia
+### Fri 04 Jun 2027, 14:30 — auto-20261212-365-wedding-no-new-treatment+odia
 
 _carousel × 3_
 
@@ -11377,7 +11359,7 @@ _carousel × 3_
 
 - Alt text: Skin tip carousel: No new treatments right before an event. Photograph of a folded saree, flowers and bangles. (Odia version)
 
-### Sat 05 Jun 2027, 10:30 — auto-20261212-366-ac-dry-skin
+### Fri 04 Jun 2027, 19:00 — auto-20261212-366-ac-dry-skin
 
 _carousel × 3_
 
@@ -11389,7 +11371,7 @@ _carousel × 3_
 
 - Alt text: Skin tip carousel: Moisturise even in summer AC. Photograph of a moisturiser jar and water on a desk under an air conditioner.
 
-### Sat 05 Jun 2027, 10:30 — auto-20261212-366-ac-dry-skin+odia
+### Fri 04 Jun 2027, 19:00 — auto-20261212-366-ac-dry-skin+odia
 
 _carousel × 3_
 
@@ -11403,7 +11385,7 @@ _carousel × 3_
 
 - Alt text: Skin tip carousel: Moisturise even in summer AC. Photograph of a moisturiser jar and water on a desk under an air conditioner. (Odia version)
 
-### Sat 05 Jun 2027, 14:30 — auto-20261212-367-dpn-dark-bumps
+### Sat 05 Jun 2027, 10:30 — auto-20261212-367-dpn-dark-bumps
 
 _carousel × 5_
 
@@ -11415,7 +11397,7 @@ _carousel × 5_
 
 - Alt text: Five-slide explainer on small dark bumps on the cheeks: what they are, whether they are harmful, removal and suitability.
 
-### Sat 05 Jun 2027, 14:30 — auto-20261212-367-dpn-dark-bumps+odia
+### Sat 05 Jun 2027, 10:30 — auto-20261212-367-dpn-dark-bumps+odia
 
 _carousel × 5_
 
@@ -11429,7 +11411,7 @@ _carousel × 5_
 
 - Alt text: Five-slide explainer on small dark bumps on the cheeks: what they are, whether they are harmful, removal and suitability. (Odia version)
 
-### Sat 05 Jun 2027, 19:00 — auto-20261212-368-hair-transplant-no-meds
+### Sat 05 Jun 2027, 14:30 — auto-20261212-368-hair-transplant-no-meds
 
 _carousel × 3_
 
@@ -11441,7 +11423,7 @@ _carousel × 3_
 
 - Alt text: Myth vs fact carousel: After a hair transplant, you no longer need medicines. Fact: native hair can keep thinning, so treatment is often continued.
 
-### Sat 05 Jun 2027, 19:00 — auto-20261212-368-hair-transplant-no-meds+odia
+### Sat 05 Jun 2027, 14:30 — auto-20261212-368-hair-transplant-no-meds+odia
 
 _carousel × 3_
 
@@ -11455,7 +11437,7 @@ _carousel × 3_
 
 - Alt text: Myth vs fact carousel: After a hair transplant, you no longer need medicines. Fact: native hair can keep thinning, so treatment is often continued. (Odia version)
 
-### Sun 06 Jun 2027, 10:30 — auto-20261212-369-cold-compress-itch
+### Sat 05 Jun 2027, 19:00 — auto-20261212-369-cold-compress-itch
 
 _carousel × 3_
 
@@ -11467,7 +11449,7 @@ _carousel × 3_
 
 - Alt text: Skin tip carousel: A cool compress calms itching. Photograph of a folded cloth in a bowl of cool water.
 
-### Sun 06 Jun 2027, 10:30 — auto-20261212-369-cold-compress-itch+odia
+### Sat 05 Jun 2027, 19:00 — auto-20261212-369-cold-compress-itch+odia
 
 _carousel × 3_
 
@@ -11481,7 +11463,7 @@ _carousel × 3_
 
 - Alt text: Skin tip carousel: A cool compress calms itching. Photograph of a folded cloth in a bowl of cool water. (Odia version)
 
-### Sun 06 Jun 2027, 14:30 — auto-20261212-370-azelaic-acid
+### Sun 06 Jun 2027, 10:30 — auto-20261212-370-azelaic-acid
 
 _carousel × 5_
 
@@ -11493,7 +11475,7 @@ _carousel × 5_
 
 - Alt text: Five-slide explainer on azelaic acid: what it can help, how gentle it is, how to use it and suitability.
 
-### Sun 06 Jun 2027, 14:30 — auto-20261212-370-azelaic-acid+odia
+### Sun 06 Jun 2027, 10:30 — auto-20261212-370-azelaic-acid+odia
 
 _carousel × 5_
 
@@ -11507,7 +11489,7 @@ _carousel × 5_
 
 - Alt text: Five-slide explainer on azelaic acid: what it can help, how gentle it is, how to use it and suitability. (Odia version)
 
-### Sun 06 Jun 2027, 19:00 — auto-20261212-371-kids-dont-get-acne
+### Sun 06 Jun 2027, 14:30 — auto-20261212-371-kids-dont-get-acne
 
 _carousel × 3_
 
@@ -11519,7 +11501,7 @@ _carousel × 3_
 
 - Alt text: Myth vs fact carousel: Children never get acne. Fact: acne can start as early as 8 to 10 years.
 
-### Sun 06 Jun 2027, 19:00 — auto-20261212-371-kids-dont-get-acne+odia
+### Sun 06 Jun 2027, 14:30 — auto-20261212-371-kids-dont-get-acne+odia
 
 _carousel × 3_
 
@@ -11533,7 +11515,7 @@ _carousel × 3_
 
 - Alt text: Myth vs fact carousel: Children never get acne. Fact: acne can start as early as 8 to 10 years. (Odia version)
 
-### Mon 07 Jun 2027, 10:30 — auto-20261212-372-blot-dont-wipe-sweat
+### Sun 06 Jun 2027, 19:00 — auto-20261212-372-blot-dont-wipe-sweat
 
 _carousel × 3_
 
@@ -11545,7 +11527,7 @@ _carousel × 3_
 
 - Alt text: Skin tip carousel: Blot sweat, don't rub it. Photograph of a folded cotton handkerchief.
 
-### Mon 07 Jun 2027, 10:30 — auto-20261212-372-blot-dont-wipe-sweat+odia
+### Sun 06 Jun 2027, 19:00 — auto-20261212-372-blot-dont-wipe-sweat+odia
 
 _carousel × 3_
 
@@ -11559,7 +11541,7 @@ _carousel × 3_
 
 - Alt text: Skin tip carousel: Blot sweat, don't rub it. Photograph of a folded cotton handkerchief. (Odia version)
 
-### Mon 07 Jun 2027, 14:30 — auto-20261212-373-athletes-foot
+### Mon 07 Jun 2027, 10:30 — auto-20261212-373-athletes-foot
 
 _carousel × 5_
 
@@ -11571,7 +11553,7 @@ _carousel × 5_
 
 - Alt text: Five-slide explainer on athlete's foot: what it is, who gets it, what helps and when to see a doctor.
 
-### Mon 07 Jun 2027, 14:30 — auto-20261212-373-athletes-foot+odia
+### Mon 07 Jun 2027, 10:30 — auto-20261212-373-athletes-foot+odia
 
 _carousel × 5_
 
@@ -11585,7 +11567,7 @@ _carousel × 5_
 
 - Alt text: Five-slide explainer on athlete's foot: what it is, who gets it, what helps and when to see a doctor. (Odia version)
 
-### Mon 07 Jun 2027, 19:00 — auto-20261212-374-scalp-sunburn
+### Mon 07 Jun 2027, 14:30 — auto-20261212-374-scalp-sunburn
 
 _carousel × 3_
 
@@ -11597,7 +11579,7 @@ _carousel × 3_
 
 - Alt text: Skin tip carousel: Cover your scalp in strong sun. Photograph of a cotton hat and umbrella on a sunny bench.
 
-### Mon 07 Jun 2027, 19:00 — auto-20261212-374-scalp-sunburn+odia
+### Mon 07 Jun 2027, 14:30 — auto-20261212-374-scalp-sunburn+odia
 
 _carousel × 3_
 
@@ -11611,7 +11593,7 @@ _carousel × 3_
 
 - Alt text: Skin tip carousel: Cover your scalp in strong sun. Photograph of a cotton hat and umbrella on a sunny bench. (Odia version)
 
-### Tue 08 Jun 2027, 10:30 — auto-20261212-375-mango-causes-boils
+### Mon 07 Jun 2027, 19:00 — auto-20261212-375-mango-causes-boils
 
 _carousel × 3_
 
@@ -11623,7 +11605,7 @@ _carousel × 3_
 
 - Alt text: Myth vs fact carousel: Eating mangoes or 'heaty' foods causes boils. Fact: boils are bacterial infections of hair follicles.
 
-### Tue 08 Jun 2027, 10:30 — auto-20261212-375-mango-causes-boils+odia
+### Mon 07 Jun 2027, 19:00 — auto-20261212-375-mango-causes-boils+odia
 
 _carousel × 3_
 
@@ -11637,7 +11619,7 @@ _carousel × 3_
 
 - Alt text: Myth vs fact carousel: Eating mangoes or 'heaty' foods causes boils. Fact: boils are bacterial infections of hair follicles. (Odia version)
 
-### Tue 08 Jun 2027, 14:30 — auto-20261212-376-earlobe-repair
+### Tue 08 Jun 2027, 10:30 — auto-20261212-376-earlobe-repair
 
 _carousel × 5_
 
@@ -11649,7 +11631,7 @@ _carousel × 5_
 
 - Alt text: Five-slide explainer on torn earlobe repair: why it happens, how it is repaired, wearing earrings again and suitability.
 
-### Tue 08 Jun 2027, 14:30 — auto-20261212-376-earlobe-repair+odia
+### Tue 08 Jun 2027, 10:30 — auto-20261212-376-earlobe-repair+odia
 
 _carousel × 5_
 
@@ -11663,7 +11645,7 @@ _carousel × 5_
 
 - Alt text: Five-slide explainer on torn earlobe repair: why it happens, how it is repaired, wearing earrings again and suitability. (Odia version)
 
-### Tue 08 Jun 2027, 19:00 — auto-20261212-377-benzoyl-peroxide-fabric
+### Tue 08 Jun 2027, 14:30 — auto-20261212-377-benzoyl-peroxide-fabric
 
 _carousel × 3_
 
@@ -11675,7 +11657,7 @@ _carousel × 3_
 
 - Alt text: Skin tip carousel: Benzoyl peroxide bleaches fabric. Photograph of white towels stacked beside a coloured pillow cover.
 
-### Tue 08 Jun 2027, 19:00 — auto-20261212-377-benzoyl-peroxide-fabric+odia
+### Tue 08 Jun 2027, 14:30 — auto-20261212-377-benzoyl-peroxide-fabric+odia
 
 _carousel × 3_
 
@@ -11689,7 +11671,7 @@ _carousel × 3_
 
 - Alt text: Skin tip carousel: Benzoyl peroxide bleaches fabric. Photograph of white towels stacked beside a coloured pillow cover. (Odia version)
 
-### Wed 09 Jun 2027, 10:30 — auto-20261212-378-antiseptic-bath-water
+### Tue 08 Jun 2027, 19:00 — auto-20261212-378-antiseptic-bath-water
 
 _carousel × 3_
 
@@ -11701,7 +11683,7 @@ _carousel × 3_
 
 - Alt text: Myth vs fact carousel: Adding antiseptic liquid to bath water every day is healthier. Fact: it can dry and irritate the skin; plain water and a mild cleanser are enough.
 
-### Wed 09 Jun 2027, 10:30 — auto-20261212-378-antiseptic-bath-water+odia
+### Tue 08 Jun 2027, 19:00 — auto-20261212-378-antiseptic-bath-water+odia
 
 _carousel × 3_
 
@@ -11715,7 +11697,7 @@ _carousel × 3_
 
 - Alt text: Myth vs fact carousel: Adding antiseptic liquid to bath water every day is healthier. Fact: it can dry and irritate the skin; plain water and a mild cleanser are enough. (Odia version)
 
-### Wed 09 Jun 2027, 14:30 — auto-20261212-379-keloids
+### Wed 09 Jun 2027, 10:30 — auto-20261212-379-keloids
 
 _carousel × 5_
 
@@ -11727,7 +11709,7 @@ _carousel × 5_
 
 - Alt text: Five-slide explainer on keloids: what they are, where they appear, how they are treated and suitability.
 
-### Wed 09 Jun 2027, 14:30 — auto-20261212-379-keloids+odia
+### Wed 09 Jun 2027, 10:30 — auto-20261212-379-keloids+odia
 
 _carousel × 5_
 
@@ -11741,7 +11723,7 @@ _carousel × 5_
 
 - Alt text: Five-slide explainer on keloids: what they are, where they appear, how they are treated and suitability. (Odia version)
 
-### Wed 09 Jun 2027, 19:00 — auto-20261212-380-dry-clothes-fully
+### Wed 09 Jun 2027, 14:30 — auto-20261212-380-dry-clothes-fully
 
 _carousel × 3_
 
@@ -11753,7 +11735,7 @@ _carousel × 3_
 
 - Alt text: Skin tip carousel: Wear clothes only when fully dry. Photograph of cotton clothes drying in the sun.
 
-### Wed 09 Jun 2027, 19:00 — auto-20261212-380-dry-clothes-fully+odia
+### Wed 09 Jun 2027, 14:30 — auto-20261212-380-dry-clothes-fully+odia
 
 _carousel × 3_
 
@@ -11767,7 +11749,7 @@ _carousel × 3_
 
 - Alt text: Skin tip carousel: Wear clothes only when fully dry. Photograph of cotton clothes drying in the sun. (Odia version)
 
-### Thu 10 Jun 2027, 10:30 — auto-20261212-381-makeup-for-acne-skin
+### Wed 09 Jun 2027, 19:00 — auto-20261212-381-makeup-for-acne-skin
 
 _carousel × 3_
 
@@ -11779,7 +11761,7 @@ _carousel × 3_
 
 - Alt text: Skin tip carousel: Pick oil-free, non-comedogenic make-up. Photograph of make-up compacts and clean brushes on a dressing table.
 
-### Thu 10 Jun 2027, 10:30 — auto-20261212-381-makeup-for-acne-skin+odia
+### Wed 09 Jun 2027, 19:00 — auto-20261212-381-makeup-for-acne-skin+odia
 
 _carousel × 3_
 
@@ -11793,7 +11775,7 @@ _carousel × 3_
 
 - Alt text: Skin tip carousel: Pick oil-free, non-comedogenic make-up. Photograph of make-up compacts and clean brushes on a dressing table. (Odia version)
 
-### Thu 10 Jun 2027, 14:30 — auto-20261212-382-sun-spots-lentigines
+### Thu 10 Jun 2027, 10:30 — auto-20261212-382-sun-spots-lentigines
 
 _carousel × 5_
 
@@ -11805,7 +11787,7 @@ _carousel × 5_
 
 - Alt text: Five-slide explainer on flat brown sun spots: what they are, checking first, lightening options and suitability.
 
-### Thu 10 Jun 2027, 14:30 — auto-20261212-382-sun-spots-lentigines+odia
+### Thu 10 Jun 2027, 10:30 — auto-20261212-382-sun-spots-lentigines+odia
 
 _carousel × 5_
 
@@ -11819,7 +11801,7 @@ _carousel × 5_
 
 - Alt text: Five-slide explainer on flat brown sun spots: what they are, checking first, lightening options and suitability. (Odia version)
 
-### Thu 10 Jun 2027, 19:00 — auto-20261212-383-tan-protects
+### Thu 10 Jun 2027, 14:30 — auto-20261212-383-tan-protects
 
 _carousel × 3_
 
@@ -11831,7 +11813,7 @@ _carousel × 3_
 
 - Alt text: Myth vs fact carousel: A tan protects your skin from the sun. Fact: a tan is the skin's response to UV damage and protects very little.
 
-### Thu 10 Jun 2027, 19:00 — auto-20261212-383-tan-protects+odia
+### Thu 10 Jun 2027, 14:30 — auto-20261212-383-tan-protects+odia
 
 _carousel × 3_
 
@@ -11845,7 +11827,7 @@ _carousel × 3_
 
 - Alt text: Myth vs fact carousel: A tan protects your skin from the sun. Fact: a tan is the skin's response to UV damage and protects very little. (Odia version)
 
-### Fri 11 Jun 2027, 10:30 — auto-20261212-384-cotton-for-eczema
+### Thu 10 Jun 2027, 19:00 — auto-20261212-384-cotton-for-eczema
 
 _carousel × 3_
 
@@ -11857,7 +11839,7 @@ _carousel × 3_
 
 - Alt text: Skin tip carousel: Wear loose, soft cotton. Photograph of a folded white cotton kurta and a moisturiser jar.
 
-### Fri 11 Jun 2027, 10:30 — auto-20261212-384-cotton-for-eczema+odia
+### Thu 10 Jun 2027, 19:00 — auto-20261212-384-cotton-for-eczema+odia
 
 _carousel × 3_
 
@@ -11871,7 +11853,7 @@ _carousel × 3_
 
 - Alt text: Skin tip carousel: Wear loose, soft cotton. Photograph of a folded white cotton kurta and a moisturiser jar. (Odia version)
 
-### Fri 11 Jun 2027, 14:30 — auto-20261212-385-hydroquinone-caution
+### Fri 11 Jun 2027, 10:30 — auto-20261212-385-hydroquinone-caution
 
 _carousel × 5_
 
@@ -11883,7 +11865,7 @@ _carousel × 5_
 
 - Alt text: Five-slide explainer on hydroquinone: what it is, risks of long use, shop creams and safe use.
 
-### Fri 11 Jun 2027, 14:30 — auto-20261212-385-hydroquinone-caution+odia
+### Fri 11 Jun 2027, 10:30 — auto-20261212-385-hydroquinone-caution+odia
 
 _carousel × 5_
 
@@ -11897,7 +11879,7 @@ _carousel × 5_
 
 - Alt text: Five-slide explainer on hydroquinone: what it is, risks of long use, shop creams and safe use. (Odia version)
 
-### Fri 11 Jun 2027, 19:00 — auto-20261212-386-scars-fade-alone-keloid
+### Fri 11 Jun 2027, 14:30 — auto-20261212-386-scars-fade-alone-keloid
 
 _carousel × 3_
 
@@ -11909,7 +11891,7 @@ _carousel × 3_
 
 - Alt text: Myth vs fact carousel: A keloid will shrink and disappear on its own. Fact: keloids rarely shrink by themselves, and early treatment works better.
 
-### Fri 11 Jun 2027, 19:00 — auto-20261212-386-scars-fade-alone-keloid+odia
+### Fri 11 Jun 2027, 14:30 — auto-20261212-386-scars-fade-alone-keloid+odia
 
 _carousel × 3_
 
@@ -11923,7 +11905,7 @@ _carousel × 3_
 
 - Alt text: Myth vs fact carousel: A keloid will shrink and disappear on its own. Fact: keloids rarely shrink by themselves, and early treatment works better. (Odia version)
 
-### Sat 12 Jun 2027, 10:30 — auto-20261212-387-smoking-psoriasis
+### Fri 11 Jun 2027, 19:00 — auto-20261212-387-smoking-psoriasis
 
 _carousel × 3_
 
@@ -11935,7 +11917,7 @@ _carousel × 3_
 
 - Alt text: Skin tip carousel: Quitting smoking helps psoriasis. Photograph of a snapped cigarette beside a green apple and a glass of water.
 
-### Sat 12 Jun 2027, 10:30 — auto-20261212-387-smoking-psoriasis+odia
+### Fri 11 Jun 2027, 19:00 — auto-20261212-387-smoking-psoriasis+odia
 
 _carousel × 3_
 
@@ -11949,7 +11931,7 @@ _carousel × 3_
 
 - Alt text: Skin tip carousel: Quitting smoking helps psoriasis. Photograph of a snapped cigarette beside a green apple and a glass of water. (Odia version)
 
-### Sat 12 Jun 2027, 14:30 — auto-20261212-388-head-lice-treatment
+### Sat 12 Jun 2027, 10:30 — auto-20261212-388-head-lice-treatment
 
 _carousel × 5_
 
@@ -11961,7 +11943,7 @@ _carousel × 5_
 
 - Alt text: Five-slide explainer on head lice treatment: using the lotion correctly, combing, treating the household and safety.
 
-### Sat 12 Jun 2027, 14:30 — auto-20261212-388-head-lice-treatment+odia
+### Sat 12 Jun 2027, 10:30 — auto-20261212-388-head-lice-treatment+odia
 
 _carousel × 5_
 
@@ -11975,7 +11957,7 @@ _carousel × 5_
 
 - Alt text: Five-slide explainer on head lice treatment: using the lotion correctly, combing, treating the household and safety. (Odia version)
 
-### Sat 12 Jun 2027, 19:00 — auto-20261212-389-haldi-patch-check
+### Sat 12 Jun 2027, 14:30 — auto-20261212-389-haldi-patch-check
 
 _carousel × 3_
 
@@ -11987,7 +11969,7 @@ _carousel × 3_
 
 - Alt text: Skin tip carousel: Patch test the haldi paste. Photograph of a brass bowl of turmeric paste with marigold flowers.
 
-### Sat 12 Jun 2027, 19:00 — auto-20261212-389-haldi-patch-check+odia
+### Sat 12 Jun 2027, 14:30 — auto-20261212-389-haldi-patch-check+odia
 
 _carousel × 3_
 
@@ -12001,7 +11983,7 @@ _carousel × 3_
 
 - Alt text: Skin tip carousel: Patch test the haldi paste. Photograph of a brass bowl of turmeric paste with marigold flowers. (Odia version)
 
-### Sun 13 Jun 2027, 10:30 — auto-20261212-390-coconut-oil-sunscreen
+### Sat 12 Jun 2027, 19:00 — auto-20261212-390-coconut-oil-sunscreen
 
 _carousel × 3_
 
@@ -12013,7 +11995,7 @@ _carousel × 3_
 
 - Alt text: Myth vs fact carousel: Coconut oil is a natural sunscreen. Fact: it offers very little sun protection, far less than any sunscreen.
 
-### Sun 13 Jun 2027, 10:30 — auto-20261212-390-coconut-oil-sunscreen+odia
+### Sat 12 Jun 2027, 19:00 — auto-20261212-390-coconut-oil-sunscreen+odia
 
 _carousel × 3_
 
@@ -12027,7 +12009,7 @@ _carousel × 3_
 
 - Alt text: Myth vs fact carousel: Coconut oil is a natural sunscreen. Fact: it offers very little sun protection, far less than any sunscreen. (Odia version)
 
-### Sun 13 Jun 2027, 14:30 — auto-20261212-391-dark-underarms-treatment
+### Sun 13 Jun 2027, 10:30 — auto-20261212-391-dark-underarms-treatment
 
 _carousel × 5_
 
@@ -12039,7 +12021,7 @@ _carousel × 5_
 
 - Alt text: Five-slide explainer on dark underarms: common causes, other causes, what helps and suitability.
 
-### Sun 13 Jun 2027, 14:30 — auto-20261212-391-dark-underarms-treatment+odia
+### Sun 13 Jun 2027, 10:30 — auto-20261212-391-dark-underarms-treatment+odia
 
 _carousel × 5_
 
@@ -12053,7 +12035,7 @@ _carousel × 5_
 
 - Alt text: Five-slide explainer on dark underarms: common causes, other causes, what helps and suitability. (Odia version)
 
-### Sun 13 Jun 2027, 19:00 — auto-20261212-392-water-bottle-outdoors
+### Sun 13 Jun 2027, 14:30 — auto-20261212-392-water-bottle-outdoors
 
 _carousel × 3_
 
@@ -12065,7 +12047,7 @@ _carousel × 3_
 
 - Alt text: Skin tip carousel: Drink water and take shade breaks. Photograph of a steel water bottle on a bench in the shade.
 
-### Sun 13 Jun 2027, 19:00 — auto-20261212-392-water-bottle-outdoors+odia
+### Sun 13 Jun 2027, 14:30 — auto-20261212-392-water-bottle-outdoors+odia
 
 _carousel × 3_
 
@@ -12079,7 +12061,7 @@ _carousel × 3_
 
 - Alt text: Skin tip carousel: Drink water and take shade breaks. Photograph of a steel water bottle on a bench in the shade. (Odia version)
 
-### Mon 14 Jun 2027, 10:30 — auto-20261212-393-newborn-peeling-oil
+### Sun 13 Jun 2027, 19:00 — auto-20261212-393-newborn-peeling-oil
 
 _carousel × 3_
 
@@ -12091,7 +12073,7 @@ _carousel × 3_
 
 - Alt text: Myth vs fact carousel: A newborn's peeling skin needs oil all the time. Fact: peeling in the first weeks is normal and heavy oil is not needed.
 
-### Mon 14 Jun 2027, 10:30 — auto-20261212-393-newborn-peeling-oil+odia
+### Sun 13 Jun 2027, 19:00 — auto-20261212-393-newborn-peeling-oil+odia
 
 _carousel × 3_
 
@@ -12105,7 +12087,7 @@ _carousel × 3_
 
 - Alt text: Myth vs fact carousel: A newborn's peeling skin needs oil all the time. Fact: peeling in the first weeks is normal and heavy oil is not needed. (Odia version)
 
-### Mon 14 Jun 2027, 14:30 — auto-20261212-394-nail-psoriasis
+### Mon 14 Jun 2027, 10:30 — auto-20261212-394-nail-psoriasis
 
 _carousel × 5_
 
@@ -12117,7 +12099,7 @@ _carousel × 5_
 
 - Alt text: Five-slide explainer on nail psoriasis: what it looks like, not always fungus, daily care and suitability.
 
-### Mon 14 Jun 2027, 14:30 — auto-20261212-394-nail-psoriasis+odia
+### Mon 14 Jun 2027, 10:30 — auto-20261212-394-nail-psoriasis+odia
 
 _carousel × 5_
 
@@ -12131,7 +12113,7 @@ _carousel × 5_
 
 - Alt text: Five-slide explainer on nail psoriasis: what it looks like, not always fungus, daily care and suitability. (Odia version)
 
-### Mon 14 Jun 2027, 19:00 — auto-20261212-395-change-socks-daily
+### Mon 14 Jun 2027, 14:30 — auto-20261212-395-change-socks-daily
 
 _carousel × 3_
 
@@ -12143,7 +12125,7 @@ _carousel × 3_
 
 - Alt text: Skin tip carousel: Wear clean socks every day. Photograph of rolled cotton socks and shoes airing by a doorway.
 
-### Mon 14 Jun 2027, 19:00 — auto-20261212-395-change-socks-daily+odia
+### Mon 14 Jun 2027, 14:30 — auto-20261212-395-change-socks-daily+odia
 
 _carousel × 3_
 
@@ -12157,7 +12139,7 @@ _carousel × 3_
 
 - Alt text: Skin tip carousel: Wear clean socks every day. Photograph of rolled cotton socks and shoes airing by a doorway. (Odia version)
 
-### Tue 15 Jun 2027, 10:30 — auto-20261212-396-hair-towel-squeeze
+### Mon 14 Jun 2027, 19:00 — auto-20261212-396-hair-towel-squeeze
 
 _carousel × 3_
 
@@ -12169,7 +12151,7 @@ _carousel × 3_
 
 - Alt text: Skin tip carousel: Squeeze hair dry, don't rub. Photograph of a soft cotton cloth and a wide-toothed comb.
 
-### Tue 15 Jun 2027, 10:30 — auto-20261212-396-hair-towel-squeeze+odia
+### Mon 14 Jun 2027, 19:00 — auto-20261212-396-hair-towel-squeeze+odia
 
 _carousel × 3_
 
@@ -12183,7 +12165,7 @@ _carousel × 3_
 
 - Alt text: Skin tip carousel: Squeeze hair dry, don't rub. Photograph of a soft cotton cloth and a wide-toothed comb. (Odia version)
 
-### Tue 15 Jun 2027, 14:30 — auto-20261212-397-acanthosis-nigricans
+### Tue 15 Jun 2027, 10:30 — auto-20261212-397-acanthosis-nigricans
 
 _carousel × 5_
 
@@ -12195,7 +12177,7 @@ _carousel × 5_
 
 - Alt text: Five-slide explainer on acanthosis nigricans: what it is, what the doctor checks, treating the cause and suitability.
 
-### Tue 15 Jun 2027, 14:30 — auto-20261212-397-acanthosis-nigricans+odia
+### Tue 15 Jun 2027, 10:30 — auto-20261212-397-acanthosis-nigricans+odia
 
 _carousel × 5_
 
@@ -12209,7 +12191,7 @@ _carousel × 5_
 
 - Alt text: Five-slide explainer on acanthosis nigricans: what it is, what the doctor checks, treating the cause and suitability. (Odia version)
 
-### Tue 15 Jun 2027, 19:00 — auto-20261212-398-nail-fungus-cosmetic
+### Tue 15 Jun 2027, 14:30 — auto-20261212-398-nail-fungus-cosmetic
 
 _carousel × 3_
 
@@ -12221,7 +12203,7 @@ _carousel × 3_
 
 - Alt text: Myth vs fact carousel: Nail fungus is only a cosmetic problem. Fact: it can become painful and spread to other nails, the skin and family members.
 
-### Tue 15 Jun 2027, 19:00 — auto-20261212-398-nail-fungus-cosmetic+odia
+### Tue 15 Jun 2027, 14:30 — auto-20261212-398-nail-fungus-cosmetic+odia
 
 _carousel × 3_
 
@@ -12235,7 +12217,7 @@ _carousel × 3_
 
 - Alt text: Myth vs fact carousel: Nail fungus is only a cosmetic problem. Fact: it can become painful and spread to other nails, the skin and family members. (Odia version)
 
-### Wed 16 Jun 2027, 10:30 — auto-20261212-399-stress-and-flares
+### Tue 15 Jun 2027, 19:00 — auto-20261212-399-stress-and-flares
 
 _carousel × 3_
 
@@ -12247,7 +12229,7 @@ _carousel × 3_
 
 - Alt text: Skin tip carousel: Stress can trigger skin flares. Photograph of a cup of tea, a notebook and a potted plant on a desk.
 
-### Wed 16 Jun 2027, 10:30 — auto-20261212-399-stress-and-flares+odia
+### Tue 15 Jun 2027, 19:00 — auto-20261212-399-stress-and-flares+odia
 
 _carousel × 3_
 
@@ -12261,7 +12243,7 @@ _carousel × 3_
 
 - Alt text: Skin tip carousel: Stress can trigger skin flares. Photograph of a cup of tea, a notebook and a potted plant on a desk. (Odia version)
 
-### Wed 16 Jun 2027, 14:30 — auto-20261212-400-actinic-purpura
+### Wed 16 Jun 2027, 10:30 — auto-20261212-400-actinic-purpura
 
 _carousel × 5_
 
@@ -12273,7 +12255,7 @@ _carousel × 5_
 
 - Alt text: Five-slide explainer on easy bruising on older forearms: what it looks like, why it happens, what to expect and when to see a doctor.
 
-### Wed 16 Jun 2027, 14:30 — auto-20261212-400-actinic-purpura+odia
+### Wed 16 Jun 2027, 10:30 — auto-20261212-400-actinic-purpura+odia
 
 _carousel × 5_
 
@@ -12287,7 +12269,7 @@ _carousel × 5_
 
 - Alt text: Five-slide explainer on easy bruising on older forearms: what it looks like, why it happens, what to expect and when to see a doctor. (Odia version)
 
-### Wed 16 Jun 2027, 19:00 — auto-20261212-401-gram-flour-baby-rub
+### Wed 16 Jun 2027, 14:30 — auto-20261212-401-gram-flour-baby-rub
 
 _carousel × 3_
 
@@ -12299,7 +12281,7 @@ _carousel × 3_
 
 - Alt text: Myth vs fact carousel: Rubbing a baby with gram flour removes hair and lightens skin. Fact: fine baby hair falls naturally and skin colour is genetic.
 
-### Wed 16 Jun 2027, 19:00 — auto-20261212-401-gram-flour-baby-rub+odia
+### Wed 16 Jun 2027, 14:30 — auto-20261212-401-gram-flour-baby-rub+odia
 
 _carousel × 3_
 
@@ -12313,7 +12295,7 @@ _carousel × 3_
 
 - Alt text: Myth vs fact carousel: Rubbing a baby with gram flour removes hair and lightens skin. Fact: fine baby hair falls naturally and skin colour is genetic. (Odia version)
 
-### Thu 17 Jun 2027, 10:30 — auto-20261212-402-car-window-side
+### Wed 16 Jun 2027, 19:00 — auto-20261212-402-car-window-side
 
 _carousel × 3_
 
@@ -12325,7 +12307,7 @@ _carousel × 3_
 
 - Alt text: Skin tip carousel: Protect the window side. Photograph of sunlight streaming through a car side window onto a seat.
 
-### Thu 17 Jun 2027, 10:30 — auto-20261212-402-car-window-side+odia
+### Wed 16 Jun 2027, 19:00 — auto-20261212-402-car-window-side+odia
 
 _carousel × 3_
 
@@ -12339,7 +12321,7 @@ _carousel × 3_
 
 - Alt text: Skin tip carousel: Protect the window side. Photograph of sunlight streaming through a car side window onto a seat. (Odia version)
 
-### Thu 17 Jun 2027, 14:30 — auto-20261212-403-cutaneous-larva-migrans
+### Thu 17 Jun 2027, 10:30 — auto-20261212-403-cutaneous-larva-migrans
 
 _carousel × 5_
 
@@ -12351,7 +12333,7 @@ _carousel × 5_
 
 - Alt text: Five-slide explainer on cutaneous larva migrans: what it is, what causes it, how it is treated and prevention.
 
-### Thu 17 Jun 2027, 14:30 — auto-20261212-403-cutaneous-larva-migrans+odia
+### Thu 17 Jun 2027, 10:30 — auto-20261212-403-cutaneous-larva-migrans+odia
 
 _carousel × 5_
 
@@ -12365,7 +12347,7 @@ _carousel × 5_
 
 - Alt text: Five-slide explainer on cutaneous larva migrans: what it is, what causes it, how it is treated and prevention. (Odia version)
 
-### Thu 17 Jun 2027, 19:00 — auto-20261212-404-skin-cysts
+### Thu 17 Jun 2027, 14:30 — auto-20261212-404-skin-cysts
 
 _carousel × 5_
 
@@ -12377,7 +12359,7 @@ _carousel × 5_
 
 - Alt text: Five-slide explainer on skin cysts: what they are, why not to squeeze them, how they are treated and when to see a dermatologist.
 
-### Thu 17 Jun 2027, 19:00 — auto-20261212-404-skin-cysts+odia
+### Thu 17 Jun 2027, 14:30 — auto-20261212-404-skin-cysts+odia
 
 _carousel × 5_
 
@@ -12391,7 +12373,7 @@ _carousel × 5_
 
 - Alt text: Five-slide explainer on skin cysts: what they are, why not to squeeze them, how they are treated and when to see a dermatologist. (Odia version)
 
-### Fri 18 Jun 2027, 10:30 — auto-20261212-405-multani-mitti-all-skin
+### Thu 17 Jun 2027, 19:00 — auto-20261212-405-multani-mitti-all-skin
 
 _carousel × 3_
 
@@ -12403,7 +12385,7 @@ _carousel × 3_
 
 - Alt text: Myth vs fact carousel: Multani mitti suits every skin type. Fact: it can dry out and irritate dry or sensitive skin.
 
-### Fri 18 Jun 2027, 10:30 — auto-20261212-405-multani-mitti-all-skin+odia
+### Thu 17 Jun 2027, 19:00 — auto-20261212-405-multani-mitti-all-skin+odia
 
 _carousel × 3_
 
@@ -12417,7 +12399,7 @@ _carousel × 3_
 
 - Alt text: Myth vs fact carousel: Multani mitti suits every skin type. Fact: it can dry out and irritate dry or sensitive skin. (Odia version)
 
-### Fri 18 Jun 2027, 14:30 — auto-20261212-406-sanitiser-then-moisturise
+### Fri 18 Jun 2027, 10:30 — auto-20261212-406-sanitiser-then-moisturise
 
 _carousel × 3_
 
@@ -12429,7 +12411,7 @@ _carousel × 3_
 
 - Alt text: Skin tip carousel: Follow sanitiser with hand cream. Photograph of a sanitiser bottle and a tube of hand cream on a table.
 
-### Fri 18 Jun 2027, 14:30 — auto-20261212-406-sanitiser-then-moisturise+odia
+### Fri 18 Jun 2027, 10:30 — auto-20261212-406-sanitiser-then-moisturise+odia
 
 _carousel × 3_
 
@@ -12443,7 +12425,7 @@ _carousel × 3_
 
 - Alt text: Skin tip carousel: Follow sanitiser with hand cream. Photograph of a sanitiser bottle and a tube of hand cream on a table. (Odia version)
 
-### Fri 18 Jun 2027, 19:00 — auto-20261212-407-back-chest-acne
+### Fri 18 Jun 2027, 14:30 — auto-20261212-407-back-chest-acne
 
 _carousel × 5_
 
@@ -12455,7 +12437,7 @@ _carousel × 5_
 
 - Alt text: Five-slide explainer on back and chest acne: causes, daily care, what a dermatologist may do and when to get help.
 
-### Fri 18 Jun 2027, 19:00 — auto-20261212-407-back-chest-acne+odia
+### Fri 18 Jun 2027, 14:30 — auto-20261212-407-back-chest-acne+odia
 
 _carousel × 5_
 
@@ -12469,7 +12451,7 @@ _carousel × 5_
 
 - Alt text: Five-slide explainer on back and chest acne: causes, daily care, what a dermatologist may do and when to get help. (Odia version)
 
-### Sat 19 Jun 2027, 10:30 — auto-20261212-408-rose-water-fairness
+### Fri 18 Jun 2027, 19:00 — auto-20261212-408-rose-water-fairness
 
 _carousel × 3_
 
@@ -12481,7 +12463,7 @@ _carousel × 3_
 
 - Alt text: Myth vs fact carousel: Rose water makes the skin fairer. Fact: it can feel refreshing but does not change skin colour.
 
-### Sat 19 Jun 2027, 10:30 — auto-20261212-408-rose-water-fairness+odia
+### Fri 18 Jun 2027, 19:00 — auto-20261212-408-rose-water-fairness+odia
 
 _carousel × 3_
 
@@ -12495,7 +12477,7 @@ _carousel × 3_
 
 - Alt text: Myth vs fact carousel: Rose water makes the skin fairer. Fact: it can feel refreshing but does not change skin colour. (Odia version)
 
-### Sat 19 Jun 2027, 14:30 — auto-20261212-409-sunscreen-not-dashboard
+### Sat 19 Jun 2027, 10:30 — auto-20261212-409-sunscreen-not-dashboard
 
 _carousel × 3_
 
@@ -12507,7 +12489,7 @@ _carousel × 3_
 
 - Alt text: Skin tip carousel: Keep sunscreen cool and shaded. Photograph of a sunscreen tube in the shade of a cotton bag.
 
-### Sat 19 Jun 2027, 14:30 — auto-20261212-409-sunscreen-not-dashboard+odia
+### Sat 19 Jun 2027, 10:30 — auto-20261212-409-sunscreen-not-dashboard+odia
 
 _carousel × 3_
 
@@ -12521,7 +12503,7 @@ _carousel × 3_
 
 - Alt text: Skin tip carousel: Keep sunscreen cool and shaded. Photograph of a sunscreen tube in the shade of a cotton bag. (Odia version)
 
-### Sat 19 Jun 2027, 19:00 — auto-20261212-410-pityriasis-versicolor
+### Sat 19 Jun 2027, 14:30 — auto-20261212-410-pityriasis-versicolor
 
 _carousel × 5_
 
@@ -12533,7 +12515,7 @@ _carousel × 5_
 
 - Alt text: Five-slide explainer on pityriasis versicolor: what it is, why it happens, how it is treated and why diagnosis matters.
 
-### Sat 19 Jun 2027, 19:00 — auto-20261212-410-pityriasis-versicolor+odia
+### Sat 19 Jun 2027, 14:30 — auto-20261212-410-pityriasis-versicolor+odia
 
 _carousel × 5_
 
@@ -12547,7 +12529,7 @@ _carousel × 5_
 
 - Alt text: Five-slide explainer on pityriasis versicolor: what it is, why it happens, how it is treated and why diagnosis matters. (Odia version)
 
-### Sun 20 Jun 2027, 10:30 — auto-20261212-411-water-resistant-all-day
+### Sat 19 Jun 2027, 19:00 — auto-20261212-411-water-resistant-all-day
 
 _carousel × 3_
 
@@ -12559,7 +12541,7 @@ _carousel × 3_
 
 - Alt text: Myth vs fact carousel: Water-resistant sunscreen lasts all day. Fact: it lasts 40 to 80 minutes in water or sweat.
 
-### Sun 20 Jun 2027, 10:30 — auto-20261212-411-water-resistant-all-day+odia
+### Sat 19 Jun 2027, 19:00 — auto-20261212-411-water-resistant-all-day+odia
 
 _carousel × 3_
 
@@ -12573,7 +12555,7 @@ _carousel × 3_
 
 - Alt text: Myth vs fact carousel: Water-resistant sunscreen lasts all day. Fact: it lasts 40 to 80 minutes in water or sweat. (Odia version)
 
-### Sun 20 Jun 2027, 14:30 — auto-20261212-412-humid-lighter-layers
+### Sun 20 Jun 2027, 10:30 — auto-20261212-412-humid-lighter-layers
 
 _carousel × 3_
 
@@ -12585,7 +12567,7 @@ _carousel × 3_
 
 - Alt text: Skin tip carousel: Use fewer, lighter layers in humid weather. Photograph of two small bottles on a glass shelf with a leaf.
 
-### Sun 20 Jun 2027, 14:30 — auto-20261212-412-humid-lighter-layers+odia
+### Sun 20 Jun 2027, 10:30 — auto-20261212-412-humid-lighter-layers+odia
 
 _carousel × 3_
 
@@ -12599,7 +12581,7 @@ _carousel × 3_
 
 - Alt text: Skin tip carousel: Use fewer, lighter layers in humid weather. Photograph of two small bottles on a glass shelf with a leaf. (Odia version)
 
-### Sun 20 Jun 2027, 19:00 — auto-20261212-413-dark-lips
+### Sun 20 Jun 2027, 14:30 — auto-20261212-413-dark-lips
 
 _carousel × 5_
 
@@ -12611,7 +12593,7 @@ _carousel × 5_
 
 - Alt text: Five-slide explainer on dark lips: common and other causes, what helps and when to see a dermatologist.
 
-### Sun 20 Jun 2027, 19:00 — auto-20261212-413-dark-lips+odia
+### Sun 20 Jun 2027, 14:30 — auto-20261212-413-dark-lips+odia
 
 _carousel × 5_
 
@@ -12625,7 +12607,7 @@ _carousel × 5_
 
 - Alt text: Five-slide explainer on dark lips: common and other causes, what helps and when to see a dermatologist. (Odia version)
 
-### Mon 21 Jun 2027, 10:30 — auto-20261212-414-steam-cleans-pores
+### Sun 20 Jun 2027, 19:00 — auto-20261212-414-steam-cleans-pores
 
 _carousel × 3_
 
@@ -12637,7 +12619,7 @@ _carousel × 3_
 
 - Alt text: Myth vs fact carousel: Steaming your face opens and deep-cleans pores. Fact: pores do not open and close, and steam can worsen redness.
 
-### Mon 21 Jun 2027, 10:30 — auto-20261212-414-steam-cleans-pores+odia
+### Sun 20 Jun 2027, 19:00 — auto-20261212-414-steam-cleans-pores+odia
 
 _carousel × 3_
 
@@ -12651,7 +12633,7 @@ _carousel × 3_
 
 - Alt text: Myth vs fact carousel: Steaming your face opens and deep-cleans pores. Fact: pores do not open and close, and steam can worsen redness. (Odia version)
 
-### Mon 21 Jun 2027, 14:30 — auto-20261212-415-dry-towels-fully
+### Mon 21 Jun 2027, 10:30 — auto-20261212-415-dry-towels-fully
 
 _carousel × 3_
 
@@ -12663,7 +12645,7 @@ _carousel × 3_
 
 - Alt text: Skin tip carousel: Let towels dry fully. Photograph of a white towel hanging on a rail in a sunny bathroom.
 
-### Mon 21 Jun 2027, 14:30 — auto-20261212-415-dry-towels-fully+odia
+### Mon 21 Jun 2027, 10:30 — auto-20261212-415-dry-towels-fully+odia
 
 _carousel × 3_
 
@@ -12677,7 +12659,7 @@ _carousel × 3_
 
 - Alt text: Skin tip carousel: Let towels dry fully. Photograph of a white towel hanging on a rail in a sunny bathroom. (Odia version)
 
-### Mon 21 Jun 2027, 19:00 — auto-20261212-416-microdermabrasion
+### Mon 21 Jun 2027, 14:30 — auto-20261212-416-microdermabrasion
 
 _carousel × 5_
 
@@ -12689,7 +12671,7 @@ _carousel × 5_
 
 - Alt text: Five-slide explainer on microdermabrasion: what it is, what it may help, aftercare and who should avoid it.
 
-### Mon 21 Jun 2027, 19:00 — auto-20261212-416-microdermabrasion+odia
+### Mon 21 Jun 2027, 14:30 — auto-20261212-416-microdermabrasion+odia
 
 _carousel × 5_
 
@@ -12703,7 +12685,7 @@ _carousel × 5_
 
 - Alt text: Five-slide explainer on microdermabrasion: what it is, what it may help, aftercare and who should avoid it. (Odia version)
 
-### Tue 22 Jun 2027, 10:30 — auto-20261212-417-turmeric-pack-cure
+### Mon 21 Jun 2027, 19:00 — auto-20261212-417-turmeric-pack-cure
 
 _carousel × 3_
 
@@ -12715,7 +12697,7 @@ _carousel × 3_
 
 - Alt text: Myth vs fact carousel: A turmeric face pack cures acne and dark spots. Fact: it cannot treat acne or pigmentation and may irritate skin.
 
-### Tue 22 Jun 2027, 10:30 — auto-20261212-417-turmeric-pack-cure+odia
+### Mon 21 Jun 2027, 19:00 — auto-20261212-417-turmeric-pack-cure+odia
 
 _carousel × 3_
 
@@ -12729,7 +12711,7 @@ _carousel × 3_
 
 - Alt text: Myth vs fact carousel: A turmeric face pack cures acne and dark spots. Fact: it cannot treat acne or pigmentation and may irritate skin. (Odia version)
 
-### Tue 22 Jun 2027, 14:30 — auto-20261212-418-sunscreen-label
+### Tue 22 Jun 2027, 10:30 — auto-20261212-418-sunscreen-label
 
 _carousel × 3_
 
@@ -12741,7 +12723,7 @@ _carousel × 3_
 
 - Alt text: Skin tip carousel: Read the sunscreen label. Photograph of a white sunscreen tube and a folded towel beside green leaves.
 
-### Tue 22 Jun 2027, 14:30 — auto-20261212-418-sunscreen-label+odia
+### Tue 22 Jun 2027, 10:30 — auto-20261212-418-sunscreen-label+odia
 
 _carousel × 3_
 
@@ -12755,7 +12737,7 @@ _carousel × 3_
 
 - Alt text: Skin tip carousel: Read the sunscreen label. Photograph of a white sunscreen tube and a folded towel beside green leaves. (Odia version)
 
-### Tue 22 Jun 2027, 19:00 — auto-20261212-419-lipoma
+### Tue 22 Jun 2027, 14:30 — auto-20261212-419-lipoma
 
 _carousel × 5_
 
@@ -12767,7 +12749,7 @@ _carousel × 5_
 
 - Alt text: Five-slide explainer on lipomas: what they are, whether they are dangerous, when they are removed and warning signs.
 
-### Tue 22 Jun 2027, 19:00 — auto-20261212-419-lipoma+odia
+### Tue 22 Jun 2027, 14:30 — auto-20261212-419-lipoma+odia
 
 _carousel × 5_
 
